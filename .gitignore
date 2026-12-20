@@ -26,3 +26,6 @@ backups/
 .DS_Store
 .idea/
 .vscode/
+
+# Sauvegarde V1 : icônes Windows nécessaires à la compilation
+!legacy/v1-douanes-gn/windows/build/
