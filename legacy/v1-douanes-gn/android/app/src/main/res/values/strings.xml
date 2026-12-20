@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Douanes GN</string>
+    <string name="title_activity_main">Douanes GN</string>
+    <string name="package_name">gn.douanes.textes</string>
+    <string name="custom_url_scheme">gn.douanes.textes</string>
+</resources>

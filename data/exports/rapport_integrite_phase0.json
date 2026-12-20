@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-20",
+  "sources": {
+    "code": {
+      "fichier": "code-des-douanes-guinee-2015.pdf",
+      "sha256": "35d3ace9b73ea2e56ab32054795e500be03a308e5f7b1bada45ab456f8c4da50",
+      "pages": 200
+    },
+    "statut": {
+      "fichier": "statut-particulier-personnel-douanes-2019.pdf",
+      "sha256": "412c5c227292b849d4a9d6e215c05ca66a93e644c90386629551bb3646b00852",
+      "pages": 16,
+      "nature": "document scanné, aucune couche texte"
+    }
+  },
+  "code": {
+    "articles": 467,
+    "dernier_numero": 466,
+    "numeros_manquants": [],
+    "doublons": [],
+    "articles_bis": [
+      "356 bis"
+    ],
+    "articles_vides": [],
+    "titres": 13,
+    "chapitres": 57,
+    "sections_ou_sous_chapitres": 90,
+    "sous_sections": 4,
+    "paragraphes": 67,
+    "subdivisions_lettrees": 24,
+    "mots_pdf": 45548,
+    "mots_extraits": 45548,
+    "blocs_differents": 0,
+    "ratio_concordance": 1.0,
+    "metadonnees_par_article": [
+      "id",
+      "k",
+      "lab",
+      "n",
+      "p"
+    ]
+  },
+  "statut": {
+    "articles": 63,
+    "chapitres": 9,
+    "numeros_manquants": [],
+    "doublons": [],
+    "methode": "OCR Tesseract (fra) + relecture visuelle page par page par l'assistant ; relecture humaine non faite"
+  },
+  "anomalies": [
+    [
+      "Code",
+      "Majeure",
+      "Les références aux pages originales ne sont pas conservées dans les données extraites (exigence §4.1 et §10).",
+      "Phase 2 : réextraire avec le numéro de page PDF et le numéro de page imprimé."
+    ],
+    [
+      "Code et Statut",
+      "Majeure",
+      "Aucune métadonnée réglementaire par article : statut, version, date d'entrée en vigueur, auteur et date de validation (§10).",
+      "Phase 2 : modèle legal_articles + legal_versions ; statut initial « Importé » (Code) et « À vérifier » (Statut)."
+    ],
+    [
+      "Statut",
+      "Majeure",
+      "Texte issu d'un scan : la transcription n'a pas été relue par une personne habilitée.",
+      "Statut « À vérifier » jusqu'à validation par un expert réglementaire."
+    ],
+    [
+      "Statut",
+      "À vérifier",
+      "Article 8 : « six (06) grades et un (01), à titre exceptionnel », alors que l'article 2 énumère 14 grades répartis en 4 corps.",
+      "Ne pas trancher : afficher les deux dispositions et signaler la contradiction dans le module Grades."
+    ],
+    [
+      "Statut",
+      "À vérifier",
+      "Article 41 renvoie aux sanctions « prévues à l'Article 37 » ; la liste des sanctions figure à l'article 38.",
+      "Conserver le texte tel quel ; note éditoriale « À vérifier »."
+    ],
+    [
+      "Statut",
+      "À vérifier",
+      "Article 3 : la concordance des grades civils et militaires dépend d'un arrêté conjoint non fourni.",
+      "Module Grades : concordance indiquée « non disponible » tant que l'arrêté n'est pas versé."
+    ],
+    [
+      "Statut",
+      "Mineure",
+      "Numéro de la loi lu sur un tampon manuscrit (L/2019/0057/AN) ; date d'adoption lue sur un tampon (30 décembre 2019). Date de promulgation et de publication au JO inconnues.",
+      "À confirmer sur la version publiée au Journal officiel."
+    ],
+    [
+      "Code",
+      "Mineure",
+      "Coquilles du document source conservées (ex. « MARCHANDISSES », « Article 347 1 : » interprété comme « Article 347 : 1. », « Article 434 ; »).",
+      "Conserver le texte ; documenter chaque interprétation dans le rapport d'import."
+    ],
+    [
+      "Code",
+      "Information",
+      "Le Code ne comporte pas de « livres » : sa structure est Titre > Chapitre > Section/Sous-chapitre > Sous-section > Paragraphe > subdivisions A à E.",
+      "Adapter le modèle de navigation (le niveau « livre » reste vide)."
+    ],
+    [
+      "Application V1",
+      "Majeure",
+      "Nom « Douanes GN » et identifiant « gn.douanes.textes » pouvant laisser croire à un service officiel (§2).",
+      "Renommer en DOUANE GUINÉE PRO, identifiant neutre, mention « application non officielle » visible."
+    ]
+  ]
+}

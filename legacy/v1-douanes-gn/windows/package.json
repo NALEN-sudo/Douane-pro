@@ -1,0 +1,60 @@
+{
+  "name": "douanes-gn",
+  "version": "1.0.0",
+  "description": "Code des Douanes de Guinée et Statut particulier du personnel des Douanes",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64"
+  },
+  "keywords": [],
+  "author": "Douanes GN",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8"
+  },
+  "productName": "Douanes GN",
+  "build": {
+    "appId": "gn.douanes.textes",
+    "productName": "Douanes GN",
+    "copyright": "Textes officiels de la République de Guinée",
+    "files": [
+      "main.js",
+      "www/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "out",
+      "buildResources": "build"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "electronLanguages": [
+      "fr",
+      "en-US"
+    ],
+    "asar": true,
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Douanes GN",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "artifactName": "Douanes-GN-Installation-${version}.${ext}",
+      "language": "1036"
+    }
+  }
+}

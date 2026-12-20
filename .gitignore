@@ -1,0 +1,28 @@
+# Secrets
+.env
+*.pem
+*.key
+*.jks
+*.keystore
+
+# Dépendances et caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.dart_tool/
+build/
+dist/
+out/
+
+# Bases locales et sauvegardes
+*.sqlite
+*.db
+backups/
+
+# Éditeurs
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,10 @@
+{
+  "name": "douanes-gn-outils",
+  "private": true,
+  "description": "Polices embarquées dans l'application (npm install avant python3 build.py)",
+  "dependencies": {
+    "@fontsource/barlow": "^5.0.0",
+    "@fontsource/barlow-condensed": "^5.0.0",
+    "@fontsource/literata": "^5.0.0"
+  }
+}

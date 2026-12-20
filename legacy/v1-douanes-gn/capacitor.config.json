@@ -1,0 +1,25 @@
+{
+  "appId": "gn.douanes.textes",
+  "appName": "Douanes GN",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#F2F4EF",
+    "adjustMarginsForEdgeToEdge": "auto"
+  },
+  "ios": {
+    "backgroundColor": "#F2F4EF",
+    "contentInset": "never"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 600,
+      "backgroundColor": "#0F4D3A",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "backgroundColor": "#0F4D3A",
+      "style": "DARK",
+      "overlaysWebView": false
+    }
+  }
+}
