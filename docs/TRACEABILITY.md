@@ -26,11 +26,11 @@ Dernière mise à jour : phase 1 (backend), 21 décembre 2026.
 
 | ID | Module | État | Implémentation actuelle | Phase | Test prévu | Blocage |
 |---|---|---|---|---|---|---|
-| M-01 | Tableau de bord | Partiel | Accueil V1 : accès direct, récents | 2 | Test d'interface | — |
-| M-02 | Code des douanes | Partiel | V1 : navigation, numéro, recherche, surlignage, renvois, copie, partage, favoris, notes, hors ligne. API V5 : source, référence, pages, version, statut, date d'effet, renvois, historique avec lecture d'une version précise ; versions LF 2017 des art. 59 et 75 ; notes de vérification sur 19 articles. Manque : client V5 | 2 | `test_lf2017_version_of_article_59`, `test_article_traceability` | Loi de finances 2017 |
-| M-03 | Statut particulier par thèmes | Partiel | V1 : texte intégral par chapitres | 2, 4 | Chaque thème renvoie à des articles existants | Relecture humaine |
+| M-01 | Tableau de bord | Fait (client) | Client V5 : recherche universelle, accès aux modules, dernières consultations, favoris, version des données hors connexion ; « dernières mises à jour » à venir avec la synchronisation | 2 | `tableau de bord` (widget_test), capture `accueil-*` | — |
+| M-02 | Code des douanes | Partiel | Client V5 : sommaire, accès par numéro, recherche, surlignage, renvois cliquables et « cité par », provenance (texte, version, statut, date, fichier, pages, empreinte), document original, note de vérification, copie, partage, favoris, notes, historique, hors connexion. API : historique avec lecture d'une version précise ; versions LF 2017 des art. 59 et 75 ; notes de vérification sur 19 articles. Manque : historique des versions dans le paquet (schéma 3) | 2 | `test_lf2017_version_of_article_59`, `test_article_traceability`, `article : texte, provenance…` (widget_test), `paquet_test` | Loi de finances 2017 |
+| M-03 | Statut particulier par thèmes | Partiel | Client V5 : texte intégral par titres et chapitres, statut « À vérifier » et notes éditoriales ; présentation par thèmes à faire | 2, 4 | Chaque thème renvoie à des articles existants | Relecture humaine |
 | M-04 | Grades et carrières | À faire | — | 4 | Grades = art. 2 ; aucune donnée sans référence | Arrêté de concordance (art. 3) |
-| M-05 | Nomenclature tarifaire | Partiel (API) | 21 sections, 97 chapitres avec notes, 1 226 positions, 6 379 lignes ; recherche par code (préfixe) et par désignation ; client à venir | 3 | `test_tariff_extraction_matches_json`, `test_tariff_search_by_code_prefix`, `test_chapters` | Validation experte |
+| M-05 | Nomenclature tarifaire | Partiel (consultation) | API et client : 21 sections, 97 chapitres avec notes, 1 226 positions, 6 379 lignes, légende des colonnes ; recherche par code et par désignation ; fiche marchandise avec valeurs imprimées, taux décimaux, statut « À vérifier » | 3 | `test_tariff_extraction_matches_json`, `test_tariff_search_by_code_prefix`, `Tarif` (paquet_test), `fiche marchandise` (widget_test) | Validation experte |
 | M-06 | Encyclopédie des marchandises | À faire | — | 3, 4 | Chaque fiche cite un code et une source | Bloqué-D |
 | M-07 | Tarif extérieur commun | Partiel (API, « À vérifier ») | 7 droits et taxes par ligne avec valeur imprimée, taux décimal, exonération, note ; sigles sourcés | 3 | `test_tariff_code_detail`, `test_specific_amount_is_not_a_rate`, `test_category_mismatch_is_flagged` | Validation experte des taux |
 | M-08 | Fiscalité douanière (référentiel) | Partiel | Types de taxes avec leurs textes (arrêté d'application du TEC, arrêté 517) ; LFI 2026 en bibliothèque | 3 | `test_tax_types_have_sources` | CGI en vigueur manquant |
@@ -46,27 +46,27 @@ Dernière mise à jour : phase 1 (backend), 21 décembre 2026.
 | M-18 | Exonérations | Partiel (sources) | Exonérations exceptionnelles, formulaires, décrets intrants et ONG : texte recherchable | 4 | Recherche bibliothèque | Fiches à rédiger et valider |
 | M-19 | Documents administratifs (modèles) | À faire | — | 4 | Export PDF et Word, mention « non officiel » | — |
 | M-20 | Formation | À faire | — | 5 | Chaque question liée à un article | — |
-| M-21 | Dictionnaire douanier | Partiel (API) | 28 définitions de l'article 1er du Code, référence « article 1, n° » ; glossaire OMD exclu (droits réservés) | 4 | `test_glossary` | Client |
+| M-21 | Dictionnaire douanier | Partiel | API et client : 28 définitions de l'article 1er du Code avec renvoi à l'article, filtre, recherche globale ; glossaire OMD exclu (droits réservés) | 4 | `test_glossary`, `Dictionnaire et bibliothèque` (paquet_test) | Autres définitions à sourcer |
 | M-22 | Annuaire | À faire | — | 4 | Aucune coordonnée inventée | Bloqué-D |
 | M-23 | Assistant IA (RAG) | À faire | — | 5 | Citations obligatoires, refus d'inventer un taux, résistance aux injections | Choix du fournisseur et clés |
 | M-24 | Veille réglementaire | À faire | — | 6 | Rien publié sans validation | — |
-| M-25 | Favoris et espace personnel | Partiel | V1 : favoris, notes, historique, export des notes (local) | 2, 6 | Dossiers, synchronisation | — |
+| M-25 | Favoris et espace personnel | Partiel | Client V5 : favoris (articles, lignes tarifaires, documents, pages), notes, historique limité à 200 entrées, export des notes, dans une base drift locale ; dossiers et synchronisation à venir | 2, 6 | `utilisateur_test`, widget_test | Compte utilisateur |
 | M-26 | Administration | À faire | — | 6 | RBAC, journaux, sauvegarde et restauration | — |
 
 ## Architecture et exigences transverses
 
 | ID | Exigence | § | État | Phase | Test prévu | Blocage |
 |---|---|---|---|---|---|---|
-| T-01 | Client Flutter, Riverpod, GoRouter, Drift, SQLite, FTS5 | 6.1 | À faire | 1 | Compilation sur 4 plateformes (CI GitHub) | — (Flutter choisi ; dépôt GitHub connecté le 21 décembre 2026) |
+| T-01 | Client Flutter, Riverpod, GoRouter, Drift, SQLite, FTS5 | 6.1 | Fait (phase 2) | 1 | Analyse sans problème, 65 tests, compilations Android, iOS, Windows et Web réussies (CI n° 3, `4a03d8e`) | — |
 | T-02 | Backend FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic | 6.2 | Fait (périmètre phases 1 et 1 bis) | `backend/` : API v1, 25 tables, 3 migrations, OpenAPI | 1 | 57 tests, couverture 96 % | — |
 | T-03 | Docker, Compose, Nginx, HTTPS, CI/CD, sauvegardes, supervision | 6.3 | Partiel | Dockerfile, `docker-compose.yml`, Nginx (HTTPS), sauvegardes chiffrées testées ; CI GitHub **exécutée** le 21 décembre 2026 sur le commit `99c367a` : Backend n° 1 et Docker n° 1 réussis | 1, 8 | Workflows `backend.yml` (tests et couverture ≥ 90 %) et `docker.yml` (image, migrations, import, API) | Nginx et supervision non testés en CI |
 | T-04 | Architecture en couches (logique fiscale indépendante de l'interface) | 6.4 | À faire | 1 | Tests du moteur sans interface | — |
-| T-05 | Charte graphique du §7.1 | 7.1 | Partiel | 1 | Contraste AA | V1 utilise d'autres verts |
-| T-06 | Exigences ergonomiques | 7.2 | Partiel | 1, 2 | Clavier, petits écrans, chargement | — |
-| T-07 | 24 écrans principaux | 7.3 | Partiel (7 sur 24 en V1 : tableau de bord, recherche, bibliothèque, consultation, favoris, historique, paramètres) | 1 à 6 | Test d'interface par écran | — |
+| T-05 | Charte graphique du §7.1 | 7.1 | Partiel | 1 | Contraste AA | Couleurs §7.1 appliquées au client V5 (clair et sombre) ; contraste mesuré à faire |
+| T-06 | Exigences ergonomiques | 7.2 | Partiel | 1, 2 | Clavier, petits écrans, chargement | Client V5 : téléphone, tablette, ordinateur ; Ctrl+K, Alt+←/→ ; taille du texte ; écran de chargement. Lecteur d'écran à vérifier sur appareil |
+| T-07 | 24 écrans principaux | 7.3 | Partiel (11 sur 24 : démarrage, présentation, tableau de bord, recherche, bibliothèque, consultation, nomenclature, fiche marchandise, favoris, historique, paramètres) | 1 à 6 | widget_test, captures d'écran (branche `ci-journal`) | Écrans liés au compte, au calcul et à l'administration : phases 3 à 6 |
 | T-08 | Base relationnelle du §9 (60 tables) | 9 | Partiel (21 tables du §9 et 4 tables ajoutées) | Voir `DATABASE_SCHEMA.md` | 1 à 6 | `test_models_match_migrations`, `test_downgrade_then_upgrade_on_fresh_database` | — |
 | T-09 | API REST versionnée du §11 | 11 | Partiel (7 points d'entrée du §11 sur 26, plus 15 complémentaires dont 6 pour le tarif, 1 pour le dictionnaire, 3 pour la bibliothèque) | Du §11 : auth/register, auth/login, auth/refresh, legal/documents, legal/articles, legal/articles/{id}, search. Ajoutés : auth/logout, auth/me, legal/documents/{code}/structure, health, admin/audit-logs | 1 à 6 | Tests API | — |
-| T-10 | Hors connexion : SQLite local, paquets versionnés, synchronisation différentielle, reprise, intégrité | 12 | Partiel | Paquet SQLite FTS5 v2 (textes, tarif, dictionnaire, bibliothèque) avec manifeste et empreinte ; reprise par requêtes Range (Nginx) ; client à venir | 1, 2, 6 | `test_build_pack` | Client Flutter |
+| T-10 | Hors connexion : SQLite local, paquets versionnés, synchronisation différentielle, reprise, intégrité | 12 | Partiel | Paquet SQLite FTS5 v2 fourni avec l'application, empreinte contrôlée à la préparation, copie par version ; reprise par requêtes Range (Nginx) ; téléchargement et synchronisation différentielle à venir | 1, 2, 6 | `test_build_pack`, `paquet_test` | — |
 | T-11 | Sécurité OWASP ASVS et MASVS, Argon2id, MFA administrateurs | 13 | Partiel | Voir `SECURITY.md` §1 ; MFA en phase 6 | 1, 6, 7 | Tests de sécurité | — |
 | T-12 | Rôles et autorisations | 14 | Partiel | 8 rôles, 11 permissions, contrôles serveur ; écrans d'administration en phase 6 | 1, 6 | `test_role_matrix_matches_specification`, `test_rbac_audit_logs` | — |
 | T-13 | Performances (démarrage < 3 s, recherche < 500 ms, calcul < 1 s) | 15 | Non mesuré | 7 | Mesures sur appareil de référence | Appareils de test |
@@ -76,12 +76,12 @@ Dernière mise à jour : phase 1 (backend), 21 décembre 2026.
 
 | ID | Livrable | État | Blocage |
 |---|---|---|---|
-| L-01 | Code source complet | Partiel (V1) | — |
-| L-02 | APK Android | À faire | Accès réseau ou CI |
-| L-03 | AAB Android | À faire | Accès réseau ou CI, clé de signature |
-| L-04 | Projet iOS compilable | Partiel (projet V1 non compilé) | Mac ou CI macOS |
+| L-01 | Code source complet | Partiel (backend et client V5 ; modules des phases 3 à 6 à venir) | — |
+| L-02 | APK Android | Fait (essai) | APK release 65,5 Mo compilé par la CI ; signé avec la clé de débogage : installable pour essai, pas publiable |
+| L-03 | AAB Android | À faire | Clé de signature de publication |
+| L-04 | Projet iOS compilable | Fait | Compilé par la CI (macOS), non signé |
 | L-05 | Version iOS signée | À faire | Compte Apple Developer |
-| L-06 | Installateur Windows | Partiel (V1 : exécutable portable, pas d'installeur) | Wine ou CI Windows |
-| L-07 | Application Web installable | Fait (V1) | — |
+| L-06 | Installateur Windows | Partiel (exécutable compilé par la CI ; installeur MSIX à faire) | Certificat de signature |
+| L-07 | Application Web installable | Partiel (compilée par la CI, manifeste et icônes ; hébergement à décider) | Hébergement |
 | L-08 à L-12 | Backend, base de données, scripts SQL, d'import et de migration | Partiel (backend phase 1, migrations, import juridique, sauvegarde) | — |
 | L-13 à L-22 | Documentations, manuels, rapports, guides | Partiel (audit, intégrité) | — |

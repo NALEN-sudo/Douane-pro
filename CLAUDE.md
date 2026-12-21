@@ -66,7 +66,20 @@ python -m app.cli migrate
 python -m app.cli import-legal            # textes décrits dans data/extracted/documents.json
 python -m app.cli build-pack data/exports/packs 2026.12.1
 uvicorn app.main:create_app --factory     # documentation : /api/docs
+
+# Client Flutter (Flutter 3.50.3) : voir apps/mobile_desktop_web/README.md
+cd apps/mobile_desktop_web
+bash tool/preparer_donnees.sh && python tool/preparer_polices.py
+flutter create --platforms=android,ios,windows,web --org com.douaneguineepro --project-name douane_guinee_pro .
+python tool/configurer_plateformes.py
+flutter pub get && dart run build_runner build --delete-conflicting-outputs
+flutter analyze && flutter test
 ```
+
+Vérification d'une compilation sans session GitHub : `git fetch origin ci-journal` puis lire `RESUME.md`,
+les journaux `*.log` et les captures `captures/*.png` de cette branche (D-019).
+Le connecteur GitHub ne peut ni modifier `.github/workflows/` ni envoyer de fichier binaire :
+ces changements passent par le porteur du projet (`git push` depuis son poste).
 
 ## Environnement de réalisation (cloud)
 

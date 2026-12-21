@@ -104,3 +104,21 @@ Tables `tariff_versions`, `hs_sections`, `hs_chapters`, `hs_codes` (positions et
 ### D-015 — Versions issues d'une consolidation
 
 Une nouvelle version n'est créée que lorsque la source signale explicitement la modification (mention « (L.F.2017) »). Elle porte son propre fichier source et sa page ; sa date d'effet reste vide si la source ne la donne pas ; elle devient la version courante avec le statut « À vérifier ». Les autres divergences entre éditions donnent une note de vérification sur la version existante, sans choisir entre les textes. L'historique reste consultable (`GET /legal/articles/{id}?version=`).
+
+### D-016 — Client : Material séparé du framework
+
+Depuis Flutter 3.47, la bibliothèque Material est publiée à part (`package:material_ui`) et `package:flutter/material.dart` est dépréciée. Le client importe `material_ui` partout (y compris pour les traductions françaises, `GlobalMaterialLocalizations.delegates`) ; les deux bibliothèques ne doivent pas être mélangées, leurs thèmes étant distincts. Versions retenues à l'exécution n° 3 : Flutter 3.50.3, material_ui 1.14.0, flutter_riverpod 3.5.0, go_router 18.2.1, drift 2.36.0, sqlite3 3.9.3.
+
+Données : le paquet est lu avec `package:sqlite3` (lecture seule, requêtes SQL directes, FTS5) ; la base personnelle (favoris, notes, historique, réglages) utilise drift. Les deux s'appuient sur la même bibliothèque SQLite, fournie par les « build hooks » de `sqlite3` (natif) ou par `sqlite3.wasm` (Web).
+
+### D-017 — Dossiers de plate-forme générés
+
+Les dossiers `android/`, `ios/`, `windows/` et `web/` ne sont pas versionnés. Ils sont produits par `flutter create` (modèles de la version de Flutter utilisée), puis `tool/configurer_plateformes.py` applique le nom affiché, l'identifiant `com.douaneguineepro.app`, les couleurs de lancement, les métadonnées Web, l'ouverture des liens https sous Android et les icônes, dessinées par le script. Le script échoue si un modèle change au point qu'un réglage ne trouve plus sa place. Raisons : le dépôt reste en texte (le connecteur GitHub n'envoie pas de fichiers binaires) et une montée de version de Flutter régénère des modèles cohérents.
+
+### D-018 — Polices
+
+Source Sans 3 (interface) et Source Serif 4 (textes juridiques, titres), licence OFL. `tool/preparer_polices.py` télécharge les fichiers des versions publiées par Adobe (étiquettes `3.052R` et `4.005R`), contrôle leur SHA-256 et les réduit aux caractères latins utiles au français. Les licences sont versionnées et affichées dans « Licences des composants ».
+
+### D-019 — Journal de la CI
+
+Chaque tâche du workflow `flutter.yml` journalise ses étapes (`tool/ci.sh`). Une dernière tâche rassemble les journaux, `pubspec.lock` et les captures d'écran produites par les tests, et les publie, en remplaçant la version précédente, sur la branche `ci-journal` (jeton de l'exécution, droit `contents: write` limité à cette tâche, rien sur les demandes de fusion). Les journaux d'Actions ne sont lisibles qu'avec une session GitHub ; la branche permet de les relire et de vérifier une compilation sans y avoir accès. Elle ne contient aucun secret.
