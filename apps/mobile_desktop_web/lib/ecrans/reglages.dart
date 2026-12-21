@@ -211,14 +211,17 @@ class EcranAPropos extends ConsumerWidget {
                   style: paragraphe,
                 ),
                 const SizedBox(height: 12),
+                // pastille au-dessus de son explication : pas de colonne de largeur
+                // fixe, qui débordait avec un grand texte
                 for (final s in ['importe', 'a_verifier', 'valide'])
                   Padding(
-                    padding: const EdgeInsets.only(bottom: 10),
-                    child: Row(
+                    padding: const EdgeInsets.only(bottom: 12),
+                    child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        SizedBox(width: 120, child: BadgeStatut(statut: s, libelle: BadgeStatut.libelleDe(s))),
-                        Expanded(child: Text(BadgeStatut.explication(s), style: theme.textTheme.bodyMedium)),
+                        BadgeStatut(statut: s, libelle: BadgeStatut.libelleDe(s)),
+                        const SizedBox(height: 4),
+                        Text(BadgeStatut.explication(s), style: theme.textTheme.bodyMedium),
                       ],
                     ),
                   ),

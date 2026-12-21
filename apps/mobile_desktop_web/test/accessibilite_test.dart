@@ -22,6 +22,7 @@ void main() {
     'recherche': '/recherche?q=riz',
     'favoris': '/favoris',
     'réglages': '/reglages',
+    'à propos (auteur et droits)': '/reglages/a-propos',
     'calculateur': '/calculateur?code=1902.11.00.00',
     'fiche 1902.11 (taux datés)': '/tarif/codes/1902.11.00.00',
   };
