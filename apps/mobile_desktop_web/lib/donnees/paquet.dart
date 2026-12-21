@@ -35,7 +35,7 @@ class PaquetDonnees {
 
   static int? _entierOuNul(Object? v) => v == null ? null : _entier(v);
 
-  static String? _texteOuNul(Object? v) => v == null ? null : v.toString();
+  static String? _texteOuNul(Object? v) => v?.toString();
 
   bool _tableExiste(String nom) => _db.select(
         "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?",

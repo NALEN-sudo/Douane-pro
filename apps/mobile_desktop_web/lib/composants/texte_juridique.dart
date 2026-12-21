@@ -69,7 +69,8 @@ List<(int, int, String)> reperesRenvois(String texte, Map<String, String> renvoi
   final liens = <(int, int, String)>[];
   for (final m in _mention.allMatches(texte)) {
     final groupe = m.group(1)!;
-    final decalage = m.start(1);
+    // Le groupe 1 termine la correspondance : son début s'en déduit.
+    final decalage = m.end - groupe.length;
     for (final n in _numero.allMatches(groupe)) {
       final brut = n.group(0)!.replaceAll('–', '-').replaceAll(' - ', '-');
       final cible = renvois[brut] ?? renvois[brut.replaceAll(' ', '')];

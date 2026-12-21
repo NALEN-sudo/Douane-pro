@@ -44,8 +44,13 @@ class Historique extends Table {
   DateTimeColumn get consulteLe => dateTime()();
 }
 
+/// Réglages stockés (clé, valeur). La classe s'appelle TableReglages pour ne
+/// pas se confondre avec Reglages (stockage.dart), qui en donne la lecture typée.
 @DataClassName('Reglage')
-class Reglages extends Table {
+class TableReglages extends Table {
+  @override
+  String get tableName => 'reglages';
+
   TextColumn get cle => text()();
   TextColumn get valeur => text()();
 
@@ -55,7 +60,7 @@ class Reglages extends Table {
 
 /// Données personnelles, stockées sur l'appareil uniquement (drift / SQLite) :
 /// favoris, notes, historique de consultation et réglages.
-@DriftDatabase(tables: [Favoris, Notes, Historique, Reglages])
+@DriftDatabase(tables: [Favoris, Notes, Historique, TableReglages])
 class BaseUtilisateur extends _$BaseUtilisateur {
   BaseUtilisateur(super.e);
 
@@ -173,10 +178,10 @@ class BaseUtilisateur extends _$BaseUtilisateur {
   // --- Réglages ------------------------------------------------------------
 
   Future<Map<String, String>> lireReglages() async {
-    final lignes = await select(reglages).get();
+    final lignes = await select(tableReglages).get();
     return {for (final r in lignes) r.cle: r.valeur};
   }
 
   Future<void> ecrireReglage(String cle, String valeur) =>
-      into(reglages).insertOnConflictUpdate(ReglagesCompanion.insert(cle: cle, valeur: valeur));
+      into(tableReglages).insertOnConflictUpdate(TableReglagesCompanion.insert(cle: cle, valeur: valeur));
 }
