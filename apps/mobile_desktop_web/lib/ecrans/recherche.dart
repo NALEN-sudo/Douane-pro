@@ -15,10 +15,13 @@ import '../theme/theme.dart';
 
 /// Recherche globale : textes, tarif, dictionnaire et bibliothèque.
 class EcranRecherche extends ConsumerStatefulWidget {
-  const EcranRecherche({super.key, this.requeteInitiale = '', this.categorieInitiale});
+  const EcranRecherche({super.key, this.requeteInitiale = '', this.categorieInitiale, this.texte});
 
   final String requeteInitiale;
   final String? categorieInitiale;
+
+  /// Code d'un texte juridique auquel limiter la recherche (« dans ce texte »).
+  final String? texte;
 
   @override
   ConsumerState<EcranRecherche> createState() => _EtatRecherche();
@@ -30,10 +33,12 @@ class _EtatRecherche extends ConsumerState<EcranRecherche> {
   Timer? _delai;
   late String _requete;
   late Categorie _categorie;
+  String? _texte;
 
   @override
   void initState() {
     super.initState();
+    _texte = widget.texte;
     _requete = widget.requeteInitiale.trim();
     _champ = TextEditingController(text: widget.requeteInitiale);
     _categorie = Categorie.values.where((c) => c.name == widget.categorieInitiale).firstOrNull ?? Categorie.tout;
@@ -57,12 +62,27 @@ class _EtatRecherche extends ConsumerState<EcranRecherche> {
   void _valider(String texte) {
     _delai?.cancel();
     setState(() => _requete = texte.trim());
+    _noter();
+  }
+
+  /// Garde la recherche dans l'historique des recherches (validée ou suivie d'un clic).
+  void _noter() {
+    if (_requete.isNotEmpty) ref.read(baseUtilisateurProvider).noterRecherche(_requete);
+  }
+
+  void _reprendre(String requete) {
+    _champ.text = requete;
+    _champ.selection = TextSelection.collapsed(offset: requete.length);
+    _valider(requete);
   }
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final resultats = _requete.isEmpty ? null : ref.watch(rechercheProvider((_requete, _categorie)));
+    final resultats = _requete.isEmpty ? null : ref.watch(rechercheProvider((_requete, _categorie, _texte)));
+    final titreTexte = _texte == null
+        ? null
+        : ref.watch(documentsTextesProvider).where((d) => d.code == _texte).firstOrNull?.titreCourt ?? _texte;
 
     return Scaffold(
       appBar: barreApplication(
@@ -76,7 +96,7 @@ class _EtatRecherche extends ConsumerState<EcranRecherche> {
           onSubmitted: _valider,
           style: theme.textTheme.bodyLarge,
           decoration: InputDecoration(
-            hintText: 'Rechercher un article, un mot, un code SH…',
+            hintText: titreTexte == null ? 'Rechercher un article, un mot, un code SH…' : 'Rechercher dans ce texte…',
             border: InputBorder.none,
             suffixIcon: _champ.text.isEmpty
                 ? null
@@ -99,45 +119,123 @@ class _EtatRecherche extends ConsumerState<EcranRecherche> {
               scrollDirection: Axis.horizontal,
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
               children: [
-                for (final c in Categorie.values)
-                  Padding(
-                    padding: const EdgeInsets.only(right: 8),
-                    child: ChoiceChip(
-                      label: Text(c.libelle),
-                      selected: _categorie == c,
-                      onSelected: (_) => setState(() => _categorie = c),
+                if (titreTexte != null)
+                  InputChip(
+                    avatar: const Icon(Icons.menu_book_outlined, size: 18),
+                    label: Text('Dans : $titreTexte'),
+                    deleteButtonTooltipMessage: 'Chercher partout',
+                    onDeleted: () => setState(() {
+                      _texte = null;
+                      _categorie = Categorie.tout;
+                    }),
+                  )
+                else
+                  for (final c in Categorie.values)
+                    Padding(
+                      padding: const EdgeInsets.only(right: 8),
+                      child: ChoiceChip(
+                        label: Text(c.libelle),
+                        selected: _categorie == c,
+                        onSelected: (_) => setState(() => _categorie = c),
+                      ),
                     ),
-                  ),
               ],
             ),
           ),
         ),
       ),
       body: resultats == null
-          ? const VueMessage(
-              icone: Icons.search,
-              titre: 'Que cherchez-vous ?',
-              message: 'Un numéro d\'article (« art. 59 »), des mots du texte (« zone frontalière »), '
-                  'un code SH (« 0101.21 ») ou un terme du dictionnaire. Les accents sont facultatifs.',
-            )
+          ? _RecherchesRecentes(reprendre: _reprendre)
           : _Resultats(
               resultats: resultats,
               categorie: _categorie,
               choisirCategorie: (c) => setState(() => _categorie = c),
+              noter: _noter,
             ),
     );
   }
 }
 
+/// Sans saisie : recherches récentes, sinon une aide.
+class _RecherchesRecentes extends ConsumerWidget {
+  const _RecherchesRecentes({required this.reprendre});
+
+  final ValueChanged<String> reprendre;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final recentes = ref.watch(recherchesRecentesProvider).value ?? const [];
+    const aide = VueMessage(
+      icone: Icons.search,
+      titre: 'Que cherchez-vous ?',
+      message: 'Un numéro d\'article (« art. 59 »), des mots du texte (« zone frontalière »), '
+          'un code SH (« 0101.21 ») ou un terme du dictionnaire. Les accents sont facultatifs.',
+    );
+    if (recentes.isEmpty) return aide;
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
+      children: [
+        Colonne(
+          largeur: 860,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              TitreRubrique(
+                'Recherches récentes',
+                marge: const EdgeInsets.fromLTRB(0, 20, 0, 8),
+                action: TextButton(
+                  onPressed: () => ref.read(baseUtilisateurProvider).effacerRecherches(),
+                  child: const Text('Effacer'),
+                ),
+              ),
+              Card(
+                child: Column(
+                  children: [
+                    for (final (i, r) in recentes.indexed) ...[
+                      if (i > 0) const Divider(),
+                      ListTile(
+                        leading: const Icon(Icons.history),
+                        title: Text(r.requete),
+                        trailing: const Icon(Icons.north_west),
+                        onTap: () => reprendre(r.requete),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                'Les accents sont facultatifs. Exemples : « art. 59 », « zone frontalière », « 0101.21 ».',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+}
+
 class _Resultats extends ConsumerWidget {
-  const _Resultats({required this.resultats, required this.categorie, required this.choisirCategorie});
+  const _Resultats({
+    required this.resultats,
+    required this.categorie,
+    required this.choisirCategorie,
+    required this.noter,
+  });
 
   final ResultatsRecherche resultats;
   final Categorie categorie;
   final ValueChanged<Categorie> choisirCategorie;
+  final VoidCallback noter;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    void ouvrir(String chemin) {
+      noter();
+      context.push(chemin);
+    }
+
     final r = resultats;
     final requete = r.requete;
     if (r.total == 0 && r.articleDirect == null && r.ligneDirecte == null) {
@@ -219,13 +317,13 @@ class _Resultats extends ConsumerWidget {
                           '',
                     ),
                     trailing: const Icon(Icons.chevron_right),
-                    onTap: () => context.push(Chemins.article(r.articleDirect!.documentCode, r.articleDirect!.numero)),
+                    onTap: () => ouvrir(Chemins.article(r.articleDirect!.documentCode, r.articleDirect!.numero)),
                   ),
                 ),
               ],
               if (r.ligneDirecte != null) ...[
                 const TitreRubrique('Ligne tarifaire', marge: EdgeInsets.fromLTRB(0, 20, 0, 8)),
-                Card(child: _TuileTarif(ligne: r.ligneDirecte!, extrait: r.ligneDirecte!.libelle)),
+                Card(child: _TuileTarif(ligne: r.ligneDirecte!, extrait: r.ligneDirecte!.libelle, avant: noter)),
               ],
               rubrique<ResultatArticle>(
                 'Textes',
@@ -235,14 +333,14 @@ class _Resultats extends ConsumerWidget {
                   title: Text('${e.article.libelle} · ${e.documentTitreCourt}'),
                   subtitle: ExtraitBalise(e.extrait),
                   trailing: BadgeStatutCompact(statut: e.article.statut),
-                  onTap: () => context.push(Chemins.article(e.article.documentCode, e.article.numero, requete: requete)),
+                  onTap: () => ouvrir(Chemins.article(e.article.documentCode, e.article.numero, requete: requete)),
                 ),
               ),
               rubrique<ResultatTarif>(
                 'Tarif',
                 Categorie.tarif,
                 r.tarif,
-                (e) => _TuileTarif(ligne: e.ligne, extrait: e.extrait),
+                (e) => _TuileTarif(ligne: e.ligne, extrait: e.extrait, avant: noter),
               ),
               rubrique<ResultatTerme>(
                 'Dictionnaire',
@@ -251,7 +349,7 @@ class _Resultats extends ConsumerWidget {
                 (e) => ListTile(
                   title: Text(e.terme.terme),
                   subtitle: ExtraitBalise(e.extrait),
-                  onTap: () => context.push('/textes/dictionnaire'),
+                  onTap: () => ouvrir('/textes/dictionnaire'),
                 ),
               ),
               rubrique<ResultatPage>(
@@ -261,7 +359,7 @@ class _Resultats extends ConsumerWidget {
                 (e) => ListTile(
                   title: Text('${e.documentTitre} · page ${e.page}', maxLines: 2, overflow: TextOverflow.ellipsis),
                   subtitle: ExtraitBalise(e.extrait),
-                  onTap: () => context.push(Chemins.pageBibliotheque(e.documentCode, e.page, requete: requete)),
+                  onTap: () => ouvrir(Chemins.pageBibliotheque(e.documentCode, e.page, requete: requete)),
                 ),
               ),
             ],
@@ -273,10 +371,11 @@ class _Resultats extends ConsumerWidget {
 }
 
 class _TuileTarif extends StatelessWidget {
-  const _TuileTarif({required this.ligne, required this.extrait});
+  const _TuileTarif({required this.ligne, required this.extrait, this.avant});
 
   final LigneTarif ligne;
   final String extrait;
+  final VoidCallback? avant;
 
   @override
   Widget build(BuildContext context) {
@@ -295,9 +394,10 @@ class _TuileTarif extends StatelessWidget {
           : Text(
               ligne.droitDeDouane == null ? 'Chapitre ${ligne.chapitre}' : 'DD ${ligne.droitDeDouane}',
             ),
-      onTap: () => context.push(
-        ligne.estPosition ? Chemins.chapitre(ligne.chapitre) : Chemins.ficheTarif(ligne.code),
-      ),
+      onTap: () {
+        avant?.call();
+        context.push(ligne.estPosition ? Chemins.chapitre(ligne.chapitre) : Chemins.ficheTarif(ligne.code));
+      },
     );
   }
 }

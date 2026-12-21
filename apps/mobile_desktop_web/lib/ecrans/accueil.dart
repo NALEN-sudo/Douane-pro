@@ -12,6 +12,7 @@ import '../outils/texte.dart';
 import '../routes.dart';
 import '../theme/couleurs.dart';
 import '../theme/theme.dart';
+import 'textes.dart' show libelleType;
 
 /// Tableau de bord : recherche universelle, accès aux modules, reprise de
 /// lecture, favoris et version des données.
@@ -26,6 +27,7 @@ class EcranAccueil extends ConsumerWidget {
     final historique = ref.watch(historiqueProvider);
     final favoris = ref.watch(favorisProvider);
     final version = paquet.versionTarif();
+    final recents = paquet.textesRecents();
 
     final acces = <_Acces>[
       for (final d in documents)
@@ -90,6 +92,25 @@ class EcranAccueil extends ConsumerWidget {
                         );
                       },
                     ),
+                    if (recents.isNotEmpty) ...[
+                      const TitreRubrique('Textes récents'),
+                      Card(
+                        child: Column(
+                          children: [
+                            for (final (i, d) in recents.indexed) ...[
+                              if (i > 0) const Divider(),
+                              ListTile(
+                                leading: const Icon(Icons.event_note_outlined),
+                                title: Text(d.titre, maxLines: 2, overflow: TextOverflow.ellipsis),
+                                subtitle: Text('${libelleType(d.type)} · ${formatDateIso(d.date)}'),
+                                trailing: const Icon(Icons.chevron_right),
+                                onTap: () => context.push(Chemins.documentBibliotheque(d.code)),
+                              ),
+                            ],
+                          ],
+                        ),
+                      ),
+                    ],
                     const TitreRubrique('Données hors connexion'),
                     _CarteDonnees(
                       version: manifeste.version,

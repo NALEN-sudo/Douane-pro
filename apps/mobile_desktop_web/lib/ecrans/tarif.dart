@@ -343,8 +343,10 @@ class _LigneChapitre extends StatelessWidget {
     final chiffres = theme.textTheme.bodyMedium!.copyWith(fontFeatures: Polices.chiffresTabulaires);
     return InkWell(
       onTap: () => context.push(Chemins.ficheTarif(ligne.code)),
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+      child: Container(
+        // Cible tactile d'au moins 48 points (accessibilité).
+        constraints: const BoxConstraints(minHeight: 48),
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
