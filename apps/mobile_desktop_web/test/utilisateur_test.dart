@@ -1,5 +1,6 @@
 import 'package:douane_guinee_pro/donnees/stockage.dart';
 import 'package:douane_guinee_pro/donnees/utilisateur.dart';
+import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' show ThemeMode;
 
@@ -84,5 +85,46 @@ void main() {
       expect(r.echelleTexte, Reglages.echelleMax);
       expect(r.presentationVue, isTrue);
     });
+  });
+
+  group('Recherches récentes (module 25)', () {
+    test('saisie nettoyée, doublons fusionnés, la plus récente en tête', () async {
+      await base.noterRecherche('  zone   frontalière ');
+      await base.noterRecherche('x');
+      await base.noterRecherche('riz');
+      await base.noterRecherche('zone frontalière');
+      final r = await base.surveillerRecherches().first;
+      expect(r.map((e) => e.requete).toSet(), {'zone frontalière', 'riz'});
+      expect(r.length, 2);
+    });
+
+    test('limitées à ${BaseUtilisateur.limiteRecherches}, effaçables', () async {
+      for (var i = 0; i < BaseUtilisateur.limiteRecherches + 5; i++) {
+        await base.noterRecherche('recherche $i');
+      }
+      expect((await base.surveillerRecherches(limite: 100).first).length, BaseUtilisateur.limiteRecherches);
+      expect(await base.effacerRecherches(), BaseUtilisateur.limiteRecherches);
+      expect(await base.surveillerRecherches().first, isEmpty);
+    });
+  });
+
+  test('mise à niveau d\'une base au schéma 1 : favoris conservés, recherches ajoutées', () async {
+    final ancienne = BaseUtilisateur(NativeDatabase.memory(setup: (db) {
+      db.execute('CREATE TABLE "favoris" ("nature" TEXT NOT NULL, "reference" TEXT NOT NULL, '
+          '"titre" TEXT NOT NULL, "sous_titre" TEXT NULL, "cree_le" INTEGER NOT NULL, PRIMARY KEY ("nature", "reference"))');
+      db.execute('CREATE TABLE "notes" ("nature" TEXT NOT NULL, "reference" TEXT NOT NULL, "titre" TEXT NOT NULL, '
+          '"contenu" TEXT NOT NULL, "modifiee_le" INTEGER NOT NULL, PRIMARY KEY ("nature", "reference"))');
+      db.execute('CREATE TABLE "historique" ("id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT, "nature" TEXT NOT NULL, '
+          '"reference" TEXT NOT NULL, "titre" TEXT NOT NULL, "sous_titre" TEXT NULL, "consulte_le" INTEGER NOT NULL)');
+      db.execute('CREATE TABLE "reglages" ("cle" TEXT NOT NULL, "valeur" TEXT NOT NULL, PRIMARY KEY ("cle"))');
+      db.execute("INSERT INTO favoris VALUES ('article', 'code-douanes-2015/1', 'Article 1er', NULL, 1766300000)");
+      db.execute("INSERT INTO reglages VALUES ('theme', 'dark')");
+      db.userVersion = 1;
+    }));
+    addTearDown(ancienne.close);
+    expect((await ancienne.surveillerFavoris().first).single.titre, 'Article 1er');
+    expect(await ancienne.lireReglages(), {'theme': 'dark'});
+    await ancienne.noterRecherche('zone frontalière');
+    expect((await ancienne.surveillerRecherches().first).single.requete, 'zone frontalière');
   });
 }

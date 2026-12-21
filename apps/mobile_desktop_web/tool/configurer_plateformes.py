@@ -147,6 +147,10 @@ def windows() -> None:
     for cle in ["FileDescription", "ProductName"]:
         remplacer(rc, rf'VALUE "{cle}", "[^"]*"', f'VALUE "{cle}", "{NOM}"', compte=1)
     remplacer(rc, r'VALUE "CompanyName", "[^"]*"', 'VALUE "CompanyName", "Douane Guinée Pro (application non officielle)"', compte=1)
+    # Nom du programme : DouaneGuineePro.exe plutôt que douane_guinee_pro.exe.
+    remplacer(APP / "windows" / "CMakeLists.txt", r'set\(BINARY_NAME "[^"]*"\)', 'set(BINARY_NAME "DouaneGuineePro")', compte=1)
+    remplacer(rc, r'VALUE "InternalName", "[^"]*"', 'VALUE "InternalName", "DouaneGuineePro"', compte=1)
+    remplacer(rc, r'VALUE "OriginalFilename", "[^"]*"', 'VALUE "OriginalFilename", "DouaneGuineePro.exe"', compte=1)
     tailles = [16, 24, 32, 48, 64, 128, 256]
     image = icone(256)
     image.save(runner / "resources" / "app_icon.ico", format="ICO", sizes=[(t, t) for t in tailles])

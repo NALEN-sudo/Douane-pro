@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:douane_guinee_pro/donnees/modeles.dart';
 import 'package:douane_guinee_pro/donnees/paquet.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -163,6 +165,52 @@ void main() {
       final p = paquet.page('src-accord-evaluation-omc', pages.first.numero)!;
       expect(p.precedente, isNull);
       expect(p.suivante, pages.length > 1 ? pages[1].numero : isNull);
+    });
+  });
+
+  group('Améliorations', () {
+    test('recherche limitée à un texte', () {
+      final partout = paquet.rechercher('douane', filtre: Categorie.textes);
+      final statut = paquet.rechercher('douane', texte: 'statut-personnel-douanes-2019');
+      expect(statut.articles.total, greaterThan(0));
+      expect(statut.articles.total, lessThan(partout.articles.total));
+      expect(statut.articles.elements.every((e) => e.article.documentCode == 'statut-personnel-douanes-2019'), isTrue);
+      expect(statut.tarif.total + statut.termes.total + statut.pages.total, 0);
+      expect(paquet.rechercher('art. 1', texte: 'statut-personnel-douanes-2019').articleDirect!.documentCode,
+          'statut-personnel-douanes-2019');
+    });
+
+    test('textes récents : documents datés, du plus récent au plus ancien', () {
+      final recents = paquet.textesRecents();
+      expect(recents.map((d) => d.code).first, 'src-lfi-2026');
+      for (var i = 1; i < recents.length; i++) {
+        expect(recents[i - 1].date!.compareTo(recents[i].date!), greaterThanOrEqualTo(0));
+      }
+    });
+
+    test('recherche locale en moins de 500 ms (§15)', () {
+      const requetes = [
+        'zone frontalière', 'valeur en douane', 'admission temporaire', 'importation', 'riz décortiqué',
+        'véhicules automobiles', '0101', '8703.23', 'art. 356 bis', 'transit', 'contrebande', 'déclaration en détail',
+      ];
+      final mesures = <String, int>{};
+      for (final q in requetes) {
+        for (final c in [Categorie.tout, Categorie.textes, Categorie.tarif, Categorie.bibliotheque]) {
+          final chrono = Stopwatch()..start();
+          paquet.rechercher(q, filtre: c);
+          chrono.stop();
+          mesures['$q (${c.libelle})'] = chrono.elapsedMilliseconds;
+        }
+      }
+      final journal = Directory('journal');
+      if (journal.existsSync()) {
+        File('journal/performances.txt').writeAsStringSync([
+          'Durée de la recherche locale (ms), paquet réel, machine de la CI :',
+          for (final e in mesures.entries) '${e.value.toString().padLeft(5)}  ${e.key}',
+        ].join('\n'));
+      }
+      final lente = mesures.entries.reduce((a, b) => a.value >= b.value ? a : b);
+      expect(lente.value, lessThan(500), reason: 'recherche la plus lente : ${lente.key}');
     });
   });
 }
