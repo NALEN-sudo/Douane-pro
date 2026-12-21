@@ -157,5 +157,7 @@ def test_health_and_openapi(client):
     assert client.get("/api/v1/health").json() == {"status": "ok", "database": "ok"}
     spec = client.get("/api/openapi.json").json()
     assert "/api/v1/legal/articles/{article_id}" in spec["paths"] and "/api/v1/search" in spec["paths"]
+    assert spec["info"]["contact"] == {"name": "NALEN KEITA"}
+    assert "© 2026 NALEN KEITA" in spec["info"]["description"]
     r = client.get("/api/v1/health")
     assert "X-Request-ID" in r.headers and r.headers["X-Content-Type-Options"] == "nosniff"

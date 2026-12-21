@@ -71,3 +71,8 @@ Chaque exécution produit trois APK (artefacts de l'exécution) :
 
 En cas de doute, installer l'APK universel ; si l'APK arm64-v8a refuse de s'installer, prendre armeabi-v7a. Ces APK sont signés avec la clé de débogage : ils
 servent aux essais et ne peuvent pas être publiés sur Google Play.
+
+## Auteur et droits
+
+© 2026 NALEN KEITA. Tous droits réservés. Contact : +224 622 26 02 00.
+La mention figure sur le tableau de bord (pied de page), l'écran de démarrage, les réglages, la page « À propos », la page des licences, les textes copiés, partagés ou exportés, les propriétés du programme Windows (`CompanyName`, `LegalCopyright`) et les métadonnées de la version Web (`author`, `copyright`). Identité guinéenne : drapeau (`DrapeauGuinee`, `lib/composants/marque.dart`) et filet aux couleurs nationales ; ni armoiries ni logo de l'administration, l'application n'étant pas officielle.

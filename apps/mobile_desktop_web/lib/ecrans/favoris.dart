@@ -7,6 +7,7 @@ import '../composants/etats.dart';
 import '../composants/liens_utilisateur.dart';
 import '../donnees/utilisateur.dart';
 import '../etat/fournisseurs.dart';
+import '../outils/application.dart';
 import '../outils/texte.dart';
 import '../routes.dart';
 import '../theme/theme.dart';
@@ -111,6 +112,7 @@ class _OngletNotes extends ConsumerWidget {
           n.contenu,
           '',
         ],
+        signatureApplication,
       ].join('\n');
 
   @override

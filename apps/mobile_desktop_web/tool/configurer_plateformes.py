@@ -31,6 +31,8 @@ DORE = (0xD4, 0xAF, 0x37)
 BLANC = (0xFF, 0xFF, 0xFF)
 DRAPEAU = [(0xCE, 0x11, 0x26), (0xFC, 0xD1, 0x16), (0x00, 0x94, 0x60)]
 POLICE = APP / "assets" / "polices" / "SourceSerif4-Semibold.ttf"
+AUTEUR = "NALEN KEITA"
+DROITS = "© 2026 NALEN KEITA. Tous droits réservés."
 
 
 class Echec(Exception):
@@ -49,7 +51,7 @@ def remplacer(chemin: pathlib.Path, motif: str, remplacement: str, *, compte: in
 # Icône
 
 def icone(taille: int, *, plein_cadre: bool = True, zone_sure: float = 1.0) -> Image.Image:
-    """Monogramme « DGP » en blanc sur vert, filet doré, filet tricolore en pied.
+    """Monogramme « DGP » en blanc sur vert, filet doré, bande aux couleurs du drapeau guinéen en pied.
 
     zone_sure < 1 réduit le motif (icônes « maskable » du Web)."""
     echelle = 1024
@@ -68,7 +70,7 @@ def icone(taille: int, *, plein_cadre: bool = True, zone_sure: float = 1.0) -> I
     demi = motif * 0.20
     dessin.rectangle([echelle / 2 - demi, filet_y, echelle / 2 + demi, filet_y + motif * 0.018], fill=DORE)
     if plein_cadre:
-        bande = echelle * 0.055
+        bande = echelle * 0.09
         for i, couleur in enumerate(DRAPEAU):
             dessin.rectangle(
                 [i * echelle / 3, echelle - bande, (i + 1) * echelle / 3, echelle], fill=couleur
@@ -146,7 +148,8 @@ def windows() -> None:
     rc = runner / "Runner.rc"
     for cle in ["FileDescription", "ProductName"]:
         remplacer(rc, rf'VALUE "{cle}", "[^"]*"', f'VALUE "{cle}", "{NOM}"', compte=1)
-    remplacer(rc, r'VALUE "CompanyName", "[^"]*"', 'VALUE "CompanyName", "Douane Guinée Pro (application non officielle)"', compte=1)
+    remplacer(rc, r'VALUE "CompanyName", "[^"]*"', f'VALUE "CompanyName", "{AUTEUR}"', compte=1)
+    remplacer(rc, r'VALUE "LegalCopyright", "[^"]*"', f'VALUE "LegalCopyright", "{DROITS}"', compte=1)
     # Nom du programme : DouaneGuineePro.exe plutôt que douane_guinee_pro.exe.
     remplacer(APP / "windows" / "CMakeLists.txt", r'set\(BINARY_NAME "[^"]*"\)', 'set(BINARY_NAME "DouaneGuineePro")', compte=1)
     remplacer(rc, r'VALUE "InternalName", "[^"]*"', 'VALUE "InternalName", "DouaneGuineePro"', compte=1)
@@ -165,6 +168,12 @@ def web() -> None:
     if 'name="theme-color"' not in index.read_text(encoding="utf-8"):
         remplacer(index, r'<meta charset="UTF-8">', '<meta charset="UTF-8">\n  <meta name="theme-color" content="#103D32">', compte=1)
     remplacer(index, r'<html>', '<html lang="fr">', compte=1)
+    remplacer(
+        index,
+        r'(<meta name="description" content="[^"]*">)',
+        rf'\g<1>\n  <meta name="author" content="{AUTEUR}">\n  <meta name="copyright" content="{DROITS}">',
+        compte=1,
+    )
     manifeste = racine / "manifest.json"
     donnees = json.loads(manifeste.read_text(encoding="utf-8"))
     donnees.update({
