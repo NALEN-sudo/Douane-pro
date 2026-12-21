@@ -12,6 +12,7 @@ import '../composants/texte_juridique.dart';
 import '../donnees/modeles.dart';
 import '../donnees/utilisateur.dart';
 import '../etat/fournisseurs.dart';
+import '../outils/application.dart';
 import '../outils/sources.dart';
 import '../outils/texte.dart';
 import '../routes.dart';
@@ -70,6 +71,7 @@ class _EtatArticle extends ConsumerState<EcranArticle> {
       '',
       'Source : ${a.document.reference}. Version : ${a.versionLibelle}. Statut : ${a.resume.statutLibelle}.',
       'Application non officielle. Seule la version publiée au Journal officiel fait foi.',
+      signatureApplication,
     ].join('\n');
   }
 

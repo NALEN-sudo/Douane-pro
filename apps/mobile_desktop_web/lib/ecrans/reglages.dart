@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../composants/badge_statut.dart';
 import '../composants/etats.dart';
 import '../composants/filet_national.dart';
+import '../composants/marque.dart';
 import '../donnees/stockage.dart';
 import '../etat/fournisseurs.dart';
 import '../outils/application.dart';
@@ -122,6 +123,19 @@ class EcranReglages extends ConsumerWidget {
                         onTap: () => context.push('/reglages/a-propos'),
                       ),
                       const Divider(),
+                      const ListTile(
+                        leading: Icon(Icons.copyright),
+                        title: Text(mentionDroits),
+                        subtitle: Text('Conception et réalisation : $auteurApplication'),
+                      ),
+                      const Divider(),
+                      ListTile(
+                        leading: const Icon(Icons.call_outlined),
+                        title: const Text('Contacter l\'auteur'),
+                        subtitle: const Text(telephoneAuteur),
+                        onTap: () => launchUrl(lienTelephoneAuteur),
+                      ),
+                      const Divider(),
                       ListTile(
                         leading: const Icon(Icons.article_outlined),
                         title: const Text('Licences des composants'),
@@ -129,6 +143,13 @@ class EcranReglages extends ConsumerWidget {
                           context: context,
                           applicationName: nomApplication,
                           applicationVersion: versionApplication,
+                          applicationIcon: const Padding(
+                            padding: EdgeInsets.all(12),
+                            child: DrapeauGuinee(largeur: 48),
+                          ),
+                          applicationLegalese: '$mentionDroits\n'
+                              'Application non officielle. Les textes officiels reproduits restent régis par leur '
+                              'propre statut ; les composants ci-dessous sont soumis à leurs licences.',
                         ),
                       ),
                     ],
@@ -165,8 +186,15 @@ class EcranAPropos extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(nomApplication, style: theme.textTheme.headlineMedium),
-                Text('Version $versionApplication', style: theme.textTheme.bodySmall),
+                Row(
+                  children: [
+                    const DrapeauGuinee(largeur: 36),
+                    const SizedBox(width: 12),
+                    Expanded(child: Text(nomApplication, style: theme.textTheme.headlineMedium)),
+                  ],
+                ),
+                const SizedBox(height: 4),
+                Text('Version $versionApplication · $mentionCopyright', style: theme.textTheme.bodySmall),
                 const SizedBox(height: 12),
                 const FiletNational(hauteur: 2),
                 const SizedBox(height: 16),
@@ -213,6 +241,15 @@ class EcranAPropos extends ConsumerWidget {
                     label: const Text('Registre complet des sources'),
                   ),
                 ),
+                const TitreRubrique('Auteur et droits'),
+                Text(
+                  'Conception, réalisation et droits sur l\'application (code, présentation, organisation des '
+                  'données) : $auteurApplication. Les textes officiels reproduits restent régis par leur propre statut ; '
+                  'les polices et les composants libres sont soumis à leurs licences.',
+                  style: theme.textTheme.bodyMedium,
+                ),
+                const SizedBox(height: 8),
+                const MentionAuteur(),
                 const TitreRubrique('Raccourcis clavier'),
                 Text(
                   'Ctrl+K ou Ctrl+F : recherche. Alt+← et Alt+→ : article ou page précédent et suivant. '

@@ -9,6 +9,7 @@ import '../composants/liens_utilisateur.dart';
 import '../donnees/modeles.dart';
 import '../donnees/utilisateur.dart';
 import '../etat/fournisseurs.dart';
+import '../outils/application.dart';
 import '../outils/texte.dart';
 import '../routes.dart';
 import '../theme/couleurs.dart';
@@ -402,6 +403,7 @@ class _EtatFiche extends ConsumerState<EcranFicheTarif> {
         'Source : ${f.version?.titre ?? 'tarif'}${f.ligne.pagePdf == null ? '' : ', page ${f.ligne.pagePdf}'}. '
             'Statut : ${f.version?.statutLibelle ?? BadgeStatut.libelleDe(f.ligne.statut)}.',
         'Application non officielle. Seule la version publiée au Journal officiel fait foi.',
+        signatureApplication,
       ].join('\n');
 
   @override
