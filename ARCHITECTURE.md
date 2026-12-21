@@ -99,7 +99,7 @@ Chaque source téléchargée devient une fiche de `legal_documents` (catégorie 
 
 ### D-014 — Tarif
 
-Tables `tariff_versions`, `hs_sections`, `hs_chapters`, `hs_codes` (positions et lignes, code en texte), `tax_types`, `national_tariffs`. Chaque valeur garde le texte imprimé (`printed_value`). Le taux numérique (`rate_percent`, numeric) n'est rempli que si la source l'exprime en pourcentage (« 2% ») ou si un texte le définit comme tel (colonne DD : arrêté d'application du TEC, art. 8). Une valeur sans unité (accise « 334 ») reste en texte, avec une note. « ex » devient `exempt = true`. Le moteur de calcul (phase 3) ne s'appuiera que sur des valeurs « Validé ».
+Tables `tariff_versions`, `hs_sections`, `hs_chapters`, `hs_codes` (positions et lignes, code en texte), `tax_types`, `national_tariffs`. Chaque valeur garde le texte imprimé (`printed_value`). Le taux numérique (`rate_percent`, numeric) n'est rempli que si la source l'exprime en pourcentage (« 2% ») ou si un texte le définit comme tel (colonne DD : arrêté d'application du TEC, art. 8). Une valeur sans unité (accise « 334 ») reste en texte, avec une note. « ex » devient `exempt = true`. ~~Le moteur de calcul (phase 3) ne s'appuiera que sur des valeurs « Validé ».~~ Remplacé par D-020 (21 décembre 2026).
 
 ### D-015 — Versions issues d'une consolidation
 
@@ -122,3 +122,19 @@ Source Sans 3 (interface) et Source Serif 4 (textes juridiques, titres), licence
 ### D-019 — Journal de la CI
 
 Chaque tâche du workflow `flutter.yml` journalise ses étapes (`tool/ci.sh`). Une dernière tâche rassemble les journaux, `pubspec.lock` et les captures d'écran produites par les tests, et les publie, en remplaçant la version précédente, sur la branche `ci-journal` (jeton de l'exécution, droit `contents: write` limité à cette tâche, rien sur les demandes de fusion). Les journaux d'Actions ne sont lisibles qu'avec une session GitHub ; la branche permet de les relire et de vérifier une compilation sans y avoir accès. Elle ne contient aucun secret.
+
+### D-020 — Calcul avec des règles « À vérifier » (remplace la dernière phrase de D-014)
+
+Décision du propriétaire du projet, 21 décembre 2026 (choix « Calculer avec avertissement »). Aucune règle fiscale n'est encore validée par un expert ; attendre cette validation empêcherait tout calcul. Le moteur calcule donc avec les règles réunies depuis les textes, à ces conditions :
+- chaque règle (`fiscal_rules`) porte sa source (document, référence, page), son statut (« À vérifier ») et, quand l'assiette n'est écrite dans aucun texte, l'interprétation retenue (`interpretation`) ; chaque montant affiché renvoie à sa règle ;
+- le résultat porte `estimation: true` et, tant qu'une règle utilisée n'est pas « Validé », `estimation_non_validee: true` ; l'application affiche « Estimation, pas une liquidation officielle » ;
+- une taxe dont l'assiette n'est donnée par aucun texte (accises) n'est pas calculée : le droit figure dans `non_calcules` et le résultat est « incomplet » (module 08 : « Ne pas appliquer automatiquement une taxe dont le fondement juridique n'est pas confirmé ») ;
+- une règle hors de sa période (TAI et TCP, prévues pour 2024) donne « règle expirée » et un résultat incomplet ; deux règles de même priorité et de taux différents donnent « règles contradictoires » ;
+- une donnée d'entrée inutilisable (code inconnu, taux de change manquant, montant invalide, régime particulier) bloque l'article.
+
+Les règles sont choisies à la date de la déclaration ; la priorité la plus haute l'emporte (une note circulaire, priorité 20, prime sur le tarif imprimé, priorité 10). Chaque droit est arrondi au franc inférieur, par article (Code des douanes, art. 154). Valeur en douane simplifiée : (FOB + fret + assurance + autres frais) × taux de change saisi (art. 38), avec un avertissement. Les droits dus pour un régime et un code additionnel viennent de l'arrêté A/2020/517 (annexe C).
+
+### D-021 — Même moteur côté serveur et côté client
+
+Le calcul doit fonctionner hors connexion. L'algorithme est donc écrit deux fois, en Python (`backend/app/fiscal_engine/moteur.py`, `decimal.Decimal`) et en Dart (`apps/mobile_desktop_web/lib/calcul/moteur.dart`, type `Decimal` exact sur `BigInt`). Les deux produisent le même JSON (mêmes clés, mêmes nombres en écriture canonique) et sont contrôlés par les mêmes cas : `data/fixtures/calculs/cas_reference.json`, lu par `backend/tests/test_fiscal.py` (base PostgreSQL) et par `test/moteur_test.dart` (paquet hors connexion). Toute modification du moteur se fait des deux côtés et passe par ces cas. Le référentiel (règles, taux par ligne, régimes fiscaux) arrive au client dans le paquet de données (schéma 4).
+

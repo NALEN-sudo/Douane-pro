@@ -2,7 +2,7 @@
 
 PostgreSQL 16. Migrations Alembic dans `backend/migrations/versions/`. Le test `test_models_match_migrations` vérifie à chaque exécution que les modèles SQLAlchemy et les migrations décrivent exactement le même schéma.
 
-## 1. Tables en place (phases 1 et 1 bis : 25 tables, migrations 0001 à 0003)
+## 1. Tables en place (phases 1, 1 bis et 3 : 32 tables, migrations 0001 à 0004)
 
 ### Comptes et sécurité
 
@@ -54,13 +54,25 @@ Statuts autorisés partout : `brouillon`, `importe`, `a_verifier`, `valide`, `pu
 | `national_tariffs` | `hs_code_id`, `tax_type_id`, `printed_value`, `rate_percent` (numeric 9,4), `exempt`, `status`, `note` | Unique (ligne, taxe) ; taux entre 0 et 1 000 |
 | `glossary` | `term`, `definition`, `document_code`, `article_number`, `item_number`, `pdf_page`, `status`, `search_vector` | Unique (document, terme) ; index GIN |
 
+### Référentiel fiscal et calculs (migration 0004, phase 3)
+
+| Table | Colonnes principales | Contraintes |
+|---|---|---|
+| `fiscal_taxes` | `code` (sigle de l'arrêté A/2020/517, art. 2), `label`, `rate_text`, `source_reference` | `code` unique ; 17 sigles |
+| `fiscal_rules` | `code`, `tax_code`, `label`, `flow` (`entree`, `sortie`, `declaration`), `calc_type` (`ad_valorem`, `specifique_poids`, `specifique_quantite`, `forfait_declaration`), `rate_source` (`tarif`, `liste`, `regle`, `regime_fiscal`), `rate_percent` (numeric 9,4), `amount` (numeric 18,2), `unit`, `base`, `calc_order`, `valid_from`, `valid_to`, `priority`, `status`, `source_document`, `source_reference`, `source_page`, `base_reference`, `interpretation`, `note`, `validated_by`, `validated_at` | `code` unique ; valeurs contrôlées ; 16 règles « À vérifier » |
+| `fiscal_rule_rates` | `rule_id`, `hs_code` (texte), `rate_percent`, `printed_value`, `printed_code`, `designation`, `list_name`, `list_number`, `pdf_page`, `in_tariff`, `note`, `status` | Unique (règle, code) ; 151 taux de la note N°000001/2024 |
+| `customs_regimes` | `code`, `label`, `group_label`, `legal_basis`, `status` | 81 régimes (annexe A) |
+| `additional_codes` | `code`, `label`, `group_label`, `legal_basis`, `status` | 125 codes (annexe B) |
+| `regime_tax_sets` | `regime_code`, `additional_code`, `label`, `taxes_text`, `nature` (`droit_commun`, `franchise`, `liste`, `particulier`, `inconnue`), `components` (JSONB), `legal_basis`, `source_document`, `status` | Unique (régime, code additionnel) ; 475 lignes (annexe C) |
+| `calculations` | `user_id`, `declaration_date`, `input` (JSONB), `result` (JSONB), `status` (`complet`, `incomplet`, `bloque`), `referential` | Seuls les calculs d'un utilisateur connecté sont conservés |
+
 ## 2. Tables du §9 prévues
 
 | Phase | Tables |
 |---|---|
 | 2 | `favorites`, `personal_notes`, `search_history`, `data_updates` |
-| 3 | `hs_notes` (notes aujourd'hui dans `hs_chapters.notes` et `hs_sections.notes`), `product_categories`, `products`, `product_synonyms`, `cedeao_tariffs`, `tax_rules`, `tax_dependencies`, `additional_codes`, `exchange_rates`, `simulations`, `simulation_items`, `simulation_taxes`, `valuation_rules`, `origin_rules` |
-| 4 | `exemptions`, `exemption_conditions`, `customs_regimes`, `officer_grades`, `career_rules`, `disciplinary_rules`, `customs_offices`, `procedures`, `procedure_steps`, `restricted_goods`, `offenses`, `sanctions`, `document_templates` |
+| 3 | `hs_notes` (notes aujourd'hui dans `hs_chapters.notes` et `hs_sections.notes`), `product_categories`, `products`, `product_synonyms`, `cedeao_tariffs`, `exchange_rates`, `valuation_rules`, `origin_rules`. Faits autrement : `tax_rules` et `tax_dependencies` (→ `fiscal_rules` : ordre de calcul et assiette « valeur en douane + droits »), `additional_codes` et `customs_regimes` (en place), `simulations`, `simulation_items`, `simulation_taxes` (→ `calculations`, entrée et résultat en JSONB ; côté client, table `simulations` de la base personnelle) |
+| 4 | `exemptions`, `exemption_conditions`, `officer_grades`, `career_rules`, `disciplinary_rules`, `customs_offices`, `procedures`, `procedure_steps`, `restricted_goods`, `offenses`, `sanctions`, `document_templates` |
 | 5 | `courses`, `lessons`, `quiz_questions`, `quiz_answers`, `user_progress`, `ai_conversations` |
 | 6 | `notifications`, `regulatory_news` |
 
@@ -68,10 +80,15 @@ Règles communes : codes tarifaires en `text` ; montants et taux en `numeric` ; 
 
 ## 3. Paquet de données hors ligne (client)
 
-Fichier SQLite `douane-guinee-pro-donnees-VERSION.sqlite` (schéma 3) produit par `python -m app.cli build-pack DOSSIER VERSION` :
+Fichier SQLite `douane-guinee-pro-donnees-VERSION.sqlite` (schéma 4) produit par `python -m app.cli build-pack DOSSIER VERSION` :
 - textes : `meta`, `documents`, `nodes`, `articles` (version courante, fichier source et pages de cette version, statut, note éditoriale, nombre de versions), `article_versions` (schéma 3 : toutes les versions publiques des articles qui en ont plusieurs, avec leur statut, leurs dates, leur page et leur fichier source), `refs`, index `articles_fts` ;
 - tarif : `tariff_versions`, `tax_types`, `hs_chapters` (avec section et notes), `hs_codes`, `tariff_values`, index `hs_codes_fts` ;
 - dictionnaire : `glossary`, index `glossary_fts` ;
-- bibliothèque : `library_documents` (droits, lien, empreinte), `library_pages` (jamais pour une publication sous droits réservés), index `library_pages_fts`.
+- bibliothèque : `library_documents` (droits, lien, empreinte), `library_pages` (jamais pour une publication sous droits réservés), index `library_pages_fts` ;
+- fiscalité (schéma 4) : `fiscal_taxes`, `fiscal_rules` (nombres en texte décimal canonique), `fiscal_rule_rates`, `customs_regimes`, `additional_codes`, `regime_tax_sets` (composantes en JSON) : le référentiel du calculateur hors connexion.
 
-Tous les index FTS5 utilisent `unicode61 remove_diacritics 2`. Le client lit les paquets au schéma 2 (sans historique) comme au schéma 3. Manifeste JSON à côté : version, date, empreinte SHA-256, taille, contenu (articles par texte, codes et valeurs du tarif, termes, documents et pages).
+Tous les index FTS5 utilisent `unicode61 remove_diacritics 2`. Le client lit les paquets aux schémas 2, 3 et 4 ; le calculateur n'apparaît qu'avec un paquet au schéma 4. Manifeste JSON à côté : version, date, empreinte SHA-256, taille, contenu (articles par texte, codes et valeurs du tarif, termes, documents et pages).
+
+## 4. Base personnelle du client (drift, sur l'appareil)
+
+Schéma 3 : `favoris`, `notes`, `historique`, `reglages` (schéma 1), `recherches` (schéma 2), `simulations` (schéma 3 : titre, date de la déclaration, données saisies et résultat en JSON, statut, total, version des règles utilisées, date d'enregistrement). Les mises à niveau 1 → 3 et 2 → 3 sont testées (`utilisateur_test.dart`). Ces données ne quittent pas l'appareil.
