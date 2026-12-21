@@ -349,7 +349,7 @@ Sommaire hiérarchique complet (Code et Statut), accès par numéro y compris «
 
 ### Anomalies et limites connues
 
-- L'historique des versions d'un article (articles 59 et 75) ne s'affiche pas encore : le paquet livré (2026.12.1) est au schéma 2. Le backend produit désormais le schéma 3 (voir « Améliorations après revue ») ; il reste à publier le paquet 2026.12.2.
+- ~~L'historique des versions d'un article ne s'affiche pas~~ : corrigé par le paquet 2026.12.2 (schéma 3), voir « Améliorations après revue ».
 - Le lien « document original » mène au PDF publié (site officiel) quand la bibliothèque contient le même fichier, sinon à la copie du dépôt du projet : il demande une connexion.
 - L'APK est signé avec la clé de débogage du modèle Flutter : installable pour essai, pas publiable. L'application iOS n'est pas signée (compte Apple Developer nécessaire).
 - Non mesurés : temps de démarrage et de recherche sur appareil (T-13). Le contraste AA et la recherche sur la machine de la CI sont mesurés depuis (voir « Améliorations après revue »).
@@ -360,7 +360,7 @@ D-016 à D-019 dans `ARCHITECTURE.md` : Material séparé du framework (`package
 
 ### Prochaines étapes
 
-1. ~~Paquet au schéma 3~~ (fait) ; publier le paquet 2026.12.2 pour afficher l'historique des versions dans le client.
+1. ~~Paquet au schéma 3 et paquet 2026.12.2~~ (faits : l'historique des versions s'affiche dans le client).
 2. Signature : clé de publication Android (AAB), compte Apple Developer, installateur Windows (MSIX).
 3. Relecture experte des données « À vérifier » (taux du TEC, sigles AC et Us, textes lus par OCR).
 4. Phase 3 : notes circulaires comme règles datées, moteur de calcul sur valeurs validées, écran du calculateur.
@@ -403,9 +403,23 @@ Relecture des captures, du code et de la matrice de traçabilité. Points relev�
 
 - Exécution n° 7 : les puces de filtre de la recherche ne faisaient que 36 points de haut (rangée trop basse) : rangée agrandie. La boîte de note : voir ci-dessus. Deux tests visaient une liste sans préciser laquelle (le champ de saisie a aussi sa zone de défilement) : la liste principale est désignée. Le test du dictionnaire et de la bibliothèque, qui montait l'application deux fois, est scindé en deux. Les vérifications du test « article suivant » ont été renforcées (elles étaient vraies avant même le toucher). Aucune assertion n'a été retirée.
 
+### Paquet 2026.12.2 et APK par architecture (version 0.6.0)
+
+- Paquet `douane-guinee-pro-donnees-2026.12.2` (schéma 3, SHA-256 `cbfd8169…81b4`) publié dans `data/exports/packs/` ; l'application affiche l'historique des versions des articles 59 et 75 (texte de 2015 « Importé », version LF 2017 « À vérifier »). Le paquet 2026.12.1 reste dans le dépôt.
+- La CI produit trois APK : arm64-v8a (25,1 Mo), armeabi-v7a (22,9 Mo) et universel (65,7 Mo), chacun contrôlé (paquet de données et SQLite présents). Le guide du choix est dans `apps/mobile_desktop_web/README.md`.
+- Compilation Android rendue robuste : dépendances Gradle gardées en cache d'une exécution à l'autre, nouvel essai après 2 puis 5 minutes en cas d'erreur de téléchargement seulement.
+- Fichiers binaires et workflow envoyés par le porteur du projet depuis sa copie locale (commits `a5bb077` et `30627fd`) : le connecteur GitHub de Claude n'envoie ni binaire ni workflow.
+
+| Commit | Analyse | Tests | Android | Web | Windows | iOS |
+|---|---|---|---|---|---|---|
+| `a5bb077` | aucun problème | 112 réussis | échec : Maven Central a répondu « 429 Too Many Requests » avant toute compilation | réussi | réussi | réussi |
+| `f728687` | aucun problème | 112 réussis | même erreur 429 | réussi | réussi | réussi |
+| `30627fd` | aucun problème | **112 réussis** | **réussi (3 APK)** | **réussi** | **réussi** | **réussi** |
+
+Couverture des lignes : 72,7 % (2 832 sur 3 894). Le test de l'historique des versions s'exécute avec le paquet 2026.12.2 (il est ignoré avec un paquet au schéma 2).
+
 ### Reste à faire
 
-- Publier le paquet 2026.12.2 (fichier binaire : envoi par le porteur du projet, le connecteur GitHub de Claude n'envoie pas de binaire).
-- APK séparés par architecture (`--split-per-abi`, environ 25 Mo pour un téléphone récent au lieu de 65,7 Mo) : modification du workflow, à envoyer aussi par le porteur du projet.
 - Lecteur d'écran (TalkBack, VoiceOver, Narrateur) et temps de démarrage à essayer sur appareil.
+- Signature de publication (Android, iOS, Windows).
 

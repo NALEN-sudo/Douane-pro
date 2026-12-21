@@ -4,6 +4,11 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
+### Ajouté — Client 0.6.0 et paquet 2026.12.2 (21 décembre 2026)
+- Paquet de données `douane-guinee-pro-donnees-2026.12.2` (schéma 3) : historique des versions des articles 59 et 75 affiché dans l'application.
+- Trois APK Android : arm64-v8a (25,1 Mo), armeabi-v7a (22,9 Mo), universel (65,7 Mo) ; guide du choix dans le README du client.
+- CI Android : cache des dépendances Gradle et nouvel essai en cas d'erreur de téléchargement (Maven Central « 429 »).
+
 ### Ajouté — Améliorations du client après revue (21 décembre 2026)
 - Recherches récentes (base personnelle au schéma 2, migration depuis le schéma 1).
 - Recherche limitée à un texte (« Rechercher dans ce texte » depuis le sommaire).
