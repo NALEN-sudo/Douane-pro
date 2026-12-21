@@ -100,7 +100,8 @@ class _EtatArticle extends ConsumerState<EcranArticle> {
         child: Scaffold(
           appBar: barreApplication(
             context,
-            titre: Text(article.document.titreCourt),
+            // Sur téléphone, le nom du texte figure au-dessus du titre de l'article.
+            titre: MediaQuery.sizeOf(context).width < 600 ? const SizedBox.shrink() : Text(article.document.titreCourt),
             actions: [
               BoutonFavori(
                 nature: Nature.article,
@@ -188,6 +189,11 @@ class _EnTeteArticle extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        Text(
+          article.document.titreCourt,
+          style: theme.textTheme.titleSmall!.copyWith(color: theme.colorScheme.onSurfaceVariant),
+        ),
+        const SizedBox(height: 2),
         Text(article.resume.libelle, style: theme.textTheme.displaySmall),
         const SizedBox(height: 8),
         Container(width: 48, height: 2, color: Couleurs.dore),

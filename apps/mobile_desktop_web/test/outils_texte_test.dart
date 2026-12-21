@@ -67,6 +67,7 @@ void main() {
     test('titres en capitales remis en casse de phrase, les autres inchangés', () {
       expect(titreLisible('DÉFINITIONS'), 'Définitions');
       expect(titreLisible('Principes généraux'), 'Principes généraux');
+      expect(titreLisible('PRODUITS DU REGNE VEGETAL'), 'PRODUITS DU REGNE VEGETAL');
       expect(casPhrase('ANIMAUX VIVANTS'), 'Animaux vivants');
     });
   });

@@ -233,9 +233,13 @@ String? chiffresCode(String saisie) {
   return chiffres.length >= 2 ? chiffres : null;
 }
 
-/// Titre saisi entièrement en capitales remis en casse de phrase ; tout autre
-/// titre est laissé tel quel.
+/// Titre saisi entièrement en capitales, remis en casse de phrase seulement
+/// s'il porte des capitales accentuées (« DÉFINITIONS » → « Définitions ») :
+/// des capitales sans accents (« REGNE VEGETAL ») sont laissées telles
+/// quelles, faute de pouvoir rétablir les accents sans les inventer.
 String titreLisible(String titre) {
   final t = titre.trim();
-  return t.isNotEmpty && t == t.toUpperCase() && t != t.toLowerCase() ? casPhrase(t) : t;
+  final enCapitales = t.isNotEmpty && t == t.toUpperCase() && t != t.toLowerCase();
+  final accentuee = RegExp('[ÀÂÄÇÉÈÊËÎÏÔÖÙÛÜŸŒÆ]').hasMatch(t);
+  return enCapitales && accentuee ? casPhrase(t) : t;
 }
