@@ -118,7 +118,7 @@ Backend, base de données, migrations, authentification, rôles, API juridique, 
 ### Fonctionnalités réalisées
 
 - API v1 : inscription, connexion, rotation des jetons, déconnexion, profil ; documents ; sommaire ; articles filtrables et paginés ; article avec source, référence, pages, version, statut, note éditoriale, renvois entrants et sortants, articles voisins ; version applicable à une date ; recherche plein texte française insensible aux accents avec extraits surlignés et accès direct par numéro ; journal d'audit réservé aux administrateurs ; santé ; documentation OpenAPI (`/api/docs`).
-- Import traçable des deux textes : 467 + 63 articles, 211 éléments de structure, 197 renvois résolus, empreintes vérifiées, ré-import sans effet.
+- Import traçable des deux textes : 467 + 63 articles, 264 éléments de structure (255 pour le Code, 9 pour le Statut), 197 renvois résolus, empreintes vérifiées, ré-import sans effet.
 - Paquet hors ligne SQLite (1,2 Mo) avec FTS5 et manifeste.
 - Sauvegarde chiffrée et restauration vérifiée.
 
@@ -137,7 +137,7 @@ Backend, base de données, migrations, authentification, rôles, API juridique, 
 
 ### Tests réussis
 
-37 tests : authentification (9), bibliothèque juridique et recherche (17), migrations et sécurité (8), paquet hors ligne et commandes (2), sauvegarde et restauration (1).
+37 tests : authentification et rôles (10), bibliothèque juridique et recherche (17), migrations et sécurité (7), paquet hors ligne et commandes (2), sauvegarde et restauration (1).
 
 ### Tests échoués
 
