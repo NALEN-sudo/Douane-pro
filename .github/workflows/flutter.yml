@@ -89,6 +89,15 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+      # Dépendances Gradle gardées d'une exécution à l'autre : moins de
+      # téléchargements depuis Maven Central.
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-flutter-${{ env.FLUTTER_VERSION }}
+          restore-keys: gradle-${{ runner.os }}-
       - uses: subosito/flutter-action@v2
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
@@ -108,10 +117,24 @@ jobs:
       # plus un APK universel pour qui ne connaît pas l'architecture de son téléphone.
       - name: Compiler les APK
         run: |
-          bash tool/ci.sh android "flutter build apk (universel)" flutter build apk --release
+          # Maven Central refuse parfois les machines de GitHub (« 429 Too Many
+          # Requests »). Une compilation arrêtée par une erreur de téléchargement
+          # est relancée deux fois, après 2 puis 5 minutes ; toute autre erreur
+          # arrête l'étape aussitôt.
+          compiler() {
+            local titre="$1"; shift
+            for attente in 120 300 0; do
+              bash tool/ci.sh android "$titre" "$@" && return 0
+              tail -n 40 journal/android.log | grep -q "downloading artifacts from the network" || return 1
+              [ "$attente" -gt 0 ] || return 1
+              echo "Erreur de téléchargement : nouvel essai dans $attente s" | tee -a journal/android.log
+              sleep "$attente"
+            done
+          }
+          compiler "flutter build apk (universel)" flutter build apk --release
           mkdir -p build/apk
           cp build/app/outputs/flutter-apk/app-release.apk build/apk/douane-guinee-pro-universel.apk
-          bash tool/ci.sh android "flutter build apk (par architecture)" flutter build apk --release --split-per-abi
+          compiler "flutter build apk (par architecture)" flutter build apk --release --split-per-abi
           for ABI in arm64-v8a armeabi-v7a x86_64; do
             cp "build/app/outputs/flutter-apk/app-$ABI-release.apk" "build/apk/douane-guinee-pro-$ABI.apk"
           done
