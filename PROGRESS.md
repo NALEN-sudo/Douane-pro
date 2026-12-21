@@ -268,8 +268,12 @@ Le lien entre le compte GitHub et l'environnement de développement n'étant pas
 |---|---|---|---|---|---|
 | Backend | n° 1, lancée à la main | `99c367a` | 55 s (job) | **Réussi** | Dépendances, « Tests et couverture » (`--cov-fail-under=90`), artefact `couverture-backend` |
 | Docker | n° 1, lancée à la main | `99c367a` | 33 s (job) | **Réussi** | Construction de l'image, base et API démarrées (migrations 0001 à 0003), API en bonne santé, import des textes, 530 articles servis |
+| Backend | n° 2, déclenchée par l'envoi | `4a56bd9` | 1 min 16 s (exécution) | **Réussi** | Mêmes étapes, briques en Node.js 24 ; plus d'avertissement Node.js 20 |
+| Docker | n° 2, déclenchée par l'envoi | `4a56bd9` | 49 s (job) | **Réussi** | Mêmes étapes, plus « Importer tarif, dictionnaire et bibliothèque, puis interroger l'API » (ligne 0101.21.00.00, 97 chapitres, 28 termes, 41 documents dont 4 sans texte) |
 
 Les journaux détaillés ne sont lisibles qu'avec une session GitHub du propriétaire : le nombre de tests exécutés n'a pas été relevé sur GitHub ; il est de 57 en local.
+
+La mise à jour `4a56bd9` a été transmise par un bundle incrémental (4 Ko) et envoyée par le porteur du projet ; les deux workflows se sont alors déclenchés seuls. Le connecteur GitHub de Claude a ensuite été installé sur le dépôt pour permettre l'enregistrement direct des modifications.
 
 Les workflows ne se sont pas lancés seuls au premier envoi : leurs filtres de chemins n'ont, semble-t-il, pas de version de référence dans un dépôt vide. Ils ont été lancés à la main (« Exécuter le flux de travail »).
 
