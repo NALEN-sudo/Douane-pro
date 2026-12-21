@@ -112,6 +112,19 @@ void main() {
     await demonter(tester, base);
   });
 
+  testWidgets(
+    'article 59 : historique des versions (paquet au schéma 3)',
+    (tester) async {
+      final base = await monterApplication(tester, emplacement: '/textes/code-douanes-2015/articles/59');
+      await toucher(tester, find.text('Historique des versions (2)'));
+      expect(find.text('Texte d\'origine (Loi L/2015/007/1)'), findsOneWidget);
+      expect(find.text('Version affichée'), findsOneWidget);
+      expect(find.textContaining('code-des-douanes-guinee-2015.pdf'), findsWidgets);
+      await demonter(tester, base);
+    },
+    skip: paquetReel().schema < 3,
+  );
+
   testWidgets('tarif : recherche par code jusqu\'à la fiche', (tester) async {
     final base = await monterApplication(tester, emplacement: '/tarif');
     await tester.enterText(find.byType(TextField), '0101.21.00.00');
