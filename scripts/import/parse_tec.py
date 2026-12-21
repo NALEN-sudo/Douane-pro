@@ -182,6 +182,7 @@ def parse():
                     deleted.append({"position": w[4].strip("[]"), "page_pdf": pno + 1})
                 elif POS_RE.match(w[4]):
                     cur_position = {"position": f"{w[4].replace('.', '')[:2]}.{w[4].replace('.', '')[2:]}", "page_pdf": pno + 1, "lib": [],
+                                    "y": w[1],
                                     "chapitre": cur_chapter["numero"] if cur_chapter else None}
                     positions.append(cur_position)
                     subheads = []
@@ -206,31 +207,63 @@ def assign_page(tlines, all_lines, positions, anomalies, page):
         pending_heads.clear()
     pos_here = [p for p in positions if p["page_pdf"] == page]
     # Cellules de libellé : lignes de désignation consécutives séparées de moins de 9,5 points
+    # Le numéro de position est centré dans sa cellule : sa ligne ne coupe pas la cellule. Une ligne tarifaire
+    # ne rejoint jamais une cellule de position (et inversement).
     cells = []
     for ln in tlines:
         if not ln["desig"] and not ln["has_pos"]:
             continue
-        if ln["desig"] and cells and ln["y"] - cells[-1]["y_end"] < 9.5 and not ln["has_pos"] \
-                and not re.match(r"^-", ln["desig"]):
-            cells[-1]["text"].append(ln["desig"])
+        # interligne d'une même cellule : 7,8 à 8 points ; deux rangées distinctes : au moins 9,3 points
+        joins = (cells and ln["y"] - cells[-1]["y_end"] < 8.8 and not ln["desig"].startswith("-")
+                 and not (ln.get("code_entry") is not None and cells[-1]["pos"])
+                 and not (ln["has_pos"] and cells[-1].get("has_code")))
+        if joins:
+            if ln["desig"]:
+                cells[-1]["text"].append(ln["desig"])
             cells[-1]["y_end"] = ln["y"]
+            cells[-1]["pos"] = cells[-1]["pos"] or ln["has_pos"]
+            cells[-1]["has_code"] = cells[-1].get("has_code") or ln.get("code_entry") is not None
         else:
             cells.append({"y0": ln["y"], "y_end": ln["y"], "text": [ln["desig"]] if ln["desig"] else [],
-                          "pos": ln["has_pos"]})
+                          "pos": ln["has_pos"], "has_code": ln.get("code_entry") is not None})
     # Une ligne commençant par un tiret mais placée juste au-dessus du code centré appartient au code :
     # on rattache chaque cellule au code dont l'ordonnée tombe dans [y0 - 1, y_end + 6]
-    used = set()
+    # Chaque code va à la cellule de libellé la plus proche (code centré, en haut ou en bas de sa cellule :
+    # au plus 8,5 points au-dessus de la première ligne ou au-dessous de la dernière). Une cellule de position
+    # ne reçoit un code que s'il est dans l'étendue même de son texte : position à ligne unique, libellé partagé.
+    def dist(cell, y):
+        return 0.0 if cell["y0"] - 1 <= y <= cell["y_end"] + 1 else min(abs(y - cell["y0"]), abs(y - cell["y_end"]))
+
     for cell in cells:
-        owner = None
-        for e in codes:
-            if id(e) in used:
-                continue
-            if cell["y0"] - 8.5 <= e["y"] <= cell["y_end"] + 6:
-                owner = e
-                break
-        cell["owner"] = owner
-        if owner is not None:
-            used.add(id(owner))
+        cell["owner"] = None
+    for e in codes:
+        cands = sorted((dist(c, e["y"]), k) for k, c in enumerate(cells)
+                       if c["y0"] - 8.5 <= e["y"] <= c["y_end"] + 8.5 and c["owner"] is None
+                       and (not c["pos"] or dist(c, e["y"]) == 0.0) and c["text"])
+        if cands:
+            cell = cells[cands[0][1]]
+            cell["owner"] = e
+            if cell["pos"]:
+                cell["shared"] = True
+    # Code placé en haut d'une cellule haute, loin de son libellé : première cellule libre sous le code,
+    # avant le code suivant
+    ordered = sorted(codes, key=lambda e: e["y"])
+    for k, e in enumerate(ordered):
+        if any(c["owner"] is e for c in cells):
+            continue
+        nxt_y = ordered[k + 1]["y"] if k + 1 < len(ordered) else 10_000
+        cand = [c for c in cells if c["owner"] is None and not c["pos"] and c["text"] and e["y"] < c["y0"] < nxt_y - 1]
+        if cand:
+            cand[0]["owner"] = e
+    # Numéro de position seul sur sa rangée : l'intitulé est dans les cellules libres (sans tiret) qui suivent
+    for idx, cell in enumerate(cells):
+        if cell["pos"] and not cell["text"]:
+            j = idx + 1
+            while (j < len(cells) and cells[j]["owner"] is None and not cells[j]["pos"] and cells[j]["text"]
+                   and not cells[j]["text"][0].startswith("-")):
+                cell["text"].extend(cells[j]["text"])
+                cells[j]["merged"] = True
+                j += 1
     # Fusion : cellule à tiret suivie d'une cellule de continuation rattachée au même code
     for idx, cell in enumerate(cells):
         if cell["owner"] is None and idx + 1 < len(cells) and cells[idx + 1]["owner"] is not None:
@@ -246,12 +279,13 @@ def assign_page(tlines, all_lines, positions, anomalies, page):
         if cell["owner"] is not None:
             cell["owner"]["lib"].append(text)
             cell["owner"]["_order"] = cell["y0"]
-        elif cell["pos"]:
-            target = next((p for p in pos_here if not p["lib"]), None)
-            if target is not None:
+        if cell["pos"]:
+            # la position dont le numéro est dans l'étendue de la cellule (géométrie, pas ordre)
+            target = next((p for p in pos_here if cell["y0"] - 1 <= p["y"] <= cell["y_end"] + 1 and not p["lib"]), None)
+            if target is not None and text:
                 target["lib"].append(text)
                 target["_y"] = cell["y0"]
-        elif text:
+        elif cell["owner"] is None and text:
             # intitulé à tirets (sous-position non tarifaire) ou suite d'intitulé de position
             codes_after = [e for e in codes if e["y"] > cell["y0"]]
             anchor = codes_after[0] if codes_after else None
@@ -371,6 +405,18 @@ def build():
             "intitules_parents": [s[1] for s in stack], "libelle_position": clean(" ".join(pos["lib"])) if pos else None,
             **vals, "page_pdf": e["page_pdf"],
         })
+    # Position sans rangée d'intitulé : le PDF porte le libellé sur sa ligne tarifaire de niveau 0
+    for p in positions:
+        if not clean(" ".join(p["lib"])):
+            mine = [l for l in out_lines if l["position"] == p["position"]]
+            first = mine[0] if len(mine) == 1 else next((l for l in mine if l["niveau"] == 0), None)
+            if first is not None:
+                p["lib"] = [first["libelle"]]
+                p["libelle_repris_de"] = first["code"]
+    for l in out_lines:
+        if not l["libelle_position"]:
+            pos = next((p for p in positions if p["position"] == l["position"]), None)
+            l["libelle_position"] = clean(" ".join(pos["lib"])) if pos else None
     return sections, chapters, positions, out_lines, anomalies
 
 
@@ -423,6 +469,10 @@ def main():
     missing_lib = [l["code"] for l in lines if not l["libelle"]]
     chap_mismatch = [l["code"] for l in lines if l["chapitre"] not in {c["numero"] for c in chapters}]
     checks["lignes sans libellé"] = len(missing_lib)
+    pos_lib = [clean(" ".join(p["lib"])) for p in positions]
+    checks["positions sans intitulé"] = sum(1 for x in pos_lib if not x)
+    checks["positions dont l'intitulé commence par une minuscule (coupé ?)"] = sum(1 for x in pos_lib if x and x[0].islower())
+    checks["positions dont l'intitulé est repris de leur ligne unique"] = sum(1 for p in positions if p.get("libelle_repris_de"))
     parents = {p.rstrip(" :").strip() for l in lines for p in l["intitules_parents"]}
     for o in orphans:
         lib = dash_level(o["libelle"])[1].rstrip(" :").strip()
@@ -456,7 +506,8 @@ def main():
                              "textes en vigueur (LFI 2026, notes circulaires).",
             "sections": sections, "chapitres": chapters,
             "positions": [{"position": p["position"], "chapitre": p["chapitre"], "libelle": clean(" ".join(p["lib"])),
-                           "page_pdf": p["page_pdf"]} for p in positions],
+                           "page_pdf": p["page_pdf"], **({"libelle_repris_de": p["libelle_repris_de"]}
+                                                         if p.get("libelle_repris_de") else {})} for p in positions],
             "positions_supprimees": deleted, "rangees_sans_code": orphans, "lignes": lines, "controles": checks, "anomalies": anomalies}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=0))
     rep = ["# Rapport d'extraction du TEC SH 2022 (version Guinée)", "",

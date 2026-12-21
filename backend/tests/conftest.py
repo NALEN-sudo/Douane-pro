@@ -46,14 +46,30 @@ def migrated(alembic_cfg):
 
 
 @pytest.fixture(scope="session")
-def imported(migrated):
+def import_reports(migrated):
+    """Import complet : textes structurés, puis données de référence (bibliothèque, tarif, dictionnaire, versions)."""
     from app.core.database import session_scope
     from app.services.import_service import import_all
+    from app.services.reference_import import import_references
     db = session_scope()
-    reports = import_all(db, REPO)
+    legal = import_all(db, REPO)
+    db.commit()
+    refs = import_references(db, REPO)
     db.commit()
     db.close()
-    return reports
+    return legal, refs
+
+
+@pytest.fixture(scope="session")
+def imported(import_reports):
+    """Rapports de l'import des textes structurés."""
+    return import_reports[0]
+
+
+@pytest.fixture(scope="session")
+def reference_reports(import_reports):
+    """Rapports de l'import des données de référence."""
+    return import_reports[1]
 
 
 @pytest.fixture(scope="session")

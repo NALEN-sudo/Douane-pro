@@ -10,8 +10,10 @@ from app.core.pagination import Page, PageParams
 from app.models import AuditLog, User
 from app.schemas.auth import LoginIn, RefreshIn, RegisterIn, TokenOut, UserOut
 from app.schemas.legal import ArticleDetail, ArticleSummary, DocumentOut, NodeOut, SearchHit
+from app.schemas.reference import (ChapterDetail, ChapterOut, GlossaryOut, HsCodeDetail, LibraryDocumentOut, LibraryHit,
+                                   LibraryPageOut, TariffHit, TariffVersionOut, TaxTypeOut)
 from app.security.deps import client_ip, current_user, require_permission
-from app.services import auth_service, legal_service
+from app.services import auth_service, legal_service, reference_service
 
 router = APIRouter(prefix="/api/v1")
 read_legal = Depends(require_permission("legal.read"))
@@ -80,8 +82,9 @@ def articles(document: str = Query(..., description="Code du texte, ex. code-dou
 @router.get("/legal/articles/{article_id}", response_model=ArticleDetail, tags=["juridique"], dependencies=[read_legal],
             summary="Article avec source, pages, version, statut et renvois")
 def article(article_id: int, at: date | None = Query(None, description="Version applicable à cette date (AAAA-MM-JJ)"),
+            version: int | None = Query(None, description="Identifiant d'une version de l'historique (prioritaire sur « at »)"),
             db: Session = Depends(get_session)):
-    return legal_service.get_article(db, article_id, at)
+    return legal_service.get_article(db, article_id, at, version)
 
 
 @router.get("/search", response_model=Page[SearchHit], tags=["recherche"], dependencies=[read_legal],
@@ -89,6 +92,75 @@ def article(article_id: int, at: date | None = Query(None, description="Version 
 def search(q: str = Query(..., max_length=200), document: str | None = None, pg: PageParams = Depends(),
            db: Session = Depends(get_session)):
     items, total = legal_service.search(db, q, document, pg.offset, pg.size)
+    return Page(items=items, total=total, page=pg.page, size=pg.size)
+
+
+# ------------------------------------------------------------------ tarif (TEC SH 2022)
+@router.get("/tarif/versions", response_model=list[TariffVersionOut], tags=["tarif"], dependencies=[read_legal],
+            summary="Versions du tarif disponibles")
+def tariff_versions(db: Session = Depends(get_session)):
+    return reference_service.tariff_versions(db)
+
+
+@router.get("/tarif/taxes", response_model=list[TaxTypeOut], tags=["tarif"], dependencies=[read_legal],
+            summary="Droits et taxes des colonnes du tarif, avec leur source")
+def tax_types(db: Session = Depends(get_session)):
+    return reference_service.tax_types(db)
+
+
+@router.get("/tarif/chapitres", response_model=list[ChapterOut], tags=["tarif"], dependencies=[read_legal],
+            summary="Chapitres du tarif et leur section")
+def tariff_chapters(version: str | None = None, db: Session = Depends(get_session)):
+    return reference_service.chapters(db, version)
+
+
+@router.get("/tarif/chapitres/{number}", response_model=ChapterDetail, tags=["tarif"], dependencies=[read_legal],
+            summary="Chapitre : notes, positions et lignes tarifaires avec leurs droits")
+def tariff_chapter(number: int, version: str | None = None, db: Session = Depends(get_session)):
+    return reference_service.chapter_detail(db, number, version)
+
+
+@router.get("/tarif/codes/{code}", response_model=HsCodeDetail, tags=["tarif"], dependencies=[read_legal],
+            summary="Ligne tarifaire ou position (code en texte, points facultatifs) avec droits, source et statut")
+def tariff_code(code: str, version: str | None = None, db: Session = Depends(get_session)):
+    return reference_service.code_detail(db, code, version)
+
+
+@router.get("/tarif/recherche", response_model=Page[TariffHit], tags=["tarif"], dependencies=[read_legal],
+            summary="Recherche par code (préfixe) ou par désignation (insensible aux accents)")
+def tariff_search(q: str = Query(..., max_length=200), version: str | None = None,
+                  kind: str | None = Query(None, pattern="^(position|ligne)$"), pg: PageParams = Depends(),
+                  db: Session = Depends(get_session)):
+    items, total = reference_service.search_tariff(db, q, version, kind, pg.offset, pg.size)
+    return Page(items=items, total=total, page=pg.page, size=pg.size)
+
+
+# ------------------------------------------------------------------ dictionnaire
+@router.get("/dictionnaire", response_model=Page[GlossaryOut], tags=["dictionnaire"], dependencies=[read_legal],
+            summary="Termes définis par les textes, avec leur source")
+def glossary(q: str | None = Query(None, max_length=200), pg: PageParams = Depends(), db: Session = Depends(get_session)):
+    items, total = reference_service.glossary(db, q, pg.offset, pg.size)
+    return Page(items=items, total=total, page=pg.page, size=pg.size)
+
+
+# ------------------------------------------------------------------ bibliothèque documentaire
+@router.get("/bibliotheque/documents", response_model=list[LibraryDocumentOut], tags=["bibliothèque"], dependencies=[read_legal],
+            summary="Documents officiels téléchargés : nature, source, empreinte, droits et statut")
+def library_documents(type: str | None = Query(None, max_length=32), db: Session = Depends(get_session)):
+    return reference_service.library_documents(db, type)
+
+
+@router.get("/bibliotheque/documents/{code}/pages/{page}", response_model=LibraryPageOut, tags=["bibliothèque"],
+            dependencies=[read_legal], summary="Texte d'une page (OCR signalé)")
+def library_page(code: str, page: int, db: Session = Depends(get_session)):
+    return reference_service.library_page(db, code, page)
+
+
+@router.get("/bibliotheque/recherche", response_model=Page[LibraryHit], tags=["bibliothèque"], dependencies=[read_legal],
+            summary="Recherche plein texte dans les documents de la bibliothèque, page par page")
+def library_search(q: str = Query(..., max_length=200), document: str | None = None, pg: PageParams = Depends(),
+                   db: Session = Depends(get_session)):
+    items, total = reference_service.search_library(db, q, document, pg.offset, pg.size)
     return Page(items=items, total=total, page=pg.page, size=pg.size)
 
 

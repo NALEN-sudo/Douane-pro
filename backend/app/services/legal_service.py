@@ -29,7 +29,8 @@ def _counts(db: Session) -> dict[int, int]:
 
 def list_documents(db: Session) -> list[dict]:
     counts = _counts(db)
-    docs = db.scalars(select(LegalDocument).where(LegalDocument.status.in_(PUBLIC_STATUSES)).order_by(LegalDocument.id))
+    docs = db.scalars(select(LegalDocument).where(LegalDocument.status.in_(PUBLIC_STATUSES), LegalDocument.category == "texte")
+                      .order_by(LegalDocument.id))
     return [_doc_out(d, counts.get(d.id, 0)) for d in docs]
 
 
@@ -88,7 +89,9 @@ def _pick_version(versions: list[LegalVersion], at: date | None) -> LegalVersion
 
 
 def _version_out(v: LegalVersion) -> dict:
+    sf = v.source_file
     return dict(id=v.id, version_label=v.version_label, content_html=v.content_html, content_text=v.content_text,
+                source=dict(filename=sf.filename, sha256=sf.sha256, page_count=sf.page_count, kind=sf.kind) if sf else None,
                 valid_from=v.valid_from, valid_to=v.valid_to, effective_date_known=v.valid_from is not None,
                 status=v.status, status_label=STATUS_LABELS[v.status], editorial_note=v.editorial_note,
                 pages=dict(pdf_start=v.pdf_page_start, pdf_end=v.pdf_page_end,
@@ -96,11 +99,17 @@ def _version_out(v: LegalVersion) -> dict:
                 validated_by=v.validated_by)
 
 
-def get_article(db: Session, article_id: int, at: date | None) -> dict:
+def get_article(db: Session, article_id: int, at: date | None, version_id: int | None = None) -> dict:
     a = db.get(LegalArticle, article_id)
     if a is None or a.document.status not in PUBLIC_STATUSES:
         raise AppError(404, "article_not_found", "Article introuvable")
-    v = _pick_version(a.versions, at)
+    if version_id is not None:
+        # version précise, choisie dans l'historique de l'article
+        v = next((x for x in a.versions if x.id == version_id and x.status in PUBLIC_STATUSES), None)
+        if v is None:
+            raise AppError(404, "version_not_found", "Cette version n'existe pas pour cet article")
+    else:
+        v = _pick_version(a.versions, at)
     if v is None:
         raise AppError(404, "version_not_found", "Aucune version de cet article n'est applicable à cette date"
                        if at else "Aucune version publique de cet article")
@@ -121,6 +130,9 @@ def get_article(db: Session, article_id: int, at: date | None) -> dict:
     pages = ""
     if v.printed_page_start:
         pages = f", p. {v.printed_page_start}" + (f"-{v.printed_page_end}" if v.printed_page_end and v.printed_page_end != v.printed_page_start else "")
+    elif v.source_file is not None and v.source_file_id != a.document.source_file_id:
+        # version tirée d'un autre fichier que le texte d'origine : on cite ce fichier et sa page
+        pages = f" ({v.version_label}, {v.source_file.filename}" + (f", page {v.pdf_page_start} du PDF" if v.pdf_page_start else "") + ")"
     counts = _counts(db)
     return dict(id=a.id, number=a.number, label=a.label, document=_doc_out(a.document, counts.get(a.document_id, 0)),
                 path=path, version=_version_out(v),

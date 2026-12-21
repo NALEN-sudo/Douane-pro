@@ -1,7 +1,7 @@
 """Bibliothèque juridique versionnée (décision D-004)."""
 from datetime import date, datetime
 
-from sqlalchemy import CheckConstraint, Computed, Date, DateTime, ForeignKey, Index, Integer, String, Text, UniqueConstraint
+from sqlalchemy import CheckConstraint, Computed, Date, DateTime, ForeignKey, Index, Integer, Numeric, String, Text, UniqueConstraint
 from sqlalchemy.dialects.postgresql import TSVECTOR
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
@@ -28,7 +28,12 @@ class SourcePage(Base):
     pdf_page: Mapped[int] = mapped_column(Integer)
     printed_page: Mapped[int | None] = mapped_column(Integer, nullable=True)
     ocr: Mapped[bool] = mapped_column(default=False)
-    __table_args__ = (UniqueConstraint("source_file_id", "pdf_page"),)
+    # Texte de la page (bibliothèque documentaire) ; vide pour les pages dont le texte est servi par article
+    text: Mapped[str | None] = mapped_column(Text, nullable=True)
+    ocr_confidence: Mapped[float | None] = mapped_column(Numeric(5, 1), nullable=True)
+    search_vector = mapped_column(TSVECTOR, Computed("to_tsvector('fr_unaccent'::regconfig, coalesce(text, ''))", persisted=True))
+    __table_args__ = (UniqueConstraint("source_file_id", "pdf_page"),
+                      Index("ix_source_pages_search", "search_vector", postgresql_using="gin"))
 
 
 class LegalDocument(CreatedAt, Base):
@@ -45,8 +50,15 @@ class LegalDocument(CreatedAt, Base):
     status: Mapped[str] = mapped_column(String(16))
     notes: Mapped[str | None] = mapped_column(Text, nullable=True)
     source_file_id: Mapped[int | None] = mapped_column(ForeignKey("source_files.id"), nullable=True)
+    # texte_officiel | texte_juridique_international | reference_seulement (publication sous droits réservés)
+    rights: Mapped[str] = mapped_column(String(32), default="texte_officiel", server_default="texte_officiel")
+    source_url: Mapped[str | None] = mapped_column(Text, nullable=True)
+    category: Mapped[str] = mapped_column(String(16), default="texte", server_default="texte")  # texte | bibliotheque
     source_file: Mapped[SourceFile | None] = relationship(lazy="joined")
-    __table_args__ = (CheckConstraint(STATUS_CHECK, name="status"),)
+    __table_args__ = (CheckConstraint(STATUS_CHECK, name="status"),
+                      CheckConstraint("rights IN ('texte_officiel','texte_juridique_international','reference_seulement')",
+                                      name="rights"),
+                      CheckConstraint("category IN ('texte','bibliotheque')", name="category"))
 
 
 class LegalNode(Base):
@@ -97,6 +109,7 @@ class LegalVersion(CreatedAt, Base):
     validated_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     search_vector = mapped_column(TSVECTOR, Computed("to_tsvector('fr_unaccent'::regconfig, content_text)", persisted=True))
     article: Mapped[LegalArticle] = relationship(back_populates="versions")
+    source_file: Mapped[SourceFile | None] = relationship(lazy="joined")
     __table_args__ = (
         CheckConstraint(STATUS_CHECK, name="status"),
         CheckConstraint("valid_to IS NULL OR valid_from IS NULL OR valid_to > valid_from", name="periode"),

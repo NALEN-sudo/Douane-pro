@@ -44,3 +44,6 @@ data/raw/texte/glossaire-douanier/
 data/raw/texte/manuel-transit/
 data/raw/texte/mainlevee/
 data/raw/texte/controle-a-posteriori/
+
+# Rapport de couverture généré par pytest-cov
+backend/.coverage

@@ -11,7 +11,10 @@ Source : `documents/official/tarif/tec-sh2022-guinee.pdf` (SHA-256 `305caa525d34
 - sections : **21**
 - positions (XX.XX) : **1226**
 - catégorie et DD cohérents (0→0, 1→5, 2→10, 3→20, 4→35) : **6356 / 6379**
-- lignes sans libellé : **2**
+- lignes sans libellé : **0**
+- positions sans intitulé : **0**
+- positions dont l'intitulé commence par une minuscule (coupé ?) : **0**
+- positions dont l'intitulé est repris de leur ligne unique : **235**
 - rangées avec valeurs mais sans code (signalées, non importées) : **10**
 - dont intitulés dont les sous-positions ont un code : **7**
 - libellés dont tous les mots figurent sur la page source : **6375 / 6379**
@@ -45,7 +48,7 @@ Source : `documents/official/tarif/tec-sh2022-guinee.pdf` (SHA-256 `305caa525d34
 
 Catégorie et DD incohérents : 1802.00.00.00, 1803.10.00.00, 1803.20.00.00, 1804.00.10.00, 1804.00.20.00, 1804.00.90.00, 3808.59.19.00, 3808.91.19.10, 3808.91.19.20, 3808.91.19.90, 3808.94.10.00, 3808.94.90.00, 3808.99.10.00, 3808.99.90.00, 4811.60.90.00, 5109.10.00.00, 5109.90.00.00, 5211.20.00.00, 8002.00.00.00, 8418.69.00.00, 8704.42.20.00, 9402.90.00.00, 9610.00.00.00
 Codes en double : aucun
-Lignes sans libellé : 1702.90.00.00, 4412.33.00.00
+Lignes sans libellé : aucune
 Libellés avec mots introuvables sur la page : [('0704.10.00.00', ['Choux-fleurs']), ('0707.00.00.00', ['Concombres']), ('2206.00.91.00', ['Vin']), ('7020.00.10.00', ['Flotteurs'])]
 
 ## Rangées avec valeurs mais sans code

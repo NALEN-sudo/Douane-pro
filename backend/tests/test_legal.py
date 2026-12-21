@@ -46,10 +46,15 @@ def test_text_in_database_matches_extracted_data(imported, db):
             else:
                 src[c["n"].lower()] = "\n".join(html.unescape(re.sub("<[^>]+>", "", h)) for _, h in c["p"])
     walk(tree)
+    # versions tirées du PDF d'origine (les versions « LF 2017 » ajoutées en phase 1 bis ont leur propre source)
     rows = db.execute(select(LegalArticle.number, LegalVersion.content_text).join(LegalVersion)
-                      .join(LegalDocument).where(LegalDocument.code == CODE)).all()
+                      .join(LegalDocument).where(LegalDocument.code == CODE,
+                                                 LegalVersion.source_file_id == LegalDocument.source_file_id)).all()
     assert len(rows) == len(src) == 467
     assert all(src[n] == t for n, t in rows)
+    others = db.execute(select(LegalArticle.number, LegalVersion.status).join(LegalVersion).join(LegalDocument)
+                        .where(LegalDocument.code == CODE, LegalVersion.source_file_id != LegalDocument.source_file_id)).all()
+    assert sorted(others) == [("59", "a_verifier"), ("75", "a_verifier")]
 
 
 def test_documents_endpoint_exposes_status_and_source(client):
@@ -71,7 +76,12 @@ def test_structure_matches_table_of_contents(client):
 
 
 def test_article_traceability(client):
-    a = _article(client, CODE, "59")
+    current = _article(client, CODE, "59")
+    # L'article 59 a reçu en phase 1 bis une version « LF 2017 » (voir tests/test_reference.py) ; la traçabilité
+    # de la version d'origine se vérifie en la demandant dans l'historique.
+    original = current["history"][0]
+    assert original["status"] == "importe"
+    a = client.get(f"/api/v1/legal/articles/{current['id']}", params={"version": original["id"]}).json()
     v = a["version"]
     assert a["label"] == "Article 59" and v["status"] == "importe"
     assert v["pages"] == {"pdf_start": 36, "pdf_end": 37, "printed_start": 39, "printed_end": 40}

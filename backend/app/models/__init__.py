@@ -5,3 +5,6 @@ from app.models.legal import (  # noqa: F401
     SourceFile, SourcePage, LegalDocument, LegalNode, LegalArticle, LegalVersion, LegalReference,
 )
 from app.models.system import AuditLog, ImportJob, ValidationRecord, AppSetting  # noqa: F401
+from app.models.tariff import (  # noqa: F401
+    TariffVersion, HsSection, HsChapter, HsCode, TaxType, NationalTariff, GlossaryTerm,
+)

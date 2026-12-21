@@ -63,6 +63,7 @@ class VersionOut(BaseModel):
     version_label: str
     content_html: str
     content_text: str
+    source: SourceOut | None = None  # fichier d'où provient le texte de cette version (pages comprises)
     valid_from: date | None
     valid_to: date | None
     effective_date_known: bool

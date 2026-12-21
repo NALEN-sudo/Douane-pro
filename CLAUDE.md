@@ -64,7 +64,7 @@ cd backend && pip install -r requirements.txt pytest pytest-cov httpx && python 
 # Backend : exploitation (DGP_DATABASE_URL et DGP_JWT_SECRET requis)
 python -m app.cli migrate
 python -m app.cli import-legal            # textes décrits dans data/extracted/documents.json
-python -m app.cli build-pack data/exports/packs 2026.12.0
+python -m app.cli build-pack data/exports/packs 2026.12.1
 uvicorn app.main:create_app --factory     # documentation : /api/docs
 ```
 

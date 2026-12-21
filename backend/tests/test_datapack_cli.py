@@ -19,10 +19,28 @@ def test_build_pack(imported, db, tmp_path):
     # FTS5 insensible aux accents : « entrepot » trouve « entrepôt »
     hits = con.execute("SELECT count(*) FROM articles_fts WHERE articles_fts MATCH 'entrepot'").fetchone()[0]
     assert hits > 10
-    row = con.execute("SELECT number, pdf_start, printed_start, status_label FROM articles WHERE id IN "
-                      "(SELECT rowid FROM articles_fts WHERE articles_fts MATCH '\"rayon des douanes comprend\"')").fetchone()
-    assert row == ("59", 36, 39, "Importé")
+    # L'article 59 a reçu sa version « modifiée par la LF 2017 » (phase 1 bis) : la version courante du paquet
+    # est celle-là, avec son propre fichier source et sa page dans ce fichier.
+    row = con.execute("SELECT number, pdf_start, printed_start, status_label, source_filename, version_count FROM articles "
+                      "WHERE id IN (SELECT rowid FROM articles_fts WHERE articles_fts MATCH '\"rayon des douanes comprend\"')").fetchone()
+    assert row == ("59", 20, None, "À vérifier", "code-douanes-consolide-2017.pdf", 2)
+    # un article non modifié garde la page du Code d'origine
+    row = con.execute("SELECT number, pdf_start, printed_start, status_label, source_filename FROM articles WHERE id IN "
+                      "(SELECT rowid FROM articles_fts WHERE articles_fts MATCH '\"composantes du risque de fraude\"')").fetchone()
+    assert row == ("1", 4, 7, "Importé", "code-des-douanes-guinee-2015.pdf")
     assert con.execute("SELECT count(*) FROM refs").fetchone()[0] >= 197
+    # tarif, dictionnaire, bibliothèque
+    assert m["tarif"] == {"tarif": "tec-sh2022-guinee", "codes": 6379 + 1226, "valeurs": 6379 * 7}
+    assert m["dictionnaire"] == 28 and m["bibliotheque"] == {"documents": 41, "pages": 828}
+    row = con.execute("SELECT h.code, v.printed_value FROM hs_codes h JOIN tariff_values v ON v.hs_code_id = h.id "
+                      "WHERE h.code_digits = '0101210000' AND v.tax_code = 'DD'").fetchone()
+    assert row == ("0101.21.00.00", "5")
+    assert con.execute("SELECT count(*) FROM hs_codes_fts WHERE hs_codes_fts MATCH 'energisantes'").fetchone()[0] >= 1
+    assert con.execute("SELECT count(*) FROM glossary_fts WHERE glossary_fts MATCH 'voyageur'").fetchone()[0] >= 1
+    # publications sous droits réservés : fiche sans texte
+    assert con.execute("SELECT count(*) FROM library_pages WHERE document_code = 'src-glossaire-douanier'").fetchone()[0] == 0
+    assert con.execute("SELECT rights FROM library_documents WHERE code = 'src-glossaire-douanier'").fetchone()[0] == "reference_seulement"
+    assert con.execute("SELECT count(*) FROM library_pages_fts WHERE library_pages_fts MATCH 'liquidations'").fetchone()[0] >= 2
     assert con.execute("PRAGMA integrity_check").fetchone()[0] == "ok"
     con.close()
 
@@ -35,5 +53,9 @@ def test_cli(imported, capsys, tmp_path):
     assert cli.main(["import-legal", str(REPO)]) == 0
     out = [json.loads(line) for line in capsys.readouterr().out.strip().splitlines()]
     assert [o["statut_import"] for o in out] == ["ignore", "ignore"]
+    assert cli.main(["import-references", str(REPO)]) == 0
+    out = [json.loads(line) for line in capsys.readouterr().out.strip().splitlines()]
+    assert [o["statut_import"] for o in out] == ["ignore"] * 4
     assert cli.main(["build-pack", str(tmp_path), "test"]) == 0
-    assert (tmp_path / "douane-guinee-pro-juridique-test.sqlite").is_file()
+    # paquet renommé en phase 1 bis : il contient désormais tarif, dictionnaire et bibliothèque
+    assert (tmp_path / "douane-guinee-pro-donnees-test.sqlite").is_file()

@@ -2,6 +2,8 @@
 
   python -m app.cli migrate                 applique les migrations Alembic
   python -m app.cli import-legal [RACINE]   importe les textes décrits dans data/extracted/documents.json
+  python -m app.cli import-references [RACINE]  importe bibliothèque, tarif, dictionnaire et versions du Code
+  python -m app.cli import-all [RACINE]     les deux imports, dans l'ordre
   python -m app.cli create-admin EMAIL NOM  crée un super administrateur (mot de passe demandé au terminal)
   python -m app.cli build-pack DOSSIER VERSION  produit le paquet de données hors ligne (SQLite + FTS5)
 """
@@ -37,6 +39,20 @@ def import_legal(root: pathlib.Path) -> list[dict]:
         db.close()
 
 
+def import_references(root: pathlib.Path) -> list[dict]:
+    from app.services.reference_import import import_references as run
+    db = session_scope()
+    try:
+        reports = run(db, root)
+        db.commit()
+        return reports
+    except Exception:
+        db.rollback()
+        raise
+    finally:
+        db.close()
+
+
 def create_admin(email: str, name: str, password: str) -> None:
     from app.models import Role, User
     from app.security.passwords import hash_password
@@ -59,6 +75,11 @@ def main(argv: list[str]) -> int:
     elif cmd == "import-legal":
         for r in import_legal(pathlib.Path(argv[1]) if len(argv) > 1 else REPO):
             print(json.dumps(r, ensure_ascii=False))
+    elif cmd in ("import-references", "import-all"):
+        root = pathlib.Path(argv[1]) if len(argv) > 1 else REPO
+        reports = (import_legal(root) if cmd == "import-all" else []) + import_references(root)
+        for r in reports:
+            print(json.dumps(r, ensure_ascii=False, default=str))
     elif cmd == "build-pack" and len(argv) == 3:
         from app.services.datapack_service import build_pack
         db = session_scope()
