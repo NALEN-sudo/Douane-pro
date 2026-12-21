@@ -2,7 +2,7 @@ name: douane_guinee_pro
 description: "DOUANE GUINÉE PRO : textes douaniers, tarif et références de la Guinée, consultables hors connexion. Application non officielle."
 publish_to: none
 
-version: 0.6.0+2
+version: 0.7.0+3
 
 environment:
   sdk: ^3.12.0
