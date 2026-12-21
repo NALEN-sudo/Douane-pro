@@ -59,7 +59,11 @@ void main() {
   testWidgets('recherche globale avec surlignage (non-régression V1)', (tester) async {
     final base = await monterApplication(tester, emplacement: '/recherche?q=riz%20d%C3%A9cortiqu%C3%A9');
     expect(find.text('1006.20.00.00'), findsOneWidget);
-    await tester.tap(find.text('Dictionnaire').first);
+    // Sur un écran étroit, la pastille est hors champ : la liste défile.
+    final pastille = find.widgetWithText(ChoiceChip, 'Dictionnaire');
+    await tester.ensureVisible(pastille);
+    await tester.pumpAndSettle();
+    await tester.tap(pastille);
     await tester.pumpAndSettle();
     expect(find.textContaining('Aucun résultat'), findsOneWidget);
     await demonter(tester, base);

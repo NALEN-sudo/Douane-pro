@@ -43,9 +43,11 @@ Future<BaseUtilisateur> monterApplication(
   String? emplacement,
   Reglages reglages = const Reglages(presentationVue: true),
   Size taille = const Size(420, 900),
+  double densite = 1.0,
+  GlobalKey? cleCapture,
 }) async {
-  tester.view.physicalSize = taille;
-  tester.view.devicePixelRatio = 1.0;
+  tester.view.physicalSize = taille * densite;
+  tester.view.devicePixelRatio = densite;
   addTearDown(tester.view.reset);
   final base = baseEnMemoire();
   await tester.pumpWidget(
@@ -56,7 +58,9 @@ Future<BaseUtilisateur> monterApplication(
         manifesteProvider.overrideWithValue(manifesteReel()),
         reglagesInitiauxProvider.overrideWithValue(reglages),
       ],
-      child: ApplicationPrete(emplacementInitial: emplacement),
+      child: cleCapture == null
+          ? ApplicationPrete(emplacementInitial: emplacement)
+          : RepaintBoundary(key: cleCapture, child: ApplicationPrete(emplacementInitial: emplacement)),
     ),
   );
   await tester.pumpAndSettle();
