@@ -1,0 +1,248 @@
+2009.31.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.31.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2009.39.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.39.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Jus d'ananas :
+-- D‟une valeur Brix n‟excédant pas 20 :
+2009.41.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.41.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2009.49.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.49.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Jus de tomate :
+2009.50.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.50.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Jus de raisin (y compris les moûts de raisin) :
+-- D‟une valeur Brix n‟excédant pas 30 :
+2009.61.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.61.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2009.69.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.69.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Jus de pomme :
+-- D‟une valeur Brix n‟excédant pas 20 :
+2009.71.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.71.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2009.79.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.79.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Jus de tout autre fruit ou légume :
+-- Jus de canneberge (Vaccinium macrocarpon,
+Vaccinium oxycoccos); jus d’airelle
+rouge  (Vaccinium vitis-idaea).
+2009.81.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.81.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+--- Jus de goyaves :
+2009.89.11.00 ---- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.89.19.00 ---- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Jus de Tamarin :
+2009.89.21.00 ---- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

@@ -1,0 +1,217 @@
+- Autres chaussures :
+-- Couvrant la cheville mais ne couvrant pas le genou :
+6401.92.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6401.92.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+6401.99.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6401.99.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+64.02 Autres chaussures à semelles extérieures et dessus en caoutchouc ou en
+matière plastique.
+- Chaussures de sport :
+-- Chaussures de ski et chaussures pour le surf des neiges :
+6402.12.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6402.12.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+6402.19.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6402.19.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Chaussures avec dessus en lanières ou brides fixées à la semelle par des
+tétons :
+6402.20.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6402.20.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres chaussures :
+-- Couvrant la cheville :
+6402.91.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6402.91.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+6402.99.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6402.99.20.00 --- Sandales (tong)
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6402.99.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+64.03 Chaussures à semelles extérieures en caoutchouc, matière plastique, cuir naturel
+ou reconstitué et dessus en cuir naturel.
+- Chaussures de sport :
+-- Chaussures de ski et chaussures pour le surf des neiges :
+6403.12.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6403.12.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+6403.19.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6403.19.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

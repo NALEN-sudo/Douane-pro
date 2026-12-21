@@ -1,0 +1,202 @@
+- Autres papiers et cartons, dont plus de 10 % en poids de la composition fibreuse
+totale sont constitués par des fibres obtenues par un procédé mécanique ou
+chimico-mécanique :
+-- En rouleaux :
+4802.61.10.00 --- D‟une largeur n'excédant pas 150mm
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4802.61.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+-- En feuilles dont un côté n'excède pas 435 mm et l'autre n'excède pas 297 mm
+à l'état non plié :
+4802.62.10.00 --- Papiers supports pour carbone
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4802.62.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50% 0,25%
+2%
+-- Autres :
+4802.69.10.00 --- Papiers supports pour carbone
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4802.69.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50% 0,25%
+2%
+48.03
+4803.00.00.00 Papiers des types utilisés pour papiers de toilette, pour serviettes à démaquiller,
+pour
+essuie-mains,
+pour
+serviettes
+ou pour
+papiers
+similaires
+à usages
+domestiques, d'hygiène ou de toilette, ouate de cellulose et nappes de fibres de
+cellulose, même crêpés, plissés, gaufrés, estampés, perforés, coloriés en
+surface, décorés en surface ou imprimés, en rouleaux ou en feuilles.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+48.04 Papiers et cartons Kraft, non couchés ni enduits, en rouleaux ou en feuilles,
+autres que ceux des n°s 48.02 ou 48.03.
+- Papiers et cartons pour couverture, dits «Kraftliner» :
+4804.11.00.00 -- Ecrus
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4804.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Papiers Kraft pour sacs de grande contenance :
+4804.21.00.00 -- Ecrus
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4804.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Autres papiers et cartons Kraft d'un poids au m² n'excédant pas 150 g :
+4804.31.00.00 -- Ecrus
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4804.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Autres papiers et cartons Kraft d'un poids au m² compris entre 150 g exclus et
+225 g exclus :
+4804.41.00.00 -- Ecrus
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4804.42.00.00 -- Blanchis uniformément dans la masse et dont plus de 95 % en poids de la
+composition fibreuse totale sont constitués par des fibres de bois obtenues par un
+procédé chimique
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4804.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Autres papiers et cartons Kraft, d'un poids au m² égal ou supérieur à 225 g :
+4804.51.00.00 -- Ecrus
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4804.52.00.00 -- Blanchis uniformément dans la masse et dont plus de 95 % en poids de la
+composition fibreuse totale sont constitués par des fibres de bois obtenues par un
+procédé chimique
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4804.59.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%

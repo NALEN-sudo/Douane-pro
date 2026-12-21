@@ -1,0 +1,157 @@
+49.03
+4903.00.00.00 Albums ou livres d'images et albums à dessiner ou à colorier, pour enfants.
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+49.04
+4904.00.00.00 Musique manuscrite ou imprimée, illustrée ou non, même reliée.
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+49.05 Ouvrages cartographiques de tous genres, y compris les cartes murales, les
+plans topographiques et les globes, imprimés.
+4905.20.00.00 - Sous forme de livres ou de brochures
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+4905.90.00.00 - Autres.
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+49.06
+4906.00.00.00 Plans et dessins d'architectes, d'ingénieurs et autres plans et dessins industriels,
+commerciaux, topographiques ou similaires, obtenus en original à la main; textes
+écrits à la main; reproductions photographiques sur papier sensibilisé et copies
+obtenues au carbone des plans, dessins ou textes visés ci-dessus.
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+49.07
+4907.00.00.00 Timbres-poste, timbres fiscaux et analogues, non oblitérés, ayant cours ou
+destinés à avoir cours dans le pays dans lequel ils ont, ou auront, une valeur
+faciale reconnue; papier timbré; billets de banque; chèques; titres d'actions ou
+d'obligations et titres similaires.
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+49.08 Décalcomanies de tous genres.
+4908.10.00.00 - Décalcomanies vitrifiables
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+4908.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+49.09
+4909.00.00.00 Cartes postales imprimées ou illustrées; cartes imprimées comportant des vœux
+ou des messages personnels, même illustrées, avec ou sans enveloppes,
+garnitures ou applications.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+49.10
+4910.00.00.00 Calendriers de tous genres, imprimés, y compris les blocs de calendriers à
+effeuiller
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+49.11 Autres imprimés, y compris les images, les gravures et les photographies.
+4911.10.00.00 - Imprimés publicitaires, catalogues commerciaux et similaires
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4911.91.00.00 -- Images, gravures et photographies
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+4911.99.10.00 --- Imprimés à caractère administratif
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+--- Autres :
+4911.99.91.00 ---- Cartes de recharge téléphoniques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4911.99.99.00 ---- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

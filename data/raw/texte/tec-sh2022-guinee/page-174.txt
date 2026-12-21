@@ -1,0 +1,108 @@
+[41.10]
+[41.11]
+41.12
+4112.00.00.00 Cuirs préparés après tannage ou après dessèchement et cuirs et peaux
+parcheminés, d‟ovins, épilés, même refendus, autres que ceux du n° 41.14.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+41.13 Cuirs préparés après tannage ou après dessèchement et cuirs et peaux
+parcheminés, d‟autres animaux, épilés, et cuirs préparés après tannage et cuirs
+et peaux parcheminés, d‟animaux dépourvus de poils, même refendus, autres
+que ceux du n° 41.14.
+4113.10.00.00 - De caprins
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4113.20.00.00 - De porcins
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4113.30.00.00 - De reptiles
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4113.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+41.14 Cuirs et peaux chamoisés (y compris le chamois combiné); cuirs et peaux vernis
+ou plaqués; cuirs et peaux métallisés.
+4114.10.00.00 - Cuirs et peaux chamoisés (y compris le chamois combiné)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4114.20.00.00 - Cuirs et peaux vernis ou plaqués; cuirs et peaux métallisés
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+41.15 Cuir reconstitué, à base de cuir ou de fibres de cuir, en plaques, feuilles ou
+bandes même enroulées; rognures et autres déchets de cuirs ou de peaux
+préparés ou de cuir reconstitué, non utilisables pour la fabrication d'ouvrages en
+cuir; sciure, poudre et farine de cuir.
+4115.10.00.00 - Cuir reconstitué, à base de cuir ou de fibres de cuir, en plaques, feuilles ou
+bandes même enroulées
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4115.20.00.00 - Rognures et autres déchets de cuirs ou de peaux préparés ou de cuir
+reconstitué, non-utilisables pour la fabrication d'ouvrages en cuir; sciure, poudre
+et farine de cuir
+22
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

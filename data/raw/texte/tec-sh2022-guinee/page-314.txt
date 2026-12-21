@@ -1,0 +1,226 @@
+81.05 Mattes de cobalt et autres produits intermédiaires de la métallurgie du cobalt;
+cobalt et ouvrages en cobalt, y compris les déchets et débris.
+8105.20.00.00 - Mattes de cobalt et autres produits intermédiaires de la métallurgie du cobalt;
+cobalt sous forme brute; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8105.30.00.00 - Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8105.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+81.06 Bismuth et ouvrages en bismuth, y compris les     déchets et débris.
+8106.10.00.00 -         Contenant plus de 99,99 % en poids de    bismuth
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8106.90.00.00 -         Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[81.07]
+81.08 Titane et ouvrages en titane, y compris les déchets et débris.
+8108.20.00.00 - Titane sous forme brute; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8108.30.00.00 - Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8108.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+81.09 Zirconium et ouvrages en zirconium, y compris les déchets et débris.
+- Zirconium sous forme brute; poudres :
+8109.21.00.00 --      Contenant moins d’une partie de hafnium pour 500   parties en poids de zirconium 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8109.29.00.00 --       Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Déchets et débris :
+8109.31.00.00 --      Contenant moins d’une partie de hafnium pour 500   parties en poids de zirconium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8109.39.00.00 --       Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8109.91.00.00 --      Contenant moins d’une partie de hafnium pour 500   parties en poids de zirconium
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8109.99.00.00 --       Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+81.10 Antimoine et ouvrages en antimoine, y compris les déchets et débris.
+8110.10.00.00 - Antimoine sous forme brute; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8110.20.00.00 - Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8110.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+81.11
+8111.00.00.00 Manganèse et ouvrages en manganèse, y compris les déchets et débris.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+81.12
+Béryllium, chrome, hafnium (celtium), rhénium, thallium, cadmium, germanium,
+vanadium, gallium, indium et niobium (columbium), ainsi que les ouvrages en ces
+métaux, y compris les déchets et débris.
+- Béryllium :
+8112.12.00.00 -- Sous forme brute; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8112.13.00.00 -- Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8112.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

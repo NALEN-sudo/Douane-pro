@@ -1,0 +1,251 @@
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+82.01 Bêches, pelles, pioches, pics, houes, binettes, fourches, râteaux et racloirs;
+haches, serpes et outils similaires à taillants; sécateurs de tous types; faux et
+faucilles, couteaux à foin ou à paille, cisailles à haies, coins et autres outils
+agricoles, horticoles ou forestiers, à main.
+- Bêches et pelles :
+8201.10.10.00 -- Ebauches
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8201.10.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Pioches, pics, houes, binettes, râteaux et racloirs :
+8201.30.10.00 -- Ebauches
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8201.30.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Haches, serpes et outils similaires à taillants :
+8201.40.10.00 -- Ebauches de machettes
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8201.40.20.00 -- Autres ébauches
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8201.40.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Sécateurs (y compris les cisailles à volaille) maniés à une main :
+8201.50.10.00 -- Ebauches
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8201.50.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Cisailles à haies, sécateurs et outils similaires, maniés à deux mains :
+8201.60.10.00 -- Ebauches
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8201.60.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Autres outils agricoles, horticoles ou forestiers, à main :
+8201.90.10.00 -- Ebauches
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8201.90.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+82.02 Scies à main; lames de scies de toutes sortes (y compris les fraises-scies et les
+lames non dentées pour le sciage).
+8202.10.00.00 - Scies à main
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8202.20.00.00 - Lames de scies à ruban
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Lames de scies circulaires (y compris les fraises-scies) :
+8202.31.00.00 -- Avec partie travaillante en acier
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8202.39.00.00 -- Autres, y compris les parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8202.40.00.00 - Chaînes de scies, dites coupantes
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres lames de scies :
+8202.91.00.00 -- Lames de scies droites, pour le travail des métaux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8202.99.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.03 Limes, râpes, pinces (même coupantes), tenailles, brucelles, cisailles à métaux,
+coupe-tubes, coupe-boulons, emporte-pièce et outils similaires, à main.
+8203.10.00.00 - Limes, râpes et outils similaires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8203.20.00.00 - Pinces (même coupantes), tenailles, brucelles et outils similaires
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+AC
+DD
+Us
+RTL
+CA
+DROITS ET TAXES
+TVA
+ ENTREE
+ Cat.
+PC
+DFE **

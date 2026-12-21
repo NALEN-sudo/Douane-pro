@@ -1,0 +1,118 @@
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+92.01 Pianos, même automatiques; clavecins et autres instruments à cordes à clavier.
+9201.10.00.00 - Pianos droits
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+9201.20.00.00 - Pianos à queue
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+9201.90.00.00 - Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+92.02 Autres instruments de musique à cordes (guitares, violons, harpes, par exemple).
+9202.10.00.00 - A cordes frottées à l'aide d'un archet
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+9202.90.00.00 - Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+[92.03]
+[92.04]
+92.05 Instruments de musique à vent (orgues à tuyaux et à clavier, accordéons,
+clarinettes, trompettes, cornemuses, par exemple), autres que les orchestrions et
+les orgues de Barbarie.
+9205.10.00.00 - Instruments dits «cuivres»
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+9205.90.00.00 - Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+92.06
+9206.00.00.00 Instruments de musique à percussion (tambours, caisses, xylophones, cymbales,
+castagnettes, maracas, par exemple).
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+92.07 Instruments de musique dont le son est produit ou doit être amplifié par des
+moyens électriques (orgues, guitares, accordéons, par exemple).
+_________________
+DROITS ET TAXES
+ ENTREE
+parties et accessoires de ces instruments
+                 Notes.
+Les cartes, disques et rouleaux du n° 92.09 restent classés dans cette position, même s'ils sont présentés avec les instruments ou appareils auxquels ils sont 
+destinés
+RTL
+AC
+Les archets, baguettes et articles similaires pour instruments de musique des n°s 92.02 ou 92.06, présentés en nombre correspondant avec les instruments auxquels 
+ils sont destinés, suivent le régime de ceux-ci.
+ Cat.
+Us
+Chapitre 92
+Instruments de musique;
+d)les écouvillons et autres articles de brosserie pour le nettoyage des instruments de musique (n° 96.03), ou les monopodes, les bipieds, les trépieds et articles 
+similaires (n° 96 20) ;
+e)les instruments et appareils ayant le caractère d'objets de collection ou d'antiquité (n°s 97.05 ou 97.06).
+PC
+CA
+DD
+TVA
+Le présent Chapitre ne comprend pas :
+a)les parties et fournitures d'emploi général, au sens de la Note 2 de la Section XV, en métaux communs (Section XV), et les articles similaires en matières plastiques 
+(Chapitre 39);
+b)les microphones, amplificateurs, haut-parleurs, écouteurs, interrupteurs, stroboscopes et autres instruments, appareils et équipements accessoires utilisés avec les 
+articles du présent Chapitre, mais non incorporés à ceux-ci, ni logés dans le même coffret (Chapitres 85 ou 90);
+c)les instruments et appareils ayant le caractère de jouets (n° 95.03);
+DFE **

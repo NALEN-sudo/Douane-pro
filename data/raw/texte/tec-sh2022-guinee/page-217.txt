@@ -1,0 +1,215 @@
+52.11 Tissus de coton, contenant moins de 85 % en poids de coton, mélangés
+principalement ou uniquement avec des fibres synthétiques ou artificielles, d'un
+poids excédant 200 g/m².
+- Ecrus :
+5211.11.00.00 -- A armure toile
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5211.12.00.00 -- A armure sergé, y compris le croisé, dont le rapport d'armure n'excède pas 4
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5211.19.00.00 -- Autres tissus
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+5211.20.00.00 - Blanchis
+2
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Teints :
+5211.31.00.00 -- A armure toile
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5211.32.00.00 -- A armure sergé, y compris le croisé, dont le rapport d'armure n'excède pas 4
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5211.39.00.00 -- Autres tissus
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- En fils de diverses couleurs :
+5211.41.00.00 -- A armure toile
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5211.42.00.00 -- Tissus dits «Denim»
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5211.43.00.00 -- Autres tissus à armure sergé, y compris le croisé, dont le rapport d'armure
+n'excède pas 4
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5211.49.00.00 -- Autres tissus
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Imprimés :
+-- A armure toile :
+5211.51.10.00 --- Obtenus par un procédé d'impression à base de cire (WAX)
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25% 2%
+5211.51.90.00 --- Obtenus par un autre procédé d'impression
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25% 2%
+5211.52.00.00 -- A armure sergé, y compris le croisé, dont le rapport d'armure n'excède pas 4
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25% 2%
+5211.59.00.00 -- Autres tissus
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25% 2%
+52.12 Autres tissus de coton.
+- D'un poids n'excédant pas 200 g/m² :
+5212.11.00.00 -- Ecrus
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5212.12.00.00 -- Blanchis
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5212.13.00.00 -- Teints
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5212.14.00.00 -- En fils de diverses couleurs
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5212.15.00.00 -- Imprimés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- D'un poids excédant 200 g/m² :
+5212.21.00.00 -- Ecrus
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5212.22.00.00 -- Blanchis
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5212.23.00.00 -- Teints
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5212.24.00.00 -- En fils de diverses couleurs
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5212.25.00.00 -- Imprimés
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25% 2%
+_________________

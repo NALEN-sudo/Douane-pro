@@ -1,0 +1,135 @@
+Notes
+1-
+1.-
+2-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+88.01
+8801.00.00.00 Ballons et dirigeables; planeurs, ailes volantes et autres véhicules aériens, non
+conçus pour la propulsion à moteur.
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+88.02
+Autres véhicules aériens (hélicoptères, avions, par exemple), à l'exception des
+véhicules aériens sans pilote du n° 88.06; véhicules spatiaux (y compris les satellites)
+et leurs véhicules lanceurs et véhicules sous-orbitaux.
+- Hélicoptères :
+8802.11.00.00 -- D'un poids à vide n'excédant pas 2.000 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8802.12.00.00 -- D'un poids à vide excédant 2.000 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8802.20.00.00 - Avions et autres véhicules aériens, d'un poids à vide n'excédant pas 2.000 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8802.30.00.00 - Avions et autres véhicules aériens, d'un poids à vide excédant 2.000 kg mais
+n'excédant pas 15.000 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8802.40.00.00 - Avions et autres véhicules aériens, d'un poids à vide excédant 15.000 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8802.60.00.00 - Véhicules spatiaux (y compris les satellites) et leurs véhicules lanceurs et
+véhicules sous-orbitaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[88.03]
+88.04
+8804.00.00.00 Parachutes
+(y
+compris
+les
+parachutes
+dirigeables
+et
+les
+parapentes)
+et
+rotochutes; leurs parties et accessoires.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+88.05 Appareils et dispositifs pour le lancement de véhicules aériens; appareils et
+dispositifs pour l'appontage de véhicules aériens et appareils et dispositifs
+similaires; appareils au sol d'entraînement au vol; leurs parties.
+Par poids à vide, pour l'application des n°s 8802.11 à 8802.40, on entend le poids des appareils en ordre normal de vol, à l'exclusion du poids du personnel, du poids 
+du carburant et des équipements divers autres que ceux fixés à demeure.
+PC
+ ENTREE
+DD
+RTL
+DFE **
+CA
+Navigation aérienne ou spatiale
+TVA
+_________________
+Us
+AC
+Note de sous-positions.
+ Cat.
+DROITS ET TAXES
+Au sens du présent Chapitre, on entend par véhicule aérien sans pilote tout véhicule aérien, autre que ceux du n° 88.01, conçu pour voler sans pilote à bord.  
+Ils peuvent être conçus pour transporter une charge utile ou équipés d’appareils photographiques numériques intégrés de façon permanente ou d'autres 
+dispositifs leur permettant de remplir des fonctions utilitaires pendant leur vol. 
+ 
+  L’expression véhicule aérien sans pilote ne couvre toutefois pas les jouets volants, conçus uniquement pour des fins récréatives (n° 95.03).
+ Pour l‟application des n°s 8806.21 à 8806.24 et 8806.91 à 8806.94, on entend par poids maximal au décollage le poids maximal des appareils en ordre normal de vol 
+au décollage, y compris le poids de la charge utile, de l'équipement et du carburant.

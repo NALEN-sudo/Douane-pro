@@ -1,0 +1,124 @@
+9508.24.00.00 --         Simulateurs de mouvements et cinémas   dynamiques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9508.25.00.00 --          Manèges aquatiques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9508.26.00.00 --          Attractions de parcs aquatiques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9508.29.00.00 --         Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9508.30.00.00 -          Attractions foraines
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9508.40.00.00 -          Théâtres ambulants
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1.-
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+ij)
+k)
+l)
+m)
+2.-
+a)
+b)
+3.-
+4.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+_________________
+les articles du Chapitre 66 (parties de parapluies ou de cannes, par exemple);
+la bijouterie de fantaisie (n° 71.17);
+les parties et fournitures d'emploi général, au sens de la Note 2 de la Section XV, en métaux communs (Section XV) et les articles similaires en matières plastiques 
+(Chapitre 39);
+les articles du Chapitre 82 (outillage, articles de coutellerie, couverts de table) avec manches ou parties en matières à tailler ou à mouler.  Présentés isolément, 
+ces manches et parties relèvent des n°s 96.01 ou 96.02;
+les articles du Chapitre 90 (montures de lunettes (n° 90.03), tire-lignes (n° 90.17), articles de brosserie des types manifestement utilisés en médecine, en chirurgie, 
+dans l'art dentaire ou l'art vétérinaire (n° 90.18), par exemple);
+CA
+DFE **
+RTL
+On considère comme têtes préparées , au sens du n° 96.03, les touffes de poils, de fibres végétales ou d'autres matières, non montées, prêtes à être utilisées, 
+sans être divisées, pour la fabrication des pinceaux ou articles analogues, ou n'exigeant, à ces fins, qu'un complément d'ouvraison peu important,
+ tel que l'égalisation ou le meulage des extrémités.
+Les articles du présent Chapitre, autres que ceux des n°s 96.01 à 96.06 ou 96.15, entièrement ou partiellement en métaux précieux, en plaqués ou doublés de 
+métaux précieux, en pierres gemmes, en pierres synthétiques ou reconstituées, ou bien comportant des perles fines ou de culture, restent compris dans ce Chapitre. 
+Restent toutefois compris dans ce Chapitre les articles des n°s 96.01 à 96.06 ou 96.15 comportant de simples garnitures ou accessoires de minime importance en 
+métaux précieux, en plaqués ou doublés de métaux précieux, en perles fines ou de culture, en pierres gemmes ou en pierres synthétiques ou reconstituées.
+_________________
+ Cat.
+Us
+Par matières végétales ou minérales à tailler , au sens du n° 96.02, on entend :
+les grains durs, les pépins, les coques et noix et les matières végétales similaires (noix de corozo ou de palmier-doum, par exemple), à tailler;
+TVA
+l'ambre (succin) et l'écume de mer, naturels ou reconstitués, ainsi que le jais et les matières minérales analogues au jais.
+PC
+ luminaires et appareils d‟éclairage;
+les articles du Chapitre 95 (jouets, jeux, engins sportifs, par exemple);
+les articles du Chapitre 97 (objets d'art, de collection ou d'antiquité).
+Chapitre 96
+Ouvrages divers
+Notes.
+Le présent Chapitre ne comprend pas :
+les instruments de musique, leurs parties et leurs accessoires (Chapitre 92);
+les articles du Chapitre 93 (armes et parties d'armes);
+DD
+DROITS ET TAXES
+ ENTREE
+AC
+les articles du Chapitre 91 (boîtes de montres, cages et cabinets de pendules ou d'appareils d'horlogerie, par exemple);
+les crayons pour le maquillage ou la toilette (Chapitre 33);

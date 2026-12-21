@@ -1,0 +1,50 @@
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+4.- Le n° 8527.12 couvre uniquement les radiocassettes avec amplificateur incorporé, sans haut-parleur incorporé, pouvant fonctionner sans source d'énergie
+électrique extérieure et dont les dimensions n'excèdent pas 170 mm x 100 mm x 45 mm.
+ ENTREE
+1.  Les composants peuvent être discrets, fabriqués indépendamment les uns des autres, puis assemblés en un circuit intégré à composants multiples ou intégrés à 
+d‟autres composants. 
+Us
+DROITS ET TAXES
+Cat
+3.- La sous-position 8525.83 couvre les caméras de télévision, les appareils photographiques numériques et les caméscopes à vision nocturne qui utilisent une
+photocathode pour convertir la lumière naturelle disponible en électrons qui peuvent être amplifiés et convertis pour produire une image visible. Cette sous-position
+exclut les caméras à imagerie thermique (n° 8525.89, généralement).
+2.- En ce qui concerne le n° 8525.82, les caméras résistant aux rayonnements sont conçues ou blindées de façon à pouvoir fonctionner dans des environnements
+soumis à des rayonnements élevés. Ces caméras sont conçues pour résister à une dose de rayonnement totale de plus de 50 × 103 Gy (silicium) (5 × 106 rad
+(silicium)) sans que leur fonctionnement soit altéré. 
+ 
+Note de sous-positions.
+_________________
+2.  L‟expression au silicium signifie que le composant est fabriqué sur un substrat de silicium ou constitué de matières à base de silicium ou encore fabriqué sur une 
+puce de circuit intégré. 
+3.  a)  Les capteurs au silicium sont constitués par des structures microélectroniques ou mécaniques qui sont créées dans la masse ou à la surface d‟un semi-
+conducteur et dont la fonction est de détecter des phénomènes physiques ou chimiques et de les convertir en signaux électriques lorsque se produisent des variations 
+de propriétés électriques ou une déformation de la structure mécanique.  Les phénomènes phy-siques ou chimiques ont trait à des phénomènes tels que la pression, 
+les ondes sonores, l‟accélération, la vibration, le mouvement, l‟orientation, la contrainte, l‟intensité de champ magnétique, la lumière, la ra-dioactivité, l‟humidité, le 
+fluage, la concentration de produits chimiques, etc.
+1.- Le n° 8525.81 comprend uniquement les caméras de télévision, les appareils photographiques numériques et les caméscopes ultrarapides qui possèdent une ou
+plusieurs des caractéristiques suivantes : 
+- vitesse d’enregistrement supérieure à 0,5 mm par microseconde; 
+- résolution temporelle de 50 nanosecondes ou moins; 
+- fréquence d’image excédant 225.000 images par seconde. 
+Aux fins du classement des articles définis dans la présente Note, les n°s 85.41 et 85.42 ont priorité sur toute autre position de la Nomenclature, à l'exception du n° 
+85.23 susceptible de les couvrir en raison no-tamment de leur fonction.
+4°) les circuits intégrés à composants multiples, qui sont des combinaisons d‟un ou plusieurs circuits in-tégrés monolithiques, hybrides ou à puces multiples et 
+comprenant au moins un des composants suivants :  capteurs, actionneurs, oscillateurs, résonateurs au silicium, même combinés entre eux, ou composants assu-rant 
+les fonctions des articles susceptibles de relever des n°s 85.32, 85.33, 85.41, ou des inducteurs sus-ceptibles de relever du n° 85.04, et qui sont réunis de façon 
+pratiquement indissociable en un seul corps comme un circuit intégré, pour former un composant du type de ceux utilisés pour être assemblés sur une carte de circuit 
+imprimé ou un autre  support, en reliant les broches, fils de connexion, rotules, pastilles, bosses ou disques. 
+Aux fins de la présente définition : 
+b)Les actionneurs au silicium sont constitués par des structures microélectroniques et mécaniques qui sont créées dans la masse ou à la surface d‟un semi-
+conducteur et dont la fonction est de convertir les signaux électriques en mouvement physique. 
+ c) Les résonateurs au silicium sont des composants qui sont constitués par des structures microélec-troniques ou mécaniques qui sont créées dans la masse ou à la 
+surface d‟un semi-conducteur et dont la fonction est de générer une oscillation mécanique ou électrique d‟une fréquence prédéfinie qui dépend de la géométrie 
+physique de ces structures en réponse à un apport externe. 
+d)Les oscillateurs au silicium sont des composants actifs constitués par des structures mi-croélectroniques ou mécaniques qui sont créées dans la masse ou à la 
+surface d‟un semi-conducteur et dont la fonction est de générer une oscillation mécanique ou électrique d‟une fréquence prédéfinie qui dé-pend de la géométrie 
+physique de ces structures.
+5.- Au sens des n°s 8549.11 à 8549.19, on entend par piles et batteries de piles électriques hors d’usage et accumulateurs électriques hors d’usage ceux qui sont
+devenues inutilisables en tant que tels par suite de bris, découpage, usure ou autres motifs ou qui ne sont pas susceptibles d'être rechargés.

@@ -1,0 +1,76 @@
+{
+ "source": "documents/official/origine-valeur/accord-evaluation-omc.pdf",
+ "sha256": "b0f3766039b744ae1355e39679142a93a684260d0960d6d60e9296b08f09d078",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "texte",
+   "caracteres": 491
+  },
+  {
+   "page": 2,
+   "methode": "texte",
+   "caracteres": 3344
+  },
+  {
+   "page": 3,
+   "methode": "texte",
+   "caracteres": 2619
+  },
+  {
+   "page": 4,
+   "methode": "texte",
+   "caracteres": 3567
+  },
+  {
+   "page": 5,
+   "methode": "texte",
+   "caracteres": 3443
+  },
+  {
+   "page": 6,
+   "methode": "texte",
+   "caracteres": 3210
+  },
+  {
+   "page": 7,
+   "methode": "texte",
+   "caracteres": 2813
+  },
+  {
+   "page": 8,
+   "methode": "texte",
+   "caracteres": 2622
+  },
+  {
+   "page": 9,
+   "methode": "texte",
+   "caracteres": 2768
+  },
+  {
+   "page": 10,
+   "methode": "texte",
+   "caracteres": 2974
+  },
+  {
+   "page": 11,
+   "methode": "texte",
+   "caracteres": 1688
+  },
+  {
+   "page": 12,
+   "methode": "texte",
+   "caracteres": 3505
+  },
+  {
+   "page": 13,
+   "methode": "texte",
+   "caracteres": 2668
+  },
+  {
+   "page": 14,
+   "methode": "texte",
+   "caracteres": 1436
+  }
+ ]
+}

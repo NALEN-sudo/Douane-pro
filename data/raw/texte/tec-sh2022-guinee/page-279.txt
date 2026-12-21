@@ -1,0 +1,172 @@
+7103.91.00.00 -- Rubis, saphirs et émeraudes
+2
+carat
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7103.99.00.00 -- Autres
+2
+carat
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+71.04 Pierres synthétiques ou reconstituées, même travaillées ou assorties mais non
+enfilées ni montées ni serties; pierres synthétiques ou reconstituées non
+assorties, enfilées temporairement pour la facilité du transport.
+7104.10.00.00 - Quartz piézo-électrique
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres, brutes ou simplement sciées ou dégrossies
+7104.21.00.00 --        Diamants
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7104.29.00.00 --        Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres
+7104.91.00.00 --        Diamants
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7104.99.00.00 --        Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+71.05 Egrisés et poudres de pierres gemmes ou de pierres synthétiques.
+7105.10.00.00 - De diamants
+1
+carat
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7105.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+II.- METAUX PRECIEUX,
+PLAQUES OU DOUBLES DE METAUX PRECIEUX
+71.06 Argent (y compris l'argent doré ou vermeil et l'argent platiné), sous formes brutes
+ou mi-ouvrées, ou en poudre.
+7106.10.00.00 - Poudres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+7106.91.00.00 -- Sous formes brutes
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7106.92.00.00 -- Sous formes mi-ouvrées
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+71.07
+7107.00.00.00 Plaqué ou doublé d'argent sur métaux communs, sous formes brutes ou mi-
+ouvrées.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+71.08 Or (y compris l'or platiné), sous formes brutes ou mi-ouvrées, ou en poudre.
+- A usages non monétaires :
+7108.11.00.00 -- Poudres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 3%
+7108.12.00.00 -- Sous autres formes brutes
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 3%
+-- Sous autres formes mi-ouvrées :
+7108.13.10.00 --- Lingots d‟or
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 3%
+7108.13.90.00 --- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 3%
+7108.20.00.00 - A usage monétaire
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 3%
+71.09
+7109.00.00.00 Plaqué ou doublé d'or sur métaux communs ou sur argent, sous formes brutes ou
+mi-ouvrées.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+71.10 Platine, sous formes brutes ou mi-ouvrées, ou en poudre.
+- Platine :

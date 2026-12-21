@@ -1,0 +1,176 @@
+7110.11.00.00 -- Sous formes brutes ou en poudre
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7110.19.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Palladium :
+7110.21.00.00 -- Sous formes brutes ou en poudre
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7110.29.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Rhodium :
+7110.31.00.00 -- Sous formes brutes ou en poudre
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7110.39.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Iridium, osmium et ruthénium :
+7110.41.00.00 -- Sous formes brutes ou en poudre
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7110.49.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+71.11
+7111.00.00.00 Plaqué ou doublé de platine sur métaux communs, sur argent ou sur or, sous
+formes brutes ou mi-ouvrées.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+71.12
+Déchets et débris de métaux précieux ou de plaqué ou doublé de métaux précieux;
+autres déchets et débris contenant des métaux
+précieux ou des composés de
+métaux précieux du type de ceux utilisés principalement pour la récupération des
+métaux précieux autres que les produits du n° 85.49.
+7112.30.00.00 - Cendres contenant des métaux précieux ou des composés de métaux précieux,
+à l‟exclusion des cendres d‟orfèvre
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+7112.91.00.00 -- D'or, même de plaqué ou doublé d'or, à l'exclusion des cendres d'orfèvre
+contenant d'autres métaux précieux
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7112.92.00.00 -- De platine, même de plaqué ou doublé de platine, à l'exclusion des cendres
+d'orfèvre contenant d'autres métaux précieux
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7112.99.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+III.- BIJOUTERIE, JOAILLERIE ET AUTRES OUVRAGES
+71.13 Articles de bijouterie ou de joaillerie et leurs parties, en métaux précieux ou en
+plaqués ou doublés de métaux précieux.
+- En métaux précieux, même revêtus, plaqués ou doublés de métaux précieux :
+7113.11.00.00 -- En argent, même revêtu, plaqué ou doublé d'autres métaux précieux
+3
+kg
+20
+2% 15%
+18%
+0,50%
+0,25% 2%
+7113.19.00.00 -- En autres métaux précieux, même revêtus, plaqués ou doublés de métaux
+précieux
+3
+kg
+20
+2% 15%
+18%
+0,50%
+0,25% 2%
+7113.20.00.00 - En plaqués ou doublés de métaux précieux sur métaux communs
+3
+kg
+20
+2% 15%
+18%
+0,50%
+0,25% 2%
+71.14 Articles d'orfèvrerie et leurs parties, en métaux précieux ou en plaqués ou
+doublés de métaux précieux.
+- En métaux précieux, même revêtus, plaqués ou doublés de métaux précieux :
+7114.11.00.00 -- En argent, même revêtu, plaqué ou doublé d'autres métaux précieux
+3
+kg
+20
+2% 15%
+18%
+0,50%
+0,25% 2%
+7114.19.00.00 -- En autres métaux précieux, même revêtus, plaqués ou doublés de métaux
+précieux
+3
+kg
+20
+2% 15%
+18%
+0,50%
+0,25% 2%
+7114.20.00.00 - En plaqués ou doublés de métaux précieux sur métaux communs
+3
+kg
+20
+2% 15%
+18%
+0,50%
+0,25% 2%

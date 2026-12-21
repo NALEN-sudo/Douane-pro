@@ -1,0 +1,233 @@
+8714.94.90.00 --- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Selles :
+8714.95.10.00 --- Destinés à l'industrie du  montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8714.95.90.00 --- Autres
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Pédales et pédaliers, et leurs parties :
+8714.96.10.00 --- Destinés à l'industrie du  montage
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8714.96.90.00 --- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8714.99.10.00 --- Destinés à l'industrie du  montage
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8714.99.90.00 --- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+87.15
+8715.00.00.00 Landaus, poussettes et voitures similaires pour le transport des enfants, et leurs
+parties.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+87.16 Remorques et semi-remorques pour tous
+véhicules; autres véhicules non
+automobiles; leurs parties.
+8716.10.00.00 - Remorques et semi-remorques pour l'habitation ou le camping, du type caravane
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8716.20.00.00 - Remorques et semi-remorques autochargeuses ou autodéchargeuses, pour usages
+agricoles
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres remorques et semi-remorques pour le transport de marchandises :
+8716.31.00.00 -- Citernes
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8716.39.10.00 --- Pour le transport des bois de grumes
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- A benne-basculante :
+8716.39.21.00 ---- D'une capacité inférieure ou égale à 6m3, d'un poids égal ou supérieur à 1600 kg
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8716.39.22.00 ---- D'une capacité inférieure ou égale à 6m3,  d'un poids inférieur à 1600 kg
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8716.39.23.00 ---- D'une capacité supérieure à 6m3
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8716.39.90.00 --- Autres
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8716.40.00.00 - Autres remorques et semi-remorques
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres véhicules :
+8716.80.10.00 -- A traction animale
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres véhicules dirigés à la main :
+8716.80.21.00 --- Brouettes
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8716.80.29.00 --- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8716.80.90.00 -- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8716.90.10.00 -- De remorques et semi-remorques
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8716.90.20.00 -- De véhicules à traction animale
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8716.90.90.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+Chapitre 88
+_________________

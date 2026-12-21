@@ -1,0 +1,96 @@
+40.16 Autres ouvrages en caoutchouc vulcanisé non durci.
+4016.10.00.00 - En caoutchouc alvéolaire
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4016.91.00.00 -- Revêtements de sol et tapis de pied
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4016.92.00.00 -- Gommes à effacer
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4016.93.00.00 -- Joints
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4016.94.00.00 -- Pare-chocs, même gonflables, pour accostage des bateaux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres articles gonflables :
+4016.95.10.00 --- Des types utlisées dans l‟industrie pneumatique
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4016.95.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4016.99.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.17
+4017.00.00.00 Caoutchouc durci (ébonite, par exemple) sous toutes formes, y compris les
+déchets et débris; ouvrages en caoutchouc durci.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

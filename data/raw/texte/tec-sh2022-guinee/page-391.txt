@@ -1,0 +1,298 @@
+9015.80.00.00 - Autres instruments et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9015.90.00.00 - Parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.16
+9016.00.00.00 Balances sensibles à un poids de 5 cg ou moins, avec ou sans poids.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.17 Instruments
+de
+dessin,
+de
+traçage
+ou de
+calcul (machines
+à dessiner,
+pantographes, rapporteurs, étuis de mathématiques, règles et cercles à calcul,
+par exemple); instruments de mesure de longueurs, pour emploi à la main
+(mètres, micromètres, pieds à coulisse et calibres, par exemple), non dénommés
+ni compris ailleurs dans le présent Chapitre.
+9017.10.00.00 - Tables et machines à dessiner, même automatiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9017.20.00.00 - Autres instruments de dessin, de traçage ou de calcul
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9017.30.00.00 - Micromètres, pieds à coulisse, calibres et jauges
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9017.80.00.00 - Autres instruments
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9017.90.00.00 - Parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.18 Instruments et appareils pour la médecine, la chirurgie, l'art dentaire ou l'art
+vétérinaire,
+y
+compris
+les
+appareils
+de
+scintigraphie
+et
+autres
+appareils
+électromédicaux ainsi que les appareils pour tests visuels.
+- Appareils d'électrodiagnostic (y compris les appareils d'exploration fonctionnelle
+ou de surveillance de paramètres physiologiques) :
+9018.11.00.00 -- Electrocardiographes
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9018.12.00.00 -- Appareils de diagnostic par balayage ultrasonique (scanners)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9018.13.00.00 -- Appareils de diagnostic par visualisation à résonance magnétique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9018.14.00.00 -- Appareils de scintigraphie
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9018.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9018.20.00.00 - Appareils à rayons ultraviolets ou infrarouges
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Seringues, aiguilles, cathéters, canules et instruments similaire :
+9018.31.00.00 -- Seringues, avec ou sans aiguilles
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9018.32.00.00 -- Aiguilles tubulaires en métal et aiguilles à sutures
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9018.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres instruments et appareils, pour l'art dentaire :
+9018.41.00.00 -- Tours dentaires, même combinés sur une base commune avec d'autres
+équipements dentaires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9018.49.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9018.50.00.00 - Autres instruments et appareils d'ophtalmologie
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9018.90.00.00 - Autres instruments et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.19 Appareils
+de
+mécanothérapie;
+appareils
+de
+massage;
+appareils
+de
+psychotechnie; appareils d'ozonothérapie, d'oxygénothérapie, d'aérosolthérapie,
+appareils respiratoires de réanimation et autres appareils de thérapie respiratoire.
+-
+Appareils
+de
+mécanothérapie;
+appareils
+de
+massage;
+appareils
+de
+h t
+h i
+9019.10.10.00 -- « Jacuzzi » et appareils d‟hydromassage similaires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9019.10.90.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9019.20.00.00 -
+Appareils
+d'ozonothérapie,
+d'oxygénothérapie,
+d'aérosolthérapie,
+appareils
+respiratoires de réanimation et autres appareils de thérapie respiratoire
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.20

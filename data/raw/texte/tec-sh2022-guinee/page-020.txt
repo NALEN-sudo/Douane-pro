@@ -1,0 +1,278 @@
+-- Thons rouges de l'Atlantique et du Pacifique (Thunnus thynnus, Thunnus
+orientalis ) :
+0301.94.10.00 --- Alevins
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0301.94.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Thons rouges du sud (Thunnus  maccoyii ) :
+0301.95.10.00 --- Alevins
+1
+kg
+5
+2%
+ex
+ex
+0,50% 0,25%
+2%
+0301.95.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+-- Autres :
+0301.99.10.00 --- Alevins
+1
+kg
+5
+2%
+ex
+ex
+0,50% 0,25%
+2%
+0301.99.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+03.02 Poissons frais ou réfrigérés, à l'exception des filets de poissons et autre chair de
+poissons du n° 03.04.
+- Salmonidés, à l'exclusion des abats de poissons comestibles des nos 0302.91 à
+0302.99 :
+0302.11.00.00 --
+Truites
+(Salmo
+trutta,
+Oncorhynchus
+mykiss,
+Oncorhynchus
+clarki,
+Oncorhynchus
+aguabonita,
+Oncorhynchus
+gilae,
+Oncorhynchus
+apache et
+Oncorhynchus chrysogaster )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.13.00.00 -- Saumons du Pacifique (Oncorhynchus nerka, Oncorhynchus gorbuscha,
+Oncorhynchus
+keta,
+Oncorhynchus
+tschawytscha,
+Oncorhynchus
+kisutch,
+Oncorhynchus masou et Oncorhynchus rhodurus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.14.00.00 -- Saumons de l'Atlantique (Salmo salar ) et saumons du Danube (Hucho hucho )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Poissons
+plats
+(Pleuronectidae,
+Bothidae,
+Cynoglossidae,
+Soleidae,
+0302.21.00.00 --
+Flétans
+(Reinhardtius
+hippoglossoides,
+Hippoglossus
+hippoglossus, 2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.22.00.00 -- Plies ou carrelets (Pleuronectes platessa )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.23.00.00 -- Soles (Solea spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.24.00.00 -- Turbots (Psetta maxima )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.29.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Thons (du genre Thunnus), listaos (bonites à
+ventre rayé) (Katsuwonus
+pelamis),
+l‟exclusion des abats de poissons comestibles
+des n°s 0302.91 à
+0302.99 :
+0302.31.00.00 -- Thons blancs ou germons (Thunnus alalunga )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.32.00.00 -- Thons à nageoires jaunes (Thunnus albacares )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.33.00.00 -- Listaos (bonites à ventre rayé) (Katsuwonus pelamis)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.34.00.00 -- Thons obèses (Thunnus obesus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.35.00.00 -- Thons rouges de l'Atlantique et du Pacifique (Thunnus thynnus,Thunnus 2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.36.00.00 -- Thons rouges du sud (Thunnus maccoyii )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.39.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+PC
+RTL
+DD
+CA
+DFE **
+AC
+TVA
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE

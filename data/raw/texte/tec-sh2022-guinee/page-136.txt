@@ -1,0 +1,135 @@
+3210.00.90.00 - Autres :
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+32.11
+3211.00.00.00 Siccatifs préparés.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+32.12 Pigments (y compris les poudres et flocons métalliques) dispersés dans des
+milieux non aqueux, sous forme de liquide ou de pâte, des types utilisés pour la
+fabrication de peintures; feuilles pour le marquage au fer; teintures et autres
+matières colorantes présentées dans des formes ou emballages pour la vente au
+détail.
+3212.10.00.00 - Feuilles pour le marquage au fer
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3212.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+32.13 Couleurs pour la peinture artistique, l'enseignement, la peinture des enseignes, la
+modification des nuances, l'amusement et couleurs similaires, en pastilles, tubes,
+pots, flacons, godets ou conditionnements similaires.
+3213.10.00.00 - Couleurs en assortiments
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3213.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+32.14 Mastic de vitrier, ciments de résine et autres mastics; enduits utilisés en peinture;
+enduits non réfractaires des types utilisés en maçonnerie.
+- Mastic de vitrier, ciments de résine et autres mastics; enduits utilisés en
+peinture :
+3214.10.10.00 -- Mastic de vitrier, ciments de résine et autres mastics
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3214.10.20.00 -- Enduits utilisés en peinture
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3214.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+32.15 Encres d'imprimerie, encres à écrire ou à dessiner et autres encres, même 
+concentrées ou sous formes solides.
+- Encres d'imprimerie :
+3215.11.00.00 -- Noires
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3215.19.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3215.90.10.00 -- Encres à écrire
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3215.90.90.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

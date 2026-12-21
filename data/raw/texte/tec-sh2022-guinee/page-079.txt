@@ -1,0 +1,203 @@
+2103.20.00.00 - «Tomato-ketchup» et autres sauces tomates
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2103.30.00.00 - Farine de moutarde et moutarde préparée
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2103.90.10.00 -- Sauce de poisson „„Nuoc-Mam‟‟
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres:
+2103.90.91.00 --- Assaisonnements et condiments en poudre en emballages de 25kg ou plus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2103.90.99.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+21.04 Préparations pour soupes, potages ou bouillons; soupes, potages ou bouillons
+préparés; préparations alimentaires composites homogénéisées.
+- Préparations pour soupes, potages ou bouillons; soupes, potages ou bouillons
+préparés :
+2104.10.10.00 -- Préparations présentées sous formes de tablettes, de pains ou de cubes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2104.10.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2104.20.00.00 - Préparations alimentaires composites homogénéisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+21.05
+2105.00.00.00 Glaces de consommation, même contenant du cacao.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+21.06 Préparations alimentaires non dénommées ni comprises ailleurs.
+- Concentrats de protéines et substances protéiques texturées :
+2106.10.10.00 -- Concentrats de protéines
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2106.10.20.00 -- Substances protéiques texturées
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2106.90.10.00 -- Sirops aromatisés et/ou additionnés de colorants
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2106.90.91.00 --- Poudres utilisées dans la fabrication des bouillons (masses partielles)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2106.90.92.00 --- Extraits, essences et autres produits aromatisants des types utilisés dans les
+industries des boissons
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2106.90.93.00 --- Améliorant pour panification
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2106.90.94.00 --- Poudres pour la préparation instantanée des boissons
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2106.90.95.00 --- Préparations pour tisanes ou infusions
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2106.90.96.00 --- Compléments alimentaires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2106.90.99.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

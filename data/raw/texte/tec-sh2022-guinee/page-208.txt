@@ -1,0 +1,102 @@
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+50.01
+5001.00.00.00 Cocons de vers à soie propres au dévidage.
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25% 2%
+50.02
+5002.00.00.00 Soie grège (non moulinée).
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25% 2%
+50.03
+5003.00.00.00 Déchets de soie (y compris les cocons non dévidables, les déchets de fils et les
+effilochés).
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25% 2%
+50.04
+5004.00.00.00 Fils de soie (autres que les fils de déchets de soie) non conditionnés pour la
+vente au détail.
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+50.05
+5005.00.00.00 Fils de déchets de soie, non conditionnés pour la vente au détail.
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+50.06
+5006.00.00.00 Fils de soie ou de déchets de soie, conditionnés pour la vente au détail; poil de
+Messine (crin de Florence).
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+50.07 Tissus de soie ou de déchets de soie.
+5007.10.00.00 - Tissus de bourrette
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5007.20.00.00 - Autres tissus, contenant au moins 85 % en poids de soie ou de déchets de soie
+autres que la bourrette
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5007.90.00.00 - Autres tissus
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+DROITS ET TAXES
+RTL
+AC
+DFE **
+PC
+CA
+ Cat.
+Us
+TVA
+_________________
+ ENTREE
+Chapitre 50
+DD
+Soie
+_________________

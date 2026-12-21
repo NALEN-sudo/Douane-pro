@@ -1,0 +1,50 @@
+5-
+6.-
+7.-
+8.-
+9-
+10-
+11-
+12-
+a) on entend par dispositifs de stockage rémanent des données à base de semi-conducteurs (“cartes mémoire flash” ou “cartes à mémoire électronique flash”, par 
+exemple) les 
+dispositifs de stockage ayant une fiche de connexion, comportant, sous une même enveloppe, une ou plu-sieurs mémoires flash («E2PROM FLASH», par exemple), 
+sous forme de circuits intégrés, montés sur une carte de circuits imprimés.  Ils peuvent comporter un contrôleur se présentant sous la forme d‟un circuit intégré et des 
+composants discrets passifs comme des condensateurs et des résistances;
+Au sens du n° 85.17, on entend par téléphones intelligents les téléphones pour réseaux cellulaires, équipés d‟un système d‟exploitation conçu pour assurer les 
+fonctions d‟une machine automatique de trai-tement de l‟information telles que le téléchargement et le fonctionnement de manière simultanée de plu-sieurs 
+applications, y compris des applications tierces, et même dotés d‟autres fonctionnalités telles qu‟un appareil photographique numérique ou un système de navigation.
+ Au sens du n° 85.24, on entend par modules d‟affichage à écran plat les dispositifs ou appareils destinés à afficher des informations, équipés au minimum d‟un écran 
+d‟affichage, qui sont conçus pour être incorporés dans des articles relevant d‟autres positions avant leur utilisation. Les écrans de visualisa-tion des modules 
+d‟affichage à écran plat peuvent notamment - mais pas seulement - être plats, incurvés, flexibles, pliables ou extensibles.  Les modules d‟affichage à écran plat 
+peuvent incorporer des éléments supplémentaires, y compris ceux nécessaires à la réception de signaux vidéo et à la répartition de ces signaux en pixels sur l‟écran.  
+Toutefois, le n° 85.24 ne comprend pas les modules d‟affichage dotés de composants destinés à convertir des signaux vidéo (par exemple, un circuit intégré pour 
+scaler, un circuit intégré pour décodeur ou un processeur d‟application) ou qui ont pris le ca-ractère de marchandises d‟autres positions. 
+ 
+Aux fins du classement des modules d‟affichage à écran plat définis dans la présente Note, le n° 85.24 a priorité sur toute autre position de la Nomenclature.
+b) l‟expression cartes intelligentes s‟entend des cartes qui comportent, noyés dans la masse, un ou plu-sieurs circuits intégrés électroniques (un microprocesseur, une 
+mémoire vive (RAM) ou une mémoire morte (ROM)) sous forme de puces.  Ces cartes peuvent être munies des 
+contacts, d‟une bande magnétique ou d‟une antenne intégrée mais ne contiennent pas d‟autres éléments de circuit actifs ou passifs.
+6.- Au sens du n° 85.23 :
+a)  Les modules à diodes émettrices de lumière (LED), qui sont des sources lumineuses électriques basées sur les diodes émettrices de lumière (LED), disposées en 
+circuits 
+électriques et comportant des éléments électriques, mécaniques, thermiques ou optiques.  Ils contiennent aussi des éléments discrets actifs ou passifs ou des articles 
+des n°s 85.36 ou 85.42 dans le but de fournir l‟alimentation ou de contrôler la puissance.  Les modules à diodes émettrices de lumière (LED) ne possèdent pas de 
+culot conçu pour être facilement installé ou remplacé dans un luminaire et pour permettre le contact électrique et la fixation mécanique. 
+On considère comme circuits imprimés au sens du n° 85.34 les circuits obtenus en disposant sur un support isolant, par tout procédé d'impression (incrustation, 
+électrodéposition, morsure, notamment) ou par la technologie des circuits dits «à couche», des éléments conducteurs, des contacts ou d'autres compo-sants imprimés 
+(inductances, résistances, capacités, par exemple) seuls ou combinés entre eux selon un schéma préétabli, à l'exclusion de tout élément pouvant produire, redresser, 
+moduler ou amplifier un signal électrique (éléments à semi-conducteur, par exemple). 
+L'expression circuits imprimés ne couvre ni les circuits combinés avec des éléments autres que ceux obte-nus au cours du processus d'impression, ni les résistances, 
+condensateurs ou inductances discrets.  Toutefois, les circuits imprimés peuvent être munis d'éléments de connexion non imprimés.
+Les circuits à couche (mince ou épaisse) comportant des éléments passifs et actifs obtenus au cours du même processus technologique relèvent du n° 85.42.
+Aux fins du n° 85.36, on entend par connecteurs pour fibres optiques, faisceaux ou câbles de fibres optiques les connecteurs qui servent simplement à aligner 
+mécaniquement les fibres optiques bout-à-bout dans un système numérique à ligne.  Ils ne remplissent aucune autre fonction telle que l‟amplification, la régénération 
+ou la modification d‟un signal. 
+Le n° 85.37 ne comprend pas les dispositifs sans fil à rayons infrarouges pour la commande à distance des appareils récepteurs de télévision et d‟autres appareils 
+électriques (n° 85.43).
+Au sens du n° 85.39, l‟expression sources lumineuses à diodes émettrices de lumière (LED) couvre : 
+b)  Les lampes et tubes à diodes émettrices de lumière (LED), qui sont des sources lumineuses élec-triques composées d‟un ou plusieurs modules à LED, contenant 
+d‟autres éléments tels que des éléments électriques, mécaniques, thermiques ou optiques. Ils se distinguent des modules à diodes émettrices de lumière (LED) par 
+leur culot conçu pour être facilement installé ou remplacé dans un luminaire et pour permettre le contact électrique et la fixation mécanique.
+ Au sens des n°s 85.41 et 85.42, on considère comme :

@@ -1,0 +1,126 @@
+{
+ "source": "documents/official/regimes/entrepots-stockage.pdf",
+ "sha256": "8cc313a7dde35d5ba2477f06200013ebbadf25cc7d6ffca22a5cf646413fcd1a",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 82.4,
+   "caracteres": 1365
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 82.3,
+   "caracteres": 2850
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 81.3,
+   "caracteres": 2405
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 80.5,
+   "caracteres": 2475
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 80.4,
+   "caracteres": 2598
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 82.6,
+   "caracteres": 2462
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 77.5,
+   "caracteres": 2164
+  },
+  {
+   "page": 8,
+   "methode": "ocr",
+   "confiance": 77.6,
+   "caracteres": 2222
+  },
+  {
+   "page": 9,
+   "methode": "ocr",
+   "confiance": 81.7,
+   "caracteres": 2452
+  },
+  {
+   "page": 10,
+   "methode": "ocr",
+   "confiance": 84.9,
+   "caracteres": 2312
+  },
+  {
+   "page": 11,
+   "methode": "ocr",
+   "confiance": 82.2,
+   "caracteres": 2464
+  },
+  {
+   "page": 12,
+   "methode": "ocr",
+   "confiance": 78.5,
+   "caracteres": 2274
+  },
+  {
+   "page": 13,
+   "methode": "ocr",
+   "confiance": 78.1,
+   "caracteres": 2079
+  },
+  {
+   "page": 14,
+   "methode": "ocr",
+   "confiance": 82.4,
+   "caracteres": 2522
+  },
+  {
+   "page": 15,
+   "methode": "ocr",
+   "confiance": 77.9,
+   "caracteres": 2469
+  },
+  {
+   "page": 16,
+   "methode": "ocr",
+   "confiance": 84.7,
+   "caracteres": 2462
+  },
+  {
+   "page": 17,
+   "methode": "ocr",
+   "confiance": 80.9,
+   "caracteres": 2348
+  },
+  {
+   "page": 18,
+   "methode": "ocr",
+   "confiance": 79.2,
+   "caracteres": 2218
+  },
+  {
+   "page": 19,
+   "methode": "ocr",
+   "confiance": 81.1,
+   "caracteres": 2196
+  },
+  {
+   "page": 20,
+   "methode": "ocr",
+   "confiance": 80.1,
+   "caracteres": 1141
+  }
+ ]
+}

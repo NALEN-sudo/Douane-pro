@@ -1,0 +1,298 @@
+0709.60.00.00 - Piments du genre Capsicum ou du genre Pimenta
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.70.00.00 - Epinards, tétragones (épinards de Nouvelle-Zélande) et arroches (épinards
+géants)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+0709.91.00.00 -- Artichauts
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.92.00.00 -- Olives
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.93.00.00 -- Citrouilles, courges et calebasses (Cucurbita spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+0709.99.10.00 --- Maïs doux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.99.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.10 Légumes, non cuits ou cuits à l'eau ou à la vapeur, congelés.
+0710.10.00.00 - Pommes de terre
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Légumes à cosse, écossés ou non :
+0710.21.00.00 -- Pois (Pisum sativum)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0710.22.00.00 -- Haricots (Vigna spp., Phaseolus spp.)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0710.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0710.30.00.00 - Epinards, tétragones (épinards de Nouvelle-Zélande) et arroches (épinards
+géants)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0710.40.00.00 - Maïs doux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0710.80.00.00 - Autres légumes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0710.90.00.00 - Mélanges de légumes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.11 Légumes conservés provisoirement, mais impropres, en l’état, à l’alimentation.
+0711.20.00.00 - Olives
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0711.40.00.00 - Concombres et cornichons
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+- Champignons et truffes :
+0711.51.00.00 -- Champignons du genre Agaricus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0711.59.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0711.90.00.00 - Autres légumes; mélanges de légumes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.12 Légumes secs, même coupés en morceaux ou en tranches ou bien broyés ou
+pulvérisés, mais non autrement préparés.
+0712.20.00.00 - Oignons
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Champignons, oreilles-de-Judas (Auricularia spp .), trémelles (Tremella spp .) et
+truffes :
+0712.31.00.00 -- Champignons du genre Agaricus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0712.32.00.00 -- Oreilles-de-Judas (Auricularia spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0712.33.00.00 -- Trémelles (Tremella spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0712.34.00.00 --      Shiitake (Lentinus edodes)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0712.39.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0712.90.00.00 - Autres légumes; mélanges de légumes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.13 Légumes à cosse secs, écossés, même décortiqués ou cassés.
+PC
+DD
+Us
+DFE **
+ ENTREE
+TVA
+ Cat.
+RTL
+AC
+CA
+DROITS ET TAXES

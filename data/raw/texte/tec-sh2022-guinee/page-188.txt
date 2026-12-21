@@ -1,0 +1,135 @@
+1.-
+2.-
+3.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+46.01 Tresses et articles similaires en matières à tresser, même assemblés en bandes;
+matières à tresser, tresses et articles similaires en matières à tresser, tissés ou
+parallélisés, à plat, même finis (nattes, paillassons et claies, par exemple).
+- Nattes, paillassons et claies en matières végétales :
+4601.21.00.00 -- En bambou
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4601.22.00.00 -- En rotin
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4601.29.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4601.92.00.00 -- En bambou
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4601.93.00.00 -- En rotin
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4601.94.00.00 -- En autres matières végétales
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+4601.99.10.00 --- Nattes, paillassons et claies
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4601.99.90.00 ---Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+46.02 Ouvrages de vannerie obtenus directement en forme à partir de matières à
+tresser ou confectionnés à l'aide des articles du n° 46.01; ouvrages en luffa.
+- En matières végétales :
+4602.11.00.00 -- En bambou
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4602.12.00.00 -- En rotin
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+AC
+Us
+RTL
+ ENTREE
+PC
+DFE **
+Dans le présent Chapitre, le terme matières à tresser vise les matières dans un état ou sous une forme tels qu'elles puissent être tressées, entrelacées, ou soumises 
+à des procédés analogues. Sont notamment considérés comme telles, la paille, les brins d'osier ou de saule, les bambous, les rotins, les joncs, les roseaux, les rubans 
+de bois, les lanières d'autres végétaux (lanières d'écorces, feuilles étroites et raphia ou autres bandes provenant de feuilles de feuillus, par exemple), les fibres textiles 
+naturelles non filées, les monofilaments et les lames et formes similaires en matières plastiques, les lames de papier, mais non les lanières de cuir ou de peaux 
+préparés ou de cuir reconstitué, les bandes de feutre ou de nontissés, les cheveux, le crin, les mèches et fils en matières textiles, les monofilaments et les lames et 
+formes similaires du Chapitre 54.
+Le présent Chapitre ne comprend pas :
+ Cat.
+Au sens du n° 46.01, on considère comme matières à tresser, tresses et articles similaires en matières à tresser, parallélisés les articles constitués par des matières à 
+tresser, tresses ou articles similaires en matières à tresser, juxtaposés et réunis en nappes à l'aide de liens, même si ces derniers sont en matières textiles filées.
+a)les revêtements muraux du n° 48.14;
+TVA
+DD
+CA
+DROITS ET TAXES
+Chapitre 46
+Ouvrages de sparterie ou de vannerie
+Notes.
+_________________
+d)les véhicules et les corps de caisses pour véhicules, en vannerie (Chapitre 87);
+c)les chaussures, coiffures et leurs parties, des Chapitres 64 et 65;
+b)les ficelles, cordes et cordages, tressés ou non (n° 56.07);
+ e) les articles du Chapitre 94 (meubles, luminaires et appareils d‟éclairage, par exemple).

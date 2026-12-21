@@ -1,0 +1,301 @@
+8413.19.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8413.20.00.00 - Pompes actionnées à la main, autres que celles des n°s 8413.11 ou 8413.19
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8413.30.00.00 - Pompes à carburant, à huile ou à liquide de refroidissement pour moteurs à
+allumage par étincelles ou par compression
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8413.40.00.00 - Pompes à béton
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8413.50.00.00 - Autres pompes volumétriques alternatives
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8413.60.00.00 - Autres pompes volumétriques rotatives
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8413.70.00.00 - Autres pompes centrifuges
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres pompes; élévateurs à liquides :
+8413.81.00.00 -- Pompes
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8413.82.00.00 -- Elévateurs à liquides
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+-- De pompes :
+8413.91.10.00 --- Pour tous véhicules automobiles
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8413.91.20.00 --- A mains
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8413.91.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8413.92.00.00 -- D'élévateurs à liquides
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.14 Pompes à air ou à vide, compresseurs d'air ou d'autres gaz et ventilateurs; hottes
+aspirantes à
+extraction ou à recyclage, à ventilateur incorporé, même filtrantes;
+enceintes de sécurité biologique étanches aux gaz, même filtrantes.
+8414.10.00.00 - Pompes à vide
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Pompes à air, à main ou à pied :
+8414.20.10.00 -- Pour gonfler les pneumatiques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8414.20.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Compresseurs des types utilisés dans les équipements frigorifiques :
+8414.30.10.00 -- Destinés aux industries du  montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8414.30.90.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8414.40.00.00 - Compresseurs d'air montés sur châssis à roues et remorquables
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Ventilateurs :
+8414.51.00.00 -- Ventilateurs de table, de sol, muraux, plafonniers, de toitures ou de fenêtres, à
+moteur électrique incorporé d'une puissance n'excédant pas 125 W
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8414.59.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8414.60.00.00 - Hottes dont le plus grand côté horizontal n'excède pas 120 cm
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8414.70.00.00 -        Enceintes de sécurité biologique étanches aux   gaz
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8414.80.10.00 -- Compresseurs d‟air industriels
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8414.80.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8414.90.10.00 -- Des articles relevant des n° 8414.20 à 8414.51
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8414.90.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.15 Machines et appareils pour le conditionnement de l'air comprenant un ventilateur
+à moteur et des dispositifs propres à modifier la température et l'humidité, y
+compris
+ceux
+dans
+lesquels
+le
+degré
+hygrométrique
+n'est
+pas
+réglable
+séparément.
+- Des types conçuspour être fixés sur une fenêtre, un mur, un plafond ou sur le
+sol,
+formant un seul corps ou du type «split-system» (systèmes à éléments
+séparés) :

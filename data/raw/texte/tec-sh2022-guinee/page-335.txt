@@ -1,0 +1,251 @@
+8432.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+84.33 Machines, appareils et engins pour la récolte ou le battage des produits agricoles,
+y compris les presses à paille ou à fourrage; tondeuses à gazon et faucheuses;
+machines pour le nettoyage ou le triage des œufs, fruits ou autres produits
+agricoles, autres que les machines et appareils du n° 84.37.
+- Tondeuses à gazon :
+8433.11.00.00 -- A moteur, dont le dispositif de coupe tourne dans un plan horizontal
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8433.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8433.20.00.00 - Faucheuses, y compris les barres de coupe à monter sur tracteur
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8433.30.00.00 - Autres machines et appareils de fenaison
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8433.40.00.00 - Presses à paille ou à fourrage, y compris les presses ramasseuses
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Autres machines et appareils pour la récolte; machines et appareils pour le
+battage :
+8433.51.00.00 -- Moissonneuses-batteuses
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8433.52.00.00 -- Autres machines et appareils pour le battage
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8433.53.00.00 -- Machines pour la récolte des racines ou tubercules
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8433.59.00.00 -- Autres
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8433.60.00.00 - Machines pour le nettoyage ou le triage des œufs, fruits ou autres produits
+agricoles
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8433.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+84.34 Machines à traire et machines et appareils de laiterie.
+8434.10.00.00 - Machines à traire
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8434.20.00.00 - Machines et appareils de laiterie
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8434.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+84.35 Presses et pressoirs, fouloirs et machines et appareils analogues pour la
+fabrication du vin, du cidre, des jus de fruits ou de boissons similaires.
+8435.10.00.00 - Machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8435.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.36 Autres machines et appareils pour l'agriculture, l'horticulture,
+la sylviculture,
+l'aviculture ou l'apiculture, y compris les germoirs comportant des dispositifs
+mécaniques ou thermiques et les couveuses et éleveuses pour l'aviculture.
+8436.10.00.00 - Machines et appareils pour la préparation des aliments ou provendes pour
+animaux
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Machines et appareils pour l'aviculture, y compris les couveuses et éleveuses :
+8436.21.00.00 -- Couveuses et éleveuses
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8436.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8436.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Parties :
+8436.91.00.00 -- De machines ou appareils d'aviculture
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8436.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+84.37 Machines pour le nettoyage, le triage ou le criblage des grains ou des légumes
+secs; machines et appareils pour la minoterie ou le traitement des céréales ou
+légumes secs, autres que les machines et appareils du type fermier.

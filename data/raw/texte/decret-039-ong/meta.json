@@ -1,0 +1,24 @@
+{
+ "source": "documents/official/exonerations/decret-039-ong.pdf",
+ "sha256": "095267d9a0c5b48407247c9abb0c03bc75891cd91dac6bc668e52fcc3db3225c",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 66.3,
+   "caracteres": 1256
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 60.9,
+   "caracteres": 1314
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 58.9,
+   "caracteres": 1324
+  }
+ ]
+}

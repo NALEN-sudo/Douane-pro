@@ -1,0 +1,106 @@
+1.-
+a) les produits comestibles autres que les boyaux, vessies et estomacs d'animaux, entiers ou en morceaux et le sang  d'animal (liquide ou desséché);
+b) les cuirs, peaux et pelleteries, autres que les produits du n° 05.05 et les rognures et déchets similaires de peaux brutes du n° 05.11 (Chapitres 41 ou 43);
+c) les matières premières textiles d'origine animale autres que le crin et les déchets de crin (Section XI);
+d) les têtes préparées pour articles de brosserie (n° 96.03).
+2.-
+3.-
+4.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0501.00.00.00 Cheveux bruts, même lavés ou dégraissés; déchets de cheveux.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+05.02 Soies de porc ou de sanglier; poils de blaireau et autres poils pour la brosserie;
+déchets de ces soies ou poils.
+0502.10.00.00 - Soies de porc ou de sanglier et déchets de ces soies
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0502.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[05.03]
+05.04
+0504.00.00.00 Boyaux, vessies et estomacs d'animaux, entiers ou en morceaux, autres que
+ceux de poissons, à l'état frais, réfrigéré, congelé, salé ou en saumure, séché ou
+fumé.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+05.05 Peaux et autres parties d'oiseaux revêtues de leurs plumes ou de leur duvet,
+plumes et parties de plumes (même rognées), duvet, bruts ou simplement
+nettoyés, désinfectés ou traités en vue de leur conservation; poudres et déchets
+de plumes ou de parties de plumes.
+0505.10.00.00 - Plumes des espèces utilisées pour le rembourrage; duvet
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0505.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+05.06 Os et cornillons, bruts, dégraissés, simplement préparés (mais non découpés en
+forme), acidulés ou dégélatinés; poudres et déchets de ces matières.
+Us
+DROITS ET TAXES
+ Cat.
+Dans la Nomenclature, on considère comme ivoire la matière fournie par les défenses d'éléphant, d‟hippopotame, de morse, de narval, de sanglier, les cornes de 
+rhinocéros ainsi que les dents de tous les animaux.
+Le présent Chapitre ne comprend pas :
+ ENTREE
+_________________
+Chapitre 5
+Autres produits d'origine animale,
+non dénommés ni compris ailleurs
+Notes.
+Les cheveux détirés de longueur, mais non remis dans le même sens, sont considérés comme cheveux bruts (n° 05.01).
+Dans la Nomenclature, on considère comme crins les poils de la crinière ou de la queue des équidés ou des bovidés. Le n° 05.11 comprend notamment les crins et 
+les déchets de crins, même en nappes avec ou sans support.
+TVA
+AC
+RTL
+DFE **
+PC
+CA
+DD

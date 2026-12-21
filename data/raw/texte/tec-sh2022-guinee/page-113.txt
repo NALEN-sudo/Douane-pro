@@ -1,0 +1,278 @@
+2903.43.00.00 --
+Fluorométhane (HFC-41), 1,2-difluoroéthane
+(HFC-152) et 1,1difluoroéthane
+(HFC-152a)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.44.00.00 --
+Pentafluoroéthane
+(HFC-125),
+1,1,1-trifluoroéthane
+(HFC-143a)
+et
+1,1,2-
+trifluoroéthane (HFC-143)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.45.00.00 --       1,1,1,2-Tétrafluoroéthane (HFC-134a) et  1,1,2,2-tétrafluoroéthane (HFC-134)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.46.00.00
+--
+1,1,1,2,3,3,3-Heptafluoropropane (HFC-227ea),
+1,1,1,2,2,3-hexafluoropropane
+(HFC-236cb),
+1,1,1,2,3,3-hexafluoropropane
+(HFC-236ea)
+et
+1,1,1,3,3,3-
+hexafluoropropane (HFC-236fa)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.47.00.00 --
+1,1,1,3,3-Pentafluoropropane
+(HFC-245fa) et
+1,1,2,2,3-pentafluoropropane
+(HFC-245ca)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.48.00.00 --
+1,1,1,3,3-Pentafluorobutane
+(HFC-365mfc)
+et
+1,1,1,2,2,3,4,5,5,5décafluoropentane   (HFC-43-10mee)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.49.00.00 --       Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-         Dérivés fluorés non saturés des hydrocarbures acycliques :
+2903.51.00.00 --
+2,3,3,3-Tétrafluoropropène (HFO-1234yf),
+1,3,3,3-tétrafluoropropène (HFO-
+1234ze) et  (Z)-1,1,1,4,4,4-hexafluoro-2butène    (HFO-1336mzz)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.59.00.00 --        Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-          Dérivés bromés ou dérivés iodés d’hydrocarbures acycliques :
+2903.61.00.00 --        Bromure de méthyle (bromométhane)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.62.00.00 --        Dibromure d’éthylène (ISO)  (1,2-dibromoéthane)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.69.00.00 --       Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Dérivés halogénés des hydrocarbures acycliques contenant au moins deux
+2903.71.00.00 -- Chlorodifluorométhane (HCFC-22)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.72.00.00 -- Dichlorotrifluoroéthanes (HCFC-123)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.73.00.00 -- Dichlorofluoroéthanes (HCFC-141, 141b) 
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.74.00.00 -- Chlorodifluoroéthanes (HCFC-142, 142b)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.75.00.00 -- Dichloropentafluoropropanes   (HCFC-225, 225ca, 225cb) 
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.76.00.00
+-- Bromochlorodifluorométhane (halon-1211), bromotrifluorométhane (halon-1301) et
+dibromotétrafluoroéthanes (halon-2402) 
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.77.00.00 -- Autres, perhalogénés uniquement avec du fluor et du chlore
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.78.00.00 -- Autres dérivés perhalogénés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2903.79.10.00 --- Chlorotétrafluoroéthanes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.79.20.00 --- Autres dérivés du méthane, de l‟éthane ou du propane halogénés uniquement
+avec du fluor et du chlore
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.79.30.00 --- Dérivés du méthane, de l‟éthane ou du propane halogénés uniquement avec
+du fluor et du brome
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.79.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

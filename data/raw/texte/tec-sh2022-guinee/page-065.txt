@@ -1,0 +1,202 @@
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+16.01
+Saucisses, saucissons et produits similaires, de viande, d'abats, de sang ou
+d’insectes; préparations alimentaires à base de ces produits.
+1601.00.10.00 - De foies
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1601.00.90.00 - Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+16.02 Autres préparations et conserves de viande, d'abats, de sang ou d’insectes.
+1602.10.00.00 - Préparations homogénéisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1602.20.00.00 - De foies de tous animaux
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De volailles du n° 01.05 :
+1602.31.00.00 -- De dinde
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1602.32.00.00 -- De volailles de l‟espèce Gallus domesticus
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1602.39.00.00 -- Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+- De l'espèce porcine :
+1602.41.00.00 -- Jambons et leurs morceaux
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1602.42.00.00 -- Epaules et leurs morceaux
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1602.49.00.00 -- Autres, y compris les mélanges
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De l'espèce bovine :
+1602.50.10.00 -- Conditionnées dans des emballages métalliques hermétiquement fermés de
+type <<Corned beef>>
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1602.50.90.00 -- Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1602.90.00.00 - Autres, y compris les préparations de sang de tous animaux
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+16.03
+1603.00.00.00 Extraits et jus de viande, de poissons ou de crustacés, de mollusques ou d'autres
+invertébrés aquatiques.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+16.04 Préparations et conserves de poissons; caviar et ses succédanés préparés à
+partir d'œufs de poisson.
+- Poissons entiers ou en morceaux, à l'exclusion des poissons hachés :
+1604.11.00.00 -- Saumons
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Les poissons, crustacés, mollusques et autres invertébrés aquatiques cités dans les sous-positions des n°s 16.04 ou 16.05 sous leur seul nom commun appartiennent 
+aux mêmes espèces que celles qui sont mentionnées dans le Chapitre 3 sous les mêmes appellations.
+ Cat.
+DFE **
+PC
+PC
+CA
+RTL
+AC
+CA
+Au sens du n° 1602.10, on entend par préparations homogénéisées des préparations de viande, d'abats, de sang ou d‟insectes, finement homogénéisées, 
+conditionnées pour la vente au détail comme aliments pour nourrissons et enfants en bas âge ou pour usages diététiques, en récipients d'un contenu d‟un poids net 
+n'excédant pas 250 g. Pour l'application de cette définition, il est fait abstraction des divers ingrédients ajoutés, le cas échéant, à la préparation, en faible quantité, 
+comme assaisonnement ou en vue d'en assurer la conservation ou à d'autres fins. Ces préparations peuvent contenir, en faible quantité, des fragments visibles de 
+viande, d'abats ou d‟insectes. Le n° 1602.10 a la priorité sur toutes les autres sous-positions du n° 16.02.
+Us
+RTL
+AC
+TVA
+Us
+DD
+DROITS ET TAXES
+ ENTREE
+DD
+ Cat.
+TVA
+DROITS ET TAXES
+ ENTREE
+DFE **

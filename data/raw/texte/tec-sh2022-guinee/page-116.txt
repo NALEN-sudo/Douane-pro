@@ -1,0 +1,242 @@
+29.09
+Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d'alcools,
+peroxydes d’éthers, peroxydes d’acétals et
+d’hémi-acétals, peroxydes de cétones
+(de constitution chimique définie ou non), et leurs
+dérivés halogénés, sulfonés,
+nitrés ou nitrosés.
+- Ethers acycliques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés :
+2909.11.00.00 -- Ether diéthylique (oxyde de diéthyle)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2909.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2909.20.00.00 - Ethers cyclaniques, cycléniques, cycloterpéniques et leurs dérivés halogénés,
+sulfonés, nitrés ou nitrosés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2909.30.00.00 - Ethers aromatiques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Ethers-alcools et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés :
+2909.41.00.00 -- 2,2'-Oxydiéthanol (diéthylène glycol)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2909.43.00.00 -- Ethers monobutyliques de l'éthylène glycol ou du diéthylène glycol
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2909.44.00.00 -- Autres éthers monoalkyliques de l'éthylène glycol ou du diéthylène glycol
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2909.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2909.50.00.00 - Ethers-phénols, éthers-alcools-phénols et leurs dérivés halogénés, sulfonés,
+nitrés ou nitrosés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2909.60.00.00
+- Peroxydes d'alcools, peroxydes d'éthers, peroxydes d’acétals et d’hémi-acétals,
+peroxydes de cétones, et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.10 Epoxydes, époxy-alcools, époxy-phénols et époxy-éthers, avec trois atomes dans
+le cycle, et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés.
+2910.10.00.00 - Oxiranne (oxyde d'éthylène)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2910.20.00.00 - Méthyloxiranne (oxyde de propylène)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2910.30.00.00 - 1-Chloro-2,3-époxypropane (épichlorhydrine)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2910.40.00.00 - Dieldrine (ISO, DCI)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2910.50.00.00 - Endrine (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2910.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.11
+2911.00.00.00 Acétals et hémi-acétals, même contenant d'autres fonctions oxygénées, et leurs
+dérivés halogénés, sulfonés, nitrés ou nitrosés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+V.- COMPOSES A FONCTION ALDEHYDE
+29.12 Aldéhydes, même contenant d'autres fonctions oxygénées; polymères cycliques
+des aldéhydes; paraformaldéhyde.
+- Aldéhydes acycliques ne contenant pas d'autres fonctions oxygénées :
+2912.11.00.00 -- Méthanal (formaldéhyde)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2912.12.00.00 -- Ethanal (acétaldéhyde)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2912.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Aldéhydes cycliques ne contenant pas d'autres fonctions oxygénées :
+2912.21.00.00 -- Benzaldéhyde (aldéhyde benzoïque)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2912.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

@@ -1,0 +1,132 @@
+1.-
+2.-
+3.-
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+22.01 Eaux, y compris les eaux minérales naturelles ou artificielles et les eaux
+gazéifiées, non additionnées de sucre ou d'autres édulcorants ni aromatisées;
+glace et neige.
+- Eaux minérales et eaux gazéifiées :
+2201.10.10.00 -- Eaux minérales
+4 l
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2201.10.20.00 -- Eaux gazéifiées
+4 l
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2201.90.00.00 - Autres
+4 l
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+22.02 Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre
+ou d'autres édulcorants ou aromatisées, et autres boissons non alcooliques, à
+l'exclusion des jus de fruits ou de légumes du n° 20.09.
+2202.10.00.00 - Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de
+sucre ou d'autres édulcorants ou aromatisées
+3
+l
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2202.91.00.00 -- Bière sans alcool
+3
+l
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2202.99.10.00 --- Boissons contenant une forte dose de caféine de type „„boissons énergisantes‟‟
+3
+l
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2202.99.90.00 --- Autres
+3
+l
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+22.03 Bières de malt.
+2203.00.10.00 - Présentées en récipients d'une contenance égale ou inférieure à 50 cl
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2203.00.90.00 - Autres
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+Aux fins du présent Chapitre et des Chapitres 20 et 21, le titre alcoométrique volumique est déterminé à la température de 20 °C.
+DFE **
+PC
+CA
+RTL
+ ENTREE
+DD
+AC
+Au sens du n° 22.02, on entend par boissons non alcooliques les boissons dont le titre alcoométrique volumique n'excède pas 0,5 % vol.  Les boissons alcooliques 
+sont classées selon le cas dans les n°s 22.03 à 22.06 ou dans le n° 22.08.
+ Cat.
+a)les produits de ce Chapitre (autres que ceux du n° 22.09) préparés à des fins culinaires, rendus ainsi impropres à la consommation en tant que boissons (n° 21.03 
+généralement);
+b)l'eau de mer (n° 25.01);
+c)les eaux distillées, de conductibilité ou de même degré de pureté (n° 28.53);
+f)les produits de parfumerie ou de toilette (Chapitre 33).
+Au sens du n° 2204.10, on entend par vins mousseux les vins présentant, lorsqu'ils sont conservés à la température de 20 °C dans des récipients fermés, une 
+surpression égale ou supérieure à 3 bars.
+Note de sous-positions.
+DROITS ET TAXES
+Boissons, liquides alcooliques et vinaigres
+Notes.
+d)les solutions aqueuses contenant en poids plus de 10 % d'acide acétique (n° 29.15);
+e)les médicaments des n°s 30.03 ou 30.04;
+Us
+Chapitre 22
+Le présent Chapitre ne comprend pas :
+TVA

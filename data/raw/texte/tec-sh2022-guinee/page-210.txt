@@ -1,0 +1,223 @@
+5105.21.00.00 -- «Laine peignée en vrac»
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5105.29.00.00 -- Autre
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Poils fins, cardés ou peignés :
+5105.31.00.00 -- De chèvre de Cachemire
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5105.39.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5105.40.00.00 - Poils grossiers, cardés ou peignés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+51.06 Fils de laine cardée, non conditionnés pour la vente au détail.
+5106.10.00.00 - Contenant au moins 85 % en poids de laine
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5106.20.00.00 - Contenant moins de 85 % en poids de laine
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+51.07 Fils de laine peignée, non conditionnés pour la vente au détail.
+5107.10.00.00 - Contenant au moins 85 % en poids de laine
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5107.20.00.00 - Contenant moins de 85 % en poids de laine
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+51.08 Fils de poils fins, cardés ou peignés, non conditionnés pour la vente au détail.
+5108.10.00.00 - Cardés
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5108.20.00.00 - Peignés
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+51.09 Fils de laine ou de poils fins, conditionnés pour la vente au détail.
+5109.10.00.00 - Contenant au moins 85 % en poids de laine ou de poils fins
+2
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5109.90.00.00 - Autres
+2
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+51.10
+5110.00.00.00 Fils de poils grossiers ou de crin (y compris les fils de crin guipés), même
+conditionnés pour la vente au détail.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+51.11 Tissus de laine cardée ou de poils fins cardés.
+- Contenant au moins 85 % en poids de laine ou de poils fins :
+5111.11.00.00 -- D'un poids n'excédant pas 300 g/m²
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5111.19.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5111.20.00.00 -
+Autres,
+mélangés
+principalement
+ou
+uniquement
+avec
+des
+filaments
+synthétiques ou artificiels
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5111.30.00.00 - Autres, mélangés principalement ou uniquement avec des fibres synthétiques
+ou artificielles discontinues
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5111.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+51.12 Tissus de laine peignée ou de poils fins peignés.
+- Contenant au moins 85 % en poids de laine ou de poils fins :
+5112.11.00.00 -- D'un poids n'excédant pas 200 g/m²
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5112.19.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5112.20.00.00 -
+Autres,
+mélangés
+principalement
+ou
+uniquement
+avec
+des
+filaments
+synthétiques ou artificiels
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5112.30.00.00 - Autres, mélangés principalement ou uniquement avec des fibres synthétiques
+ou artificielles discontinues
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5112.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%

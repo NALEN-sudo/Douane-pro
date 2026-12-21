@@ -1,0 +1,136 @@
+6.-
+7.-
+8.-
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+I.- ELEMENTS CHIMIQUES
+28.01 Fluor, chlore, brome et iode.
+2801.10.00.00 - Chlore
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2801.20.00.00 - Iode
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2801.30.00.00 - Fluor; brome
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.02
+2802.00.00.00 Soufre sublimé ou précipité; soufre colloïdal.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.03
+2803.00.00.00 Carbone (noirs de carbone et autres formes de carbone non dénommées ni
+comprises ailleurs).
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.04 Hydrogène, gaz rares et autres éléments non métalliques.
+2804.10.00.00 - Hydrogène
+1
+m3(*)
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Gaz rares :
+2804.21.00.00 -- Argon
+1
+m3(*)
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2804.29.00.00 -- Autres
+1
+m3(*)
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2804.30.00.00 - Azote
+1
+m3(*)
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Au sens du nº 2852.10, on entend par de constitution chimique définie tous les composés organiques ou inorganiques du mercure remplissant les conditions des 
+paragraphes a) à e) de la Note 1 du Chapitre 28 ou des paragraphes a) à h) de la Note 1 du Chapitre 29.
+Note de sous-positions.
+_________________
+DD
+- les nuclides isolés, à l'exclusion toutefois des éléments existant dans la nature à l'état monoisotopique;
+- les mélanges d'isotopes d'un même élément, enrichis en l'un ou plusieurs de leurs isotopes, c'est-à-dire aux éléments dont la composition isotopique naturelle a été 
+modifiée artificiellement.
+Entrent dans le n° 28.53, les combinaisons de phosphore et de cuivre (phosphures de cuivre) contenant plus de 15 % en poids de phosphore.
+d)les alliages, les dispersions (y compris les cermets), les produits céramiques et les mélanges renfermant ces éléments ou ces isotopes ou leurs composés 
+inorganiques ou organiques et d'une radioactivité spécifique excédant 74 Bq/g (0,002 μCi/g);
+e)les éléments combustibles (cartouches, assemblages) usés (irradiés) de réacteurs nucléaires;
+f)les produits radioactifs résiduaires utilisables ou non.
+c)les composés, inorganiques ou organiques, de ces éléments ou isotopes, qu'ils soient ou non de constitution chimique définie, même mélangés entre eux;
+Le n° 28.44 comprend seulement :
+a)le technétium (n°atomique 43), le prométhium (n°atomique 61), le polonium (n°atomique 84) et tous les éléments de numéro atomique supérieur à 84;
+On entend par isotopes au sens de la présente Note et des n°s 28.44 et 28.45 :
+ ENTREE
+PC
+RTL
+Us
+AC
+Les éléments chimiques, tels que le silicium et le sélénium, dopés en vue de leur utilisation en électronique restent classés dans le présent Chapitre, à la condition 
+qu'ils soient présentés sous des formes brutes de tirage, de cylindres ou de barres.  Découpés sous forme de disques, de plaquettes ou formes analogues, ils relèvent 
+du n° 38.18.
+TVA
+CA
+ Cat.
+DROITS ET TAXES
+b)les isotopes radioactifs naturels ou artificiels (y compris ceux des métaux précieux ou des métaux communs des Sections XIV et XV), même mélangés entre eux;
+DFE **

@@ -1,0 +1,164 @@
+1.-
+2.-
+3.-
+4-  Le n° 08.12 comprend les fruits qui ont subi un traitement ayant exclusivement 
+pour effet de les conserver  provisoirement pendant le transport et le stockage 
+avant leur utilisation (au moyen de gaz sulfureux ou dans l‟eau salée, soufrée ou 
+additionnée d‟autres substances servant à assurer provisoirement leur 
+conservation,  par exemple), pour autant, cependant, qu‟ils soient, dans cet état, 
+impropres à l‟alimentation.
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+08.01 Noix de coco, noix du Brésil et noix de cajou, fraîches ou sèches, même sans leurs
+coques ou décortiquées.
+- Noix de coco :
+0801.11.00.00 -- Desséchées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0801.12.00.00 -- En coques internes (endocarpe)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0801.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Noix du Brésil :
+0801.21.00.00 -- En coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0801.22.00.00 -- Sans coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Noix de cajou :
+0801.31.00.00 -- En coques
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0801.32.00.00 -- Sans coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+08.02 Autres fruits à coques, frais ou secs, même sans leurs coques ou décortiqués.
+- Amandes :
+0802.11.00.00 -- En coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0802.12.00.00 -- Sans coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Noisettes (Corylus spp .) :
+0802.21.00.00 -- En coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0802.22.00.00 -- Sans coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Noix communes :
+0802.31.00.00 -- En coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Fruits comestibles; écorces d'agrumes ou de melons
+b) pour améliorer ou maintenir leur aspect (au moyen d'huile végétale ou par addition de faibles quantités de sirop de glucose, par exemple), pour autant qu'ils 
+conservent le caractère de fruits séchés.
+a) pour améliorer leur conservation ou leur stabilité (par traitement thermique modéré, sulfurage, addition d'acide sorbique ou de sorbate de potassium, par exemple);
+Les fruits réfrigérés sont à classer dans les mêmes positions que les fruits frais correspondants.
+DD
+_________________
+Notes.
+Les fruits séchés du présent Chapitre peuvent être partiellement réhydratés ou traités aux fins suivantes :
+DFE **
+CA
+RTL
+Chapitre 8
+Le présent Chapitre ne comprend pas les fruits non comestibles.
+DROITS ET TAXES
+TVA
+PC
+AC
+ Cat.
+Us
+ ENTREE
+_________________

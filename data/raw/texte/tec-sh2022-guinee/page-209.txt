@@ -1,0 +1,141 @@
+1.-
+a) laine la fibre naturelle recouvrant les ovins;
+CODE 
+DESIGNATION DES PRODUITS
+ SORTIE
+PRODUITS
+51.01 Laines, non cardées ni peignées.
+- En suint, y compris les laines lavées à dos :
+5101.11.00.00 -- Laines de tonte
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5101.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Dégraissées, non carbonisées :
+5101.21.00.00 -- Laines de tonte
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5101.29.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5101.30.00.00 - Carbonisées
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+51.02 Poils fins ou grossiers, non cardés ni peignés.
+- Poils fins :
+5102.11.00.00 -- De chèvre de Cachemire
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5102.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5102.20.00.00 - Poils grossiers
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+51.03 Déchets de laine ou de poils fins ou grossiers, y compris les déchets de fils mais
+à l'exclusion des effilochés.
+5103.10.00.00 - Blousses de laine ou de poils fins
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5103.20.00.00 - Autres déchets de laine ou de poils fins
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5103.30.00.00 - Déchets de poils grossiers
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+51.04
+5104.00.00.00 Effilochés de laine ou de poils fins ou grossiers.
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+51.05 Laine, poils fins ou grossiers, cardés ou peignés (y compris la «laine peignée en
+vrac»).
+5105.10.00.00 - Laine cardée
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Laine peignée :
+DROITS ET TAXES
+DFE **
+Us
+TVA
+ ENTREE
+DD
+RTL
+AC
+Laine, poils fins ou grossiers; fils et tissus de crin
+Chapitre 51
+ Cat.
+c) poils grossiers les poils des animaux non énumérés ci-dessus, à l'exclusion des poils et soies de brosserie (n° 05.02) et des crins (n° 05.11).
+PC
+Note.
+_________________
+Dans la Nomenclature, on entend par :
+b) poils fins les poils d'alpaga, de lama, de vigogne, de chameau et dromadaire, de yack, de chèvre mohair, chèvre du Tibet, chèvre de Cachemire ou similaires (à 
+l'exclusion des chèvres communes), de lapin (y compris le lapin angora), de lièvre, de castor, de ragondin ou de rat musqué;
+CA

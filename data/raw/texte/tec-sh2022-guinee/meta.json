@@ -1,0 +1,2082 @@
+{
+ "source": "documents/official/tarif/tec-sh2022-guinee.pdf",
+ "sha256": "305caa525d340046dd206c34525798f8800bb04f1daa9fe764cd4eb8eba659c9",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "texte",
+   "caracteres": 1313
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 94.2,
+   "caracteres": 174
+  },
+  {
+   "page": 3,
+   "methode": "texte",
+   "caracteres": 1939
+  },
+  {
+   "page": 4,
+   "methode": "texte",
+   "caracteres": 1648
+  },
+  {
+   "page": 5,
+   "methode": "texte",
+   "caracteres": 337
+  },
+  {
+   "page": 6,
+   "methode": "texte",
+   "caracteres": 1795
+  },
+  {
+   "page": 7,
+   "methode": "texte",
+   "caracteres": 1667
+  },
+  {
+   "page": 8,
+   "methode": "texte",
+   "caracteres": 1578
+  },
+  {
+   "page": 9,
+   "methode": "ocr",
+   "confiance": null,
+   "caracteres": 0
+  },
+  {
+   "page": 10,
+   "methode": "texte",
+   "caracteres": 261
+  },
+  {
+   "page": 11,
+   "methode": "texte",
+   "caracteres": 752
+  },
+  {
+   "page": 12,
+   "methode": "texte",
+   "caracteres": 3172
+  },
+  {
+   "page": 13,
+   "methode": "texte",
+   "caracteres": 2524
+  },
+  {
+   "page": 14,
+   "methode": "texte",
+   "caracteres": 1992
+  },
+  {
+   "page": 15,
+   "methode": "texte",
+   "caracteres": 1261
+  },
+  {
+   "page": 16,
+   "methode": "texte",
+   "caracteres": 2144
+  },
+  {
+   "page": 17,
+   "methode": "texte",
+   "caracteres": 3057
+  },
+  {
+   "page": 18,
+   "methode": "texte",
+   "caracteres": 2463
+  },
+  {
+   "page": 19,
+   "methode": "texte",
+   "caracteres": 2217
+  },
+  {
+   "page": 20,
+   "methode": "texte",
+   "caracteres": 2703
+  },
+  {
+   "page": 21,
+   "methode": "texte",
+   "caracteres": 3607
+  },
+  {
+   "page": 22,
+   "methode": "texte",
+   "caracteres": 3416
+  },
+  {
+   "page": 23,
+   "methode": "texte",
+   "caracteres": 3524
+  },
+  {
+   "page": 24,
+   "methode": "texte",
+   "caracteres": 2878
+  },
+  {
+   "page": 25,
+   "methode": "texte",
+   "caracteres": 3717
+  },
+  {
+   "page": 26,
+   "methode": "texte",
+   "caracteres": 3108
+  },
+  {
+   "page": 27,
+   "methode": "texte",
+   "caracteres": 3517
+  },
+  {
+   "page": 28,
+   "methode": "texte",
+   "caracteres": 2939
+  },
+  {
+   "page": 29,
+   "methode": "texte",
+   "caracteres": 2999
+  },
+  {
+   "page": 30,
+   "methode": "ocr",
+   "confiance": 82.0,
+   "caracteres": 134
+  },
+  {
+   "page": 31,
+   "methode": "texte",
+   "caracteres": 3370
+  },
+  {
+   "page": 32,
+   "methode": "texte",
+   "caracteres": 3061
+  },
+  {
+   "page": 33,
+   "methode": "texte",
+   "caracteres": 3028
+  },
+  {
+   "page": 34,
+   "methode": "texte",
+   "caracteres": 884
+  },
+  {
+   "page": 35,
+   "methode": "texte",
+   "caracteres": 2480
+  },
+  {
+   "page": 36,
+   "methode": "texte",
+   "caracteres": 1729
+  },
+  {
+   "page": 37,
+   "methode": "texte",
+   "caracteres": 2647
+  },
+  {
+   "page": 38,
+   "methode": "texte",
+   "caracteres": 2647
+  },
+  {
+   "page": 39,
+   "methode": "texte",
+   "caracteres": 2640
+  },
+  {
+   "page": 40,
+   "methode": "texte",
+   "caracteres": 2671
+  },
+  {
+   "page": 41,
+   "methode": "texte",
+   "caracteres": 2487
+  },
+  {
+   "page": 42,
+   "methode": "texte",
+   "caracteres": 2354
+  },
+  {
+   "page": 43,
+   "methode": "texte",
+   "caracteres": 2243
+  },
+  {
+   "page": 44,
+   "methode": "texte",
+   "caracteres": 2184
+  },
+  {
+   "page": 45,
+   "methode": "texte",
+   "caracteres": 2462
+  },
+  {
+   "page": 46,
+   "methode": "texte",
+   "caracteres": 2630
+  },
+  {
+   "page": 47,
+   "methode": "texte",
+   "caracteres": 2206
+  },
+  {
+   "page": 48,
+   "methode": "texte",
+   "caracteres": 1649
+  },
+  {
+   "page": 49,
+   "methode": "texte",
+   "caracteres": 1824
+  },
+  {
+   "page": 50,
+   "methode": "texte",
+   "caracteres": 1345
+  },
+  {
+   "page": 51,
+   "methode": "texte",
+   "caracteres": 2111
+  },
+  {
+   "page": 52,
+   "methode": "texte",
+   "caracteres": 506
+  },
+  {
+   "page": 53,
+   "methode": "texte",
+   "caracteres": 2402
+  },
+  {
+   "page": 54,
+   "methode": "texte",
+   "caracteres": 1751
+  },
+  {
+   "page": 55,
+   "methode": "texte",
+   "caracteres": 3032
+  },
+  {
+   "page": 56,
+   "methode": "texte",
+   "caracteres": 2204
+  },
+  {
+   "page": 57,
+   "methode": "texte",
+   "caracteres": 2574
+  },
+  {
+   "page": 58,
+   "methode": "texte",
+   "caracteres": 2456
+  },
+  {
+   "page": 59,
+   "methode": "texte",
+   "caracteres": 1735
+  },
+  {
+   "page": 60,
+   "methode": "texte",
+   "caracteres": 2678
+  },
+  {
+   "page": 61,
+   "methode": "texte",
+   "caracteres": 2505
+  },
+  {
+   "page": 62,
+   "methode": "texte",
+   "caracteres": 2650
+  },
+  {
+   "page": 63,
+   "methode": "texte",
+   "caracteres": 2398
+  },
+  {
+   "page": 64,
+   "methode": "texte",
+   "caracteres": 2708
+  },
+  {
+   "page": 65,
+   "methode": "texte",
+   "caracteres": 2950
+  },
+  {
+   "page": 66,
+   "methode": "texte",
+   "caracteres": 2454
+  },
+  {
+   "page": 67,
+   "methode": "texte",
+   "caracteres": 2989
+  },
+  {
+   "page": 68,
+   "methode": "texte",
+   "caracteres": 912
+  },
+  {
+   "page": 69,
+   "methode": "texte",
+   "caracteres": 2209
+  },
+  {
+   "page": 70,
+   "methode": "texte",
+   "caracteres": 885
+  },
+  {
+   "page": 71,
+   "methode": "texte",
+   "caracteres": 2886
+  },
+  {
+   "page": 72,
+   "methode": "texte",
+   "caracteres": 2910
+  },
+  {
+   "page": 73,
+   "methode": "texte",
+   "caracteres": 4092
+  },
+  {
+   "page": 74,
+   "methode": "texte",
+   "caracteres": 2517
+  },
+  {
+   "page": 75,
+   "methode": "texte",
+   "caracteres": 2699
+  },
+  {
+   "page": 76,
+   "methode": "texte",
+   "caracteres": 2643
+  },
+  {
+   "page": 77,
+   "methode": "texte",
+   "caracteres": 690
+  },
+  {
+   "page": 78,
+   "methode": "texte",
+   "caracteres": 3236
+  },
+  {
+   "page": 79,
+   "methode": "texte",
+   "caracteres": 2189
+  },
+  {
+   "page": 80,
+   "methode": "texte",
+   "caracteres": 2548
+  },
+  {
+   "page": 81,
+   "methode": "texte",
+   "caracteres": 2917
+  },
+  {
+   "page": 82,
+   "methode": "ocr",
+   "confiance": null,
+   "caracteres": 0
+  },
+  {
+   "page": 83,
+   "methode": "texte",
+   "caracteres": 2626
+  },
+  {
+   "page": 84,
+   "methode": "texte",
+   "caracteres": 1536
+  },
+  {
+   "page": 85,
+   "methode": "texte",
+   "caracteres": 2378
+  },
+  {
+   "page": 86,
+   "methode": "texte",
+   "caracteres": 929
+  },
+  {
+   "page": 87,
+   "methode": "texte",
+   "caracteres": 3004
+  },
+  {
+   "page": 88,
+   "methode": "texte",
+   "caracteres": 2377
+  },
+  {
+   "page": 89,
+   "methode": "texte",
+   "caracteres": 3079
+  },
+  {
+   "page": 90,
+   "methode": "texte",
+   "caracteres": 2552
+  },
+  {
+   "page": 91,
+   "methode": "texte",
+   "caracteres": 1090
+  },
+  {
+   "page": 92,
+   "methode": "texte",
+   "caracteres": 3265
+  },
+  {
+   "page": 93,
+   "methode": "texte",
+   "caracteres": 1635
+  },
+  {
+   "page": 94,
+   "methode": "texte",
+   "caracteres": 2439
+  },
+  {
+   "page": 95,
+   "methode": "texte",
+   "caracteres": 3650
+  },
+  {
+   "page": 96,
+   "methode": "texte",
+   "caracteres": 2262
+  },
+  {
+   "page": 97,
+   "methode": "texte",
+   "caracteres": 2861
+  },
+  {
+   "page": 98,
+   "methode": "texte",
+   "caracteres": 1979
+  },
+  {
+   "page": 99,
+   "methode": "texte",
+   "caracteres": 1914
+  },
+  {
+   "page": 100,
+   "methode": "texte",
+   "caracteres": 4535
+  },
+  {
+   "page": 101,
+   "methode": "texte",
+   "caracteres": 2975
+  },
+  {
+   "page": 102,
+   "methode": "texte",
+   "caracteres": 2291
+  },
+  {
+   "page": 103,
+   "methode": "texte",
+   "caracteres": 2426
+  },
+  {
+   "page": 104,
+   "methode": "texte",
+   "caracteres": 2439
+  },
+  {
+   "page": 105,
+   "methode": "texte",
+   "caracteres": 2141
+  },
+  {
+   "page": 106,
+   "methode": "texte",
+   "caracteres": 2514
+  },
+  {
+   "page": 107,
+   "methode": "texte",
+   "caracteres": 2657
+  },
+  {
+   "page": 108,
+   "methode": "texte",
+   "caracteres": 2417
+  },
+  {
+   "page": 109,
+   "methode": "texte",
+   "caracteres": 970
+  },
+  {
+   "page": 110,
+   "methode": "texte",
+   "caracteres": 3473
+  },
+  {
+   "page": 111,
+   "methode": "texte",
+   "caracteres": 4928
+  },
+  {
+   "page": 112,
+   "methode": "texte",
+   "caracteres": 2719
+  },
+  {
+   "page": 113,
+   "methode": "texte",
+   "caracteres": 2941
+  },
+  {
+   "page": 114,
+   "methode": "texte",
+   "caracteres": 3479
+  },
+  {
+   "page": 115,
+   "methode": "texte",
+   "caracteres": 2588
+  },
+  {
+   "page": 116,
+   "methode": "texte",
+   "caracteres": 2982
+  },
+  {
+   "page": 117,
+   "methode": "texte",
+   "caracteres": 2874
+  },
+  {
+   "page": 118,
+   "methode": "texte",
+   "caracteres": 3762
+  },
+  {
+   "page": 119,
+   "methode": "texte",
+   "caracteres": 3136
+  },
+  {
+   "page": 120,
+   "methode": "texte",
+   "caracteres": 3834
+  },
+  {
+   "page": 121,
+   "methode": "texte",
+   "caracteres": 2905
+  },
+  {
+   "page": 122,
+   "methode": "texte",
+   "caracteres": 3125
+  },
+  {
+   "page": 123,
+   "methode": "texte",
+   "caracteres": 3141
+  },
+  {
+   "page": 124,
+   "methode": "texte",
+   "caracteres": 3031
+  },
+  {
+   "page": 125,
+   "methode": "texte",
+   "caracteres": 3074
+  },
+  {
+   "page": 126,
+   "methode": "texte",
+   "caracteres": 1677
+  },
+  {
+   "page": 127,
+   "methode": "texte",
+   "caracteres": 3732
+  },
+  {
+   "page": 128,
+   "methode": "texte",
+   "caracteres": 3581
+  },
+  {
+   "page": 129,
+   "methode": "texte",
+   "caracteres": 3296
+  },
+  {
+   "page": 130,
+   "methode": "texte",
+   "caracteres": 2575
+  },
+  {
+   "page": 131,
+   "methode": "texte",
+   "caracteres": 3185
+  },
+  {
+   "page": 132,
+   "methode": "texte",
+   "caracteres": 2962
+  },
+  {
+   "page": 133,
+   "methode": "texte",
+   "caracteres": 3491
+  },
+  {
+   "page": 134,
+   "methode": "texte",
+   "caracteres": 3245
+  },
+  {
+   "page": 135,
+   "methode": "texte",
+   "caracteres": 3030
+  },
+  {
+   "page": 136,
+   "methode": "texte",
+   "caracteres": 1841
+  },
+  {
+   "page": 137,
+   "methode": "texte",
+   "caracteres": 2744
+  },
+  {
+   "page": 138,
+   "methode": "texte",
+   "caracteres": 3016
+  },
+  {
+   "page": 139,
+   "methode": "texte",
+   "caracteres": 3302
+  },
+  {
+   "page": 140,
+   "methode": "texte",
+   "caracteres": 2839
+  },
+  {
+   "page": 141,
+   "methode": "texte",
+   "caracteres": 2476
+  },
+  {
+   "page": 142,
+   "methode": "texte",
+   "caracteres": 387
+  },
+  {
+   "page": 143,
+   "methode": "texte",
+   "caracteres": 2491
+  },
+  {
+   "page": 144,
+   "methode": "texte",
+   "caracteres": 995
+  },
+  {
+   "page": 145,
+   "methode": "texte",
+   "caracteres": 2302
+  },
+  {
+   "page": 146,
+   "methode": "texte",
+   "caracteres": 451
+  },
+  {
+   "page": 147,
+   "methode": "texte",
+   "caracteres": 2772
+  },
+  {
+   "page": 148,
+   "methode": "texte",
+   "caracteres": 2460
+  },
+  {
+   "page": 149,
+   "methode": "texte",
+   "caracteres": 3638
+  },
+  {
+   "page": 150,
+   "methode": "texte",
+   "caracteres": 5478
+  },
+  {
+   "page": 151,
+   "methode": "texte",
+   "caracteres": 2831
+  },
+  {
+   "page": 152,
+   "methode": "texte",
+   "caracteres": 2736
+  },
+  {
+   "page": 153,
+   "methode": "texte",
+   "caracteres": 3371
+  },
+  {
+   "page": 154,
+   "methode": "texte",
+   "caracteres": 2945
+  },
+  {
+   "page": 155,
+   "methode": "texte",
+   "caracteres": 3536
+  },
+  {
+   "page": 156,
+   "methode": "texte",
+   "caracteres": 3580
+  },
+  {
+   "page": 157,
+   "methode": "texte",
+   "caracteres": 1675
+  },
+  {
+   "page": 158,
+   "methode": "texte",
+   "caracteres": 3323
+  },
+  {
+   "page": 159,
+   "methode": "texte",
+   "caracteres": 5435
+  },
+  {
+   "page": 160,
+   "methode": "texte",
+   "caracteres": 4037
+  },
+  {
+   "page": 161,
+   "methode": "texte",
+   "caracteres": 2607
+  },
+  {
+   "page": 162,
+   "methode": "texte",
+   "caracteres": 2737
+  },
+  {
+   "page": 163,
+   "methode": "texte",
+   "caracteres": 2602
+  },
+  {
+   "page": 164,
+   "methode": "texte",
+   "caracteres": 2737
+  },
+  {
+   "page": 165,
+   "methode": "texte",
+   "caracteres": 2950
+  },
+  {
+   "page": 166,
+   "methode": "texte",
+   "caracteres": 3696
+  },
+  {
+   "page": 167,
+   "methode": "texte",
+   "caracteres": 4252
+  },
+  {
+   "page": 168,
+   "methode": "texte",
+   "caracteres": 2371
+  },
+  {
+   "page": 169,
+   "methode": "texte",
+   "caracteres": 3142
+  },
+  {
+   "page": 170,
+   "methode": "texte",
+   "caracteres": 2939
+  },
+  {
+   "page": 171,
+   "methode": "texte",
+   "caracteres": 898
+  },
+  {
+   "page": 172,
+   "methode": "texte",
+   "caracteres": 2793
+  },
+  {
+   "page": 173,
+   "methode": "texte",
+   "caracteres": 2581
+  },
+  {
+   "page": 174,
+   "methode": "texte",
+   "caracteres": 1705
+  },
+  {
+   "page": 175,
+   "methode": "texte",
+   "caracteres": 3310
+  },
+  {
+   "page": 176,
+   "methode": "texte",
+   "caracteres": 2835
+  },
+  {
+   "page": 177,
+   "methode": "texte",
+   "caracteres": 2223
+  },
+  {
+   "page": 178,
+   "methode": "texte",
+   "caracteres": 3452
+  },
+  {
+   "page": 179,
+   "methode": "ocr",
+   "confiance": 90.5,
+   "caracteres": 171
+  },
+  {
+   "page": 180,
+   "methode": "texte",
+   "caracteres": 3373
+  },
+  {
+   "page": 181,
+   "methode": "texte",
+   "caracteres": 2737
+  },
+  {
+   "page": 182,
+   "methode": "texte",
+   "caracteres": 2842
+  },
+  {
+   "page": 183,
+   "methode": "texte",
+   "caracteres": 2782
+  },
+  {
+   "page": 184,
+   "methode": "texte",
+   "caracteres": 3116
+  },
+  {
+   "page": 185,
+   "methode": "texte",
+   "caracteres": 3318
+  },
+  {
+   "page": 186,
+   "methode": "texte",
+   "caracteres": 2456
+  },
+  {
+   "page": 187,
+   "methode": "texte",
+   "caracteres": 1375
+  },
+  {
+   "page": 188,
+   "methode": "texte",
+   "caracteres": 2938
+  },
+  {
+   "page": 189,
+   "methode": "texte",
+   "caracteres": 1899
+  },
+  {
+   "page": 190,
+   "methode": "texte",
+   "caracteres": 1495
+  },
+  {
+   "page": 191,
+   "methode": "texte",
+   "caracteres": 3379
+  },
+  {
+   "page": 192,
+   "methode": "texte",
+   "caracteres": 4240
+  },
+  {
+   "page": 193,
+   "methode": "texte",
+   "caracteres": 2270
+  },
+  {
+   "page": 194,
+   "methode": "texte",
+   "caracteres": 4035
+  },
+  {
+   "page": 195,
+   "methode": "texte",
+   "caracteres": 2634
+  },
+  {
+   "page": 196,
+   "methode": "texte",
+   "caracteres": 3132
+  },
+  {
+   "page": 197,
+   "methode": "texte",
+   "caracteres": 3626
+  },
+  {
+   "page": 198,
+   "methode": "texte",
+   "caracteres": 3373
+  },
+  {
+   "page": 199,
+   "methode": "texte",
+   "caracteres": 3084
+  },
+  {
+   "page": 200,
+   "methode": "texte",
+   "caracteres": 2985
+  },
+  {
+   "page": 201,
+   "methode": "texte",
+   "caracteres": 3224
+  },
+  {
+   "page": 202,
+   "methode": "texte",
+   "caracteres": 2269
+  },
+  {
+   "page": 203,
+   "methode": "texte",
+   "caracteres": 3974
+  },
+  {
+   "page": 204,
+   "methode": "texte",
+   "caracteres": 3743
+  },
+  {
+   "page": 205,
+   "methode": "texte",
+   "caracteres": 3931
+  },
+  {
+   "page": 206,
+   "methode": "texte",
+   "caracteres": 3415
+  },
+  {
+   "page": 207,
+   "methode": "texte",
+   "caracteres": 2048
+  },
+  {
+   "page": 208,
+   "methode": "texte",
+   "caracteres": 1239
+  },
+  {
+   "page": 209,
+   "methode": "texte",
+   "caracteres": 2053
+  },
+  {
+   "page": 210,
+   "methode": "texte",
+   "caracteres": 2710
+  },
+  {
+   "page": 211,
+   "methode": "ocr",
+   "confiance": 88.9,
+   "caracteres": 99
+  },
+  {
+   "page": 212,
+   "methode": "texte",
+   "caracteres": 2382
+  },
+  {
+   "page": 213,
+   "methode": "texte",
+   "caracteres": 4081
+  },
+  {
+   "page": 214,
+   "methode": "texte",
+   "caracteres": 3834
+  },
+  {
+   "page": 215,
+   "methode": "texte",
+   "caracteres": 2934
+  },
+  {
+   "page": 216,
+   "methode": "texte",
+   "caracteres": 2642
+  },
+  {
+   "page": 217,
+   "methode": "texte",
+   "caracteres": 2310
+  },
+  {
+   "page": 218,
+   "methode": "texte",
+   "caracteres": 2142
+  },
+  {
+   "page": 219,
+   "methode": "texte",
+   "caracteres": 861
+  },
+  {
+   "page": 220,
+   "methode": "texte",
+   "caracteres": 2933
+  },
+  {
+   "page": 221,
+   "methode": "texte",
+   "caracteres": 2951
+  },
+  {
+   "page": 222,
+   "methode": "texte",
+   "caracteres": 2948
+  },
+  {
+   "page": 223,
+   "methode": "texte",
+   "caracteres": 673
+  },
+  {
+   "page": 224,
+   "methode": "texte",
+   "caracteres": 2274
+  },
+  {
+   "page": 225,
+   "methode": "texte",
+   "caracteres": 2928
+  },
+  {
+   "page": 226,
+   "methode": "texte",
+   "caracteres": 2939
+  },
+  {
+   "page": 227,
+   "methode": "texte",
+   "caracteres": 3283
+  },
+  {
+   "page": 228,
+   "methode": "texte",
+   "caracteres": 1907
+  },
+  {
+   "page": 229,
+   "methode": "texte",
+   "caracteres": 3439
+  },
+  {
+   "page": 230,
+   "methode": "texte",
+   "caracteres": 2975
+  },
+  {
+   "page": 231,
+   "methode": "texte",
+   "caracteres": 744
+  },
+  {
+   "page": 232,
+   "methode": "texte",
+   "caracteres": 2831
+  },
+  {
+   "page": 233,
+   "methode": "texte",
+   "caracteres": 584
+  },
+  {
+   "page": 234,
+   "methode": "texte",
+   "caracteres": 3568
+  },
+  {
+   "page": 235,
+   "methode": "texte",
+   "caracteres": 2908
+  },
+  {
+   "page": 236,
+   "methode": "texte",
+   "caracteres": 652
+  },
+  {
+   "page": 237,
+   "methode": "texte",
+   "caracteres": 4338
+  },
+  {
+   "page": 238,
+   "methode": "texte",
+   "caracteres": 3747
+  },
+  {
+   "page": 239,
+   "methode": "texte",
+   "caracteres": 2460
+  },
+  {
+   "page": 240,
+   "methode": "texte",
+   "caracteres": 642
+  },
+  {
+   "page": 241,
+   "methode": "texte",
+   "caracteres": 2620
+  },
+  {
+   "page": 242,
+   "methode": "texte",
+   "caracteres": 2620
+  },
+  {
+   "page": 243,
+   "methode": "texte",
+   "caracteres": 3641
+  },
+  {
+   "page": 244,
+   "methode": "texte",
+   "caracteres": 4570
+  },
+  {
+   "page": 245,
+   "methode": "texte",
+   "caracteres": 2709
+  },
+  {
+   "page": 246,
+   "methode": "texte",
+   "caracteres": 2636
+  },
+  {
+   "page": 247,
+   "methode": "texte",
+   "caracteres": 2608
+  },
+  {
+   "page": 248,
+   "methode": "texte",
+   "caracteres": 2447
+  },
+  {
+   "page": 249,
+   "methode": "texte",
+   "caracteres": 3936
+  },
+  {
+   "page": 250,
+   "methode": "texte",
+   "caracteres": 4380
+  },
+  {
+   "page": 251,
+   "methode": "texte",
+   "caracteres": 2706
+  },
+  {
+   "page": 252,
+   "methode": "texte",
+   "caracteres": 2835
+  },
+  {
+   "page": 253,
+   "methode": "texte",
+   "caracteres": 2840
+  },
+  {
+   "page": 254,
+   "methode": "texte",
+   "caracteres": 1019
+  },
+  {
+   "page": 255,
+   "methode": "texte",
+   "caracteres": 2412
+  },
+  {
+   "page": 256,
+   "methode": "texte",
+   "caracteres": 2698
+  },
+  {
+   "page": 257,
+   "methode": "texte",
+   "caracteres": 2106
+  },
+  {
+   "page": 258,
+   "methode": "texte",
+   "caracteres": 3428
+  },
+  {
+   "page": 259,
+   "methode": "texte",
+   "caracteres": 2511
+  },
+  {
+   "page": 260,
+   "methode": "texte",
+   "caracteres": 2906
+  },
+  {
+   "page": 261,
+   "methode": "texte",
+   "caracteres": 1247
+  },
+  {
+   "page": 262,
+   "methode": "texte",
+   "caracteres": 1896
+  },
+  {
+   "page": 263,
+   "methode": "texte",
+   "caracteres": 1783
+  },
+  {
+   "page": 264,
+   "methode": "texte",
+   "caracteres": 2442
+  },
+  {
+   "page": 265,
+   "methode": "texte",
+   "caracteres": 2415
+  },
+  {
+   "page": 266,
+   "methode": "texte",
+   "caracteres": 2883
+  },
+  {
+   "page": 267,
+   "methode": "texte",
+   "caracteres": 2771
+  },
+  {
+   "page": 268,
+   "methode": "texte",
+   "caracteres": 2439
+  },
+  {
+   "page": 269,
+   "methode": "texte",
+   "caracteres": 3262
+  },
+  {
+   "page": 270,
+   "methode": "texte",
+   "caracteres": 2718
+  },
+  {
+   "page": 271,
+   "methode": "texte",
+   "caracteres": 2711
+  },
+  {
+   "page": 272,
+   "methode": "texte",
+   "caracteres": 3061
+  },
+  {
+   "page": 273,
+   "methode": "texte",
+   "caracteres": 2743
+  },
+  {
+   "page": 274,
+   "methode": "texte",
+   "caracteres": 2561
+  },
+  {
+   "page": 275,
+   "methode": "texte",
+   "caracteres": 3564
+  },
+  {
+   "page": 276,
+   "methode": "texte",
+   "caracteres": 2507
+  },
+  {
+   "page": 277,
+   "methode": "texte",
+   "caracteres": 4430
+  },
+  {
+   "page": 278,
+   "methode": "texte",
+   "caracteres": 2960
+  },
+  {
+   "page": 279,
+   "methode": "texte",
+   "caracteres": 2149
+  },
+  {
+   "page": 280,
+   "methode": "texte",
+   "caracteres": 2769
+  },
+  {
+   "page": 281,
+   "methode": "texte",
+   "caracteres": 3060
+  },
+  {
+   "page": 282,
+   "methode": "texte",
+   "caracteres": 4314
+  },
+  {
+   "page": 283,
+   "methode": "texte",
+   "caracteres": 3617
+  },
+  {
+   "page": 284,
+   "methode": "texte",
+   "caracteres": 3048
+  },
+  {
+   "page": 285,
+   "methode": "texte",
+   "caracteres": 3893
+  },
+  {
+   "page": 286,
+   "methode": "texte",
+   "caracteres": 2850
+  },
+  {
+   "page": 287,
+   "methode": "texte",
+   "caracteres": 2574
+  },
+  {
+   "page": 288,
+   "methode": "texte",
+   "caracteres": 3510
+  },
+  {
+   "page": 289,
+   "methode": "texte",
+   "caracteres": 2640
+  },
+  {
+   "page": 290,
+   "methode": "texte",
+   "caracteres": 2867
+  },
+  {
+   "page": 291,
+   "methode": "texte",
+   "caracteres": 2761
+  },
+  {
+   "page": 292,
+   "methode": "texte",
+   "caracteres": 2391
+  },
+  {
+   "page": 293,
+   "methode": "texte",
+   "caracteres": 2530
+  },
+  {
+   "page": 294,
+   "methode": "texte",
+   "caracteres": 2798
+  },
+  {
+   "page": 295,
+   "methode": "texte",
+   "caracteres": 2825
+  },
+  {
+   "page": 296,
+   "methode": "texte",
+   "caracteres": 2858
+  },
+  {
+   "page": 297,
+   "methode": "texte",
+   "caracteres": 2734
+  },
+  {
+   "page": 298,
+   "methode": "texte",
+   "caracteres": 2709
+  },
+  {
+   "page": 299,
+   "methode": "texte",
+   "caracteres": 2832
+  },
+  {
+   "page": 300,
+   "methode": "texte",
+   "caracteres": 1714
+  },
+  {
+   "page": 301,
+   "methode": "texte",
+   "caracteres": 2979
+  },
+  {
+   "page": 302,
+   "methode": "texte",
+   "caracteres": 2253
+  },
+  {
+   "page": 303,
+   "methode": "texte",
+   "caracteres": 2299
+  },
+  {
+   "page": 304,
+   "methode": "texte",
+   "caracteres": 1941
+  },
+  {
+   "page": 305,
+   "methode": "texte",
+   "caracteres": 1909
+  },
+  {
+   "page": 306,
+   "methode": "texte",
+   "caracteres": 1752
+  },
+  {
+   "page": 307,
+   "methode": "texte",
+   "caracteres": 2084
+  },
+  {
+   "page": 308,
+   "methode": "texte",
+   "caracteres": 2326
+  },
+  {
+   "page": 309,
+   "methode": "texte",
+   "caracteres": 1807
+  },
+  {
+   "page": 310,
+   "methode": "texte",
+   "caracteres": 1364
+  },
+  {
+   "page": 311,
+   "methode": "texte",
+   "caracteres": 1677
+  },
+  {
+   "page": 312,
+   "methode": "texte",
+   "caracteres": 1283
+  },
+  {
+   "page": 313,
+   "methode": "texte",
+   "caracteres": 2293
+  },
+  {
+   "page": 314,
+   "methode": "texte",
+   "caracteres": 2517
+  },
+  {
+   "page": 315,
+   "methode": "texte",
+   "caracteres": 2760
+  },
+  {
+   "page": 316,
+   "methode": "texte",
+   "caracteres": 2605
+  },
+  {
+   "page": 317,
+   "methode": "texte",
+   "caracteres": 3190
+  },
+  {
+   "page": 318,
+   "methode": "texte",
+   "caracteres": 2804
+  },
+  {
+   "page": 319,
+   "methode": "texte",
+   "caracteres": 3078
+  },
+  {
+   "page": 320,
+   "methode": "texte",
+   "caracteres": 2915
+  },
+  {
+   "page": 321,
+   "methode": "texte",
+   "caracteres": 2926
+  },
+  {
+   "page": 322,
+   "methode": "texte",
+   "caracteres": 4469
+  },
+  {
+   "page": 323,
+   "methode": "texte",
+   "caracteres": 2891
+  },
+  {
+   "page": 324,
+   "methode": "texte",
+   "caracteres": 5141
+  },
+  {
+   "page": 325,
+   "methode": "texte",
+   "caracteres": 3732
+  },
+  {
+   "page": 326,
+   "methode": "texte",
+   "caracteres": 2832
+  },
+  {
+   "page": 327,
+   "methode": "texte",
+   "caracteres": 2683
+  },
+  {
+   "page": 328,
+   "methode": "texte",
+   "caracteres": 3115
+  },
+  {
+   "page": 329,
+   "methode": "texte",
+   "caracteres": 3042
+  },
+  {
+   "page": 330,
+   "methode": "texte",
+   "caracteres": 3232
+  },
+  {
+   "page": 331,
+   "methode": "texte",
+   "caracteres": 2838
+  },
+  {
+   "page": 332,
+   "methode": "texte",
+   "caracteres": 3177
+  },
+  {
+   "page": 333,
+   "methode": "texte",
+   "caracteres": 3110
+  },
+  {
+   "page": 334,
+   "methode": "texte",
+   "caracteres": 3200
+  },
+  {
+   "page": 335,
+   "methode": "texte",
+   "caracteres": 3030
+  },
+  {
+   "page": 336,
+   "methode": "texte",
+   "caracteres": 3616
+  },
+  {
+   "page": 337,
+   "methode": "texte",
+   "caracteres": 2886
+  },
+  {
+   "page": 338,
+   "methode": "texte",
+   "caracteres": 3357
+  },
+  {
+   "page": 339,
+   "methode": "texte",
+   "caracteres": 3292
+  },
+  {
+   "page": 340,
+   "methode": "texte",
+   "caracteres": 2910
+  },
+  {
+   "page": 341,
+   "methode": "texte",
+   "caracteres": 2504
+  },
+  {
+   "page": 342,
+   "methode": "texte",
+   "caracteres": 3457
+  },
+  {
+   "page": 343,
+   "methode": "texte",
+   "caracteres": 2952
+  },
+  {
+   "page": 344,
+   "methode": "texte",
+   "caracteres": 2637
+  },
+  {
+   "page": 345,
+   "methode": "texte",
+   "caracteres": 3193
+  },
+  {
+   "page": 346,
+   "methode": "texte",
+   "caracteres": 3107
+  },
+  {
+   "page": 347,
+   "methode": "texte",
+   "caracteres": 3093
+  },
+  {
+   "page": 348,
+   "methode": "texte",
+   "caracteres": 3298
+  },
+  {
+   "page": 349,
+   "methode": "texte",
+   "caracteres": 3108
+  },
+  {
+   "page": 350,
+   "methode": "texte",
+   "caracteres": 2853
+  },
+  {
+   "page": 351,
+   "methode": "texte",
+   "caracteres": 5471
+  },
+  {
+   "page": 352,
+   "methode": "texte",
+   "caracteres": 5236
+  },
+  {
+   "page": 353,
+   "methode": "texte",
+   "caracteres": 4916
+  },
+  {
+   "page": 354,
+   "methode": "texte",
+   "caracteres": 3404
+  },
+  {
+   "page": 355,
+   "methode": "texte",
+   "caracteres": 2840
+  },
+  {
+   "page": 356,
+   "methode": "texte",
+   "caracteres": 2830
+  },
+  {
+   "page": 357,
+   "methode": "texte",
+   "caracteres": 3128
+  },
+  {
+   "page": 358,
+   "methode": "texte",
+   "caracteres": 2994
+  },
+  {
+   "page": 359,
+   "methode": "texte",
+   "caracteres": 3217
+  },
+  {
+   "page": 360,
+   "methode": "texte",
+   "caracteres": 2838
+  },
+  {
+   "page": 361,
+   "methode": "texte",
+   "caracteres": 2847
+  },
+  {
+   "page": 362,
+   "methode": "texte",
+   "caracteres": 2727
+  },
+  {
+   "page": 363,
+   "methode": "texte",
+   "caracteres": 3003
+  },
+  {
+   "page": 364,
+   "methode": "texte",
+   "caracteres": 3047
+  },
+  {
+   "page": 365,
+   "methode": "texte",
+   "caracteres": 2956
+  },
+  {
+   "page": 366,
+   "methode": "texte",
+   "caracteres": 3154
+  },
+  {
+   "page": 367,
+   "methode": "texte",
+   "caracteres": 3044
+  },
+  {
+   "page": 368,
+   "methode": "texte",
+   "caracteres": 3522
+  },
+  {
+   "page": 369,
+   "methode": "texte",
+   "caracteres": 2851
+  },
+  {
+   "page": 370,
+   "methode": "texte",
+   "caracteres": 2574
+  },
+  {
+   "page": 371,
+   "methode": "texte",
+   "caracteres": 2523
+  },
+  {
+   "page": 372,
+   "methode": "texte",
+   "caracteres": 2526
+  },
+  {
+   "page": 373,
+   "methode": "texte",
+   "caracteres": 3352
+  },
+  {
+   "page": 374,
+   "methode": "texte",
+   "caracteres": 3354
+  },
+  {
+   "page": 375,
+   "methode": "texte",
+   "caracteres": 2548
+  },
+  {
+   "page": 376,
+   "methode": "texte",
+   "caracteres": 2940
+  },
+  {
+   "page": 377,
+   "methode": "texte",
+   "caracteres": 2555
+  },
+  {
+   "page": 378,
+   "methode": "texte",
+   "caracteres": 2638
+  },
+  {
+   "page": 379,
+   "methode": "texte",
+   "caracteres": 2780
+  },
+  {
+   "page": 380,
+   "methode": "texte",
+   "caracteres": 3395
+  },
+  {
+   "page": 381,
+   "methode": "texte",
+   "caracteres": 2290
+  },
+  {
+   "page": 382,
+   "methode": "texte",
+   "caracteres": 2359
+  },
+  {
+   "page": 383,
+   "methode": "texte",
+   "caracteres": 2761
+  },
+  {
+   "page": 384,
+   "methode": "texte",
+   "caracteres": 2840
+  },
+  {
+   "page": 385,
+   "methode": "texte",
+   "caracteres": 3323
+  },
+  {
+   "page": 386,
+   "methode": "texte",
+   "caracteres": 1940
+  },
+  {
+   "page": 387,
+   "methode": "texte",
+   "caracteres": 4975
+  },
+  {
+   "page": 388,
+   "methode": "texte",
+   "caracteres": 3252
+  },
+  {
+   "page": 389,
+   "methode": "texte",
+   "caracteres": 2605
+  },
+  {
+   "page": 390,
+   "methode": "texte",
+   "caracteres": 3053
+  },
+  {
+   "page": 391,
+   "methode": "texte",
+   "caracteres": 3326
+  },
+  {
+   "page": 392,
+   "methode": "texte",
+   "caracteres": 3097
+  },
+  {
+   "page": 393,
+   "methode": "texte",
+   "caracteres": 3179
+  },
+  {
+   "page": 394,
+   "methode": "texte",
+   "caracteres": 3522
+  },
+  {
+   "page": 395,
+   "methode": "texte",
+   "caracteres": 3097
+  },
+  {
+   "page": 396,
+   "methode": "texte",
+   "caracteres": 2451
+  },
+  {
+   "page": 397,
+   "methode": "texte",
+   "caracteres": 2357
+  },
+  {
+   "page": 398,
+   "methode": "texte",
+   "caracteres": 2628
+  },
+  {
+   "page": 399,
+   "methode": "texte",
+   "caracteres": 2474
+  },
+  {
+   "page": 400,
+   "methode": "texte",
+   "caracteres": 2861
+  },
+  {
+   "page": 401,
+   "methode": "texte",
+   "caracteres": 3196
+  },
+  {
+   "page": 402,
+   "methode": "texte",
+   "caracteres": 3268
+  },
+  {
+   "page": 403,
+   "methode": "texte",
+   "caracteres": 2912
+  },
+  {
+   "page": 404,
+   "methode": "texte",
+   "caracteres": 3137
+  },
+  {
+   "page": 405,
+   "methode": "texte",
+   "caracteres": 2962
+  },
+  {
+   "page": 406,
+   "methode": "texte",
+   "caracteres": 4544
+  },
+  {
+   "page": 407,
+   "methode": "texte",
+   "caracteres": 2661
+  },
+  {
+   "page": 408,
+   "methode": "texte",
+   "caracteres": 2901
+  },
+  {
+   "page": 409,
+   "methode": "texte",
+   "caracteres": 3379
+  },
+  {
+   "page": 410,
+   "methode": "texte",
+   "caracteres": 3135
+  },
+  {
+   "page": 411,
+   "methode": "texte",
+   "caracteres": 2884
+  },
+  {
+   "page": 412,
+   "methode": "texte",
+   "caracteres": 2204
+  },
+  {
+   "page": 413,
+   "methode": "texte",
+   "caracteres": 3025
+  },
+  {
+   "page": 414,
+   "methode": "texte",
+   "caracteres": 1445
+  }
+ ]
+}

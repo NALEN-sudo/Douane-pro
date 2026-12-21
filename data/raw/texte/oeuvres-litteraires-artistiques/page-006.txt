@@ -1,0 +1,41 @@
+39
+
+Téléphone portable doté d'un espace de stockage
+
+interne d'une capacité supérieure à 16 Giga octel et
+inférieure ou égale à 32 Giga octet
+
+40
+
+Console de jeux vidéo dotée d'un disque dur d'une
+Capacité inférieure ou égale 80 Giga octet
+
+41
+
+Console de jeux vidéo dotée d'un disque dur d'une
+
+capacité supérieure à 80 Giga octet et inférieure ou
+égale à 500 giga octet
+
+42
+
+Console de jeux vidéo dotée d'un disque dur d'une
+
+Capacité supérieure à 500 Giga octet et inférieure ou
+égale à 1 Téra octet
+
+43
+
+Console de jeux vidéo dotée d'un disque dur d'une
+Capacité supérieure à 1 Téra octet
+
+44
+
+Tablette électronique, dotée d'un espace de stockage
+d'une capacité inférieure OÙ égale à 1 Giga octet
+
+Tablette électronique, dotée d'un espace de Stockage
+
+d'une capacité SUpérieure à ] Giga octet et inférieure
+OU égale à 2 Giga octet
+

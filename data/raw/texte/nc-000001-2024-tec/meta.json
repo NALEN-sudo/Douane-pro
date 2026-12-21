@@ -1,0 +1,42 @@
+{
+ "source": "documents/official/tarif/nc-000001-2024-tec.pdf",
+ "sha256": "88815bd6d042b8ce29e7137a58bec6ba3847178070611445113b1e3d82beb7dd",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 70.3,
+   "caracteres": 1557
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 84.0,
+   "caracteres": 2196
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 85.2,
+   "caracteres": 1993
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 86.7,
+   "caracteres": 2077
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 86.6,
+   "caracteres": 2413
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 88.5,
+   "caracteres": 860
+  }
+ ]
+}

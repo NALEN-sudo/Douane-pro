@@ -1,0 +1,103 @@
+Zr  Zirconium 0,3
+Autres 0,3
+b)
+c)
+1.-
+a)
+b)
+c)
+d)
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+74.01
+7401.00.00.00 Mattes de cuivre; cuivre de cément (précipité de cuivre).
+1
+Kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.02
+7402.00.00.00 Cuivre non affiné; anodes en cuivre pour affinage électrolytique.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.03 Cuivre affiné et alliages de cuivre sous forme brute.
+- Cuivre affiné :
+7403.11.00.00 -- Cathodes et sections de cathodes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7403.12.00.00 -- Barres à fil (wire-bars)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7403.13.00.00 -- Billettes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- la teneur éventuelle en nickel est inférieure en poids à 5 % (voir alliages à base de cuivre-nickel-zinc (maillechort));
+les compositions renfermant du cuivre dans une proportion excédant 10 % en poids et d'autres éléments, ne se prêtant pas à la déformation plastique et utilisées soit 
+comme produits d'apport dans la préparation d'autres alliages, soit comme désoxydants, désulfurants ou à des usages similaires dans la métallurgie des métaux non 
+ferreux.  Toutefois, les combinaisons de phosphore et de cuivre (phosphures de cuivre) contenant plus de 15 % en poids de phosphore relèvent du n° 28.53
+tout alliage de cuivre et de zinc, avec ou sans autres éléments.  Lorsque d'autres éléments sont présents :
+tout alliage de cuivre, de nickel et de zinc, avec ou sans autres éléments.  La teneur en nickel est égale ou supérieure en poids à 5 % (voir alliages à base de cuivre-
+zinc (laiton).
+Alliages à base de cuivre-nickel
+tout alliage de cuivre et de nickel, avec ou sans autres éléments mais, en tout état de cause, ne contenant pas plus de 1 % en poids de zinc.  Lorsque d'autres 
+éléments sont présents, le nickel prédomine en poids sur chacun de ces autres éléments.
+- le zinc prédomine en poids sur chacun de ces autres éléments;
+Alliages mères de cuivre
+- la teneur éventuelle en étain est inférieure en poids à 3 % (voir alliages à base de cuivre-étain (bronze)).
+Alliages à base de cuivre-étain (bronze)
+Note de sous-positions.
+tout alliage de cuivre et d'étain, avec ou sans autres éléments.  Lorsque d'autres éléments sont présents, l'étain prédomine en poids sur chacun de ces autres 
+éléments.  Toutefois, lorsque la teneur en étain est au moins de 3 % en poids, la teneur en zinc peut prédominer mais doit être inférieure à 10 % en poids.
+ Autres éléments, par exemple, Al, Be, Co, Fe, Mn, Ni, Si.
+RTL
+Dans ce Chapitre, on entend par :
+PC
+Alliages à base de cuivre-nickel-zinc (maillechort)
+Alliages à base de cuivre-zinc (laiton)
+TVA
+AC
+CA
+DD
+Us
+DFE **
+DROITS ET TAXES
+2) la teneur totale en poids de ces autres éléments excède 2,5 %.
+les matières métalliques autres que le cuivre non affiné dans lesquelles le cuivre prédomine en poids sur chacun des autres éléments pour autant que :
+ Cat.
+Alliages de cuivre
+ ENTREE
+1) la teneur en poids d'au moins un de ces autres éléments excède les limites indiquées dans le tableau ci-dessus; ou

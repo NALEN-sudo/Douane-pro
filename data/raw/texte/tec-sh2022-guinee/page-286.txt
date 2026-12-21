@@ -1,0 +1,112 @@
+c)
+d)
+e)
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+I.- PRODUITS DE BASE; PRODUITS PRESENTES
+SOUS FORME DE GRENAILLES OU DE POUDRES
+72.01 Fontes brutes et fontes spiegel en gueuses, saumons ou autres formes primaires.
+7201.10.00.00 - Fontes brutes non alliées contenant en poids 0,5 % ou moins de phosphore
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7201.20.00.00 - Fontes brutes non alliées contenant en poids plus de 0,5 % de phosphore
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7201.50.00.00 - Fontes brutes alliées; fontes spiegel
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.02 Ferro-alliages.
+- Ferromanganèse :
+7202.11.00.00 -- Contenant en poids plus de 2 % de carbone
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7202.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Ferrosilicium :
+7202.21.00.00 -- Contenant en poids plus de 55 % de silicium
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7202.29.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+CA
+AC
+RTL
+DROITS ET TAXES
+PC
+DD
+ ENTREE
+Us
+TVA
+- 0,08 % ou plus de soufre
+- 0,1 % ou plus de plomb
+les aciers contenant en poids au moins 0,6 % mais pas plus de 6 % de silicium et pas plus de 0,08 % de carbone, et pouvant contenir en poids 1 % ou moins 
+d'aluminium, à l'exclusion de tout autre élément dans une proportion ayant pour effet de leur conférer le caractère d'autres aciers alliés.
+- plus de 0,05 % de sélénium
+- plus de 0,01 % de tellure
+- plus de 0,05 % de bismuth.
+Aciers au silicium dits «magnétiques»
+Aciers silico-manganeux
+les aciers alliés contenant en poids :
+pas plus de 0,7 % de carbone,
+0,5 % ou plus mais pas plus de 1,9 % de manganèse, et
+0,6 % ou plus mais pas plus de 2,3 % de silicium, à l'exclusion de tout autre élément dans une proportion ayant pour effet de leur conférer le caractère d'autres aciers 
+alliés.
+DFE **
+Le classement des ferro-alliages dans les sous-positions du n° 72.02 obéit à la règle ci-après :
+Un ferro-alliage est considéré comme binaire et classé dans la sous-position appropriée (si elle existe) lorsqu'un seul des éléments d'alliage présente une teneur 
+excédant le pourcentage minimal stipulé dans la Note 1 c) du Chapitre.  Par analogie, il est considéré respectivement comme ternaire ou quaternaire lorsque deux ou 
+trois des éléments d'alliage ont des teneurs excédant les pourcentages minimaux indiqués dans ladite Note.
+Pour l'application de cette règle, les éléments non spécifiquement cités dans la Note 1 c) du Chapitre et couverts par les termes autres éléments doivent toutefois 
+présenter chacun une teneur excédant 10 % en poids.
+ Cat.
+les aciers alliés contenant, avec ou sans autres éléments, au moins deux des trois éléments suivants : molybdène, tungstène et vanadium avec une teneur totale en 
+poids égale ou supérieure à 7 % pour ces éléments considérés ensemble, et contenant 0,6 % ou plus de carbone et de 3 à 6 % de chrome.
+Aciers à coupe rapide
+________________

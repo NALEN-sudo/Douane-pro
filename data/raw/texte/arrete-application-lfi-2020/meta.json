@@ -1,0 +1,18 @@
+{
+ "source": "documents/official/fiscalite/arrete-application-lfi-2020.pdf",
+ "sha256": "0d3be0c67fd2ac08ced89a9fb0757b75b3141bb0dadbdf745a0778a09fea89d9",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 78.7,
+   "caracteres": 1639
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 61.0,
+   "caracteres": 2072
+  }
+ ]
+}

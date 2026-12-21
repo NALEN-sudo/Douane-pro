@@ -1,0 +1,269 @@
+39.02 Polymères de propylène ou d'autres oléfines, sous formes primaires.
+3902.10.00.00 - Polypropylène
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3902.20.00.00 - Polyisobutylène
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3902.30.00.00 - Copolymères de propylène
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3902.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.03 Polymères du styrène, sous formes primaires.
+- Polystyrène :
+3903.11.00.00 -- Expansible
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3903.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3903.20.00.00 - Copolymères de styrène-acrylonitrile (SAN)
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3903.30.00.00 - Copolymères d'acrylonitrile-butadiène-styrène (ABS)
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3903.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.04 Polymères du chlorure de vinyle ou d'autres oléfines halogénées, sous formes
+primaires.
+3904.10.00.00 - Poly(chlorure de vinyle), non mélangé à d'autres substances
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autre poly(chlorure de vinyle) :
+3904.21.00.00 -- Non plastifié
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3904.22.00.00 -- Plastifié
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3904.30.00.00 - Copolymères du chlorure de vinyle et d'acétate de vinyle
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3904.40.00.00 - Autres copolymères du chlorure de vinyle
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3904.50.00.00 - Polymères du chlorure de vinylidène
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Polymères fluorés :
+3904.61.00.00 -- Polytétrafluoroéthylène
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3904.69.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3904.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.05 Polymères d'acétate de vinyle ou d'autres esters de vinyle, sous formes
+primaires; autres polymères de vinyle, sous formes primaires.
+- Poly(acétate de vinyle) :
+3905.12.00.00 -- En dispersion aqueuse
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3905.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Copolymères d'acétate de vinyle :
+3905.21.00.00 -- En dispersion aqueuse
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3905.29.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3905.30.00.00 - Poly(alcool vinylique), même contenant des groupes acétate non hydrolysés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3905.91.00.00 -- Copolymères
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3905.99.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.06 Polymères acryliques sous formes primaires.
+3906.10.00.00 - Poly(méthacrylate de méthyle)
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3906.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.07 Polyacétals, autres polyéthers et résines époxydes, sous formes primaires;
+l
+b
+t
+é i
+lk d
+l
+t
+ll li
+t
+t
+l
+t

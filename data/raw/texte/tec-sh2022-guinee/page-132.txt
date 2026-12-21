@@ -1,0 +1,228 @@
+6.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+31.01
+3101.00.00.00 Engrais d'origine animale ou végétale, même mélangés entre eux ou traités
+chimiquement; engrais résultant du mélange ou du traitement chimique de
+produits d'origine animale ou végétale.
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+31.02 Engrais minéraux ou chimiques azotés.
+3102.10.00.00 - Urée, même en solution aqueuse
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Sulfate d'ammonium; sels doubles et mélanges de sulfate d'ammonium et de
+nitrate d'ammonium :
+3102.21.00.00 -- Sulfate d'ammonium
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3102.29.00.00 -- Autres
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3102.30.00.00 - Nitrate d'ammonium, même en solution aqueuse
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3102.40.00.00 - Mélanges de nitrate d'ammonium et de carbonate de calcium ou d'autres 1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3102.50.00.00 - Nitrate de sodium
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3102.60.00.00 - Sels doubles et mélanges de nitrate de calcium et de nitrate d'ammonium
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3102.80.00.00 - Mélanges d'urée et de nitrate d'ammonium en solutions aqueuses ou
+ammoniacales
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3102.90.00.00 - Autres, y compris les mélanges non visés dans les sous-positions précédentes
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+31.03 Engrais minéraux ou chimiques phosphatés.
+- Superphosphates :
+3103.11.00.00 -- Contenant en poids 35% ou plus de pentaoxyde de diphosphore (P2O5)
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3103.19.00.00 -- Autres
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3103.90.00.00 - Autres
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+31.04 Engrais minéraux ou chimiques potassiques.
+3104.20.00.00 - Chlorure de potassium
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3104.30.00.00 - Sulfate de potassium
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3104.90.00.00 - Autres
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+31.05 Engrais minéraux ou chimiques contenant deux ou trois des éléments fertilisants :
+azote,
+phosphore
+et
+potassium;
+autres
+engrais;
+produits
+du
+présent
+Chapitre présentés soit en tablettes ou formes similaires, soit en emballages d'un
+poids brut n'excédant pas 10 kg.
+3105.10.00.00 - Produits du présent Chapitre présentés soit en tablettes ou formes similaires, 0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3105.20.00.00 - Engrais minéraux ou chimiques contenant les trois éléments fertilisants : azote,
+phosphore et potassium
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3105.30.00.00 - Hydrogénoorthophosphate de diammonium (phosphate diammonique)
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3105.40.00.00 - Dihydrogénoorthophosphate d'ammonium (phosphate monoammonique), même
+en
+mélange
+avec
+l'hydrogénoorthophosphate
+de
+diammonium
+(phosphate
+diammonique)
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+RTL
+AC
+DFE **
+TVA
+ ENTREE
+Au sens du n° 31.05, l'expression autres engrais ne couvre que les produits des types utilisés comme engrais, contenant en tant que constituants essentiels au moins 
+un des éléments fertilisants : azote, phosphore ou potassium.
+PC
+_________________
+ Cat.
+Us
+DROITS ET TAXES
+DD
+CA

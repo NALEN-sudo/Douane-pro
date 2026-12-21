@@ -1,0 +1,145 @@
+1.-
+2.-
+3.-
+4.-
+5.-
+6.-
+7.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+58.01 Velours et peluches tissés et tissus de chenille, autres que les articles des
+n°s 58.02 ou 58.06.
+5801.10.00.00 - De laine ou de poils fins
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- De coton :
+5801.21.00.00 -- Velours et peluches par la trame, non coupés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5801.22.00.00 -- Velours et peluches par la trame, coupés, côtelés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5801.23.00.00 -- Autres velours et peluches par la trame
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5801.26.00.00 -- Tissus de chenille
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5801.27.00.00 -- Velours et peluches par la chaîne
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- De fibres synthétiques ou artificielles :
+5801.31.00.00 -- Velours et peluches par la trame, non coupés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5801.32.00.00 -- Velours et peluches par la trame, coupés, côtelés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5801.33.00.00 -- Autres velours et peluches par la trame
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5801.36.00.00 -- Tissus de chenille
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5801.37.00.00 -- Velours et peluches par la chaîne
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5801.90.00.00 - D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+58.02 Tissus bouclés du genre éponge, autres que les articles du n° 58.06; surfaces
+textiles touffetées, autres que les produits du n° 57.03.
+- Tissus bouclés du genre éponge, en coton :
+Tissus spéciaux; surfaces textiles touffetées;
+Ne relèvent pas du n° 58.04 les filets à mailles nouées, en nappes ou en pièces, obtenus à partir de ficelles, cordes ou cordages, du n° 56.08.
+dentelles; tapisseries; passementeries; broderies
+On entend par tissus à point de gaze , au sens du n° 58.03, les tissus dont la chaîne est composée sur tout ou partie de leur surface de fils fixes (fils droits) et de fils 
+mobiles (fils de tour), ces derniers faisant avec les fils fixes un demi-tour, un tour complet ou plus d'un tour, de manière à former une boucle emprisonnant la trame.
+On entend par rubanerie au sens du n° 58.06 :
+Les rubans comportant des franges obtenues au tissage sont classés au n° 58.08.
+N'entrent pas dans le présent Chapitre les tissus spécifiés à la Note 1 du Chapitre 59, imprégnés, enduits, recouverts ou stratifiés et les autres articles du Chapitre 59.
+Relèvent aussi du n° 58.01 les velours et peluches par la trame non encore coupés qui ne présentent ni poils ni boucles sur leur face.
+DFE **
+a) -les tissus à chaîne et à trame (y compris les velours) en bandes d'une largeur n'excédant pas 30 cm et comportant des lisières réelles;
+DD
+Notes.
+Chapitre 58
+c) les biais à bords repliés, d'une largeur n'excédant pas 30 cm à l'état déplié.
+DROITS ET TAXES
+    -les bandes d'une largeur n'excédant pas 30 cm, provenant du découpage de tissus et pourvues de fausses lisières tissées, collées ou autrement obtenues;
+L'expression broderies du n° 58.10 s'étend aux applications par couture de paillettes, de perles ou de motifs décoratifs en textiles ou autres matières, ainsi qu'aux 
+travaux effectués à l'aide de fils brodeurs en métal ou en fibres de verre. Sont exclues du n° 58.10 les tapisseries à l'aiguille (n° 58.05).
+RTL
+_________________
+b) les tissus à chaîne et à trame tissés tubulairement, dont la largeur, à l'état aplati, n'excède pas 30 cm;
+ ENTREE
+CA
+Outre les produits du n° 58.09, relèvent également des positions du présent Chapitre, les articles faits avec des fils de métal et des types utilisés pour l'habillement, 
+l'ameublement ou usages similaires.
+PC
+AC
+TVA
+ Cat.
+Us

@@ -1,0 +1,66 @@
+{
+ "source": "documents/official/procedures/procedure-dedouanement.pdf",
+ "sha256": "5ef696ab95777ece593cd680a55f4efe18bf85d9d70f071034ee4a9d542c9604",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 86.7,
+   "caracteres": 931
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 90.5,
+   "caracteres": 1764
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 93.9,
+   "caracteres": 1768
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 91.9,
+   "caracteres": 1667
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 92.1,
+   "caracteres": 2066
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 92.9,
+   "caracteres": 1722
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 91.3,
+   "caracteres": 2072
+  },
+  {
+   "page": 8,
+   "methode": "ocr",
+   "confiance": 92.4,
+   "caracteres": 1705
+  },
+  {
+   "page": 9,
+   "methode": "ocr",
+   "confiance": 92.5,
+   "caracteres": 1687
+  },
+  {
+   "page": 10,
+   "methode": "ocr",
+   "confiance": 94.1,
+   "caracteres": 996
+  }
+ ]
+}

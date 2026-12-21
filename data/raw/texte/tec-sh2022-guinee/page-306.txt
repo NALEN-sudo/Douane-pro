@@ -1,0 +1,83 @@
+1.-
+a)
+Elément Teneur limite % en poids
+Fe + Si (total fer 
+silicium) 1
+Autres éléments 
+1), chacun 0,1 2)
+b)Alliages d'aluminium
+les matières métalliques dans lesquelles l'aluminium prédomine en poids sur chacun des autres éléments, pour autant que :
+2)la teneur totale en poids de ces autres éléments excède 1 %.
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+76.01 Aluminium sous forme brute.
+7601.10.00.00 - Aluminium non allié
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7601.20.00.00 - Alliages d'aluminium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.02
+7602.00.00.00 Déchets et débris d'aluminium.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.03 Poudres et paillettes d'aluminium.
+7603.10.00.00 - Poudres à structure non lamellaire
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CA
+TVA
+DROITS ET TAXES
+DFE **
+RTL
+PC
+AC
+Us
+DD
+Chapitre 76
+Aluminium et ouvrages en aluminium
+Notes de sous-positions.
+Dans ce Chapitre, on entend par :
+Aluminium non allié
+le métal contenant au moins 99 % en poids d'aluminium, pour autant que la teneur en poids de tout autre élément n'excède pas les limites indiquées dans le tableau ci-
+après :
+TABLEAU - Autres éléments
+1) Autres éléments, notamment Cr, Cu, Mg, Mn, Ni, Zn.
+2) Une teneur en cuivre supérieure à 0,1 % mais n'excédant pas 0,2 % est tolérée pour autant que ni 
+la teneur en chrome ni la teneur en manganèse n'excèdent 0,05 %.
+1)la teneur en poids d'au moins un des autres éléments, ou du total fer silicium, excède les limites indiquées dans le tableau ci-dessus; ou
+ ENTREE
+Nonobstant les dispositions de la Note  9 c) de la Section XV, pour l'interprétation du n° 7616.91, on admet uniquement comme fils les produits enroulés ou non, dont 
+la coupe transversale de forme quel-conque, n'excède pas 6 mm dans sa plus grande dimension.
+ Cat.

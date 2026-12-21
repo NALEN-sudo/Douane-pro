@@ -1,0 +1,259 @@
+4412.41.00.00 --       Ayant au moins un pli extérieur en bois     tropicaux
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4412.42.00.00 --        Autres, ayant au moins un pli extérieur en bois    autres que de conifères
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4412.49.00.00 --        Autres, ayant les deux plis extérieurs en bois de  conifères
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-         À âme panneautée, lattée ou lamellée :
+4412.51.00.00 --       Ayant au moins un pli extérieur en bois   tropicaux
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4412.52.00.00 --       Autres, ayant au moins un pli extérieur en bois    autres que de conifères
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4412.59.00.00 --       Autres, ayant les deux plis extérieurs en bois de    conifères
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4412.91.00.00 --       Ayant au moins un pli extérieur en bois    tropicaux 
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4412.92.00.00 --      Autres, ayant au moins un pli extérieur en  bois autres que de conifères 
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4412.99.00.00 --      Autres, ayant les deux plis extérieurs de bois de     conifères
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.13
+4413.00.00.00 Bois dits «densifiés», en blocs, planches, lames ou profilés.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.14 Cadres en bois pour tableaux, photographies, miroirs ou objets similaires.
+4414.10.00.00 -           En bois tropicaux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4414.90.00.00 -           Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.15 Caisses, caissettes, cageots, cylindres et emballages similaires, en bois;
+tambours (tourets) pour câbles, en bois; palettes simples, palettes-caisses et
+autres plateaux de chargement, en bois; rehausses de palettes en bois.
+4415.10.00.00 - Caisses, caissettes, cageots, cylindres et emballages similaires; tambours
+(tourets) pour câbles
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4415.20.00.00 - Palettes simples, palettes-caisses et autres plateaux de chargement; rehausses
+de palettes
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.16
+4416.00.00.00 Futailles, cuves, baquets et autres ouvrages de tonnellerie et leurs parties, en
+bois, y compris les merrains.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.17
+4417.00.00.00 Outils, montures et manches d'outils, montures de brosses, manches de balais
+ou de brosses, en bois; formes, embauchoirs et tendeurs pour chaussures, en
+bois.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.18 Ouvrages de menuiserie et pièces de charpente pour construction, y compris les
+panneaux cellulaires, les panneaux assemblés pour revêtement de sol et les
+bardeaux («shingles» et «shakes»), en bois.
+- Fenêtres, portes-fenêtres et leurs cadres et chambranles
+4418.11.00.00 --       En bois tropicaux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.19.00.00 --       Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Portes et leurs cadres, chambranles et seuils
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.21.00.00 --       En bois tropicaux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.29.00.00 --       Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.30.00.00 -         Poteaux et poutres autres que les produits des  n°s  4418.81 à 4418.89
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.40.00.00 - Coffrages pour le bétonnage
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.50.00.00 - Bardeaux («shingles» et «shakes»)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Panneaux assemblés pour revêtement de sol :

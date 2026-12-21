@@ -1,0 +1,100 @@
+6405.20.10.00 -- Présentées entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6405.20.90.00 -- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6405.90.10.00 -- Présentées entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6405.90.90.00 -- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+64.06 Parties de chaussures (y compris les dessus même fixés à des semelles autres
+que les semelles extérieures); semelles intérieures amovibles, talonnettes et
+articles similaires amovibles; guêtres, jambières et articles similaires, et leurs
+parties.
+6406.10.00.00 - Dessus de chaussures et leurs parties, à l'exclusion des contreforts et bouts
+durs
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6406.20.00.00 - Semelles extérieures et talons, en caoutchouc ou en matière plastique
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6406.90.10.00 -- Jambières, guêtres et articles similaires et leurs parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6406.90.20.00 -- Assemblages formés de dessus de chaussures fixés aux semelles premières
+en toutes matières autres que le métal
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6406.90.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

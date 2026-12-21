@@ -1,0 +1,272 @@
+15
+
+1511.90.99.00
+
+Autres
+
+35
+
+20
+
+130
+
+35
+
+35
+
+35
+
+FT
+
+Z7
+
+1704.90.00.00
+
+1905.31.00.00
+
+Autres
+
+35
+
+20
+
+20
+
+25
+
+30
+
+35
+
+Biscuits additionnés d'édulcorants
+
+55
+
+20
+
+20
+
+25
+
+30
+
+35
+
+RE
+
+2002.90.20.00
+
+Concentrés de tomates
+
+35
+
+conditionnés pour la vente au détail
+
+20
+
+20
+
+ls
+
+‘30
+
+35
+
+IE
+
+2828.90.10.00
+
+Hypochlorite de sodium (eau de
+javel)
+
+20
+
+10
+
+10
+
+13
+
+17
+
+20
+
+LS
+
+3101.00.00.00
+
+Engrais d'origine animale ou
+végétale même mélangés entre
+eux où traités
+
+21
+
+22
+
+3102.40.00.00
+
+Mélange de nitrate d'ammonium et
+de carbonate de calcium ou
+d'autres matières inorganiques
+
+3102.80.00.00
+
+- Mélanges d'urée et de nitrate
+d'ammonium en solutions
+
+23
+
+3105.20.00.00
+
+- Engrais minéraux ou chimiques
+contenant les trois éléments
+fertilisants : Azote, phosphore et
+potassium
+
+IE
+
+25
+
+3105.51.00.00
+
+3105.59.00.00
+
+-- Contenant des nitrates et des
+phosphates
+
+-- Autres
+
+26
+
+27
+
+3105.60.00.00
+
+- Engrais minéraux ou chimiques
+contenant
+
+3105.90.00.00
+
+- Autres
+
+28
+
+3402.11.10.00
+
+Agents de surface organiques
+
+(anioniques) Conditionnés pour la
+vente au détail
+
+35
+
+10
+
+20
+
+25
+
+30
+
+35
+
+29
+
+3402.12.10.00
+
+Agents de surface organiques
+
+(cationiques) Conditionnés pour la
+vente au détail
+
+35
+
+10
+
+20
+
+25
+
+30
+
+35
+
+30
+
+3402.13.10.00
+
+Agents de surface organiques
+
+(non-ioniques) Conditionnés pour
+la vente au détail
+
+35
+
+10
+
+20
+
+25
+
+30
+
+35
+
+| 31
+
+32
+
+3402.19.10.00
+
+Autres Agents de surface
+
+organiques Conditionnés pour la
+vente au détail
+
+35
+
+10
+
+20
+
+25
+
+30
+
+35
+
+3402.20.00.00
+
+Autres préparations Conditionnés
+pour la vente au détail
+
+35
+
+20
+
+20
+
+25
+
+30
+
+35
+
+33
+
+3808.59.19.00
+
+Autres
+
+20
+
+(e)
+
+5
+
+10
+
+15
+
+20
+

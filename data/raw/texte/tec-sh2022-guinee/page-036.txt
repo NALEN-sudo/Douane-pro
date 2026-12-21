@@ -1,0 +1,123 @@
+0506.10.00.00 - Osséine et os acidulés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0506.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+05.07 Ivoire, écaille de tortue, fanons (y compris les barbes) de baleine ou d'autres
+mammifères marins, cornes, bois, sabots, ongles, griffes et becs, bruts ou
+simplement préparés, mais non découpés en forme; poudres et déchets de ces
+matières.
+- Ivoire; poudre et déchets d'ivoire :
+0507.10.10.00 -- Défenses d'éléphants
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+0507.10.90.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+0507.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+05.08
+0508.00.00.00 Corail et matières similaires, bruts ou simplement préparés, mais non autrement
+travaillés; coquilles et carapaces de mollusques, de crustacés ou d'échinodermes
+et os de seiches, bruts ou simplement préparés, mais non découpés en forme,
+leurs poudres et leurs déchets.
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+[05.09]
+05.10
+0510.00.00.00 Ambre gris, castoréum, civette et musc; cantharides; bile, même séchée; glandes
+et autres substances d'origine animale utilisées pour la préparation de produits
+pharmaceutiques, fraîches, réfrigérées, congelées ou autrement conservées de
+façon provisoire.
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+05.11 Produits d'origine animale, non dénommés ni compris ailleurs; animaux morts
+des Chapitres 1 ou 3, impropres à l'alimentation humaine.
+0511.10.00.00 - Sperme de taureaux
+1
+-
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+0511.91.00.00 -- Produits de poissons ou de crustacés, mollusques ou autres invertébrés 1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+0511.99.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+TVA
+PC
+AC
+DFE **
+DD
+RTL
+Us
+DROITS ET TAXES
+CA
+ ENTREE
+ Cat.

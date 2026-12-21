@@ -1,0 +1,169 @@
+3402.50.00.00 -        Préparations conditionnées pour la vente au détail
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3402.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+34.03 Préparations lubrifiantes (y compris les huiles de coupe, les préparations pour le
+dégrippage des écrous, les préparations antirouille ou anticorrosion et les
+préparations pour le démoulage, à base de lubrifiants) et préparations des types
+utilisés pour l'ensimage des matières textiles, l'huilage ou le graissage du cuir,
+des pelleteries ou d'autres matières, à l'exclusion de celles contenant comme
+constituants de base 70 % ou davantage en poids d'huiles de pétrole ou de
+minéraux bitumineux.
+- Contenant des huiles de pétrole ou de minéraux bitumineux :
+3403.11.00.00 -- Préparations pour le traitement des matières textiles, du cuir, des pelleteries ou
+d'autres matières
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3403.19.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3403.91.00.00 -- Préparations pour le traitement des matières textiles, du cuir, des pelleteries ou 2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3403.99.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+34.04 Cires artificielles et cires préparées.
+3404.20.00.00 - De poly(oxyéthylène) (polyéthylène glycol)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3404.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+34.05 Cirages et crèmes pour chaussures, encaustiques, brillants pour carrosseries,
+verre ou métaux, pâtes et poudres à récurer et préparations similaires, (même
+sous
+forme
+de
+papier,
+ouates,
+feutres,
+nontissés,
+matière
+plastique
+ou
+caoutchouc alvéolaires, imprégnés, enduits ou recouverts de ces préparations), à
+l'exclusion des cires du n° 34.04.
+3405.10.00.00 - Cirages, crèmes et préparations similaires pour chaussures ou pour cuir
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3405.20.00.00 - Encaustiques et préparations similaires pour l'entretien des meubles en bois,
+des parquets ou d'autres boiseries
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3405.30.00.00 - Brillants et préparations similaires pour carrosseries, autres que les brillants
+pour métaux
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3405.40.00.00 - Pâtes, poudres et autres préparations à récurer
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3405.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+34.06
+3406.00.00.00 Bougies, chandelles, cierges et articles similaires.
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+34.07
+DD
+RTL
+AC
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DFE **
+PC
+CA
+TVA

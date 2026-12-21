@@ -1,0 +1,98 @@
+0407.29.00.00 -- Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0407.90.00.00 - Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+04.08 Œufs d'oiseaux, dépourvus de leurs coquilles, et jaunes d'œufs, frais, séchés,
+cuits à l'eau ou à la vapeur, moulés, congelés ou autrement conservés, même
+additionnés de sucre ou d'autres édulcorants.
+- Jaunes d'œufs :
+0408.11.00.00 -- Séchés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0408.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+0408.91.00.00 -- Séchés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0408.99.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+04.09 Miel naturel.
+0409.00.00.00 Miel naturel.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+04.10 Insectes et autres produits comestibles d’origine animale, non dénommés ni compris
+ailleurs. 
+0410.10.00.00 -       Insectes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0410.90.00.00 -       Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

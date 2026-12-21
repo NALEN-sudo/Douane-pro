@@ -1,0 +1,254 @@
+7403.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Alliages de cuivre :
+7403.21.00.00 -- A base de cuivre-zinc (laiton)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7403.22.00.00 -- A base de cuivre-étain (bronze)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7403.29.00.00 -- Autres alliages de cuivre (à l'exception des alliages mères du n° 74.05)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.04
+7404.00.00.00 Déchets et débris de cuivre.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.05
+7405.00.00.00 Alliages mères de cuivre.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.06 Poudres et paillettes de cuivre.
+7406.10.00.00 - Poudres à structure non lamellaire
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7406.20.00.00 - Poudres à structure lamellaire; paillettes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.07 Barres et profilés en cuivre.
+7407.10.00.00 - En cuivre affiné
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En alliages de cuivre :
+7407.21.00.00 -- A base de cuivre-zinc (laiton)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7407.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.08 Fils de cuivre.
+- En cuivre affiné :
+7408.11.00.00 -- Dont la plus grande dimension de la section transversale excède 6 mm
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7408.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En alliages de cuivre :
+7408.21.00.00 -- A base de cuivre-zinc (laiton)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7408.22.00.00 -- A base de cuivre-nickel (cupronickel) ou de cuivre-nickel-zinc (maillechort)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7408.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.09 Tôles et bandes en cuivre, d'une épaisseur excédant 0,15 mm.
+- En cuivre affiné :
+7409.11.00.00 -- Enroulées
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7409.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En alliages à base de cuivre-zinc (laiton) :
+7409.21.00.00 -- Enroulées
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7409.29.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En alliages à base de cuivre-étain (bronze) :
+7409.31.00.00 -- Enroulées
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7409.39.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7409.40.00.00 - En alliages à base de cuivre-nickel (cupronickel) ou de cuivre-nickel-zinc
+(maillechort)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7409.90.00.00 - En autres alliages de cuivre
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

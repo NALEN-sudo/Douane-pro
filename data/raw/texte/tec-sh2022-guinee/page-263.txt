@@ -1,0 +1,103 @@
+6507.00.00.00 Bandes pour garniture intérieure, coiffes, couvre-coiffures, carcasses, visières et
+jugulaires pour la chapellerie.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1.-
+a)les cannes-mesures et similaires (n° 90.17);
+b)les cannes-fusils, cannes-épées, cannes plombées et similaires (Chapitre 93);
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+66.01 Parapluies, ombrelles et parasols (y compris les parapluies-cannes, les parasols
+de jardin et articles similaires).
+6601.10.00.00 - Parasols de jardin et articles similaires
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6601.91.00.00 -- A mât ou manche télescopique
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6601.99.00.00 -- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+66.02
+6602.00.00.00 Cannes, cannes-sièges, fouets, cravaches et articles similaires.
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+66.03 Parties, garnitures et accessoires pour articles des n°s 66.01 ou 66.02.
+6603.20.00.00 - Montures assemblées, même avec mâts ou manches, pour
+parapluies,
+ombrelles ou parasols
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6603.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________
+PC
+RTL
+TVA
+ Cat.
+AC
+CA
+Notes.
+fouets, cravaches et leurs parties
+Chapitre 66
+ ENTREE
+Parapluies, ombrelles, parasols, cannes, cannes-sièges,
+c)les articles du Chapitre 95 (les parapluies et ombrelles manifestement destinés à l'amusement des enfants, par exemple).
+Le présent Chapitre ne comprend pas :
+Le n° 66.03 ne comprend pas les fournitures en matières textiles, les fourreaux, les couvertures, glands, dragonnes et similaires, en toutes matières, pour articles des 
+n°s 66.01 ou 66.02.  Ces accessoires sont classés séparément, même lorsqu'ils sont présentés avec les articles auxquels ils sont destinés, mais non montés sur ces 
+articles.
+Us
+DD
+DFE **
+DROITS ET TAXES

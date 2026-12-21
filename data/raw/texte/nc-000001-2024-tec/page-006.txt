@@ -1,0 +1,23 @@
+\l W
+
+40 | 7606.12.10.00 | Tôles en aluminium ondulées 20 | 20 10
+61 | 7606.91.10.00 | --- Ondulées 20 20 10
+62 | 7606.92.10.00 | Tôles ondulées en alliages d'aluminium 20 20 10
+63 | 8716.80.21.00 | Brouettes 20 20 10
+64 | 8716.80.29.00 | --- Autres 20 20 10
+65 | 9401.80.00.00 | Autres sièges 20 20 10
+66 | 9403.70.90.00 | Autres meubles en matières plastiques 20 20 10
+67 | 9403.82.00.00 | -- Meubles en bambou 20 20 10
+68 | 9403.83.00.00 | -- Meubles en rotin 20 20 10
+69 | 9403.89.00.00 | Autres meubles 20 20 10
+70 | 9404.21.00.00 | -- Matelas en caoutchoucs alvéolaire ou en
+
+matières plastiques alvéolaires, recouverts OÙ 20 20 10
+
+non
+71 | 9404.29.00.00 | -- Matelas en auires matières 20 20 10
+79 | 9619.00.21.00 | -- Couches ef langes 20 20 10
+73 | 9619.00.22.00 | -- Couches pour adultes 20 20 10
+74 | 9619.00.29.00 | -- Autres 20 20 10
+
+Page 10/10

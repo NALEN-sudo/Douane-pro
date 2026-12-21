@@ -1,0 +1,246 @@
+8419.89.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8419.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.20 Calandres et laminoirs, autres que pour les métaux ou le verre, et cylindres pour
+ces machines.
+8420.10.00.00 - Calandres et laminoirs
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8420.91.00.00 -- Cylindres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8420.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.21 Centrifugeuses, y compris les essoreuses centrifuges; appareils pour la filtration
+ou l'épuration des liquides ou des gaz.
+- Centrifugeuses, y compris les essoreuses centrifuges :
+8421.11.00.00 -- Ecrémeuses
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8421.12.00.00 -- Essoreuses à linge
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8421.19.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Appareils pour la filtration ou l'épuration des liquides :
+-- Pour la filtration ou l'épuration des eaux :
+8421.21.10.00 --- A usage domestique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8421.21.90.00 --- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Pour la filtration ou l'épuration des boissons autres que l'eau :
+8421.22.10.00 --- A usage domestique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8421.22.90.00 --- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8421.23.00.00 -- Pour la filtration des huiles minérales dans les moteurs à allumage par
+étincelles ou par compression
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8421.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Appareils pour la filtration ou l'épuration des gaz :
+8421.31.00.00 -- Filtres d'entrée d'air pour moteurs à allumage par étincelles ou par compression
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8421.32.00.00
+--
+Convertisseurs catalytiques et filtres à particules,
+même combinés, pour
+l’épuration ou la filtration des gaz d'échappement des moteurs à allumage par étincelles
+ou par compression
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8421.39.10.00 --- Filtres pour réfrigérateurs et congélateurs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8421.39.90.00 --- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8421.91.00.00 -- De centrifugeuses, y compris d'essoreuses centrifuges
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8421.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.22 Machines à laver la vaisselle; machines et appareils servant à nettoyer ou à
+sécher les bouteilles ou autres récipients; machines et appareils à remplir,
+fermer, boucher ou étiqueter les bouteilles, boîtes, sacs ou autres contenants;
+machines et appareils à capsuler les bouteilles, pots, tubes et contenants
+analogues; autres machines et appareils à empaqueter ou à emballer les
+marchandises (y compris les machines et appareils à emballer sous film
+thermorétractable); machines et appareils à gazéifier les boissons.
+- Machines à laver la vaisselle :
+8422.11.00.00 -- De type ménager
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8422.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

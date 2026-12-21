@@ -1,0 +1,98 @@
+2526.20.00.00 - Broyés ou pulvérisés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[25.27]
+25.28
+2528.00.00.00 Borates naturels et leurs concentrés (même calcinés), à l'exclusion des borates
+extraits des saumures naturelles; acide borique naturel titrant au maximum 85 %
+de H3BO3 sur produit sec.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.29 Feldspath; leucite; néphéline et néphéline syénite; spath fluor.
+2529.10.00.00 - Feldspath
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Spath fluor :
+2529.21.00.00 -- Contenant en poids 97 % ou moins de fluorure de calcium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2529.22.00.00 -- Contenant en poids plus de 97 % de fluorure de calcium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2529.30.00.00 - Leucite; néphéline et néphéline syénite
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.30 Matières minérales non dénommées ni comprises ailleurs.
+2530.10.00.00 - Vermiculite, perlite et chlorites, non expansées
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2530.20.00.00 - Kiésérite, epsomite (sulfates de magnésium naturels)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2530.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

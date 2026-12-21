@@ -1,0 +1,124 @@
+3827.51.00.00 --       Contenant du trifluorométhane (HFC-23)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.59.00.00 --       Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Contenant d’autres hydrofluorocarbures (HFC)
+mais ne contenant pas de
+chlorofluorocarbures(CFC) ou d’hydrochlorofluorocarbures   (HCFC) :
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.61.00.00 --       Contenant en masse 15 % ou plus de      1,1,1-trifluoroéthane (HFC-143a)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.62.00.00
+--
+Autres, non mentionnés dans la sous-position
+ci-dessus, contenant en masse 55
+% ou plus de pentafluoroéthane (HFC-125) mais ne contenant pas de dérivés fluorés
+non saturés des  hydrocarbures acycliques (HFO)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.63.00.00 --
+Autres, non mentionnés dans les sous-positions ci-dessus, contenant en masse 40
+% ou plus de    pentafluoroéthane (HFC-125)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.64.00.00
+--
+Autres, non mentionnés dans les sous-positions
+ci-dessus, contenant en masse 30
+% ou plus de
+1,1,1,2-tétrafluoroéthane (HFC-134a) mais necontenant pas de dérivés
+fluorés non saturés des hydrocarbures acycliques (HFO)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.65.00.00
+--
+Autres, non mentionnés dans les sous-positions ci-dessus, contenant en masse 20
+% ou plus de
+difluorométhane (HFC-32) et 20 % ou plus depentafluoroéthane (HFC-
+125)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.68.00.00 --
+Autres, non mentionnés dans les sous-positions
+ci-dessus, contenant des
+substances des n°s 2903.41 à 2903.48
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.69.00.00 --      Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.90.00.00 -       Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

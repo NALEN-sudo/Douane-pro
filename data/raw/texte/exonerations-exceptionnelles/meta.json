@@ -1,0 +1,36 @@
+{
+ "source": "documents/official/exonerations/exonerations-exceptionnelles.pdf",
+ "sha256": "a432fae0285f290f5902b2bb8257bdeda95981eeb2510c788f4245ee645cecab",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 75.5,
+   "caracteres": 1796
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 81.8,
+   "caracteres": 2936
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 86.8,
+   "caracteres": 3058
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 88.5,
+   "caracteres": 3297
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 86.8,
+   "caracteres": 3034
+  }
+ ]
+}

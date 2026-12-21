@@ -1,0 +1,54 @@
+{
+ "source": "documents/official/procedures/dde-ddi.pdf",
+ "sha256": "52e3b5ba6b2c49d07631727d1aa0b7b51e89c07fb67832724f383a864d52c514",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 81.5,
+   "caracteres": 1440
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 89.6,
+   "caracteres": 1404
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 81.5,
+   "caracteres": 1087
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 83.0,
+   "caracteres": 976
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 88.3,
+   "caracteres": 2075
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 86.9,
+   "caracteres": 2074
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 86.2,
+   "caracteres": 2040
+  },
+  {
+   "page": 8,
+   "methode": "ocr",
+   "confiance": 89.2,
+   "caracteres": 1099
+  }
+ ]
+}

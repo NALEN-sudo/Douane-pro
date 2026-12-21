@@ -1,0 +1,265 @@
+- Harengs (Clupea harengus, Clupea pallasii ), anchois (Engraulis spp .), sardines
+(Sardina pilchardus, Sardinops spp .), sardinelles (Sardinella spp .), sprats ou
+esprots
+(Sprattus
+sprattus ),
+maquereaux
+(Scomber
+scombrus,
+Scomber
+australasicus, Scomber japonicus ), maquereaux indo-pacifiques (Rastrelliger 
+spp .), thazards (Scomberomorus spp .), chinchards (Trachurus spp .), carangues
+(Caranx
+spp .),
+mafous
+(Rachycentron
+canadum ),
+castagnoles
+argentées
+(Pampus spp. ) balaous du Pacifique (Cololabis saira ), comètes (Decapterus 
+spp .)
+capelans
+(Mallotus
+villosus ),
+espadons
+(Xiphias
+gladius ),
+thonines
+orientales (Euthynnus affinis ), bonites (Sarda spp .), makaires, marlins, voiliers
+(Istiophoridae ), à l'exclusion des abats de poissons comestibles des nos 0302.91
+à 0302.99:
+0302.41.00.00 -- Harengs (Clupea harengus, Clupea pallasii )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.42.00.00 -- Anchois (Engraulis spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.43.00.00 -- Sardines (Sardina pilchardus, Sardinops spp .), sardinelles (Sardinella spp .), 
+sprats ou esprots (Sprattus sprattus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.44.00.00 -- Maquereaux (Scomber scombrus, Scomber australasicus, Scomber japonicus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.45.00.00 -- Chinchards (Trachurus spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.46.00.00 -- Mafous (Rachycentron canadum )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.47.00.00 -- Espadons (Xiphias gladius )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0302.49.00.00 --  Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Poissons des familles Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae,
+Melanonidae, Merlucciidae, Moridae et Muraenolepididae , à l‟exclusion des abats
+de poissons comestibles des nos 0302.91 à 0302.99 :
+0302.51.00.00 -- Morues (Gadus morhua, Gadus ogac, Gadus macrocephalus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.52.00.00 -- Eglefins (Melanogrammus aeglefinus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.53.00.00 -- Lieus noirs (Pollachius virens )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.54.00.00 -- Merlus (Merluccius spp., Urophycis spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.55.00.00 -- Lieus d‟Alaska (Theragra chalcogramma )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.56.00.00 -- Merlans bleus (Micromesistius poutassou, Micromesistius australis )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.59.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Tilapias (Oreochromis spp .), siluridés (Pangasius spp., Silurus spp., Clarias
+spp., Ictalurus spp. ), carpes (Cyprinus spp., Carassius spp., Ctenopharyngodon
+idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla
+catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama
+spp .), anguilles (Anguilla spp .), perches du Nil (Lates niloticus ) et poissons tête
+de serpent (Channa spp .), à l'exclusion des abats de poissons comestibles des
+nos 0302.91 à 0302.99 :
+0302.71.00.00 -- Tilapias (Oreochromis spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.72.00.00 -- Siluridés (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.73.00.00 --
+Carpes
+(Cyprinus
+spp.,
+Carassius
+spp.,
+Ctenopharyngodon
+idellus,
+Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla,
+Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.74.00.00 -- Anguilles (Anguilla spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.79.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CA
+DFE **
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+RTL
+AC
+TVA
+PC

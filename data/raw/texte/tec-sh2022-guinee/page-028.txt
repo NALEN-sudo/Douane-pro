@@ -1,0 +1,318 @@
+03.06 Crustacés, même décortiqués, vivants, frais,     réfrigérés, congelés, séchés, salés ou 
+en saumure; crustacés, même décortiqués, fumés, même cuits avant ou pendant le 
+fumage; crustacés non      décortiqués, cuits à l’eau ou à la vapeur, même réfrigérés, 
+congelés, séchés, salés ou en saumure.
+- Congelés :
+0306.11.00.00 -- Langoustes (Palinurus spp., Panulirus spp., Jasus spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.12.00.00 -- Homards (Homarus spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.14.00.00 -- Crabes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.15.00.00 -- Langoustines (Nephrops norvegicus )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.16.00.00 -- Crevettes d‟eau froide (Pandalus spp., Crangon crangon )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.17.00.00 -- Autres crevettes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Vivants, frais ou réfrigérés :
+0306.31.00.00 -- Langoustes (Palinurus spp., Panulirus spp., Jasus spp. )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.32.00.00 -- Homards (Homarus spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.33.00.00 -- Crabes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.34.00.00 -- Langoustines (Nephrops norvegicus )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.35.00.00 -- Crevettes d‟eau froide (Pandalus spp., Crangon crangon )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.36.00.00 -- Autres crevettes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.39.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Autres :
+0306.91.00.00 --  Langoustes (Palinurus spp., Panulirus spp., Jasus spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.92.00.00 --  Homards (Homarus spp .)  
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.93.00.00 -- Crabes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0306.94.00.00 -- Langoustines (Nephrops norvegicus )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.95.00.00 -- Crevettes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0306.99.00.00 -- Autres 
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+03.07 Mollusques, même séparés de leur coquille, vivants, frais, réfrigérés, congelés, 
+séchés, salés ou en saumure; mollusques, même décortiqués, fumés, même cuits 
+avant ou pendant le fumage. 
+- Huîtres :
+0307.11.00.00 -- Vivantes, fraîches ou réfrigérées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.12.00.00 --  Congelées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Coquilles St Jacques et autres mollusques de   la famille Pectinidae :
+0307.21.00.00 -- Vivants, frais ou réfrigérés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.22.00.00 --  Congelés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Moules (Mytilus spp., Perna spp .) :
+0307.31.00.00 -- Vivantes, fraîches ou réfrigérées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.32.00.00 --  Congelées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.39.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+RTL
+AC
+CA
+DFE **
+TVA
+PC

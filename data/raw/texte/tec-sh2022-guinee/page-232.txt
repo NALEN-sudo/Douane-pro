@@ -1,0 +1,190 @@
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+57.01 Tapis en matières textiles, à points noués ou enroulés, même confectionnés.
+5701.10.00.00 - De laine ou de poils fins
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5701.90.00.00 - D'autres matières textiles
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+57.02 Tapis et autres revêtements de sol en matières textiles, tissés, non touffetés ni
+floqués, même confectionnés, y compris les tapis dits «Kelim» ou «Kilim»,
+«Schumacks» ou «Soumak», «Karamanie» et tapis similaires tissés à la main.
+5702.10.00.00 - Tapis dits «Kelim» ou «Kilim», «Schumacks» ou «Soumak», «Karamanie» et
+tapis similaires tissés à la main
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5702.20.00.00 - Revêtements de sol en coco
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres, à velours, non confectionnés :
+5702.31.00.00 -- De laine ou de poils fins
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5702.32.00.00 -- De matières textiles synthétiques ou artificielles
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5702.39.00.00 -- D'autres matières textiles
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres, à velours, confectionnés :
+5702.41.00.00 -- De laine ou de poils fins
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5702.42.00.00 -- De matières textiles synthétiques ou artificielles
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5702.49.00.00 -- D'autres matières textiles
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5702.50.00.00 - Autres, sans velours, non confectionnés
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres, sans velours, confectionnés :
+5702.91.00.00 -- De laine ou de poils fins
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5702.92.00.00 -- De matières textiles synthétiques ou artificielles
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5702.99.00.00 -- D'autres matières textiles
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+57.03 Tapis et autres revêtements de sol en matières
+textiles (y compris le gazon),
+touffetés, même confectionnés.
+5703.10.00.00 - De laine ou de poils fins
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- De nylon ou d'autres polyamides
+5703.21.00.00 --      Gazon
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5703.29.00.00 --      Autres
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- D'autres matières textiles synthétiques ou de matières textiles artificielles
+5703.31.00.00 --       Gazon
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5703.39.00.00 --       Autres
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+PC
+ ENTREE
+Chapitre 57
+DFE **
+TVA
+Us
+DROITS ET TAXES
+CA
+ Cat.
+AC
+Notes.
+Le présent Chapitre ne couvre pas les thibaudes.
+DD
+RTL
+Tapis et autres revêtements de sol en matières textiles
+_________________
+Dans ce Chapitre, on entend par tapis et autres revêtements de sol en matières textiles tout revêtement de sol dont la face en matière textile se trouve sur le dessus 
+lorsque celui-ci est posé.  Sont couverts également les articles qui possèdent les caractéristiques des revêtements de sol en matières textiles, mais qui sont utilisés à 
+d'autres fins

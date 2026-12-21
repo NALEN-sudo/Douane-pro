@@ -1,0 +1,36 @@
+{
+ "source": "documents/official/regimes/entrepot-industriel.pdf",
+ "sha256": "6ea3c37aa15c33f2ffe7a00bf9f812d38a4335e1548b003e36ac25b76fb471fd",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 87.4,
+   "caracteres": 1497
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 91.1,
+   "caracteres": 2137
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 92.8,
+   "caracteres": 2474
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 93.5,
+   "caracteres": 2543
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 90.6,
+   "caracteres": 1556
+  }
+ ]
+}

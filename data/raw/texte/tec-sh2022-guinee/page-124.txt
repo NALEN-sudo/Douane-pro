@@ -1,0 +1,283 @@
+2933.72.00.00 -- Clobazam (DCI) et méthyprylone (DCI)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2933.79.00.00 -- Autres lactames
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2933.91.00.00 -- Alprazolam (DCI), camazépam (DCI), chlordiazépoxide (DCI), clonazépam 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2933.92.00.00 -- Azinphos-méthyl (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2933.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.34 Acides nucléiques et leurs sels, de constitution chimique définie ou non; autres
+composés hétérocycliques.
+2934.10.00.00 - Composés dont la structure comporte un cycle thiazole (hydrogéné ou non) non 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2934.20.00.00 - Composés comportant une structure à cycles benzothiazole (hydrogénés ou
+)
+d
+i
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2934.30.00.00 - Composés comportant une structure à cycles phénothiazine (hydrogénés ou 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2934.91.00.00 -- Aminorex (DCI), brotizolam (DCI), clotiazépam (DCI), cloxazolam (DCI),
+dextromoramide (DCI), haloxazolam (DCI), kétazolam (DCI), mésocarb (DCI),
+oxazolam (DCI), pémoline (DCI), phendimétrazine (DCI), phenmétrazine (DCI) et
+sufentanil (DCI); sels de ces produits
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2934.92.00.00 --       Autres fentanyls et leurs dérivés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2934.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.35 Sulfonamides.
+2935.10.00.00 - N-Méthylperfluorooctane sulfonamide
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2935.20.00.00 - N-Ethylperfluorooctane sulfonamide
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2935.30.00.00 - N-Ethyl-N-(2-hydroxyéthyl) perfluorooctane sulfonamide
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2935.40.00.00 - N-(2-Hydroxyéthyl)-N-méthylperfluorooctane sulfonamide
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2935.50.00.00 - Autres perfluorooctane sulfonamides
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2935.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+XI.- PROVITAMINES, VITAMINES ET HORMONES
+29.36 Provitamines et vitamines, naturelles ou reproduites par synthèse (y compris les
+concentrats naturels), ainsi que leurs dérivés utilisés principalement en tant que
+vitamines, mélangés ou non entre eux, même en solutions quelconques.
+- Vitamines et leurs dérivés, non mélangés :
+2936.21.00.00 -- Vitamines A et leurs dérivés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2936.22.00.00 -- Vitamine B1 et ses dérivés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2936.23.00.00 -- Vitamine B2 et ses dérivés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2936.24.00.00 -- Acide D- ou DL-pantothénique (vitamine B5)  et ses dérivés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2936.25.00.00 -- Vitamine B6 et ses dérivés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2936.26.00.00 -- Vitamine B12 et ses dérivés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2936.27.00.00 -- Vitamine C et ses dérivés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2936.28.00.00 -- Vitamine E et ses dérivés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2936.29.00.00 -- Autres vitamines et leurs dérivés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2936.90.00.00 - Autres, y compris les concentrats naturels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

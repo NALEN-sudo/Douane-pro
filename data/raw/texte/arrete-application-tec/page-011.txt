@@ -1,0 +1,41 @@
+Liste B
+
+Liste des produits passibles de la TAI durant la période
+
+transitoire
+No. Nomenclature | Désignation du produit DFI | DFI | Taux | Taux | Taux | Taux
+Ordre TEC [TN TAI |TAI |TAI |TAI
+2017 | 2018 | 2019 | 2020
+Ÿ -- Huiles de beurre et matières 5 20 | 15 10 5 0
+nt 0405.90.10.00 grasses de beurre
+2 ! |0902.10.00.00 | Thé vert 1021202107 4 0
+3 2710.12.40.00 | Super carburant 10 20 |10 10 10 (0)
+4 … |2710.12.50.00 | Essence d'Auto ordinaire 10 20 |10 10 10 ()
+5 -h 2710.19.12.00 | Pétrole lampant 05 202015 15 d5 (0)
+6 -{\ |2710.19.19.00 | Autres (huiles moyennes) 102 20%1M0 110, |40 |0
+7 -) |2710.19.21.00 | Gas-oil 10 20 |10 10 10 (e]
+8 .{, |2710.19.32.00 Huiles lubrifiantes pour frein 10 20110 10 10 0
+hydraulique
+9 -N|2710.19.33.00 | graisse 10 20210 10 10 (e]
+10 :n |2710.19.39.10 | Huiles de moteur à deuxtemps | 10 20 |10 10 10 0
+11 ‘ |2710.19.39.90 | Autres huiles lubrifiantes 10 200 10 10 0
+42 2710.20.00.00 | Huiles de pétrole ou de 10 20110 10 10 0
+] minéraux bitumineux et
+préparations non dénommées
+| ni comprises ailleurs.
+132 2710.91.00.00 | Déchets d'huile. 10 20%,"10 10 10 0
+14 :° | 2710.99.00.00 | Autres de déchets 10 20 |10 10 10 ()
+15 Tuyaux, gaines et accessoires de 5 20 | 15 10 5 0
+-5 |6811.40.10.00 tuyauterie
+16 7020.00.10.00 Flotteurs pour filets de pêche 5 20 | 15 10 5 0
+17 N 7606.91.91.00 | Tôles peintes, revêtues ou 5 200 10 5 0)
+vernies
+18 :; 7606.92.91.00 | Tôles peintes, revêtues ou 5 2015 10 5 0
+ke: vernies en alliages d'aluminium
+
+19 r 7806.00.20.00 Lests pour filets de pêches 5 20 |15 10 5 0
+20 P 8105.90.00.00 Autres (mattes de cobalt) 5 20 IILS 10 5 0
+DT 47 8414.80.10.00 Compresseurs d'air industriels 5 20 | 15 10 5 0
+
+22 r, | 8418.99.00.00 Autres 5 20 IULS 10 5 0
+

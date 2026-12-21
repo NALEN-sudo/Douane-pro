@@ -1,0 +1,137 @@
+Sb  Antimoine 0,005
+Sn  Etain 0,005
+Zn  Zinc 0,002
+Autres (Te, par 0,001
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+78.01 Plomb sous forme brute.
+7801.10.00.00 - Plomb affiné
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7801.91.00.00 -- Contenant de l'antimoine comme autre élément prédominant en poids
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7801.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+78.02
+7802.00.00.00 Déchets et débris de plomb.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[78.03]
+78.04 Tôles, feuilles et bandes, en plomb; poudres et paillettes de plomb.
+- Tôles, feuilles et bandes :
+7804.11.00.00 -- Feuilles et bandes, d'une épaisseur n'excédant pas 0,2 mm (support non
+compris)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7804.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7804.20.00.00 - Poudres et paillettes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[78.05]
+78.06 Autres ouvrages en plomb.
+7806.00.10.00 - Barres, tringles, profiles et fils
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7806.00.20.00 - Lests pour filets de pêche
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7806.00.90.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1.-
+a) Zinc non allié
+PC
+RTL
+_________________
+TVA
+Us
+DROITS ET TAXES
+Chapitre 79
+DD
+CA
+Zinc et ouvrages en zinc
+_________________
+DFE **
+ ENTREE
+AC
+ Cat.
+Note de sous-positions.
+Dans ce Chapitre, on entend par :
+le métal contenant au moins 97,5 % en poids de zinc.

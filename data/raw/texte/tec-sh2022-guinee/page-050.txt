@@ -1,0 +1,181 @@
+10.06 Riz.
+- Riz en paille (riz paddy) :
+1006.10.10.00 -- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1006.10.90.00 -- Autres
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1006.20.00.00 - Riz décortiqué (riz cargo ou riz brun)
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Riz semi-blanchi ou blanchi, même poli ou glacé :
+1006.30.10.00 -- En emballage immédiat de plus de 5kg ou en vrac
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+1006.30.90.00 -- En emballage immédiat de 5kg ou moins
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1006.40.00.00 - Riz en brisures
+2
+kg
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+10.07 Sorgho à grains.
+1007.10.00.00 - De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1007.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+10.08 Sarrasin, millet et alpiste; autres céréales.
+1008.10.00.00 - Sarrasin
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Millet :
+1008.21.00.00 -- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1008.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1008.30.00.00 - Alpiste
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1008.40.00.00 - Fonio (Digitaria spp.)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1008.50.00.00 - Quinoa (Chenopodium quinoa)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1008.60.00.00 - Triticale
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1008.90.00.00 - Autres céréales
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+DFE **
+RTL
+AC
+TVA
+PC
+DD
+CA
+ ENTREE
+Us
+DROITS ET TAXES
+ Cat.

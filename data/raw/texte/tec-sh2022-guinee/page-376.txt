@@ -1,0 +1,218 @@
+- Autres véhicules, équipés à la fois, pour la
+propulsion, d’un moteur à piston à
+allumage par compression (diesel ou semi-diesel) et d’un moteur électrique, autres que
+ceux
+pouvant être chargés en se branchant à une source externe d’alimentation
+électrique :
+-- Neufs :
+8703.50.11.00 --- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.50.19.00 --- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.50.20.00 -- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%
+-
+Autres véhicules, équipés à la fois, pour la propulsion, d’un moteur à piston à
+allumage par étincelles et d’un moteur électrique, pouvant être chargés en se branchant
+à une source externe d’alimentation électrique :
+--       Neufs :
+8703.60.11.00 --- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.60.19.00 --- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.60.20.00 -- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%
+-
+Autres véhicules, équipés à la fois, pour la propulsion, d’un moteur à piston à
+allumage par compression (diesel ou semi-diesel) et d’un moteur électrique, pouvant
+être chargés en se branchant à une source externe  d’alimentation électrique :
+--       Neufs :
+8703.70.11.00 --- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.70.19.00 --- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.70.20.00 -- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%
+-        Autres véhicules, équipés uniquement d’un  moteur électrique pour la propulsion :
+--       Neufs :
+8703.80.11.00 --- Présentés entièrement à l’état démonté ou
+non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.80.19.00 --- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.80.20.00 -- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%
+8703.90.00.00 - Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704 Véhicules automobiles pour le transport de marchandises.
+- Tombereaux automoteurs conçus pour être utilisés en dehors du réseau routier :
+8704.10.10.00 -- Présentés entièrement à l’état démonté ou
+non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.10.90.00 -- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres, uniquement à moteur à piston à
+allumage par compression (diesel ou semi-
+diesel) : 
+-- D'un poids en charge maximal n'excédant  pas 5 tonnes :
+--- Neufs :
+---- A benne-basculante :
+8704.21.11.10 ----- Présentés entièrement à l’état démonté ou
+non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.21.11.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+---- Autres :
+8704.21.19.10 ----- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.21.19.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.21.20.00 --- Usagés
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%

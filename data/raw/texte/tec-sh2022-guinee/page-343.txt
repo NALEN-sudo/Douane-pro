@@ -1,0 +1,269 @@
+8462.62.00.00 --        Presses mécaniques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.63.00.00 --        Servopresses
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.69.00.00 --        Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+84.63 Autres machines-outils pour le travail des métaux ou des cermets, travaillant
+sans enlèvement de matière.
+8463.10.00.00 - Bancs à étirer les barres, tubes, profilés, fils ou similaires
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8463.20.00.00 - Machines pour exécuter un filetage extérieur ou intérieur par roulage ou
+laminage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8463.30.00.00 - Machines pour le travail des métaux sous forme de fil
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8463.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.64 Machines-outils pour le travail de la pierre, des produits céramiques, du béton, de
+l'amiante-ciment ou de matières minérales similaires, ou pour le travail à froid du
+verre.
+8464.10.00.00 - Machines à scier
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8464.20.00.00 - Machines à meuler ou à polir
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8464.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.65 Machines-outils (y compris les machines à clouer, agrafer, coller ou autrement
+assembler) pour le travail du bois, du liège, de l'os, du caoutchouc durci, des
+matières plastiques dures ou matières dures similaires.
+8465.10.00.00 - Machines pouvant effectuer différents types d'opérations d'usinage, sans
+changement d'outils entre ces opérations
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8465.20.00.00 - Centres d‟usinage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8465.91.00.00 -- Machines à scier
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8465.92.00.00 -- Machines à dégauchir ou à raboter; machines à fraiser ou à moulurer
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8465.93.00.00 -- Machines à meuler, à poncer ou à polir
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8465.94.00.00 -- Machines à cintrer ou à assembler
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8465.95.00.00 -- Machines à percer ou à mortaiser
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8465.96.00.00 -- Machines à fendre, à trancher ou à dérouler
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8465.99.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.66 Parties
+et
+accessoires
+reconnaissables
+comme
+étant
+exclusivement
+ou
+principalement destinés aux machines des n°s 84.56 à 84.65, y compris les porte-
+pièces et porte-outils, les filières à déclenchement automatique, les dispositifs
+diviseurs et autres dispositifs spéciaux se montant sur ces machines; porte-outils
+pour outils ou outillage à main, de tous types.
+8466.10.00.00 - Porte-outils et filières à déclenchement automatique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8466.20.00.00 - Porte-pièces
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8466.30.00.00 - Dispositifs diviseurs et autres dispositifs spéciaux se montant sur les machines
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+AC
+PC
+CA
+DFE **
+TVA
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+RTL

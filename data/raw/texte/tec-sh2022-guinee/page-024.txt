@@ -1,0 +1,278 @@
+0303.82.00.00 -- Raies (Rajidae )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.83.00.00 -- Légines (Dissostichusspp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.84.00.00 -- Bars (Dicentrarchus spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.89.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Foies, oeufs, laitances, nageoires, têtes, queues, vessies natatoires et autres
+abats de poissons comestibles :
+0303.91.00.00 --  Foies, œufs et laitances
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.92.00.00 --  Ailerons de requins
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.99.00.00 --  Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+03.04 Filets de poissons et autre chair de poissons (même hachée), frais, réfrigérés ou
+congelés.
+- Filets de tilapias (Oreochromis spp .), siluridés (Pangasius spp., Silurus spp.,
+Clarias
+spp.,
+Ictalurus
+spp .),
+carpes
+(Cyprinus
+spp.,
+Carassius
+spp.,
+Ctenopharyngodon
+idellus,
+Hypophthalmichthys
+spp.,
+Cirrhinus
+spp.,
+Mylopharyngodon
+piceus,
+Catla
+catla,
+Labeo
+spp.,
+Osteochilus
+hasselti,
+Leptobarbus hoeveni, Megalobrama spp .), anguilles (Anguilla spp .), perches du
+Nil (Lates niloticus ) et de poissons tête de serpent (Channa spp .), frais ou
+réfrigérés:
+0304.31.00.00 -- Tilapias (Oreochromis spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.32.00.00 -- Siluridés (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.33.00.00 -- Perches du Nil (Lates niloticus )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.39.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Filets d‟autres poissons, frais ou réfrigérés :
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0304.41.00.00 -- Saumons du Pacifique (Oncorhynchus nerka, Oncorhynchus gorbuscha,
+Oncorhynchus
+keta,
+Oncorhynchus
+tschawytscha,
+Oncorhynchus
+kisutch,
+Oncorhynchus masou et Oncorhynchus rhodurus ), saumons de l'Atlantique
+(Salmo salar ) et saumons du Danube (Hucho hucho )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.42.00.00 --
+Truites
+(Salmo
+trutta,
+Oncorhynchus
+mykiss,
+Oncorhynchus
+clarki,
+Oncorhynchus
+aguabonita,
+Oncorhynchus
+gilae,
+Oncorhynchus
+apache et
+Oncorhynchus chrysogaster )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.43.00.00 --
+Poissons
+plats
+(Pleuronectidae,
+Bothidae,
+Cynoglossidae,
+Soleidae,
+Scophthalmidae et Citharidae )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.44.00.00 -- Poissons des familles Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae,
+Melanonidae, Merlucciidae, Moridae et Muraenolepididae
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.45.00.00 -- Espadons (Xiphias gladius )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.46.00.00 -- Légines (Dissostichus spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.47.00.00 --  Squales
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.48.00.00 --  Raies (Rajidae )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.49.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, frais ou réfrigérés :
+RTL
+AC
+TVA
+PC
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+ Cat.
+DFE **
+CA

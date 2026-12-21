@@ -1,0 +1,326 @@
+0204.23.00.00 -- Désossées
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0204.30.00.00 - Carcasses et demi-carcasses d‟agneau, congelées
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Autres viandes des animaux de l‟espèce ovine, congelées :
+0204.41.00.00 -- En carcasses ou demi-carcasses
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0204.42.00.00 -- En autres morceaux non désossés
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0204.43.00.00 -- Désossées
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0204.50.00.00 - Viandes des animaux de l'espèce caprine
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+02.05
+0205.00.00.00 Viandes des animaux des espèces chevaline, asine ou mulassière, fraîches, 3
+kg
+20
+2%
+ex
+18%
+0,50% 0,25%
+2%
+02.06 Abats comestibles des animaux des espèces bovine, porcine, ovine, caprine,
+chevaline, asine ou mulassière, frais, réfrigérés ou congelés.
+0206.10.00.00 - De l'espèce bovine, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- De l'espèce bovine, congelés :
+0206.21.00.00 -- Langues
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0206.22.00.00 -- Foies
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0206.29.00.00 -- Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0206.30.00.00 - De l'espèce porcine, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De l'espèce porcine, congelés :
+0206.41.00.00 -- Foies
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0206.49.00.00 -- Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0206.80.00.00 - Autres, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0206.90.00.00 - Autres, congelés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+02.07 Viandes et abats comestibles, frais, réfrigérés ou congelés, des volailles du
+n° 01.05.
+- De volailles de l‟espèce Gallus domesticus :
+0207.11.00.00 -- Non découpés en morceaux, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.12.00.00 -- Non découpés en morceaux, congelés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.13.00.00 -- Morceaux et abats, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.14.00.00 -- Morceaux et abats, congelés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De dindes et dindons :
+0207.24.00.00 -- Non découpés en morceaux, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.25.00.00 -- Non découpés en morceaux, congelés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.26.00.00 -- Morceaux et abats, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.27.00.00 -- Morceaux et abats, congelés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De canards :
+0207.41.00.00 -- Non découpés en morceaux, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.42.00.00 -- Non découpés en morceaux, congelés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.43.00.00 -- Foies gras, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.44.00.00 -- Autres, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.45.00.00 -- Autres, congelés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- D'oies :
+0207.51.00.00 -- Non découpés en morceaux, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.52.00.00 -- Non découpés en morceaux, congelés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+PC
+CA
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+RTL
+ Cat.
+TVA
+DFE **
+AC

@@ -1,0 +1,246 @@
+4002.11.00.00 -- Latex
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4002.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4002.20.00.00 - Caoutchouc butadiène (BR)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Caoutchouc isobutène-isoprène (butyle) (IIR); caoutchouc isobutène-isoprène
+halogéné (CIIR ou BIIR) :
+4002.31.00.00 -- Caoutchouc isobutène-isoprène (butyle) (IIR)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4002.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Caoutchouc chloroprène (chlorobutadiène) (CR) :
+4002.41.00.00 -- Latex
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4002.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Caoutchouc acrylonitrile-butadiène (NBR) :
+4002.51.00.00 -- Latex
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4002.59.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4002.60.00.00 - Caoutchouc isoprène (IR)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4002.70.00.00 - Caoutchouc éthylène-propylène-diène non conjugué (EPDM)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4002.80.00.00 - Mélanges des produits du n° 40.01 avec des produits de la présente position
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4002.91.00.00 -- Latex
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4002.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.03
+4003.00.00.00 Caoutchouc régénéré sous formes primaires ou en plaques, feuilles ou bandes.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.04
+4004.00.00.00 Déchets, débris et rognures de caoutchouc non durci, même réduits en poudre
+ou en granulés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.05 Caoutchouc mélangé, non vulcanisé, sous formes primaires ou en plaques,
+feuilles ou bandes.
+4005.10.00.00 - Caoutchouc additionné de noir de carbone ou de silice
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4005.20.00.00 - Solutions; dispersions autres que celles du n° 4005.10
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4005.91.00.00 -- Plaques, feuilles et bandes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4005.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.06 Autres formes (baguettes, tubes, profilés, par exemple) et articles (disques,
+rondelles, par exemple) en caoutchouc non vulcanisé.
+4006.10.00.00 - Profilés pour le rechapage
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4006.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.07
+4007.00.00.00 Fils et cordes de caoutchouc vulcanisé.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.08 Plaques, feuilles, bandes, baguettes et profilés, en caoutchouc vulcanisé non
+- En caoutchouc alvéolaire :

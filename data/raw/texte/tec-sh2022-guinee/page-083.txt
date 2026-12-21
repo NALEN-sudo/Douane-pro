@@ -1,0 +1,163 @@
+1.-
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+23.01 Farines, poudres et agglomérés sous forme de pellets, de viandes, d'abats, de
+poissons ou de crustacés, de mollusques ou d'autres invertébrés aquatiques,
+impropres à l'alimentation humaine; cretons.
+2301.10.00.00 - Farines, poudres et agglomérés sous forme de pellets, de viandes ou d'abats;
+cretons
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2301.20.00.00 - Farines, poudres et agglomérés sous forme de pellets, de poissons ou de
+crustacés, de mollusques ou d'autres invertébrés aquatiques
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+23.02 Sons, remoulages et autres résidus, même agglomérés sous forme de pellets, du
+criblage,
+de
+la
+mouture
+ou
+d'autres
+traitements
+des
+céréales
+ou
+des
+légumineuses.
+2302.10.00.00 - De maïs
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2302.30.00.00 - De froment
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2302.40.00.00 - D'autres céréales
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2302.50.00.00 - De légumineuses
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+23.03 Résidus d'amidonnerie et résidus similaires, pulpes de betteraves, bagasses de
+cannes à sucre et autres déchets de sucrerie, drêches et déchets de brasserie ou
+de distillerie, même agglomérés sous forme de pellets.
+2303.10.00.00 - Résidus d'amidonnerie et résidus similaires
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2303.20.00.00 - Pulpes de betteraves, bagasses de cannes à sucre et autres déchets de
+sucrerie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2303.30.00.00 - Drêches et déchets de brasserie ou de distillerie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+23.04
+2304.00.00.00 Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme de
+pellets, de l'extraction de l'huile de soja.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+23.05
+2305.00.00.00 Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme de
+pellets, de l'extraction de l'huile d'arachide.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+PC
+DFE **
+ Cat.
+Us
+DROITS ET TAXES
+Note.
+ ENTREE
+DD
+RTL
+AC
+CA
+Résidus et déchets des industries alimentaires;
+Sont inclus dans le n° 23.09 les produits des types utilisés pour l'alimentation des animaux, non dénommés ni compris ailleurs, obtenus par le traitement de matières 
+végétales ou animales et qui, de ce fait, ont perdu les caractéristiques essentielles de la matière d'origine, autres que les déchets végétaux, résidus et sous-produits 
+végétaux issus de ce traitement.
+Pour l‟application du n° 2306.41, l‟expression graines de navette ou de colza à faible teneur en acide érucique s‟entend des graines définies dans la Note 1 de sous-
+position du Chapitre 12.
+TVA
+aliments préparés pour animaux
+Chapitre 23
+Note de sous-positions.

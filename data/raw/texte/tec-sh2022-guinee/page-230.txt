@@ -1,0 +1,202 @@
+5601.30.00.00 - Tontisses, nœuds et noppes (boutons) de matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+56.02 Feutres, même imprégnés, enduits, recouverts ou stratifiés.
+5602.10.00.00 - Feutres aiguilletés et produits cousus-tricotés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres feutres, non imprégnés ni enduits ni recouverts ni stratifiés :
+5602.21.00.00 -- De laine ou de poils fins
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5602.29.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5602.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+56.03 Nontissés, même imprégnés, enduits, recouverts ou stratifiés.
+- De filaments synthétiques ou artificiels :
+5603.11.00.00 -- D'un poids n'excédant pas 25 g/m²
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5603.12.00.00 -- D'un poids supérieur à 25 g/m² mais n'excédant pas 70 g/m²
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5603.13.00.00 -- D'un poids supérieur à 70 g/m² mais n'excédant pas 150 g/m²
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5603.14.00.00 -- D'un poids supérieur à 150 g/m²
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+5603.91.00.00 -- D'un poids n'excédant pas 25 g/m²
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5603.92.00.00 -- D'un poids supérieur à 25 g/m² mais n'excédant pas 70 g/m²
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5603.93.00.00 -- D'un poids supérieur à 70 g/m² mais n'excédant pas 150 g/m²
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5603.94.00.00 -- D'un poids supérieur à 150 g/m²
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+56.04 Fils et cordes de caoutchouc, recouverts de textiles; fils textiles, lames et formes
+similaires des n°s 54.04 ou 54.05, imprégnés, enduits, recouverts ou gainés de
+caoutchouc ou de matière plastique.
+5604.10.00.00 - Fils et cordes de caoutchouc, recouverts de textiles
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5604.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+56.05
+5605.00.00.00 Filés métalliques et fils métallisés, même guipés, constitués par des fils textiles,
+des lames ou formes similaires des n°s 54.04 ou 54.05, combinés avec du métal
+sous forme de fils, de lames ou de poudres, ou recouverts de métal.
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+56.06
+5606.00.00.00 Fils guipés, lames et formes similaires des n°s 54.04 ou 54.05 guipées, autres
+que ceux du n° 56.05 et autres que les fils de crin guipés; fils de chenille; fils dits
+«de chaînette».
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+56.07 Ficelles, cordes et cordages, tressés ou non, même imprégnés, enduits,
+recouverts ou gainés de caoutchouc ou de matière plastique.
+- De sisal ou d'autres fibres textiles du genre Agave :
+5607.21.00.00 -- Ficelles lieuses ou botteleuses
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5607.29.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+- De polyéthylène ou de polypropylène :
+5607.41.00.00 -- Ficelles lieuses ou botteleuses
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5607.49.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5607.50.00.00 - D'autres fibres synthétiques
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5607.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%

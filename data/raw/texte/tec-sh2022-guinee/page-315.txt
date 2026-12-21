@@ -1,0 +1,182 @@
+- Chrome :
+8112.21.00.00 -- Sous forme brute; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8112.22.00.00 -- Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8112.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-        Hafnium (celtium) :
+8112.31.00.00 --       Sous forme brute; déchets et débris; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8112.39.00.00 --       Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-         Rhénium :
+8112.41.00.00 --       Sous forme brute; déchets et débris; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8112.49.00.00 --       Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Thallium :
+8112.51.00.00 -- Sous forme brute; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8112.52.00.00 -- Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8112.59.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-        Cadmium :
+8112.61.00.00 --       Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8112.69.00.00 --       Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8112.92.00.00 -- Sous forme brute; déchets et débris; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8112.99.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+81.13
+8113.00.00.00 Cermets et ouvrages en cermets, y compris les déchets et débris.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1.-
+a)
+b)
+c)
+d)
+2.-
+3.-
+Chapitre 82
+Les assortiments composés d'un ou plusieurs couteaux du n° 82.11 et d'un nombre au moins égal d'articles du n° 82.15 relèvent de cette dernière position.
+Indépendamment des lampes à souder, des forges portatives, des meules avec bâtis et des assortiments de manucures ou de pédicures, ainsi que des articles du 
+n° 82.09, le présent Chapitre couvre seulement les articles pourvus d'une lame ou d'une partie travaillante :
+_________________
+_________________
+Les parties en métaux communs des articles du présent Chapitre sont classées avec ceux-ci, à l'exception des parties spécialement dénommées et des porte-outils 
+pour outillage à main du n° 84.66.  Sont toutefois exclues dans tous les cas de ce Chapitre les parties et fournitures d'emploi général au sens de la Note 2 de la 
+présente Section.
+en métaux communs; parties de ces articles, en métaux communs
+en carbures métalliques ou en cermets;
+Sont exclus du présent Chapitre les têtes, peignes, contrepeignes, lames et couteaux des rasoirs ou tondeuses électriques (n° 85.10).
+en matières abrasives sur support en métal commun, à condition qu'il s'agisse d'outils dont les dents, arêtes ou autres parties tranchantes ou coupantes n'ont pas 
+perdu leur fonction propre du fait de l'adjonction de poudres abrasives.
+en pierres gemmes ou en pierres synthétiques ou reconstituées, sur support en métal commun, en carbure métallique ou en cermet;
+Outils et outillage, articles de coutellerie et couverts de table,
+Notes.
+en métal commun;

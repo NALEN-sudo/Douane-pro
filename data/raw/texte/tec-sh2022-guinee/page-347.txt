@@ -1,0 +1,289 @@
+8476.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines :
+8476.81.00.00 -- Comportant un dispositif de chauffage ou de réfrigération
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8476.89.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8476.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.77 Machines et appareils pour le travail du caoutchouc ou des matières plastiques
+ou pour la fabrication de produits en ces matières, non dénommés ni compris
+ailleurs dans le présent Chapitre.
+8477.10.00.00 - Machines à mouler par injection
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8477.20.00.00 - Extrudeuses
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8477.30.00.00 - Machines à mouler par soufflage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8477.40.00.00 - Machines à mouler sous vide et autres machines à thermoformer
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines et appareils à mouler ou à former :
+8477.51.00.00 -- A mouler ou à rechaper les pneumatiques ou à mouler ou à former les
+chambres à air
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8477.59.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8477.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8477.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.78 Machines et appareils pour la préparation ou la transformation du tabac, non
+dénommés ni compris ailleurs dans le présent Chapitre.
+8478.10.00.00 - Machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8478.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.79 Machines et appareils mécaniques ayant une fonction propre, non dénommés ni
+compris ailleurs dans le présent Chapitre.
+8479.10.00.00 - Machines et appareils pour les travaux publics, le bâtiment ou les travaux
+analogues
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8479.20.00.00 - Machines et appareils pour l’extraction ou la
+préparation des huiles ou graisses
+végétales ou   d’origine microbienne fixes ou animales
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8479.30.00.00 - Presses pour la fabrication de panneaux de particules ou de fibres de bois ou
+d'autres matières ligneuses et autres machines et appareils pour le traitement du
+bois ou du liège
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8479.40.00.00 - Machines de corderie ou de câblerie
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8479.50.00.00 - Robots industriels, non dénommés ni compris ailleurs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8479.60.00.00 - Appareils à évaporation pour le rafraîchissement de l'air
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Passerelles d‟embarquement pour passagers :
+8479.71.00.00 -- Des types utilisés dans les aéroports
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8479.79.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines et appareils :
+8479.81.00.00 -- Pour le traitement des métaux, y compris les bobineuses pour enroulements
+électriques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8479.82.00.00 -- A mélanger, malaxer, concasser, broyer, cribler, tamiser, homogénéiser,
+émulsionner ou brasser
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8479.83.00.00 --        Presses isostatiques à froid
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8479.89.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8479.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

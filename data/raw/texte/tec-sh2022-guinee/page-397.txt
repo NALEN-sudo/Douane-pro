@@ -1,0 +1,244 @@
+91.08 Mouvements de montres, complets et assemblés.
+- Fonctionnant électriquement :
+9108.11.00.00 -- A affichage mécanique seulement ou avec un dispositif qui permette
+d'incorporer un affichage mécanique
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9108.12.00.00 -- A affichage optoélectronique seulement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9108.19.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9108.20.00.00 - A remontage automatique
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9108.90.00.00 - Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.09 Mouvements d'horlogerie, complets et assemblés, autres que de montres.
+9109.10.00.00 - Fonctionnant électriquement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9109.90.00.00 - Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.10 Mouvements d'horlogerie complets, non assemblés ou partiellement assemblés
+(chablons); mouvements
+d'horlogerie incomplets, assemblés; ébauches de
+mouvements d'horlogerie.
+- De montres :
+9110.11.00.00 -- Mouvements complets, non assemblés ou partiellement assemblés (chablons)
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9110.12.00.00 -- Mouvements incomplets, assemblés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9110.19.00.00 -- Ebauches
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9110.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.11 Boîtes de montres des n°s 91.01 ou 91.02 et leurs parties.
+9111.10.00.00 - Boîtes en métaux précieux ou en plaqués ou doublés de métaux précieux
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9111.20.00.00 - Boîtes en métaux communs, même dorés ou argentés
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9111.80.00.00 - Autres boîtes
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9111.90.00.00 - Parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.12 Cages et cabinets d'appareils d'horlogerie et leurs parties.
+9112.20.00.00 - Cages et cabinets
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9112.90.00.00 - Parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.13 Bracelets de montres et leurs parties.
+9113.10.00.00 - En métaux précieux ou en plaqués ou doublés de métaux précieux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9113.20.00.00 - En métaux communs, même dorés ou argentés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9113.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.14 Autres fournitures d'horlogerie.
+9114.30.00.00 - Cadrans
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9114.40.00.00 - Platines et ponts
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9114.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

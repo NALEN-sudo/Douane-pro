@@ -1,0 +1,189 @@
+5802.10.00.00 - Tissus bouclés du genre éponge, en coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5802.20.00.00 - Tissus bouclés du genre éponge, en autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5802.30.00.00 - Surfaces textiles touffetées
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+58.03 Tissus à point de gaze, autres que les articles du n° 58.06.
+5803.00.10.00 -- En polypropylène utilisés comme support de tapis
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5803.00.90.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+58.04 Tulles, tulles-bobinots et tissus à mailles nouées; dentelles en pièces, en bandes
+ou en motifs, autres que les produits des n°s 60.02 à 60.06.
+5804.10.00.00 - Tulles, tulles-bobinots et tissus à mailles nouées
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Dentelles à la mécanique :
+5804.21.00.00 -- De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5804.29.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5804.30.00.00 - Dentelles à la main
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+58.05
+5805.00.00.00 Tapisseries tissées à la main (genre Gobelins, Flandres, Aubusson, Beauvais et
+similaires) et tapisseries à l'aiguille (au petit point, au point de croix, par exemple),
+même confectionnées.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+58.06 Rubanerie autre que les articles du n° 58.07; rubans sans trame, en fils ou fibres
+parallélisés et encollés (bolducs).
+5806.10.00.00 - Rubanerie de velours, de peluches, de tissus de chenille ou de tissus bouclés
+du genre éponge
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5806.20.00.00 - Autre rubanerie, contenant en poids 5 % ou plus de fils d'élastomères ou de fils
+de caoutchouc
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autre rubanerie :
+5806.31.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5806.32.00.00 -- De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5806.39.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5806.40.00.00 - Rubans sans trame, en fils ou fibres parallélisés et encollés (bolducs)
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+58.07 Etiquettes, écussons et articles similaires en matières textiles, en pièces, en
+rubans ou découpés, non brodés.
+5807.10.00.00 - Tissés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5807.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+58.08 Tresses en pièces; articles de passementerie et articles ornementaux analogues,
+en pièces, sans broderie, autres que ceux en bonneterie; glands, floches, olives,
+noix, pompons et articles similaires.
+5808.10.00.00 - Tresses en pièces
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5808.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+58.09
+5809.00.00.00 Tissus de fils de métal et tissus de filés métalliques ou de fils textiles métallisés
+du n° 56.05, des types utilisés pour l'habillement, l'ameublement ou usages
+similaires, non dénommés ni compris ailleurs.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+58.10 Broderies en pièces, en bandes ou en motifs.

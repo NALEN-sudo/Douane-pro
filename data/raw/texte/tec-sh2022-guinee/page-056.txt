@@ -1,0 +1,276 @@
+1202.41.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Décortiquées, même concassées :
+1202.42.10.00 --- Destinsées à la production d'huile
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+1202.42.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.03
+1203.00.00.00 Coprah.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.04
+1204.00.00.00 Graines de lin, même concassées.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.05 Graines de navette ou de colza, même concassées.
+1205.10.00.00 - Graines de navette ou de colza à faible teneur en acide érucique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1205.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.06
+1206.00.00.00 Graines de tournesol, même concassées.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.07 Autres graines et fruits oléagineux, même concassés.
+1207.10.00.00 - Noix et amandes de palmiste
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Graines de coton :
+1207.21.00.00 -- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1207.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1207.30.00.00 - Graines de ricin
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1207.40.00.00 - Graines de sésame
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1207.50.00.00 - Graines de moutarde
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1207.60.00.00 - Graines de carthame (Carthamus tinctorius )
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1207.70.00.00 - Graines de melon
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+1207.91.00.00 -- Graines d'œillette ou de pavot
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+1207.99.10.00 --- Graines de karité
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1207.99.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.08 Farines de graines ou de fruits oléagineux, autres que la farine de moutarde.
+1208.10.00.00 - De fèves de soja
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1208.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.09 Graines, fruits et spores à ensemencer.
+1209.10.00.00 - Graines de betteraves à sucre
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Graines fourragères :
+1209.21.00.00 -- De luzerne
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1209.22.00.00 -- De trèfle (Trifolium spp .)
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1209.23.00.00 -- De fétuque
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+PC
+CA
+DFE **
+AC
+DD
+ ENTREE
+TVA
+RTL
+ Cat.
+Us
+DROITS ET TAXES

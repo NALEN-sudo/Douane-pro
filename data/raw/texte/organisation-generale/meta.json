@@ -1,0 +1,132 @@
+{
+ "source": "documents/official/organisation/organisation-generale.pdf",
+ "sha256": "49ea74d461e2ccce1697dff8597964ec694f6d36eab851ba1bbc6e3ac50846a3",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 93.5,
+   "caracteres": 540
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 92.4,
+   "caracteres": 1184
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 95.3,
+   "caracteres": 1359
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 89.5,
+   "caracteres": 1250
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 95.3,
+   "caracteres": 1576
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 94.2,
+   "caracteres": 1743
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 94.4,
+   "caracteres": 1687
+  },
+  {
+   "page": 8,
+   "methode": "ocr",
+   "confiance": 92.2,
+   "caracteres": 1327
+  },
+  {
+   "page": 9,
+   "methode": "ocr",
+   "confiance": 92.1,
+   "caracteres": 1916
+  },
+  {
+   "page": 10,
+   "methode": "ocr",
+   "confiance": 94.4,
+   "caracteres": 1647
+  },
+  {
+   "page": 11,
+   "methode": "ocr",
+   "confiance": 92.9,
+   "caracteres": 1770
+  },
+  {
+   "page": 12,
+   "methode": "ocr",
+   "confiance": 92.2,
+   "caracteres": 1562
+  },
+  {
+   "page": 13,
+   "methode": "ocr",
+   "confiance": 94.3,
+   "caracteres": 1640
+  },
+  {
+   "page": 14,
+   "methode": "ocr",
+   "confiance": 91.8,
+   "caracteres": 1634
+  },
+  {
+   "page": 15,
+   "methode": "ocr",
+   "confiance": 94.5,
+   "caracteres": 1701
+  },
+  {
+   "page": 16,
+   "methode": "ocr",
+   "confiance": 94.4,
+   "caracteres": 1675
+  },
+  {
+   "page": 17,
+   "methode": "ocr",
+   "confiance": 93.3,
+   "caracteres": 1491
+  },
+  {
+   "page": 18,
+   "methode": "ocr",
+   "confiance": 94.9,
+   "caracteres": 1594
+  },
+  {
+   "page": 19,
+   "methode": "ocr",
+   "confiance": 93.2,
+   "caracteres": 1776
+  },
+  {
+   "page": 20,
+   "methode": "ocr",
+   "confiance": 93.5,
+   "caracteres": 1786
+  },
+  {
+   "page": 21,
+   "methode": "ocr",
+   "confiance": 93.9,
+   "caracteres": 980
+  }
+ ]
+}

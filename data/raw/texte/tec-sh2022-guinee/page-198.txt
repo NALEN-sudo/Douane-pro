@@ -1,0 +1,200 @@
+48.11 Papiers, cartons, ouate de cellulose et nappes de fibres de cellulose, couchés,
+enduits, imprégnés, recouverts, coloriés en surface, décorés en surface ou
+imprimés, en rouleaux ou en feuilles de forme carrée ou rectangulaire, de tout
+format, autres que les produits des types décrits dans les libellés des n°s 48.03,
+48.09 ou 48.10.
+- Papiers et cartons goudronnés, bitumés ou asphaltés :
+4811.10.10.00 -- Couvre-parquets à support de papier ou de carton, même découpés
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.10.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Papiers et cartons gommés ou adhésifs :
+-- Auto-adhésifs :
+4811.41.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.41.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+-- Autres :
+4811.49.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié. 
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.49.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Papiers et cartons enduits, imprégnés ou recouverts de matière plastique (à
+l'exclusion des adhésifs) :
+-- Blanchis, d'un poids au m² excédant 150 g :
+4811.51.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.51.20.00 --- Couvre-parquets à support de papier ou de carton, même découpés
+3
+kg
+20
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.51.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+-- Autres :
+4811.59.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié. 
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.59.20.00 --- Couvre-parquets à support de papier ou de carton, même découpés
+3
+kg
+20
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.59.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Papiers et cartons enduits, imprégnés ou recouverts de cire, de paraffine, de
+stéarine, d'huile ou de glycérol :
+4811.60.10.00 -- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié. 
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.60.20.00 -- Couvre-parquets à support de papier ou de carton, même découpés
+3
+kg
+20
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.60.90.00 -- Autres
+3
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Autres papiers, cartons, ouate de cellulose et nappes de fibres de cellulose :
+4811.90.10.00 -- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.90.20.00 -- Couvre-parquets à support de papier ou de carton, même découpés
+3
+kg
+20
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4811.90.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+48.12
+4812.00.00.00 Blocs filtrants et plaques filtrantes, en pâte à papier.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%

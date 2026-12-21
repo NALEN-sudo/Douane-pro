@@ -1,0 +1,230 @@
+- Chaussures à semelles extérieures en cuir naturel et dessus constitués par des
+lanières en cuir naturel passant sur le cou-de-pied et entourant le gros orteil :
+6403.20.10.00 -- Présentées entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6403.20.90.00 -- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres chaussures, comportant, à l'avant, une coquille de protection en métal :
+6403.40.10.00 -- Présentées entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6403.40.90.00 -- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres chaussures à semelles extérieures en cuir naturel :
+-- Couvrant la cheville :
+6403.51.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6403.51.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+6403.59.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6403.59.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres chaussures :
+-- Couvrant la cheville :
+6403.91.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6403.91.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+6403.99.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6403.99.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+64.04 Chaussures à semelles extérieures en caoutchouc, matière plastique, cuir naturel
+ou reconstitué et dessus en matières textiles.
+- Chaussures à semelles extérieures en caoutchouc ou en matière plastique :
+-- Chaussures de sport; chaussures
+dites de tennis, de basket-ball, de
+gymnastique, d'entraînement et chaussures similaires :
+6404.11.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6404.11.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+6404.19.10.00 --- Présentées entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6404.19.90.00 --- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Chaussures à semelles extérieures en cuir naturel ou reconstitué :
+6404.20.10.00 -- Présentées entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6404.20.90.00 -- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+64.05 Autres chaussures.
+- A dessus en cuir naturel ou reconstitué :
+6405.10.10.00 -- Présentées entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+2
+2u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6405.10.90.00 -- Autres
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- A dessus en matières textiles :

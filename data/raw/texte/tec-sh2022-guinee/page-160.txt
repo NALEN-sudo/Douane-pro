@@ -1,0 +1,96 @@
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+I.- FORMES PRIMAIRES
+39.01 Polymères de l'éthylène, sous formes primaires.
+3901.10.00.00 - Polyéthylène d'une densité inférieure à 0,94
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3901.20.00.00 - Polyéthylène d'une densité égale ou supérieure à 0,94
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3901.30.00.00 - Copolymères d'éthylène et d'acétate de vinyle
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3901.40.00.00 - Copolymères d‟éthylène et d‟alpha-oléfine d‟une densité inférieure à 0,94
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3901.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+c) Gouttières et leurs accessoires.
+d) Portes, fenêtres et leurs cadres, chambranles et seuils.
+e) Rambardes, balustrades, rampes et barrières similaires.
+f) Volets, stores (y compris les stores vénitiens) et articles similaires, et leurs parties et accessoires.
+g) Rayonnages de grandes dimensions destinés à être montés et fixés à demeure dans les magasins, ateliers, entrepôts, par exemple.
+b) Eléments structuraux utilisés notamment pour la construction des sols, des murs, des cloisons, des plafonds ou des toits.
+A l'intérieur d'une position du présent Chapitre, les polymères (y compris les copolymères) et les polymères modifiés chimiquement sont à classer conformément aux 
+dispositions ci-après :
+1°) Les polymères sont à classer dans la sous-position couvrant les polymères du motif monomère qui prédomine en poids sur tout autre motif comonomère simple.  A 
+cette fin, les motifs monomères constitutifs de polymères qui relèvent de la même sous-position doivent être pris ensemble.  Seuls les motifs comonomères constitutifs 
+de polymères de la série en cause doivent être comparés.
+Us
+b) lorsqu'il n'existe pas de sous-position dénommée «Autres» dans la même série :
+ ENTREE
+RTL
+AC
+a) lorsqu'il existe une sous-position dénommée «Autres» dans la série des sous-positions en cause :
+4°) Les polymères qui ne répondent pas aux conditions stipulées en 1°), 2°) ou 3°) ci-dessus sont à classer dans la sous-position, parmi les sous-positions restantes 
+de la série, couvrant les polymères du motif monomère qui prédomine en poids sur tout autre motif comonomère simple.  A cette fin, les motifs monomères constitutifs 
+de polymères qui relèvent de la même sous-position doivent être pris ensemble.  Seuls les motifs comonomères constitutifs de polymères de la série de sous-positions 
+en cause doivent être comparés.
+2°) Les polymères modifiés chimiquement sont à classer dans la sous-position afférente au polymère non modifié.
+Notes de sous-positions.
+DFE **
+PC
+Aux fins du n° 3920.43, le terme plastifiants couvre également les plastifiants secondaires.
+ Cat.
+1°) Le préfixe poly précédant le nom d'un polymère spécifique dans le libellé d'une sous-position (polyéthylène ou polyamide-6,6, par exemple) signifie que le ou les 
+motifs monomères constitutifs du polymère désigné, pris ensemble, doivent contribuer à 95 % ou davantage en poids à la teneur totale du polymère.
+TVA
+2°) Les copolymères cités dans les n°s 3901.30, 3901.40, 3903.20, 3903.30 et 3904.30 sont à classer dans ces sous-positions, à condition que les motifs 
+comonomères des copolymères mentionnés contribuent pour 95 % ou davantage en poids à la teneur totale du polymère.
+DD
+h) Motifs décoratifs architecturaux, notamment les cannelures, coupoles, colombiers.
+DROITS ET TAXES
+CA
+3°) Les polymères modifiés chimiquement sont à classer dans la sous-position dénommée «Autres», pour autant que ces polymères modifiés chimiquement ne soient 
+pas repris plus spécifiquement dans une autre sous-position.
+_________________
+ij) Accessoires et garnitures destinés à être fixés à demeure aux portes, fenêtres, escaliers, murs ou autres parties de bâtiment, notamment les boutons, les poignées, 
+les crochets, les supports, les porte-serviettes, les plaques d'interrupteurs et autres plaques de protection.
+ Les mélanges de polymères sont à classer dans la même sous-position que les polymères obtenus à partir des mêmes motifs monomères dans les mêmes 
+proportions

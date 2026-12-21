@@ -1,0 +1,261 @@
+5209.22.00.00 -- A armure sergé, y compris le croisé, dont le rapport d'armure n'excède pas 4
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres tissus :
+5209.29.10.00 --- Basins, damassés et similaires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5209.29.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Teints :
+5209.31.00.00 -- A armure toile
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5209.32.00.00 -- A armure sergé, y compris le croisé, dont le rapport d'armure n'excède pas 4
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres tissus :
+5209.39.10.00 --- Basins, damassés et similaires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5209.39.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- En fils de diverses couleurs :
+5209.41.00.00 -- A armure toile
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5209.42.00.00 -- Tissus dits «Denim»
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5209.43.00.00 -- Autres tissus à armure sergé, y compris le croisé, dont le rapport d'armure
+n'excède pas 4
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5209.49.00.00 -- Autres tissus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Imprimés :
+-- A armure toile :
+5209.51.10.00 --- Obtenus par un procédé d'impression à base de cire (WAX)
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5209.51.90.00 --- Obtenus par un autre procédé d'impression
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5209.52.00.00
+-- A armure sergé, y compris le croisé, dont le rapport d'armure n'excède pas 4
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5209.59.00.00 -- Autres tissus
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25% 2%
+52.10 Tissus de coton, contenant moins de 85 % en poids de coton, mélangés
+principalement ou uniquement avec des fibres synthétiques ou artificielles, d'un
+poids n'excédant pas  200 g/m².
+- Ecrus :
+5210.11.00.00 -- A armure toile
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5210.19.00.00 -- Autres tissus
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Blanchis :
+5210.21.00.00 -- A armure toile
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5210.29.00.00 -- Autres tissus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Teints :
+5210.31.00.00 -- A armure toile
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5210.32.00.00
+-- A armure sergé, y compris le croisé, dont le rapport d'armure n'excède pas 4
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5210.39.00.00 -- Autres tissus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- En fils de diverses couleurs :
+5210.41.00.00 -- A armure toile
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5210.49.00.00 -- Autres tissus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Imprimés :
+-- A armure toile :
+5210.51.10.00 --- Obtenus par un procédé d'impression à base de cire (WAX)
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5210.51.90.00 --- Obtenus par un autre procédé d'impression
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5210.59.00.00 -- Autres tissus
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25% 2%

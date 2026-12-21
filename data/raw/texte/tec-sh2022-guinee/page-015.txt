@@ -1,0 +1,149 @@
+0106.11.00.00 -- Primates
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0106.12.00.00 -- Baleines, dauphins et marsouins (mammifères de l‟ordre Cetacea); lamantins
+et dugongs (mammifères de l‟ordre Sirenia); otaries et phoques, lions de mer et
+morses (mammifères du sous-ordre Pinnipedia)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0106.13.00.00 -- Chameaux et autres camélidés (Camelidae )
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0106.14.00.00 -- Lapins et lièvres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0106.19.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0106.20.00.00 - Reptiles (y compris les serpents et les tortues de mer)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Oiseaux :
+0106.31.00.00 -- Oiseaux de proie
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0106.32.00.00 -- Psittaciformes (y compris les perroquets, perruches, aras et cacatoès)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0106.33.00.00 -- Autruches; émeus (Dromaius novaehollandiae)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0106.39.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Insectes :
+CODE 
+DESIGNATION DES PRODUITS
+ SORTIE
+PRODUITS
+0106.41.00.00 -- Abeilles
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0106.49.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0106.90.00.00 - Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+DD
+DFE **
+RTL
+AC
+ Cat.
+DROITS ET TAXES
+ ENTREE
+TVA
+Us
+CA
+PC

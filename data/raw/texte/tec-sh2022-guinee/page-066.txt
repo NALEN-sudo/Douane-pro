@@ -1,0 +1,323 @@
+1604.12.00.00 -- Harengs
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Sardines, sardinelles et sprats ou esprots :
+1604.13.10.00 --- Sardines en conserves ordinaires en boîtes de 1/4 club de 30 mm de hauteur
+ou moins
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1604.13.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1604.14.00.00 -- Thons, listaos et bonites (Sarda spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1604.15.00.00 -- Maquereaux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1604.16.00.00 -- Anchois
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1604.17.00.00 -- Anguilles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1604.18.00.00 -- Ailerons de requins
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1604.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1604.20.00.00 - Autres préparations et conserves de poissons
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Caviar et ses succédanés :
+1604.31.00.00 -- Caviar
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1604.32.00.00 -- Succédanés de caviar
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+16.05 Crustacés, mollusques et autres invertébrés aquatiques, préparés ou conservés.
+1605.10.00.00 - Crabes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Crevettes :
+1605.21.00.00 -- Non présentées dans un contenant hermétique
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.30.00.00 - Homards
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.40.00.00 - Autres crustacés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Mollusques :
+1605.51.00.00 -- Huîtres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+1605.52.00.00 -- Coquilles St Jacques ou peignes, pétoncles ou vanneaux, autres coquillages
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.53.00.00 -- Moules
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.54.00.00 -- Seiches, sépioles, calmars et encornets
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.55.00.00 -- Poulpes ou pieuvres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.56.00.00 -- Clams, coques et arches
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.57.00.00 -- Ormeaux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.58.00.00 -- Escargots, autres que de mer
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.59.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres invertébrés aquatiques :
+1605.61.00.00 -- Bêches-de-mer
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.62.00.00 -- Oursins
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.63.00.00 -- Méduses
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1605.69.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+RTL
+AC
+Us
+DROITS ET TAXES
+ ENTREE
+PC
+CA
+DD
+DFE **
+TVA
+_________________
+ Cat.

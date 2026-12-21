@@ -1,0 +1,277 @@
+90.24 Machines et appareils d'essais de dureté, de traction, de compression, d'élasticité
+ou d'autres propriétés mécaniques des matériaux (métaux, bois, textiles, papier,
+matières plastiques, par exemple).
+9024.10.00.00 - Machines et appareils d'essais des métaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9024.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9024.90.00.00 - Parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.25 Densimètres,
+aréomètres,
+pèse-liquides
+et
+instruments
+flottants
+similaires,
+thermomètres,
+pyromètres,
+baromètres,
+hygromètres
+et
+psychromètres,
+enregistreurs ou non, même combinés entre eux.
+- Thermomètres et pyromètres, non combinés à d'autres instruments :
+9025.11.00.00 -- A liquide, à lecture directe
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9025.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9025.80.00.00 - Autres instruments
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9025.90.00.00 - Parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.26 Instruments et appareils pour la mesure ou le contrôle du débit, du niveau, de la
+pression
+ou
+d'autres
+caractéristiques
+variables
+des
+liquides
+ou
+des
+gaz
+(débitmètres, indicateurs de niveau, manomètres, compteurs de chaleur, par
+exemple), à l'exclusion des instruments et appareils des n°s 90.14, 90.15, 90.28
+ou 90.32.
+9026.10.00.00 - Pour la mesure ou le contrôle du débit ou du niveau des liquides
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9026.20.00.00 - Pour la mesure ou le contrôle de la pression
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9026.80.00.00 - Autres instruments et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9026.90.00.00 - Parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.27 Instruments et appareils pour analyses physiques ou chimiques (polarimètres,
+réfractomètres, spectromètres, analyseurs de gaz ou de fumées, par exemple);
+instruments et appareils pour essais de viscosité, de porosité, de dilatation, de
+tension superficielle ou similaires ou pour mesures calorimétriques, acoustiques
+ou photométriques (y compris les indicateurs de temps de pose); microtomes.
+9027.10.00.00 - Analyseurs de gaz ou de fumées
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9027.20.00.00 - Chromatographes et appareils d'électrophorèse
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9027.30.00.00 -
+Spectromètres,
+spectrophotomètres
+et
+spectrographes
+utilisant
+les
+rayonnements optiques (UV, visibles, IR)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9027.50.00.00 - Autres instruments et appareils utilisant les rayonnements optiques (UV,
+visibles, IR)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres instruments et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9027.81.00.00 --       Spectromètres de masse 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9027.89.00.00 --       Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9027.90.00.00 - Microtomes; parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.28 Compteurs de gaz, de liquides ou d'électricité, y compris les compteurs pour leur
+étalonnage.
+9028.10.00.00 - Compteurs de gaz
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9028.20.00.00 - Compteurs de liquides
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9028.30.00.00 - Compteurs d'électricité
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9028.90.00.00 - Parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

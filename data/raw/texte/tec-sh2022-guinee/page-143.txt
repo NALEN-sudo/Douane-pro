@@ -1,0 +1,141 @@
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+35.01 Caséines, caséinates et autres dérivés des caséines; colles de caséine.
+3501.10.00.00 - Caséines
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3501.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+35.02 Albumines (y compris les concentrats de plusieurs protéines de lactosérum,
+contenant, en poids calculé sur matière sèche, plus de 80 % de protéines de
+lactosérum), albuminates et autres dérivés des albumines.
+- Ovalbumine :
+3502.11.00.00 -- Séchée
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3502.19.00.00 -- Autre
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3502.20.00.00 - Lactalbumine, y compris les concentrés de deux ou plusieurs protéines de
+lactosérum
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3502.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+35.03
+3503.00.00.00 Gélatines
+(y
+compris
+celles
+présentées
+en
+feuilles
+de
+forme
+carrée
+ou
+rectangulaire,
+même
+ouvrées
+en
+surface
+ou
+colorées)
+et
+leurs
+dérivés;
+ichtyocolle; autres colles d'origine animale, à l'exclusion des colles de caséine du
+n° 35.01.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+35.04
+3504.00.00.00 Peptones et leurs dérivés; autres matières protéiques et leurs dérivés, non
+dénommés ni compris ailleurs; poudre de peau, traitée ou non au chrome.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+35.05 Dextrine et autres amidons et fécules modifiés
+(les amidons
+et fécules
+prégélatinisés ou estérifiés, par exemple); colles à base d'amidons ou de fécules,
+de dextrine ou d'autres amidons ou fécules modifiés.
+PC
+Le présent Chapitre ne comprend pas :
+b) les fractions du sang (autres que l'albumine du sang non préparée en vue d'usages thérapeutiques ou prophylactiques), les médicaments et autres produits du 
+Chapitre 30;
+a) les levures (n° 21.02);
+Chapitre 35
+c) les préparations enzymatiques pour le prétannage (n° 32.02);
+Le terme dextrine employé dans le libellé du n° 35.05 s'applique aux produits provenant de la dégradation des amidons ou fécules, ayant une teneur en sucres 
+réducteurs, exprimée en dextrose, sur matière sèche, n'excédant pas 10 %.
+ Les produits de l'espèce d'une teneur excédant 10 % relèvent du n° 17.02.
+_________________
+Us
+DROITS ET TAXES
+ ENTREE
+d) les préparations enzymatiques pour trempage ou pour lessives et les autres produits du Chapitre 34;
+f) les produits des arts graphiques sur supports de gélatine (Chapitre 49).
+e) les protéines durcies (n° 39.13);
+ Cat.
+Matières albuminoïdes; produits à base d'amidons
+ou de fécules modifiés; colles; enzymes
+AC
+Notes.
+DFE **
+DD
+TVA
+RTL
+CA

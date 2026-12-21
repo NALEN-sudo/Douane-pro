@@ -1,0 +1,42 @@
+{
+ "source": "documents/official/contentieux/repartition-amendes-confiscations.pdf",
+ "sha256": "5a1c056eb4f2141e64f4c952811beaecfdd25b028621ef6ad6a18454014d025b",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 90.9,
+   "caracteres": 1466
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 89.1,
+   "caracteres": 1578
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 90.7,
+   "caracteres": 2053
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 84.9,
+   "caracteres": 1433
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 92.8,
+   "caracteres": 2103
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 93.2,
+   "caracteres": 1342
+  }
+ ]
+}

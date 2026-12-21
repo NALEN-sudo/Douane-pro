@@ -1,0 +1,216 @@
+1901.90.40.00 -- Préparations en poudre contenant des extraits de malt, pour la fabrication de
+boissons, en emballages de 25kg ou plus
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+1901.90.91.00 --- Préparations alimentaires à base des produits de manioc du n° 11.06 (y
+compris le "Gari" et à l'exclusion des produits du n° 19.03)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1901.90.99.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+19.02 Pâtes alimentaires, même cuites ou farcies (de viande ou d'autres substances)
+ou bien autrement préparées, telles que spaghetti, macaroni, nouilles, lasagnes,
+gnocchi, ravioli, cannelloni; couscous, même préparé.
+- Pâtes alimentaires non cuites ni farcies ni autrement préparées :
+1902.11.00.00 -- Contenant des œufs
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1902.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1902.20.00.00 - Pâtes alimentaires farcies (même cuites ou autrement préparées)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1902.30.00.00 - Autres pâtes alimentaires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1902.40.00.00 - Couscous
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+19.03
+1903.00.00.00 Tapioca et ses succédanés préparés à partir de fécules, sous forme de flocons,
+grumeaux, grains perlés, criblures ou formes similaires.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+19.04 Produits à base de céréales obtenus par soufflage ou grillage («corn flakes», par
+exemple); céréales (autres que le maïs) en grains ou sous forme de flocons ou
+d'autres grains travaillés (à l'exception de la farine, du gruau et de la semoule),
+précuites ou autrement préparées, non dénommées ni comprises ailleurs.
+1904.10.00.00 - Produits à base de céréales obtenus par soufflage ou grillage
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Préparations alimentaires obtenues à partir de flocons de céréales non grillés ou
+de mélanges de flocons de céréales non grillés et de flocons de céréales grillés
+ou de céréales soufflées :
+1904.20.10.00 -- Flocons d‟avoine en emballages immédiats de 25kg ou plus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1904.20.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1904.30.00.00 - Bulgur de blé
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1904.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+19.05 Produits de la boulangerie, de la pâtisserie ou de la biscuiterie, même additionnés
+de cacao; hosties, cachets vides des types utilisés pour médicaments, pains à
+cacheter, pâtes séchées de farine, d‟amidon ou de fécule en feuilles et produits
+similaires.
+1905.10.00.00 - Pain croustillant dit «knäckebrot»
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1905.20.00.00 - Pain d‟épices
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Biscuits additionnés d‟édulcorants; gaufres et gaufrettes :
+1905.31.00.00 -- Biscuits additionnés d‟édulcorants
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1905.32.00.00 -- Gaufres et gaufrettes
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ ENTREE
+AC
+DD
+RTL
+Us
+DROITS ET TAXES
+TVA
+PC
+CA
+ Cat.
+DFE **

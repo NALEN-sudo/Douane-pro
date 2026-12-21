@@ -1,0 +1,293 @@
+PRODUITS
+85.01 Moteurs et machines génératrices, électriques, à l'exclusion des groupes
+électrogènes
+8501.10.00.00 - Moteurs d'une puissance n'excédant pas 37,5 W
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.20.00.00 - Moteurs universels d'une puissance excédant 37,5 W
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres moteurs à courant continu; machines génératrices à courant continu, autres que
+les machines génératrices photovoltaïques :
+8501.31.00.00 -- D'une puissance n'excédant pas 750 W
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.32.00.00 -- D'une puissance excédant 750 W mais n'excédant pas 75 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.33.00.00 -- D'une puissance excédant 75 kW mais n'excédant pas 375 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.34.00.00 -- D'une puissance excédant 375 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.40.00.00 - Autres moteurs à courant alternatif, monophasés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres moteurs à courant alternatif, polyphasés :
+8501.51.00.00 -- D'une puissance n'excédant pas 750 W
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.52.00.00 -- D'une puissance excédant 750 W mais n'excédant pas 75 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.53.00.00 -- D'une puissance excédant 75 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Machines génératrices à courant alternatif
+(alternateurs), autres que les machines
+génératrices photovoltaïques :
+8501.61.00.00 -- D'une puissance n'excédant pas 75 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.62.00.00 -- D'une puissance excédant 75 kVA mais n'excédant pas 375 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.63.00.00 -- D'une puissance excédant 375 kVA mais n'excédant pas 750 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.64.00.00 -- D'une puissance excédant 750 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-         Machines génératrices photovoltaïques à    courant continu :
+8501.71.00.00 --       D'une puissance n’excédant pas 50 W 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.72.00.00 --       D'une puissance excédant 50 W 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8501.80.00.00 -        Machines génératrices photovoltaïques à  courant alternatif
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.02 Groupes électrogènes et convertisseurs rotatifs électriques.
+- Groupes électrogènes à moteur à piston à allumage par compression (moteurs
+diesel ou semi-diesel) :
+-- D'une puissance n'excédant pas 75 kVA :
+8502.11.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8502.11.90.00 --- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- D'une puissance excédant 75 kVA mais n'excédant pas 375 kVA :
+8502.12.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8502.12.90.00 --- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- D'une puissance excédant 375 kVA :
+8502.13.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8502.13.90.00 --- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Groupes électrogènes à moteur à piston à allumage par étincelles (moteurs à
+explosion) :
+8502.20.10.00 -- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8502.20.90.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres groupes électrogènes :
+8502.31.00.00 -- A énergie éolienne
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+CA
+TVA
+Us
+DD
+PC
+ Cat.
+DFE **
+AC
+RTL

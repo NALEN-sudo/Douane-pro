@@ -1,0 +1,263 @@
+9101.29.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+9101.91.00.00 -- Fonctionnant électriquement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9101.99.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.02 Montres-bracelets, montres de poche et montres similaires (y compris les
+compteurs de temps des mêmes types), autres que celles du n° 91.01.
+- Montres-bracelets, fonctionnant électriquement, même incorporant un compteur
+de temps :
+9102.11.00.00 -- A affichage mécanique seulement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9102.12.00.00 -- A affichage optoélectronique seulement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9102.19.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres montres-bracelets, même incorporant un compteur de temps :
+9102.21.00.00 -- A remontage automatique
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9102.29.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+9102.91.00.00 -- Fonctionnant électriquement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9102.99.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.03 Réveils et pendulettes, à mouvement de montre.
+9103.10.00.00 - Fonctionnant électriquement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9103.90.00.00 - Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.04
+9104.00.00.00 Montres de tableaux de bord et montres similaires, pour automobiles, véhicules
+aériens, bateaux ou autres véhicules.
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.05 Réveils, pendules, horloges et appareils d'horlogerie similaires, à mouvement
+autre que de montre.
+- Réveils :
+9105.11.00.00 -- Fonctionnant électriquement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9105.19.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Pendules et horloges, murales :
+9105.21.00.00 -- Fonctionnant électriquement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9105.29.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+9105.91.00.00 -- Fonctionnant électriquement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9105.99.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.06 Appareils
+de contrôle
+du temps
+et
+compteurs
+de temps,
+à mouvement
+d'horlogerie
+ou
+à
+moteur
+synchrone
+(horloges
+de
+pointage,
+horodateurs,
+horocompteurs, par exemple).
+9106.10.00.00 - Horloges de pointage; horodateurs et horocompteurs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9106.90.00.00 - Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+91.07
+9107.00.00.00 Interrupteurs
+horaires
+et
+autres
+appareils
+permettant
+de
+déclencher
+un
+mécanisme à temps donné, munis d'un mouvement d'horlogerie ou d'un moteur
+synchrone.
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

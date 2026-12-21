@@ -1,0 +1,250 @@
+0101.30.90.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0101.90.00.00 - Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+01.02 Animaux vivants de l’espèce bovine.
+- Bovins domestiques :
+0102.21.00.00 -- Reproducteurs de race pure
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0102.29.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Buffles :
+0102.31.00.00 -- Reproducteurs de race pure
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0102.39.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+ SORTIE
+PRODUITS
+0102.90.00.00 - Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+01.03 Animaux vivants de l’espèce porcine.
+0103.10.00.00 - Reproducteurs de race pure
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Autres :
+0103.91.00.00 -- D‟un poids inférieur à 50 kg
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0103.92.00.00 -- D‟un poids égal ou supérieur à 50 kg
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+01.04 Animaux vivants des espèces ovine ou caprine.
+- De l‟espèce ovine :
+0104.10.10.00 -- Reproducteurs de race pure
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0104.10.90.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De l‟espèce caprine :
+0104.20.10.00 -- Reproducteurs de race pure
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0104.20.90.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+01.05 Coqs, poules, canards, oies, dindons, dindes et pintades, vivants, des
+espèces domestiques.
+- D'un poids n'excédant pas 185 g :
+-- Volailles de l‟espèce Gallus domesticus :
+0105.11.10.00 --- Reproducteurs
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0105.11.90.00 --- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0105.12.00.00 -- Dindes et dindons
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0105.13.00.00 -- Canards
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0105.14.00.00 -- Oies
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0105.15.00.00 -- Pintades
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+0105.94.00.00 -- Volailles de l‟espèce Gallus domesticus 
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0105.99.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+01.06 Autres animaux vivants.
+- Mammifères :
+PC
+AC
+TVA
+CA
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+RTL
+DFE **

@@ -1,0 +1,220 @@
+8544.60.00.00 - Autres conducteurs électriques, pour tensions excédant 1.000 V
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8544.70.00.00 - Câbles de fibres optiques
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.45 Electrodes en charbon, balais en charbon, charbons pour lampes ou pour piles et
+autres articles en graphite ou en autre carbone, avec ou sans métal, pour usages
+électriques.
+- Electrodes :
+8545.11.00.00 -- Des types utilisés pour fours
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8545.19.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8545.20.00.00 - Balais
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8545.90.10.00 -- Destinés aux entreprises industrielles de fabrication des piles
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8545.90.90.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.46 Isolateurs en toutes matières pour l'électricité.
+8546.10.00.00 - En verre
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8546.20.00.00 - En céramique
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8546.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.47 Pièces isolantes, entièrement en matières isolantes ou comportant de simples
+pièces métalliques d'assemblage (douilles à pas de vis, par exemple) noyées
+dans la masse, pour machines, appareils ou installations électriques, autres que
+les isolateurs du n° 85.46; tubes isolateurs et leurs pièces de raccordement, en
+métaux communs, isolés intérieurement.
+8547.10.00.00 - Pièces isolantes en céramique
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8547.20.00.00 - Pièces isolantes en matières plastiques
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8547.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.48
+8548.00.00.00 Parties électriques de machines ou d’appareils, non dénommées ni comprises
+ailleurs dans le présent Chapitre.
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.49 Déchets et débris électriques et électroniques.
+-
+Déchets et débris de piles, de batteries de piles et d'accumulateurs électriques;
+piles et
+batteries de piles électriques hors d'usage et accumulateurs électriques hors
+d'usage :
+8549.11.00.00 --
+Déchets et débris d’accumulateurs au plomb
+et à l’acide; accumulateurs au
+plomb et à  l’acide hors d’usage
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8549.12.00.00 --       Autres, contenant du plomb, du cadmium ou du mercure
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8549.13.00.00 --
+Triés par type de composant chimique et ne contenant ni plomb, ni cadmium ni
+mercure
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8549.14.00.00 --       En vrac et ne contenant ni plomb, ni cadmium  ni mercure
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8549.19.00.00 --       Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+-         Des types utilisés principalement pour la   récupération des métaux précieux :
+8549.21.00.00
+--
+Contenant des piles et batteries de piles
+électriques, des accumulateurs
+électriques, des interrupteurs à mercure, du verre de tubes cathodiques et autres verres
+activés, ou des composants électriques ou électroniques contenant du cadmium, du
+mercure, du plomb  ou des polychlorobiphényles (PCB)
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8549.29.00.00 --       Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

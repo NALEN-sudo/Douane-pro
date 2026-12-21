@@ -1,0 +1,34 @@
+34 Serpentin ant moustique de type 20 10 49 20
+3808.91.19.10 «mosquito»)
+35 Contenant du bromométhane 20 10 15 20
+3808.91.19.20 (bromure de méthyle) |
+36 3808.91.19.90 Autres 20 10 15 20
+37 Contenant du bromométhane 20 10 15 20
+3808.94.10.00 (bromure de méthyle)
+38 3808.94.90.00 Autres 20 10 15 20
+39 Contenant du bromométhane 20 10 15 20
+3808.99.10.00 (bromure de méthyle)
+40 3808.99.90.00 Autres 20 (0) 5 10 15 20
+41 4802.56.90.00 Autres papiers et cartons 20 5 5 10 15 20
+42 4802.62.90.00 Autres 20 5 5 10 15 20
+33 4802.69.90.00 | Autres TE ShMorslis 20
+44 4820.20.00.00 Cahiers 20 0 5 10 15 20
+45 4820.90.10.00 Autres articles scolaires 20 (e) 5 10 15 20
+" 46 6305.10.00.00 | De jute ou d'autres fibres textiles | 29 1 Ë 10° [15 | 20
+| 47 Autres, obtenues à partir de lames 20 (0) 5 10 15 | 20
+\ 6305.33.00.00 ou
+Er 7210.41.00.00 Ondulés 20 5 5 10 15 20
+49 7210.61.90.00 | Autres 20 5 ; 10 25 20
+50 7210.69.90.00 | Autres 20 5 5 SECRET
+51 Récipients Pour gaz comprimés ou 20 5 5 10 15 29
+7311.00.00.00 liquéfiés, en fonte, fer ou acier.
+52 7313.00.00.00 Ronces artificiels en fer Ou en acier | 29 5 5 10 15 20
+53 7314.20.00.00 Grillages et treillis 20 5 5 10 15 20
+54 7408.19.00.00 oo 20 5 re 10 15 20
+55 Réservoirs, foudres, cuves et 20 5 5 10 15 20
+7611.00.00.00 récipients similaires
+56 Récipients en aluminium pour gaz 20 5 5 10 15 20
+7613.00.00.00 Comprimés ou liquéfiés
+57 8201.10.10.00 - Ebauches (bêches et pelles) 10 0 0 3 6 10
+58 8201.10.90.00 | ee 20 (e) ra 10 15 | 20
+

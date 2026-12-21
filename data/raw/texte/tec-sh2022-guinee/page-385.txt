@@ -1,0 +1,261 @@
+- Paquebots, bateaux de croisières et bateaux similaires principalement conçus
+pour le transport de personnes; transbordeurs :
+-- Bateaux pour la navigation intérieure à propulsion mécanique servant au
+transport de marchandises :
+8901.10.11.00 --- d'une jauge brute inférieure ou égale500 tonneaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8901.10.12.00 --- d'une jauge brute supérieure à 500 tonneaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8901.10.90.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8901.20.00.00 - Bateaux-citernes
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8901.30.00.00 - Bateaux frigorifiques autres que ceux du n° 8901.20
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres bateaux pour le transport de marchandises et autres bateaux conçus à la
+fois pour le transport de personnes et de marchandises
+-- Bateaux pour la navigation intérieure à propulsion mécanique servant au
+transport de marchandises :
+8901.90.11.00 --- d'une jauge brute inférieure ou égale500 tonneaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8901.90.12.00 --- d'une jauge brute supérieure à 500 tonneaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8901.90.90.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+89.02 Bateaux de pêche; navires-usines et autres bateaux pour le traitement ou la mise
+en conserve des produits de la pêche.
+8902.00.10.00 - D'une jauge brute inférieure ou égale à 10 tonneaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8902.00.20.00 - D'une jauge brute supérieure à 10 tonneaux et inférieure ou égale à 40
+tonneaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- D'une jauge brute supérieure à 40 tonneaux et inférieure ou égale à 300
+tonneaux :
+8902.00.31.00 -- Equipés d'une installation de congélation du produit de leur pêche
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8902.00.39.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- D'une jauge brute supérieure à 300 tonneaux :
+8902.00.41.00 -- Equipés d'une installation de congélation du produit de leur pêche
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8902.00.49.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+89.03 Yachts et autres bateaux et embarcations de plaisance ou de sport; bateaux
+à rames et canoës.
+- Bateaux gonflables, même à coque rigide :
+8903.11.00.00 -- Comportant un moteur ou conçus pour
+comporter un moteur, d’un poids à vide sans
+moteur n'excédant pas 100 kg
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8903.12.00.00 -- Non conçus pour être utilisés avec un moteur et d'un poids à vide n'excédant pas 100
+kg
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8903.19.00.00 -- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Bateaux à voile, autres que gonflables, même   avec moteur auxiliaire :
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8903.21.00.00 --       D'une longueur n'excédant pas 7,5 m
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8903.22.00.00 --       D'une longueur excédant 7,5 m mais  n'excédant pas 24 m
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8903.23.00.00 --       D'une longueur excédant 24 m
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+-         Bateaux à moteur, autres que gonflables, ne comportant pas de moteur hors-bord :
+8903.31.00.00 --       D'une longueur n'excédant pas 7,5 m
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8903.32.00.00 --       D'une longueur excédant 7,5 m mais n'excédant pas 24 m
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8903.33.00.00 --       D'une longueur excédant 24 m
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+-         Autres :
+8903.93.00.00 --       D'une longueur n'excédant pas 7,5 m
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

@@ -1,0 +1,216 @@
+-- D’une cylindrée excédant 1.000 cm³ mais  n’excédant pas 1.500 cm³ :
+--- Neufs :
+8703.22.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.22.19.00 ---- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.22.20.00 --- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%
+-- D’une cylindrée excédant 1.500 cm³ mais  n’excédant pas 3.000 cm³ :
+--- Neufs :
+8703.23.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.23.19.00 ---- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.23.20.00 --- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%
+-- D’une cylindrée excédant 3.000 cm³ :
+--- Neufs :
+8703.24.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.24.19.00 ---- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.24.20.00 --- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%
+- Autres véhicules, uniquement à moteur à piston à allumage par compression (diesel ou
+semi-diesel) :
+-- D'une cylindrée n'excédant pas 1.500 cm³ :
+--- Neufs :
+8703.31.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.31.19.00 ---- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.31.20.00 --- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%
+-- D'une cylindrée excédant 1.500 cm³ mais n'excédant pas 2.500 cm³ :
+--- Neufs :
+8703.32.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.32.19.00 ---- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.32.20.00 --- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%
+-- D'une cylindrée excédant 2.500 cm³ :
+--- Neufs :
+8703.33.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.33.19.00 ---- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.33.20.00 --- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%
+-
+Autres véhicules, équipés à la fois, pour la propulsion, d’un moteur à piston à
+allumage par étincelles et d’un moteur électrique, autres que ceux pouvant être chargés
+en se branchant à une source externe  d’alimentation électrique :
+-- Neufs :
+8703.40.11.00 --- Présentés entièrement à l’état démonté ou
+non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.40.19.00 --- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8703.40.20.00 -- Usagés :
+3
+u
+20
+2% 5%
+18%
+0,50%
+0,25%
+2%

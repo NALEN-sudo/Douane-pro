@@ -1,0 +1,64 @@
+17 Clef universal serial bus (USB) d'une capacité
+
+Supérieure à 32 Giga octet
+
+24
+
+Baladeur numérique audio d'une ca
+
+pacité égale ou
+inférieure à 1 Giga octet
+
+25
+
+Baladeur numérique audio d'une capacité supérieure
+à 1 Giga octet et inférieure ou égale à 2 Giga octet
+
+| 26
+
+Baladeur numérique audio d'une capacité supérieure
+à 2 Giga octet et inférieure ou égale à 8 Giga
+
+27
+
+Baladeur numérique audio d'une Capacité supérieure
+à 8 Giga octelt et inférieure ou égale à 16 Giga
+
+28
+
+Baladeur numérique auaio d'une ca
+
+pacité supérieure
+à 16 Giga octet
+
+29
+
+Baladeur numérique audio/vidéo d'une capacité
+inférieure ou égale 1 Giga octet
+
+30
+
+| égale à 2 Giga octet
+
+Baladeur numérique audio/vidéo d'
+
+une capacité
+Supérieure ou égale à 1 Gi
+
+ga ociet et inférieure ou
+
+B
+
+SUpérieure à 2 Gi
+Giga octet
+
+SUpérieure à 16 Giga oct
+
+Baladeur numérique audio/vidéo d'une capacité
+
+9a ociet et inférieure ou égale à 2
+
+aladeur numérique audio/vidéo d'une
+
+et
+

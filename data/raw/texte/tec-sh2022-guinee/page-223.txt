@@ -1,0 +1,68 @@
+- Autres tissus, contenant au moins 85 % en poids de filaments ou de lames ou
+formes similaires, artificiels :
+5408.21.00.00 -- Ecrus ou blanchis
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5408.22.00.00 -- Teints
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5408.23.00.00 -- En fils de diverses couleurs
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5408.24.00.00 -- Imprimés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres tissus :
+5408.31.00.00 -- Ecrus ou blanchis
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5408.32.00.00 -- Teints
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5408.33.00.00 -- En fils de diverses couleurs
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5408.34.00.00 -- Imprimés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+_________________

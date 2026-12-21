@@ -1,0 +1,80 @@
+1806.20.00.00 - Autres préparations présentées soit en blocs ou en barres d'un poids excédant
+2 kg, soit à l'état liquide ou pâteux ou en poudres, granulés ou formes similaires,
+en récipients ou en emballages immédiats, d'un contenu excédant 2 kg
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, présentés en tablettes, barres ou bâtons :
+1806.31.00.00 -- Fourrés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Non fourrés :
+1806.32.10.00 --- Chocolat
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1806.32.90.00 --- Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+1806.90.10.00 -- Autres confiseries contenant du cacao , du chocolat ou les deux
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1806.90.90.00 -- Autres préparations alimentaires contenant du cacao, du chocolat ou les deux
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ Cat.
+CA
+DD
+PC
+ ENTREE
+TVA
+DFE **
+RTL
+Us
+DROITS ET TAXES
+AC

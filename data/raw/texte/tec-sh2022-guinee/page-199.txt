@@ -1,0 +1,211 @@
+48.13 Papier à cigarettes, même découpé à format ou en cahiers ou en tubes.
+4813.10.00.00 - En cahiers ou en tubes
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4813.20.00.00 - En rouleaux d'une largeur n'excédant pas 5 cm
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4813.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+48.14 Papiers peints et revêtements muraux similaires; vitrauphanies.
+4814.20.00.00 - Papiers peints et revêtements muraux similaires, constitués par du papier enduit
+ou recouvert, sur l'endroit, d'une couche de matière plastique grainée, gaufrée,
+coloriée, imprimée de motifs ou autrement décorée
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4814.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+[48.15]
+48.16 Papiers carbone, papiers dits «autocopiants» et autres papiers pour duplication
+ou reports (autres que ceux du n° 48.09), stencils complets et plaques offset, en
+papier, même conditionnés en boîtes.
+4816.20.00.00 - Papiers dits «autocopiants»
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4816.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+48.17 Enveloppes,
+cartes-lettres,
+cartes
+postales
+non
+illustrées
+et
+cartes
+pour
+correspondance,
+en papier
+ou carton;
+boîtes,
+pochettes
+et
+présentations
+similaires,
+en
+papier
+ou
+carton,
+renfermant
+un
+assortiment
+d'articles
+de
+correspondance.
+4817.10.00.00 - Enveloppes
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4817.20.00.00 - Cartes-lettres, cartes postales non illustrées et cartes pour correspondance
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4817.30.00.00 - Boîtes, pochettes et présentations similaires, en papier ou carton, renfermant un
+assortiment d'articles de correspondance
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+48.18 Papiers des types utilisés pour papiers de toilette et pour papiers similaires, ouate
+de cellulose ou nappes de fibres de cellulose, des types utilisés à des fins
+domestiques ou sanitaires, en rouleaux d'une largeur n'excédant pas 36 cm, ou
+coupés à format; mouchoirs, serviettes à démaquiller, essuie-mains, nappes,
+serviettes de table, draps de lit et articles similaires à usages domestiques, de
+toilette, hygiéniques ou hospitaliers, vêtements et accessoires du vêtement, en
+pâte à papier, papier, ouate de cellulose ou nappes de fibres de cellulose.
+4818.10.00.00 - Papier hygiénique
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4818.20.00.00 - Mouchoirs, serviettes à démaquiller et essuie-mains
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4818.30.00.00 - Nappes et serviettes de table
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4818.50.00.00 - Vêtements et accessoires du vêtement
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4818.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+48.19 Boîtes, sacs, pochettes, cornets et autres emballages en papier, carton, ouate de
+cellulose ou nappes de fibres de cellulose; cartonnages de bureau, de magasin
+ou similaires.
+4819.10.00.00 - Boîtes et caisses en papier ou carton ondulé
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Boîtes et cartonnages, pliants, en papier ou carton non ondulé :
+4819.20.10.00 -- Boîtes et cartonnages doublés de film en polypropylène
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+4819.20.90.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

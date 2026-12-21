@@ -1,0 +1,254 @@
+2501.00.10.00 - Sel dénaturé
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2501.00.20.00 - Sel destiné à l'alimentation humaine
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2501.00.30.00 - Sel en blocs comprimé pour l'alimentation du bétail
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2501.00.90.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.02
+2502.00.00.00 Pyrites de fer non grillées.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.03
+2503.00.00.00 Soufres de toute espèce, à l'exclusion du soufre sublimé, du soufre précipité et
+du soufre colloïdal.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.04 Graphite naturel.
+2504.10.00.00 - En poudre ou en paillettes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2504.90.00.00 - Autre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.05 Sables naturels de toute espèce, même colorés, à l'exclusion des sables
+2505.10.00.00 - Sables siliceux et sables quartzeux
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2505.90.00.00 - Autres sables
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.06 Quartz (autres que les sables naturels); quartzites, même dégrossies ou
+2506.10.00.00 - Quartz
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2506.20.00.00 - Quartzites
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.07
+2507.00.00.00 Kaolin et autres argiles kaoliniques, même calcinés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.08 Autres argiles (à l'exclusion des argiles expansées du n° 68.06), andalousite,
+cyanite, sillimanite, même calcinées; mullite; terres de chamotte ou de dinas.
+2508.10.00.00 - Bentonite
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2508.30.00.00 - Argiles réfractaires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2508.40.00.00 - Autres argiles
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2508.50.00.00 - Andalousite, cyanite et sillimanite
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2508.60.00.00 - Mullite
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2508.70.00.00 - Terres de chamotte ou de dinas
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.09
+2509.00.00.00 Craie.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.10 Phosphates de calcium naturels, phosphates alumino-calciques naturels et craies
+phosphatées.
+2510.10.00.00 - Non moulus
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2510.20.00.00 - Moulus
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.11 Sulfate de baryum naturel (barytine); carbonate de baryum naturel (withérite),
+même calciné, à l'exclusion de l'oxyde de baryum du n° 28.16.
+2511.10.00.00 - Sulfate de baryum naturel (barytine)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2511.20.00.00 - Carbonate de baryum naturel (withérite)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

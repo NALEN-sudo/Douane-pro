@@ -1,0 +1,242 @@
+84.45 Machines pour la préparation des matières textiles; machines pour la filature, le
+doublage ou le retordage des matières textiles et autres machines et appareils
+pour la fabrication des fils textiles; machines à bobiner (y compris les canetières)
+ou à dévider les matières textiles et machines pour la préparation des fils textiles
+en vue de leur utilisation sur les machines des n°s 84.46 ou 84.47.
+- Machines pour la préparation des matières textiles :
+8445.11.00.00 -- Cardes
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8445.12.00.00 -- Peigneuses
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8445.13.00.00 -- Bancs à broches
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8445.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8445.20.00.00 - Machines pour la filature des matières textiles
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8445.30.00.00 - Machines pour le doublage ou le retordage des matières textiles
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8445.40.00.00 - Machines à bobiner (y compris les canetières) ou à dévider les matières textiles
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8445.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.46 Métiers à tisser.
+8446.10.00.00 - Pour tissus d'une largeur n'excédant pas 30 cm
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Pour tissus d'une largeur excédant 30 cm, à navettes :
+8446.21.00.00 -- A moteur
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8446.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8446.30.00.00 - Pour tissus d'une largeur excédant 30 cm, sans navettes
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.47 Machines et métiers à bonneterie, de couture-tricotage, à guipure, à tulle, à
+dentelle, à broderie, à passementerie, à tresses, à filet ou à touffeter.
+- Métiers à bonneterie circulaires :
+8447.11.00.00 -- Avec cylindre d'un diamètre n'excédant pas 165 mm
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8447.12.00.00 -- Avec cylindre d'un diamètre excédant 165 mm
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8447.20.00.00 - Métiers à bonneterie rectilignes; machines de couture-tricotage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8447.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.48 Machines et appareils auxiliaires pour les machines des n°s 84.44, 84.45, 84.46
+ou 84.47 (ratières, mécaniques Jacquard, casse-chaînes et casse-trames,
+mécanismes de changement de navettes, par exemple); parties et accessoires
+reconnaissables comme étant exclusivement ou principalement destinés aux
+machines de la présente position ou des n°s 84.44, 84.45, 84.46 ou 84.47
+(broches, ailettes, garnitures de cardes, peignes, barrettes, filières, navettes,
+lisses et cadres de lisses, aiguilles, platines, crochets, par exemple).
+- Machines et appareils auxiliaires pour les machines des n°s 84.44, 84.45, 84.46
+ou 84.47 :
+8448.11.00.00 --
+Ratières
+(mécaniques
+d'armures)
+et
+mécaniques
+Jacquard; réducteurs,
+perforatrices et copieuses de cartons; machines à lacer les cartons après
+perforation
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8448.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8448.20.00.00 - Parties et accessoires des machines du n° 84.44 ou de leurs machines ou
+appareils auxiliaires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties et accessoires des machines du n° 84.45 ou de leurs machines ou
+appareils auxiliaires :
+8448.31.00.00 -- Garnitures de cardes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8448.32.00.00 -- De machines pour la préparation des matières textiles, autres que les
+garnitures de cardes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

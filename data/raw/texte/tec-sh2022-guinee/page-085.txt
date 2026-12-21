@@ -1,0 +1,139 @@
+1.-
+2.-
+3.-
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+24.01 Tabacs bruts ou non fabriqués; déchets de tabac.
+2401.10.00.00 - Tabacs non écôtés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2401.20.00.00 - Tabacs partiellement ou totalement écôtés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2401.30.00.00 - Déchets de tabac
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+24.02 Cigares (y compris ceux à bouts coupés), cigarillos et cigarettes, en tabac ou en
+succédanés de tabac.
+2402.10.00.00 - Cigares (y compris ceux à bouts coupés) et cigarillos, contenant du tabac
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+2402.20.00.00 - Cigarettes contenant du tabac
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+2402.90.00.00 - Autres
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+24.03 Autres tabacs et succédanés de tabac, fabriqués; tabacs «homogénéisés» ou
+«reconstitués»; extraits et sauces de tabac.
+- Tabac à fumer, même contenant des succédanés de tabac en toute proportion :
+2403.11.00.00 -- Tabac pour pipe à eau visé à la Note 1 de sous-positions du présent Chapitre
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+2403.19.00.00 -- Autres
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2403.91.00.00 -- Tabacs «homogénéisés» ou «reconstitués»
+2
+kg
+10
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2403.99.10.00 --- Tabacs écôtés expansés
+2
+kg
+10
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+CA
+PC
+Au sens du n° 2403.11, il faut entendre par tabac pour pipe à eau le tabac destiné à être fumé dans une pipe à eau et qui est constitué par un mélange de tabac et de 
+glycérol, même contenant des huiles et des extraits aromatiques, des mélasses ou du sucre et même aromatisé aux fruits.  Toutefois, les produits pour pipe à eau, ne 
+contenant pas de tabac, sont exclus de la présente sous-position.
+AC
+TVA
+Note.
+Chapitre 24
+DROITS ET TAXES
+Note de sous-positions.
+DFE **
+ Cat.
+Us
+RTL
+DD
+Tabacs et succédanés de tabac fabriqués; produits, contenant ou non de la nicotine, destinés à une inhalation sans combustion; 
+ ENTREE
+autres produits contenant de la nicotine destinés à l'absorption de la nicotine dans le corps humain
+Le présent Chapitre ne comprend pas les cigarettes médicamenteuses (Chapitre 30).
+Tout produit susceptible de relever à la fois du n° 24.04 et d’une autre position de ce Chapitre est à classer au n° 24.04.
+Au sens du n° 24.04, on entend par inhalation sans combustion, l’inhalation effectuée par le biais d’un chauffage ou par
+d’autres moyens, sans combustion.

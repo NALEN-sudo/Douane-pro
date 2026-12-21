@@ -1,0 +1,258 @@
+44.02 Charbon de bois (y compris le charbon de coques ou de noix), même aggloméré.
+4402.10.00.00 - De bambou
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4402.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.03 Bois bruts, même écorcés, désaubiérés ou équarris.
+- Traités avec une peinture, de la créosote ou d'autres agents de conservation :
+4403.11.00.00 -- De conifères
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.12.00.00 -- Autres que de conifères
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, de conifères :
+4403.21.00.00 -- De pin (Pinus spp .), dont la plus petite dimension de la coupe transversale est égale
+ou  supérieure à 15 cm
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.22.00.00 -- De pin (Pinus spp .), autres
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.23.00.00 -- De sapin (Abies spp .) et d’épicéa (Picea spp .), dont la plus petite dimension de la
+coupe   transversale est égale ou supérieure à 15 cm.
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.24.00.00 -- De sapin (Abies spp .) et d‟épicéa (Picea spp .), autres
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.25.00.00 -- Autres, dont la plus petite dimension de la coupe transversale est égale ou supérieure
+à 15 cm 
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.26.00.00 -- Autres
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, de bois tropicaux :
+4403.41.00.00 -- Dark Red Meranti, Light Red Meranti et Meranti Bakau
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.42.00.00 --       Teak
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.49.00.00 -- Autres
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4403.91.00.00 -- De chêne (Quercus spp .)
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.93.00.00 -- De hêtre (Fagus spp .), dont la plus petite
+dimension de la coupe transversale est
+égale ou supérieure à 15 cm
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.94.00.00 -- De hêtre (Fagus spp .), autres
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.95.00.00 -- De bouleau (Betula spp .), dont la plus petite dimension de la coupe transversale est
+égale ou supérieure à 15 cm
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.96.00.00 -- De bouleau (Betula spp .), autres
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.97.00.00 -- De peuplier (Populus spp.)
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.98.00.00 -- D‟eucalyptus (Eucalypts spp .)
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4403.99.00.00 -- Autres
+1
+m3
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.04 Bois feuillards; échalas fendus; pieux et piquets en bois, appointés, non sciés
+longitudinalement; bois simplement dégrossis ou arrondis, mais non tournés ni
+courbés ni autrement travaillés, pour cannes, parapluies, manches d'outils ou
+similaires; bois en éclisses, lames, rubans et similaires.
+4404.10.00.00 - De conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4404.20.00.00 - Autres que de conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.05
+4405.00.00.00 Laine (paille) de bois; farine de bois.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.06 Traverses en bois pour voies ferrées ou similaires.

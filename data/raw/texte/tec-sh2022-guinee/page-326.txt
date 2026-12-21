@@ -1,0 +1,249 @@
+84.03 Chaudières pour le chauffage central autres que celles du n° 84.02.
+8403.10.00.00 - Chaudières
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8403.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.04 Appareils auxiliaires pour chaudières des n°s 84.02 ou 84.03 (économiseurs,
+surchauffeurs, appareils de ramonage ou de récupération des gaz, par exemple);
+condenseurs pour machines à vapeur.
+8404.10.00.00 - Appareils auxiliaires pour chaudières des n°s 84.02 ou 84.03
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8404.20.00.00 - Condenseurs pour machines à vapeur
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8404.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.05 Générateurs de gaz à l'air ou de gaz à l'eau, avec ou sans leurs épurateurs;
+générateurs d'acétylène et générateurs similaires de gaz, par procédé à l'eau,
+avec ou sans leurs épurateurs.
+8405.10.00.00 - Générateurs de gaz à l'air ou de gaz à l'eau, avec ou sans leurs épurateurs;
+générateurs d'acétylène et générateurs similaires de gaz, par procédé à l'eau,
+avec ou sans leurs épurateurs
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8405.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.06 Turbines à vapeur.
+8406.10.00.00 - Turbines pour la propulsion de bateaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres turbines :
+8406.81.00.00 -- D'une puissance excédant 40 MW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8406.82.00.00 -- D'une puissance n'excédant pas 40 MW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8406.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.07 Moteurs à piston alternatif ou rotatif, à allumage par étincelles (moteurs à
+explosion).
+8407.10.00.00 - Moteurs pour l'aviation
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Moteurs pour la propulsion de bateaux :
+8407.21.00.00 -- Du type hors-bord
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8407.29.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Moteurs à piston alternatif des types utilisés pour la propulsion des véhicules du
+Chapitre 87 :
+-- D'une cylindrée n'excédant pas 50 cm³ :
+8407.31.10.00 --- Destiné à l'industrie du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8407.31.90.00 --- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- D'une cylindrée excédant 50 cm³ mais n'excédant pas 250 cm³ :
+8407.32.10.00 --- Destiné à l'industrie du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8407.32.90.00 --- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8407.33.00.00 -- D'une cylindrée excédant 250 cm³ mais n'excédant pas 1.000 cm³
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8407.34.00.00 -- D'une cylindrée excédant 1.000 cm³
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8407.90.00.00 - Autres moteurs
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.08 Moteurs à piston, à allumage par compression (moteur diesel ou semi-diesel).
+8408.10.00.00 - Moteurs pour la propulsion de bateaux
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8408.20.00.00 - Moteurs des types utilisés pour la propulsion de véhicules du Chapitre 87
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

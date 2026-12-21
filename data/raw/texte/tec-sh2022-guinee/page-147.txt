@@ -1,0 +1,182 @@
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+37.01 Plaques et films plans, photographiques, sensibilisés, non impressionnés, en
+autres matières que le papier, le carton ou les textiles; films photographiques
+plans à développement et tirage instantanés, sensibilisés, non impressionnés,
+même en chargeurs.
+3701.10.00.00 - Pour rayons X
+1
+m2
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3701.20.00.00 - Films à développement et tirage instantanés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3701.30.00.00 - Autres plaques et films dont la dimension d'au moins un côté excède 255 mm
+3
+m2
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3701.91.00.00 -- Pour la photographie en couleurs (polychrome)
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3701.99.00.00 -- Autres
+3
+m2
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+37.02 Pellicules photographiques sensibilisées, non impressionnées, en rouleaux, en
+autres matières que le papier, le carton ou les textiles; pellicules photographiques
+à
+développement
+et
+tirage
+instantanés,
+en
+rouleaux,
+sensibilisées,
+non
+impressionnées.
+3702.10.00.00 - Pour rayons X
+1
+m2
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres pellicules, non perforées, d'une largeur n'excédant pas 105 mm :
+3702.31.00.00 -- Pour la photographie en couleurs (polychrome)
+3
+u
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3702.32.00.00 -- Autres, comportant une émulsion aux halogénures d'argent
+3
+m2
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+3702.39.10.00 --- Pellicules à développement et tirage instantanés
+1
+m2
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3702.39.90.00 --- Autres
+3
+m2
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres pellicules, non perforées, d'une largeur excédant  105 mm :
+3702.41.00.00 -- D'une largeur excédant 610 mm et d'une longueur excédant 200 m, pour la
+photographie en couleurs (polychrome)
+3
+m2
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3702.42.00.00 -- D'une largeur excédant 610 mm et d'une longueur excédant 200 m, autres que
+pour la photographie en couleurs
+3
+m2
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3702.43.00.00 -- D'une largeur excédant 610 mm et d'une longueur n'excédant pas 200 m
+2
+m2
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3702.44.00.00 -- D'une largeur excédant 105 mm mais n'excédant pas 610 mm
+3
+m2
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres pellicules, pour la photographie en couleurs (polychrome) :
+3702.52.00.00 -- D'une largeur n'excédant pas 16 mm
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+Chapitre 37
+Notes.
+Le présent Chapitre ne comprend ni les déchets ni les matières de rebut.
+DROITS ET TAXES
+DD
+RTL
+AC
+Dans le présent Chapitre, le terme photographique qualifie le procédé grâce auquel des images visibles sont formées, directement ou indirectement, par l'action de la 
+lumière ou d'autres formes de rayonnement sur des surfaces photosensibles, y compris thermosensibles.
+CA
+PC
+Produits photographiques ou cinématographiques
+_________________
+ Cat.
+TVA
+DFE **
+Us
+ ENTREE

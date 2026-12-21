@@ -1,0 +1,190 @@
+0908.11.00.00 -- Non broyées ni pulvérisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0908.12.00.00 -- Broyées ou pulvérisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Macis :
+0908.21.00.00 -- Non broyé ni pulvérisé
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0908.22.00.00 -- Broyé ou pulvérisé
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Amomes et cardamomes :
+0908.31.00.00 -- Non broyés ni pulvérisés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0908.32.00.00 -- Broyés ou pulvérisés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+09.09 Graines d'anis, de badiane, de fenouil, de coriandre, de cumin, de carvi; baies de
+genièvre.
+- Graines de coriandre :
+0909.21.00.00 -- Non broyées ni pulvérisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0909.22.00.00 -- Broyées ou pulvérisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Graines de cumin :
+0909.31.00.00 -- Non broyées ni pulvérisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0909.32.00.00 -- Broyées ou pulvérisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Graines d'anis, de badiane, de carvi, de fenouil; baies de genièvre :
+0909.61.00.00 -- Non broyées ni pulvérisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0909.62.00.00 -- Broyées ou pulvérisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+09.10 Gingembre, safran, curcuma, thym, feuilles de laurier, curry et autres épices.
+Gingembre :
+0910.11.00.00 Non broyé ni pulvérisé
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0910.12.00.00 Broyé ou pulvérisé
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0910.20.00.00 Safran
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0910.30.00.00 Curcuma
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Autres épices :
+0910.91.00.00 Mélanges visés à la Note 1 b) du présent Chapitre
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0910.99.00.00 Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

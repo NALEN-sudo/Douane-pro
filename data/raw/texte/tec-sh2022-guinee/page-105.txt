@@ -1,0 +1,262 @@
+2826.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.27 Chlorures, oxychlorures et hydroxychlorures; bromures et oxybromures; iodures
+et oxyiodures.
+2827.10.00.00 - Chlorure d'ammonium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2827.20.00.00 - Chlorure de calcium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres chlorures :
+2827.31.00.00 -- De magnésium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2827.32.00.00 -- D'aluminium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2827.35.00.00 -- De nickel
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2827.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Oxychlorures et hydroxychlorures :
+2827.41.00.00 -- De cuivre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2827.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Bromures et oxybromures :
+2827.51.00.00 -- Bromures de sodium ou de potassium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2827.59.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2827.60.00.00 - Iodures et oxyiodures
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.28 Hypochlorites; hypochlorite de calcium du commerce; chlorites; hypobromites.
+2828.10.00.00 - Hypochlorite de calcium du commerce et autres hypochlorites de calcium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2828.90.10.00 -- Hypochlorite de sodium (eau de javel) même concentrée
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2828.90.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.29 Chlorates et perchlorates; bromates et perbromates; iodates et periodates.
+- Chlorates :
+2829.11.00.00 -- De sodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2829.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2829.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.30 Sulfures; polysulfures, de constitution chimique définie ou non.
+2830.10.00.00 - Sulfures de sodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2830.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.31 Dithionites et sulfoxylates.
+2831.10.00.00 - De sodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2831.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.32 Sulfites; thiosulfates.
+2832.10.00.00 - Sulfites de sodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2832.20.00.00 - Autres sulfites
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2832.30.00.00 - Thiosulfates
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

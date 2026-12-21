@@ -1,0 +1,218 @@
+8215.91.00.00 -- Argentés, dorés ou platinés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8215.99.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+83.01 Cadenas, serrures et verrous (à clef, à secret ou électriques), en métaux
+communs; fermoirs et montures-fermoirs comportant une serrure, en métaux
+communs; clefs pour ces articles, en métaux communs.
+8301.10.00.00 - Cadenas
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8301.20.00.00 - Serrures des types utilisés pour véhicules automobiles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8301.30.00.00 - Serrures des types utilisés pour meubles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8301.40.00.00 - Autres serrures; verrous
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8301.50.00.00 - Fermoirs et montures-fermoirs comportant une serrure
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8301.60.00.00 - Parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8301.70.00.00 - Clefs présentées isolément
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+83.02 Garnitures, ferrures et articles similaires en métaux communs pour meubles,
+portes, escaliers, fenêtres, persiennes, carrosseries, articles de sellerie, malles,
+coffres, coffrets ou autres ouvrages de l'espèce; patères, porte-chapeaux,
+supports et articles similaires, en métaux communs; roulettes avec monture en
+métaux communs; ferme-portes automatiques en métaux communs.
+8302.10.00.00 - Charnières de tous genres (y compris les paumelles et pentures)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8302.20.00.00 - Roulettes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8302.30.00.00 - Autres garnitures, ferrures et articles similaires pour véhicules automobiles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres garnitures, ferrures et articles similaires :
+8302.41.00.00 -- Pour bâtiments
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8302.42.00.00 -- Autres, pour meubles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8302.49.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8302.50.00.00 - Patères, porte-chapeaux, supports et articles similaires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8302.60.00.00 - Ferme-portes automatiques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+83.03
+8303.00.00.00 Coffres-forts, portes blindées et compartiments pour chambres fortes, coffres et
+cassettes de sûreté et articles similaires, en métaux communs.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Us
+PC
+Ouvrages divers en métaux communs
+ Cat.
+DROITS ET TAXES
+DD
+RTL
+AC
+DFE **
+CA
+_________________
+Notes.
+_________________
+Chapitre 83
+Au sens du présent Chapitre, les parties en métaux communs sont à classer dans la position afférente aux articles auxquels elles se rapportent.  Toutefois ne sont pas 
+considérés comme parties d'ouvrages du présent Chapitre les articles en fonte, fer ou acier des n°s 73.12, 73.15, 73.17, 73.18 ou 73.20 ni les mêmes articles en 
+autres métaux communs (Chapitres 74 à 76 et 78 à 81).
+Au sens du n° 83.02, on entend par roulettes celles ayant un diamètre (bandage éventuel compris) n'excédant pas 75 mm ou celles ayant un diamètre (bandage 
+éventuel compris) excédant 75 mm pour autant que la largeur de la roue ou du bandage qui y est adapté soit inférieure à 30 mm.
+TVA
+ ENTREE

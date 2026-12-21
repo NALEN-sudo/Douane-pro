@@ -1,0 +1,104 @@
+5.-
+6.-
+7.-
+8.-
+9.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+40.01 Caoutchouc naturel, balata, gutta-percha, guayule, chicle et gommes naturelles
+analogues, sous formes primaires ou en plaques, feuilles ou bandes.
+4001.10.00.00 - Latex de caoutchouc naturel, même prévulcanisé
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Caoutchouc naturel sous d'autres formes :
+4001.21.00.00 -- Feuilles fumées
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4001.22.00.00 -- Caoutchoucs techniquement spécifiés (TSNR)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4001.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4001.30.00.00 - Balata, gutta-percha, guayule, chicle et gommes naturelles analogues
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.02 Caoutchouc synthétique et factice pour caoutchouc dérivé des huiles, sous
+formes primaires ou en plaques, feuilles ou bandes; mélanges des produits du
+n° 40.01 avec des produits de la présente position, sous formes primaires ou en
+plaques, feuilles ou bandes.
+- Caoutchouc styrène-butadiène (SBR); caoutchouc styrène-butadiène carboxylé
+(XSBR) :
+ Cat.
+Us
+DD
+RTL
+AC
+ ENTREE
+TVA
+DROITS ET TAXES
+DFE **
+PC
+CA
+Au sens du n° 40.04, on entend par déchets, débris et rognures les déchets, débris et rognures provenant de la fabrication ou du travail du caoutchouc et les ouvrages 
+en caoutchouc définitivement inutilisables en tant que tels par suite de découpage, usure ou autres motifs.
+Les fils nus de caoutchouc vulcanisé, de tout profil, dont la plus grande dimension de la coupe transversale excède 5 mm, entrent dans le n° 40.08.
+Le n° 40.10 comprend les courroies transporteuses ou de transmission en tissu imprégné, enduit ou recouvert de caoutchouc ou stratifié avec cette même matière, 
+ainsi que celles fabriquées avec des fils ou ficelles textiles imprégnés, enduits, recouverts ou gainés de caoutchouc.
+Au sens des n°s 40.01, 40.02, 40.03, 40.05 et 40.08, on entend par plaques, feuilles et bandes uniquement les plaques, feuilles et bandes ainsi que les blocs de forme 
+régulière, non découpés ou simplement découpés de forme carrée ou rectangulaire (même si cette opération leur donne le caractère d'articles prêts à l'usage, en 
+l'état), mais qui n'ont pas subi d'autre ouvraison que, le cas échéant, un simple travail de surface (impression ou autre).
+Quant aux profilés et bâtons du n° 40.08, ce sont les profilés et bâtons, même coupés de longueur, qui n'ont pas subi d'autre ouvraison qu'un simple travail de 
+surface
+B) Les caoutchoucs et mélanges de caoutchoucs qui contiennent des substances mentionnées ci-après demeurent classés dans les n°s 40.01 ou 40.02, suivant le 
+cas, pour autant que ces caoutchoucs et mélanges de caoutchoucs conservent leur caractère essentiel de matière brute : 
+1°) émulsifiants et agents antipoissage; 
+2°) faibles quantités de produits de décomposition des émulsifiants;
+3°) agents thermosensibles (en vue généralement d'obtenir des latex thermosensibilisés), agents de surface cationiques (en vue d'obtenir généralement des latex 
+électropositifs), antioxydants, coagulants, agents d'émiettement, agents antigel, agents peptisants, conservateurs, stabilisants, agents de contrôle de la viscosité et 
+autres additifs spéciaux analogues, en très faibles quantités.
+c)au caoutchouc naturel modifié par greffage ou par mélange avec des matières plastiques, au caoutchouc naturel dépolymérisé, aux mélanges de matières 
+synthétiques non saturées et de hauts polymères synthétiques saturés, si ces produits satisfont aux conditions d'aptitude à la vulcanisation, d'allongement et de 
+rémanence fixées à l'alinéa a) ci-dessus.
+A)Les n°s 40.01 et 40.02 ne comprennent pas les caoutchoucs ou mélanges de caoutchoucs additionnés, avant ou après coagulation :
+1°)d'accélérateurs, de retardateurs, d'activateurs ou d'autres agents de vulcanisation (exception faite de ceux ajoutés pour la préparation du latex prévulcanisé);
+2°)de pigments ou d'autres matières colorantes, autres que ceux simplement destinés à faciliter leur identification;
+3°) de plastifiants ou d'agents diluants (exception faite des huiles minérales dans  le cas des caoutchoucs étendus aux huiles), de matières de charge, inertes ou 
+actives, de solvants organiques ou de toutes autres substances à l'exception de celles autorisées à l'alinéa B);

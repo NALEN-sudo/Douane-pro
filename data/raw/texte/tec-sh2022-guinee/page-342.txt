@@ -1,0 +1,285 @@
+- Machines à affûter :
+8460.31.00.00 -- A commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8460.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8460.40.00.00 - Machines à glacer ou à roder
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8460.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.61 Machines à raboter, étaux-limeurs, machines à mortaiser, brocher, tailler les
+engrenages, finir les engrenages, scier, tronçonner et autres machines-outils
+travaillant par enlèvement de métal ou de cermets, non dénommées ni comprises
+ailleurs.
+8461.20.00.00 - Etaux-limeurs et machines à mortaiser
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8461.30.00.00 - Machines à brocher
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8461.40.00.00 - Machines à tailler ou à finir les engrenages
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8461.50.00.00 - Machines à scier ou à tronçonner
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8461.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.62 Machines (y compris les presses) à forger ou à
+estamper, moutons, marteaux-
+pilons et martinets pour le travail des métaux (à l’exclusion des
+laminoirs) ;
+machines (y compris les presses, les lignes de refendage et les lignes de découpe à
+longueur) à rouler, cintrer, plier, dresser, planer, cisailler, poinçonner, gruger ou à
+grignoter les
+métaux (à l’exclusion des bancs à étirer) ; presses pour le travail des
+métaux ou des carbures         métalliques, autres que celles visées ci-dessus. 
+- Machines pour le travail à chaud (y compris les
+presses) à forger par matriçage ou à
+forgeage libre ou à estamper, moutons, marteaux-pilons et martinets :
+8462.11.00.00 --       Machines pour le forgeage à matrice fermée
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.19.00.00 --       Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Machines (y compris les presses plieuses) à
+rouler, cintrer, plier, dresser ou
+planer, pour  produits plats :
+8462.22.00.00 --       Machines de formage des profilés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.23.00.00 --       Presses plieuses, à commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.24.00.00 --       Presses à panneaux, à commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.25.00.00 --       Machines à profiler à galets, à commandenumérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.26.00.00 --
+Autres machines à
+rouler, cintrer, plier, dresser ou planer, à commande
+numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Lignes de refendage, lignes de découpe à
+longueur et autres machines (à l’exclusion
+des presses) à cisailler, autres que les machines combinées à poinçonner et à cisailler,
+pour produits plats :
+8462.32.00.00 -- Lignes de refendage et lignes de découpe à  longueur
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.33.00.00 --       Machines à cisailler, à commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Machines (y compris les presses) à poinçonner ou à gruger, y compris les
+machines combinées à poinçonner et à cisailler :
+8462.42.00.00 -- À commande numérique 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.49.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Machines pour travailler les tubes, tuyaux,
+profilés creux, profilés, et barres (à
+l’exclusion des presses) :
+8462.51.00.00 --        À commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8462.59.00.00 --        Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-         Presses à froid à métaux :
+8462.61.00.00 --        Presses hydrauliques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

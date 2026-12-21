@@ -1,0 +1,253 @@
+8415.10.10.00 -- Présentés entièrement à l‟état démonté ou non montés importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8415.10.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8415.20.00.00 - Du type de ceux utilisés pour le confort des personnes dans les véhicules
+automobiles
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8415.81.00.00 -- Avec dispositif de réfrigération et soupape d‟inversion du cycle thermique
+(pompes à chaleur réversibles)
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8415.82.00.00 -- Autres, avec dispositif de réfrigération
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8415.83.00.00 -- Sans dispositif de réfrigération
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8415.90.10.00 -- Destinées aux industries du  montage
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8415.90.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.16 Brûleurs pour l'alimentation des foyers, à combustibles liquides, à combustibles
+solides pulvérisés ou à gaz; foyers automatiques, y compris leurs avant-foyers,
+leurs grilles mécaniques, leurs dispositifs mécaniques pour l'évacuation des
+cendres et dispositifs similaires.
+8416.10.00.00 - Brûleurs à combustibles liquides
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8416.20.00.00 - Autres brûleurs, y compris les brûleurs mixtes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8416.30.00.00 - Foyers automatiques, y compris leurs avant-foyers, leurs grilles mécaniques,
+leurs
+dispositifs
+mécaniques
+pour
+l'évacuation
+des
+cendres
+et
+dispositifs
+similaires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8416.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.17 Fours industriels ou de laboratoires, y compris les incinérateurs, non électriques.
+8417.10.00.00 - Fours pour le grillage, la fusion ou autres traitements thermiques des minerais
+ou des métaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8417.20.00.00 - Fours de boulangerie, de pâtisserie ou de biscuiterie
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8417.80.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8417.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.18 Réfrigérateurs, congélateurs-conservateurs et autres matériel, machines et
+appareils pour la production du froid, à équipement électrique ou autre; pompes à
+chaleur autres que les machines et appareils pour le conditionnement de l'air du
+n° 84.15.
+- Combinaisons de réfrigérateurs et de congélateurs-conservateurs munis de portes oude
+tiroirs extérieurs séparés, ou d’une  combinaison de ces éléments :
+8418.10.10.00 -- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8418.10.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Réfrigérateurs du type ménager :
+-- A compression :
+8418.21.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8418.21.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8418.29.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8418.29.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

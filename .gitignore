@@ -32,3 +32,15 @@ backups/
 
 # Paquet de données hors ligne versionné (embarqué par le client)
 !data/exports/packs/*.sqlite
+
+# Publications de l'OMD (tous droits de reproduction réservés) : référencées dans
+# documents/sources/registre.json, retéléchargeables par scripts/import/telecharger_sources.py,
+# jamais versionnées ni redistribuées.
+documents/official/dictionnaire/glossaire-douanier.pdf
+documents/official/procedures/manuel-transit.pdf
+documents/official/procedures/mainlevee.pdf
+documents/official/procedures/controle-a-posteriori.pdf
+data/raw/texte/glossaire-douanier/
+data/raw/texte/manuel-transit/
+data/raw/texte/mainlevee/
+data/raw/texte/controle-a-posteriori/

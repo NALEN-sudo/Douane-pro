@@ -1,0 +1,155 @@
+{
+ "source": "code-douanes-2015",
+ "article": "1",
+ "page_pdf": [
+  4,
+  7
+ ],
+ "page_imprimee": [
+  7,
+  10
+ ],
+ "statut": "importe",
+ "termes": [
+  {
+   "numero": 1,
+   "terme": "Analyse de risque",
+   "definition": "Méthode de travail qui consiste à identifier l’ensemble des composantes du risque de fraude, à les évaluer et en assurer la synthèse."
+  },
+  {
+   "numero": 2,
+   "terme": "Bureau de douane",
+   "definition": "l’unité administrative compétente pour la réalisation des formalités douanières ainsi que les locaux et autres emplacements approuvés à cet effet par les autorités compétentes."
+  },
+  {
+   "numero": 3,
+   "terme": "Contrôle douanier",
+   "definition": "L’ensemble des mesures prises par la douane en vue d’assurer l’application de la législation et de la règlementation douanières."
+  },
+  {
+   "numero": 4,
+   "terme": "Déclarant",
+   "definition": "Toute personne physique ou morale habilitée à déclarer en douane les marchandises importées ou à exporter."
+  },
+  {
+   "numero": 5,
+   "terme": "Déclaration de marchandises",
+   "definition": "Acte fait dans la forme prescrite par la douane, par lequel le Déclarant indique le régime douanier à assigner aux marchandises et communique les éléments que la douane exige pour l’application de ce régime."
+  },
+  {
+   "numero": 6,
+   "terme": "Dédouanement",
+   "definition": "Accomplissement des formalités douanières nécessaires pour mettre des marchandises à la consommation, pour les exporter, ou encore pour les placer sous un autre régime douanier."
+  },
+  {
+   "numero": 7,
+   "terme": "Destination douanière d’une marchandise",
+   "definition": "a) Assignation d’un régime douanier à la marchandise ;\nb) Sa destruction ;\nc) Son abandon au profit du Trésor Public."
+  },
+  {
+   "numero": 8,
+   "terme": "Document",
+   "definition": "tout support papier, électronique ou dématérialisé contenant des données ou informations intéressant l’Administration des Douanes."
+  },
+  {
+   "numero": 9,
+   "terme": "Droit de recours",
+   "definition": "l’acte par lequel une personne directement concernée, qui s’estime lésée par une décision ou une omission de la douane, se pourvoit devant une autorité compétente."
+  },
+  {
+   "numero": 10,
+   "terme": "Effets personnels",
+   "definition": "Toutes marchandises transportées par le voyageur ou contenues dans ses bagages personnels, dépourvues de tout caractère commercial, et apparaissent par leur nature et leur quantité comme réservées à l’usage personnel ou familial."
+  },
+  {
+   "numero": 11,
+   "terme": "Exportation",
+   "definition": "la sortie des marchandises du territoire douanier en direction de l’étranger ou d’une zone franche."
+  },
+  {
+   "numero": 12,
+   "terme": "Importation",
+   "definition": "l’entrée sur le territoire douanier de marchandises en provenance de l’étranger ou des zones franches ;"
+  },
+  {
+   "numero": 13,
+   "terme": "Gestion du risque",
+   "definition": "Détection systématique d’un risque et la mise en œuvre de toutes les mesures nécessaires pour limiter l’exposition à ce risque."
+  },
+  {
+   "numero": 14,
+   "terme": "Législation et réglementation douanières",
+   "definition": "l’ensemble des prescriptions législatives et règlementaires concernant l’importation, l’exportation, l’acheminement ou le stockage des marchandises que la douane est expressément chargée d’appliquer ainsi que des réglementations éventuellement arrêtées par la douane en vertu des pouvoirs qui lui ont été attribués par la Loi."
+  },
+  {
+   "numero": 15,
+   "terme": "Marchandises",
+   "definition": "les produits, objets, animaux et matières de toutes espèces prohibées ou non, y compris les stupéfiants et les substances psychotropes, qu’ils fassent ou non l’objet d’un commerce licite."
+  },
+  {
+   "numero": 16,
+   "terme": "Message",
+   "definition": "une communication présentée sous un format déterminé et contenant des données transmises d’une personne, d’un bureau ou d’une autorité à une autre personne, un bureau ou une autre autorité, au moyen de technologies de l’information et de réseaux informatiques."
+  },
+  {
+   "numero": 17,
+   "terme": "Mise à la consommation",
+   "definition": "régime douanier qui permet aux marchandises importées de demeurer à titre définitif dans le territoire douanier."
+  },
+  {
+   "numero": 18,
+   "terme": "Opérateur Economique Agréé (OEA)",
+   "definition": "une personne physique ou morale intervenant dans le mouvement international des marchandises à quelque titre que ce soit et qui a été reconnue par ou au nom d’une Administration des Douanes, comme respectant les normes de l’Organisation Mondiale des Douanes (OMD) ou des normes équivalentes en matière de sécurité et de sûreté de la chaine logistique."
+  },
+  {
+   "numero": 19,
+   "terme": "Réexportation",
+   "definition": "le renvoi à l’identique à l’étranger ou vers une zone franche, de marchandises préalablement introduites sur le territoire douanier sans acquittement des droits et taxes de mise à la consommation."
+  },
+  {
+   "numero": 20,
+   "terme": "Régime douanier",
+   "definition": "traitement applicable par les autorités douanières aux marchandises assujetties à leur contrôle. Il s’agit de :\na) La mise à la consommation,\nb) L’exportation,\nc) Le transit,\nd) L’entrepôt de douanes,\ne) L’admission temporaire,\nf) L’usine exercée,\ng) L’exportation préalable,\nh) Le drawback,\ni) L’importation et l’exportation temporaires,\nj) La réexportation,\nk) Ou tout autre régime autorisé."
+  },
+  {
+   "numero": 21,
+   "terme": "Réimportation",
+   "definition": "le retour à l’identique dans le territoire douanier de marchandises préalablement exportées à l’étranger ou vers une zone franche."
+  },
+  {
+   "numero": 22,
+   "terme": "Résident frontalier",
+   "definition": "Personne qui a sa résidence normale dans la zone frontalière."
+  },
+  {
+   "numero": 23,
+   "terme": "Territoire assujetti",
+   "definition": "la partie terrestre du territoire douanier, y compris les ports, les rades, les plates-formes « offshore » ainsi que les dragues et équipements similaires circulant ou opérant dans les eaux territoriales et toute autre installation située dans les eaux territoriales et définie par décret, à l’exclusion des zones franches."
+  },
+  {
+   "numero": 24,
+   "terme": "Transporteur",
+   "definition": "la personne qui transporte effectivement les marchandises ou qui a le commandement ou la responsabilité du moyen de transport."
+  },
+  {
+   "numero": 25,
+   "terme": "Travailleur frontalier",
+   "definition": "Personne appelée, par ses activités habituelles, à se rendre les jours de travail, de l’autre côté de la frontière."
+  },
+  {
+   "numero": 26,
+   "terme": "Voyageur",
+   "definition": "1. Toute personne qui entre temporairement sur le territoire guinéen où elle n’a pas sa résidence normale (non résident), ou qui quitte ce territoire.\n2. Toute personne qui quitte le territoire guinéen où elle a sa résidence normale (résident quittant la Guinée) ou qui retourne dans le territoire de son pays (résident de retour en Guinée)."
+  },
+  {
+   "numero": 27,
+   "terme": "Zones franches",
+   "definition": "des Zones constituées dans le territoire douanier, soustraites à tout ou partie des Lois et règlements douaniers."
+  },
+  {
+   "numero": 28,
+   "terme": "Zone frontalière",
+   "definition": "zone qui s’étend sur cinq (5) km, à vol d’oiseau, calculée à partir de la frontière."
+  }
+ ]
+}

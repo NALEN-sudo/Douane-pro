@@ -1,0 +1,299 @@
+8502.39.10.00 --- A énergie solaire
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8502.39.20.00 --- A gaz
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8502.39.90.00 --- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8502.40.00.00 - Convertisseurs rotatifs électriques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.03
+8503.00.00.00 Parties reconnaissables comme étant exclusivement ou principalement destinées
+aux machines des n°s 85.01 ou 85.02.
+1
+Kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.04 Transformateurs électriques, convertisseurs électriques statiques (redresseurs,
+par exemple), bobines de réactance et selfs.
+8504.10.00.00 - Ballasts pour lampes ou tubes à décharge
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Transformateurs à diélectrique liquide :
+8504.21.00.00 -- D'une puissance n'excédant pas 650 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8504.22.00.00 -- D'une puissance excédant 650 kVA mais n'excédant pas 10.000 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8504.23.00.00 -- D'une puissance excédant 10.000 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres transformateurs :
+8504.31.00.00 -- D'une puissance n'excédant pas 1 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8504.32.00.00 -- D'une puissance excédant 1 kVA mais n'excédant pas 16 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8504.33.00.00 -- D'une puissance excédant 16 kVA mais n'excédant pas 500 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8504.34.00.00 -- D'une puissance excédant 500 kVA
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Convertisseurs statiques :
+8504.40.10.00 -- Onduleurs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8504.40.20.00 -- Chargeurs de batteries
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8504.40.90.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres bobines de réactance et autres selfs :
+8504.50.10.00 --  Bobines de réactance
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8504.50.90.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8504.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.05 Electro-aimants; aimants permanents et articles destinés à devenir des aimants
+permanents après aimantation; plateaux, mandrins et dispositifs magnétiques ou
+électromagnétiques
+similaires
+de
+fixation;
+accouplements,
+embrayages,
+variateurs
+de
+vitesse
+et
+freins
+électromagnétiques;
+têtes
+de
+levage
+électromagnétiques.
+- Aimants permanents et articles destinés à devenir des aimants permanents
+après aimantation :
+8505.11.00.00 -- En métal
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8505.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Accouplements,
+embrayages,
+variateurs
+de
+vitesse
+et
+freins
+électromagnétiques :
+8505.20.10.00 -- Pour véhicules automobiles
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8505.20.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8505.90.00.00 - Autres, y compris les parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.06 Piles et batteries de piles électriques.
+- Au bioxyde de manganèse :
+8506.10.10.00 -- De type R20
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8506.10.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

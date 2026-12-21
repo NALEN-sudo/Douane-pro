@@ -1,0 +1,235 @@
+25.18 Dolomie, même frittée ou calcinée; y compris la dolomie dégrossie ou simplement
+débitée, par sciage ou autrement, en blocs ou en plaques de forme carrée ou
+rectangulaire.
+2518.10.00.00 - Dolomie non calcinée ni frittée, dite «crue»
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2518.20.00.00 - Dolomie calcinée ou frittée
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.19 Carbonate
+de
+magnésium
+naturel
+(magnésite);
+magnésie
+électrofondue;
+magnésie calcinée à mort (frittée), même contenant de faibles quantités d'autres
+oxydes ajoutés avant le frittage; autre oxyde de magnésium, même pur.
+2519.10.00.00 - Carbonate de magnésium naturel (magnésite)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2519.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.20 Gypse; anhydrite; plâtres, même colorés ou additionnés de faibles quantités
+d'accélérateurs ou de retardateurs.
+2520.10.00.00 - Gypse; anhydrite
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2520.20.00.00 - Plâtres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.21
+2521.00.00.00 Castines; pierres à chaux ou à ciment.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.22 Chaux vive, chaux éteinte et chaux hydraulique, à l'exclusion de l'oxyde et de
+l'hydroxyde de calcium du n° 28.25.
+2522.10.00.00 - Chaux vive
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2522.20.00.00 - Chaux éteinte
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2522.30.00.00 - Chaux hydraulique
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.23 Ciments hydrauliques (y compris les ciments non pulvérisés dits «clinkers»),
+même colorés.
+2523.10.00.00 - Ciments non pulvérisés dits «clinkers»
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Ciments Portland :
+2523.21.00.00 -- Ciments blancs, même colorés artificiellement
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2523.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2523.30.00.00 - Ciments alumineux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2523.90.00.00 - Autres ciments hydrauliques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.24 Amiante (asbeste).
+2524.10.00.00 - Crocidolite
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2524.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.25 Mica, y compris le mica clivé en lamelles irrégulières («splittings»); déchets de
+mica.
+2525.10.00.00 - Mica brut ou clivé en feuilles ou lamelles irrégulières
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2525.20.00.00 - Mica en poudre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2525.30.00.00 - Déchets de mica
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.26 Stéatite naturelle, même dégrossie ou simplement débitée par sciage ou
+autrement, en blocs ou en plaques de forme carrée ou rectangulaire; talc.
+2526.10.00.00 - Non broyés ni pulvérisés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

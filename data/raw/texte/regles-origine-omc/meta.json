@@ -1,0 +1,81 @@
+{
+ "source": "documents/official/origine-valeur/regles-origine-omc.pdf",
+ "sha256": "2a6ed90ee8a19663db10b960f91a7bf70d99d4394d8d3d950618768c6eb4c6e7",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "texte",
+   "caracteres": 1703
+  },
+  {
+   "page": 2,
+   "methode": "texte",
+   "caracteres": 2442
+  },
+  {
+   "page": 3,
+   "methode": "texte",
+   "caracteres": 2734
+  },
+  {
+   "page": 4,
+   "methode": "texte",
+   "caracteres": 2494
+  },
+  {
+   "page": 5,
+   "methode": "texte",
+   "caracteres": 2718
+  },
+  {
+   "page": 6,
+   "methode": "texte",
+   "caracteres": 2627
+  },
+  {
+   "page": 7,
+   "methode": "texte",
+   "caracteres": 2369
+  },
+  {
+   "page": 8,
+   "methode": "texte",
+   "caracteres": 2137
+  },
+  {
+   "page": 9,
+   "methode": "texte",
+   "caracteres": 2200
+  },
+  {
+   "page": 10,
+   "methode": "texte",
+   "caracteres": 2297
+  },
+  {
+   "page": 11,
+   "methode": "texte",
+   "caracteres": 2212
+  },
+  {
+   "page": 12,
+   "methode": "texte",
+   "caracteres": 2300
+  },
+  {
+   "page": 13,
+   "methode": "texte",
+   "caracteres": 2712
+  },
+  {
+   "page": 14,
+   "methode": "texte",
+   "caracteres": 2301
+  },
+  {
+   "page": 15,
+   "methode": "texte",
+   "caracteres": 1291
+  }
+ ]
+}

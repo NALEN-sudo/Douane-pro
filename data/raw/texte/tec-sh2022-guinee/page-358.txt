@@ -1,0 +1,268 @@
+8515.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8515.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8515.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.16 Chauffe-eau et
+thermoplongeurs
+électriques;
+appareils
+électriques
+pour le
+chauffage
+des
+locaux,
+du
+sol
+ou
+pour
+usages
+similaires;
+appareils
+électrothermiques pour la coiffure (sèche-cheveux, appareils à friser, chauffe-fers
+à friser, par exemple) ou pour sécher les mains; fers à repasser électriques;
+autres
+appareils
+électrothermiques
+pour
+usages
+domestiques;
+résistances
+chauffantes, autres que celles du n° 85.45.
+8516.10.00.00 - Chauffe-eau et thermoplongeurs électriques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Appareils électriques pour le chauffage des locaux, du sol ou pour usages
+similaires :
+8516.21.00.00 -- Radiateurs à accumulation
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.29.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Appareils électrothermiques pour la coiffure ou pour sécher les mains :
+8516.31.00.00 -- Sèche-cheveux
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.32.00.00 -- Autres appareils pour la coiffure
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.33.00.00 -- Appareils pour sécher les mains
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.40.00.00 - Fers à repasser électriques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.50.00.00 - Fours à micro-ondes
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres fours; cuisinières, réchauds (y compris les tables de cuisson), grils et
+rôtissoires :
+8516.60.10.00 -- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.60.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres appareils électrothermiques :
+8516.71.00.00 -- Appareils pour la préparation du café ou du thé
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.72.00.00 -- Grille-pain
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8516.79.10.00 --- Bouilloir électrique
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.79.20.00 --- Diffuseur électrique de parfum ou d‟insecticide
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.79.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.80.00.00 - Résistances chauffantes
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8516.90.00.00 - Parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.17
+Postes téléphoniques d'usagers, y compris les téléphones intelligents et autres
+téléphones pour réseaux cellulaires et pour autres
+réseaux sans fil; autres
+appareils pour
+l'émission, la transmission ou la réception de la voix, d'images ou
+d'autres données, y
+compris les appareils pour la communication dans un réseau
+filaire ou sans fil (tel qu'un
+réseau local ou étendu), autres que ceux des n°s 84.43,
+85.25, 85.27 ou 85.28.
+- Postes téléphoniques d'usagers, y compris
+les téléphones intelligents et autres
+téléphones pour réseaux cellulaires et pour autres réseaux sans fil :
+8517.11.00.00 -- Postes téléphoniques d'usagers par fil à combinés sans fil
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8517.13.00.00 --       Téléphones intelligents
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

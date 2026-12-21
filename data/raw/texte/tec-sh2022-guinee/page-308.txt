@@ -1,0 +1,178 @@
+- Sur support :
+7607.20.10.00 -- Imprimées
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7607.20.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.08 Tubes et tuyaux en aluminium.
+7608.10.00.00 - En aluminium non allié
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7608.20.00.00 - En alliages d'aluminium
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.09
+7609.00.00.00 Accessoires de tuyauterie (raccords, coudes, manchons, par exemple), en
+aluminium.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.10 Constructions et parties de constructions (ponts et éléments de ponts, tours,
+pylônes, piliers, colonnes, charpentes, toitures, portes et fenêtres et leurs cadres,
+chambranles et seuils, balustrades, par exemple), en aluminium, à l'exception
+des constructions préfabriquées du n° 94.06; tôles, barres, profilés, tubes et
+similaires, en aluminium, préparés en vue de leur utilisation dans la construction.
+7610.10.00.00 - Portes, fenêtres et leurs cadres, chambranles et seuils
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7610.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.11
+7611.00.00.00 Réservoirs, foudres, cuves et récipients similaires pour toutes matières (à
+l'exception des gaz comprimés ou liquéfiés), en aluminium, d'une contenance
+excédant
+300 l,
+sans
+dispositifs
+mécaniques
+ou thermiques,
+même avec
+revêtement intérieur ou calorifuge.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.12 Réservoirs, fûts, tambours, bidons, boîtes et récipients similaires en aluminium (y
+compris les étuis tubulaires rigides ou souples), pour toutes matières (à
+l'exception des gaz comprimés ou liquéfiés), d'une contenance n'excédant pas
+300 l, sans dispositifs mécaniques ou thermiques, même avec revêtement
+intérieur ou calorifuge.
+7612.10.00.00 - Etuis tubulaires souples
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7612.90.10.00 -- Boîtes
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7612.90.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.13
+7613.00.00.00 Récipients en aluminium pour gaz comprimés ou liquéfiés.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.14 Torons, câbles, tresses et similaires, en aluminium, non isolés pour l'électricité.
+7614.10.00.00 - Avec âme en acier
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7614.90.10.00 -- Conducteurs neutres en aluminium munis d'une gaine d'étanchéité en plomb
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7614.90.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

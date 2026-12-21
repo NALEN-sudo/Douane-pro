@@ -1,0 +1,272 @@
+5205.15.00.00 -- Titrant moins de 125 décitex   (excédant 80 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Fils simples, en fibres peignées :
+5205.21.00.00 -- Titrant 714,29 décitex ou plus (n'excédant pas 14 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.22.00.00 -- Titrant moins de 714,29 décitex
+mais pas moins de 232,56 décitex
+(excédant
+14 numéros métriques  mais n'excédant pas 43 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.23.00.00 -- Titrant moins de 232,56 décitex
+mais pas moins de 192,31 décitex
+(excédant
+43 numéros métriques  mais n'excédant pas 52 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.24.00.00 -- Titrant moins de 192,31 décitex mais pas moins de 125 décitex (excédant
+52 numéros métriques   mais n'excédant pas 80 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.26.00.00 -- Titrant moins de 125 décitex mais pas moins de 106,38 décitex (excédant
+80 numéros métriques   mais n'excédant pas 94 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.27.00.00 -- Titrant moins de 106,38 décitex mais pas moins de 83,33 décitex (excédant
+94 numéros métriques   mais n'excédant pas 120 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.28.00.00 -- Titrant moins de 83,33 décitex  (excédant 120 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Fils retors ou câblés, en fibres non peignées :
+5205.31.00.00 -- Titrant en fils simples 714,29 décitex ou plus (n'excédant pas 14 numéros
+métriques   en fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.32.00.00 --
+Titrant en fils
+simples
+moins
+de 714,29 décitex
+mais
+pas
+moins de
+232,56 décitex
+(excédant
+14 numéros
+métriques
+mais
+n'excédant
+pas
+43 numéros métriques   en fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.33.00.00 --
+Titrant en fils
+simples
+moins
+de 232,56 décitex
+mais
+pas
+moins de
+192,31 décitex
+(excédant
+43 numéros
+métriques
+mais
+n'excédant
+pas
+52 numéros métriques   en fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.34.00.00 -- Titrant en fils simples moins de 192,31 décitex mais pas moins de 125 décitex
+(excédant 52 numéros métriques
+mais n'excédant pas 80 numéros métriques
+en fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.35.00.00 -- Titrant en fils simples moins de 125 décitex (excédant 80 numéros métriques
+en fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Fils retors ou câblés, en fibres peignées :
+5205.41.00.00 -- Titrant en fils simples 714,29 décitex ou plus (n'excédant pas 14 numéros
+métriques   en fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.42.00.00 --
+Titrant en fils
+simples
+moins
+de 714,29 décitex
+mais
+pas
+moins de
+232,56 décitex
+(excédant
+14 numéros
+métriques
+mais
+n'excédant
+pas
+43 numéros métriques   en fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.43.00.00 --
+Titrant en fils
+simples
+moins
+de 232,56 décitex
+mais
+pas
+moins de
+192,31 décitex
+(excédant
+43 numéros
+métriques
+mais
+n'excédant
+pas
+52 numéros métriques  en fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.44.00.00 -- Titrant en fils simples moins de 192,31 décitex mais pas moins de 125 décitex
+(excédant 52 numéros métriques  mais n'excédant pas 80 numéros métriques  en 
+fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.46.00.00 -- Titrant en fils simples moins de 125 décitex mais pas moins de 106,38 décitex
+(excédant 80 numéros métriques  mais n'excédant pas 94 numéros métriques  en 
+fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.47.00.00 --
+Titrant en fils
+simples
+moins
+de 106,38 décitex
+mais
+pas
+moins de
+83,33 décitex
+(excédant
+94 numéros
+métriques
+mais
+n'excédant
+pas
+120 numéros métriques  en fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.48.00.00 -- Titrant en fils simples moins de 83,33 décitex
+(excédant 120 numéros
+métriques  en fils simples)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+52.06 Fils de coton (autres que les fils à coudre), contenant moins de 85 % en poids de
+coton, non conditionnés pour la vente au détail.
+- Fils simples, en fibres non peignées :
+5206.11.00.00 -- Titrant 714,29 décitex  ou plus (n'excédant pas 14 numéros métriques)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%

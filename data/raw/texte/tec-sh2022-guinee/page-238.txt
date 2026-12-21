@@ -1,0 +1,96 @@
+7-
+8-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+59.01 Tissus enduits de colle ou de matières amylacées, des types utilisés pour la
+reliure, le cartonnage, la gainerie ou usages similaires; toiles à calquer ou
+transparentes pour le dessin; toiles préparées pour la peinture; bougran et tissus
+similaires raidis des types utilisés pour la chapellerie.
+5901.10.00.00 - Tissus enduits de colle ou de matières amylacées, des types utilisés pour la
+reliure, le cartonnage, la gainerie ou usages similaires
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+5901.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+59.02 Nappes tramées pour pneumatiques obtenues à partir de fils à haute ténacité de
+nylon ou d'autres polyamides, de polyesters ou de rayonne viscose.
+5902.10.00.00 - De nylon ou d'autres polyamides
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+5902.20.00.00 - De polyesters
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+5902.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+PC
+ h) les feuilles et bandes minces en métal fixées sur support en tissu (généralement Sections XIV ou XV).
+CA
+DFE **
+AC
+ b) les articles textiles à usages techniques (autres que ceux des n°s 59.08 à 59.10) (tissus et feutres sans fin ou munis de moyens de jonction, des types utilisés sur 
+les machines à papier ou sur des machines similaires (à pâte, à amiante-ciment, par exemple), disques à polir, joints, rondelles et autres parties de machines ou 
+d'appareils, par exemple).
+ g) le mica aggloméré ou reconstitué sur support en tissu (n° 68.14);
+RTL
+ Cat.
+DROITS ET TAXES
+ ENTREE
+DD
+ d) les tissus ayant subi les apprêts normaux de finissage à base de matières amylacées ou de matières analogues;
+ e) les feuilles de placage appliquées sur un support en tissu (n° 44.08);
+ f) les abrasifs naturels ou artificiels en poudre ou en grains appliqués sur support en tissu (n° 68.05);
+Le n° 59.11 comprend les produits suivants, qui sont considérés comme ne relevant pas d'autres positions de la Section XI :
+Le n° 59.10 ne comprend pas :
+ a) les courroies en matières textiles ayant moins de 3 mm d'épaisseur, à la pièce ou coupées de longueur;
+ b) les courroies en tissus imprégnés, enduits ou recouverts de caoutchouc ou stratifiés avec cette même matière, ainsi que celles fabriquées avec des fils ou ficelles 
+textiles imprégnés, enduits, recouverts ou gainés de caoutchouc (n° 40.10).
+ a) les produits textiles en pièces, coupés de longueur ou simplement découpés de forme carrée ou rectangulaire, énumérés limitativement ci-après (à l'exclusion de 
+ceux ayant le caractère de produits des n°s 59.08 à 59.10) 
+  - les tissus, feutres ou tissus doublés de feutre, combinés avec une ou plusieurs couches de caoutchouc, de cuir ou d'autres matières, des types utilisés pour la 
+fabrication de garnitures de cardes, et les produits analogues pour d'autres usages techniques, y compris les rubans de velours, imprégnés de caoutchouc, pour le 
+recouvrement des  ensouples;
+  - les gazes et toiles à bluter;
+  - les toiles filtrantes, les tissus épais et les étreindelles des types utilisés pour les presses  d'huilerie ou pour des usages techniques analogues, y compris ceux en 
+cheveux;
+  - les tissus, feutrés ou non, même imprégnés ou enduits, pour usages techniques, tissés à plat, à chaînes ou à trames multiples;
+  - les tissus armés de métal, des types utilisés pour des usages techniques;
+  - les cordons lubrifiants et les tresses, cordes et produits textiles similaires de bourrage industriel, même imprégnés, enduits ou armés;
+TVA
+ c) les tissus partiellement recouverts de tontisses, de poudre de liège ou de produits analogues, qui présentent des dessins provenant de ces traitements; toutefois, 
+les imitations de velours restent classées dans la présente position;
+Us
+_________________

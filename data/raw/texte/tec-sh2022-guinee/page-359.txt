@@ -1,0 +1,269 @@
+8517.14.00.00 --       Autres téléphones pour réseaux cellulaires  ou autres réseaux sans fil
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8517.18.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres appareils pour l'émission, la transmission ou la réception de la voix,
+d'images ou d'autres données, y compris les appareils pour la communication
+dans un réseau filaire ou sans fil (tel qu'un réseau local ou étendu) :
+8517.61.00.00 -- Stations de base
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8517.62.00.00 -- Appareils pour la réception, la conversion et l'émission, la transmission ou la
+régénération de la voix, d'images ou d'autres données, y compris les appareils de
+commutation et de routage
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8517.69.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties
+8517.71.00.00 --
+Antennes et réflecteurs d’antennes de tous types; parties reconnaissables comme
+étant  utilisées conjointement avec ces articles
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8517.79.00.00 --       Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.18 Microphones
+et
+leurs
+supports;
+haut-parleurs,
+même
+montés
+dans
+leurs
+enceintes; casques d‟écoute et écouteurs, même combinés avec un microphone,
+et ensembles ou assortiments constitués par un microphone et un ou plusieurs
+haut-parleurs; amplificateurs électriques d‟audiofréquence; appareils électriques
+d‟amplification du son.
+8518.10.00.00 - Microphones et leurs supports
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Haut-parleurs, même montés dans leurs  enceintes :
+8518.21.00.00 -- Haut-parleur unique monté dans son enceinte
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8518.22.00.00 -- Haut-parleurs multiples montés dans la  même enceinte
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8518.29.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8518.30.00.00 - Casques d'écoute et écouteurs, même combinés avec un microphone, et
+ensembles ou
+assortiments constitués par un microphone et un ou plusieurs haut-parleurs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8518.40.00.00 - Amplificateurs électriques d'audiofréquence
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8518.50.00.00 - Appareils électriques d'amplification du   son
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8518.90.00.00 - Parties
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.19 Appareils d'enregistrement du son; appareils de reproduction du son; appareils
+d'enregistrement et de reproduction du son.
+8519.20.00.00 - Appareils fonctionnant par l'introduction d'une pièce de monnaie, d'un billet de
+banque, d'une carte bancaire, d'un jeton ou par d'autres moyens de paiement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8519.30.00.00 - Platines tourne-disques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres appareils :
+-- Utilisant un support magnétique, optique ou à semi-conducteur :
+8519.81.10.00 --- Lecteurs multimédia portables
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8519.81.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8519.89.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[85.20]
+85.21 Appareils
+d'enregistrement
+ou
+de
+reproduction
+vidéophoniques,
+même
+incorporant un récepteur de signaux vidéophoniques.
+8521.10.00.00 - A bandes magnétiques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8521.90.10.00 -- Lecteur/enregistreur de DVD
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8521.90.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

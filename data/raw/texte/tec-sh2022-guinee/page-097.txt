@@ -1,0 +1,253 @@
+27.10 Huiles de pétrole ou de minéraux bitumineux, autres que les huiles brutes;
+préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou
+plus d'huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent
+l'élément de base; déchets d'huiles.
+- Huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes) et
+préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou
+plus d'huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent
+l'élément de base, autres que celles contenant du biodiesel et autres que les
+déchets d'huiles :
+-- Huiles légères et préparations :
+2710.12.10.00 --- Pétroles partiellement raffinés y compris les huiles brutes ayant subi une
+distillation primaire(Topping)
+0
+kg
+0
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Essences spéciales :
+2710.12.21.00 ---- White spirit
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2710.12.29.00 ---- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2710.12.30.00 --- Essence d'aviation
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2710.12.40.00 --- Super carburant
+2
+kg
+10
+2%
+334
+18%
+0,50%
+0,25%
+2%
+                          
+--- Essence d'auto ordinaire
+2
+kg
+10
+2%
+334
+18%
+0,50%
+0,25%
+2%
+2710.12.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+--- Huiles moyennes :
+2710.19.11.00 ---- Carburéacteur
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2710.19.12.00 ---- Pétrole lampant
+1
+kg
+5
+2%
+141
+18%
+0,50%
+0,25%
+2%
+2710.19.19.00 ---- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Huiles lourdes à l'exclusion des huiles lubrifiantes :
+2710.19.21.00 ---- Gas-oil
+2
+kg
+10
+2%
+224
+18%
+0,50%
+0,25%
+2%
+2710.19.22.00 ---- Fuel-oil domestique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2710.19.23.00 ---- Fuel-oil léger
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2710.19.24.00 ---- Fuel-oil lourd I
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2710.19.25.00 ---- Fuel-oil lourd II
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Huiles lubrifiantes :
+2710.19.31.00 ---- Destinées à être mélangées
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2710.19.32.00 ---- Pour freins hydrauliques
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2710.19.33.00 ---- Graisse
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+---- Autres:
+2710.19.39.10 ----- Huiles de moteur à 2 temps
+2
+kg
+10
+2%
+135
+18%
+0,50%
+0,25%
+2%
+2710.19.39.90 ----- Autres
+2
+kg
+10
+2%
+135
+18%
+0,50%
+0,25%
+2%
+2710.20.00.00 - Huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes) et
+préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou
+plus d‟huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent
+l‟élément de base, contenant du biodiesel, autres que les déchets d‟huiles
+2
+kg
+10
+2%
+135
+18%
+0,50%
+0,25%
+2%
+- Déchets d‟huiles :
+2710.91.00.00 -- Contenant des diphényles poly chlorés (PCB), des terphényles polychlorés
+(PCT) ou des diphényles polybromés (PBB)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2710.99.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

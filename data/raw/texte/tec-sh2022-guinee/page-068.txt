@@ -1,0 +1,81 @@
+1702.60.00.00 - Autre fructose et sirop de fructose, contenant en poids à l'état sec plus de 50 %
+de fructose, à l'exception du sucre inverti (ou interverti)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1702.90.00.00
+- Autres, y compris le sucre inverti (ou interverti) et les autres sucres et sirops de 
+sucres contenant en poids à l'état sec 50 % de fructose
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+17.03
+Mélasses résultant de l'extraction ou du raffinage du sucre.
+1703.10.00.00 - Mélasses de canne
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1703.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+17.04 Sucreries sans cacao (y compris le chocolat blanc).
+1704.10.00.00 - Gommes à mâcher (chewing-gum), même enrobées de sucre
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1704.90.00.00 - Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ ENTREE
+AC
+TVA
+DFE **
+PC
+_________________
+DD
+RTL
+CA
+ Cat.
+Us
+DROITS ET TAXES

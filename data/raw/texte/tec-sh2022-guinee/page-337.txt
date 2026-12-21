@@ -1,0 +1,210 @@
+8442.50.00.00 -
+Clichés,
+planches,
+cylindres
+et
+autres
+organes
+imprimants;
+pierres
+lithographiques, planches, plaques et cylindres préparés pour l'impression
+(planés, grenés, polis, par exemple)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.43 Machines et appareils servant à l'impression au moyen de planches, cylindres et
+autres organes imprimants du n° 84.42; autres imprimantes, machines à copier et
+machines à télécopier, même combinées entre elles; parties et accessoires.
+- Machines et appareils servant à l‟impression au moyen de planches, cylindres
+et autres organes imprimants du n° 84.42 :
+8443.11.00.00 -- Machines et appareils à imprimer offset, alimentés en bobines
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.12.00.00 -- Machines et appareils à imprimer offset de bureau, alimentés en feuilles dont
+un côté n‟excède pas 22 cm et l‟autre n‟excède pas 36 cm, à l‟état non plié
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.13.00.00 -- Autres machines et appareils à imprimer offset
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.14.00.00 -- Machines et appareils à imprimer, typographiques, alimentés en bobines, à
+l'exclusion des machines et appareils flexographiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.15.00.00 -- Machines et appareils à imprimer, typographiques, autres qu‟alimentés en
+bobines, à l'exclusion des machines et appareils flexographiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.16.00.00 -- Machines et appareils à imprimer, flexographiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.17.00.00 -- Machines et appareils à imprimer, héliographiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres imprimantes, machines à copier et machines à télécopier, même
+combinées entre elles :
+-- Machines qui assurent au moins deux des fonctions suivantes : impression,
+copie ou transmission de télécopie, aptes à être connectées à une machine
+automatique de traitement de l‟information ou à un réseau :
+8443.31.10.00 --- Incorporant une fonction de copie
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.31.90.00 --- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres, aptes à être connectées à une machine automatique de traitement de
+l‟information ou à un réseau :
+8443.32.10.00 --- Machines à copier
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.32.90.00 --- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8443.39.10.00 --- Machines à copier
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.39.90.00 --- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties et accessoires :
+8443.91.00.00 -- Parties et accessoires de machines et d‟appareils servant à l‟impression au
+moyen de planches, cylindres et autres organes imprimants du n° 84.42
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8443.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.44
+8444.00.00.00 Machines pour le filage (extrusion), l'étirage, la texturation ou le tranchage des
+matières textiles synthétiques ou artificielles.
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

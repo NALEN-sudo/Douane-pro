@@ -1,0 +1,293 @@
+0703.10.00.00 - Oignons et échalotes
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0703.20.00.00 - Aulx
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0703.90.00.00 - Poireaux et autres légumes alliacés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.04 Choux, choux-fleurs, choux frisés, choux-raves et produits comestibles similaires
+du genre Brassica , à l'état frais ou réfrigéré.
+0704.10.00.00 -Choux-fleurs et Choux brocolis
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0704.20.00.00 - Choux de Bruxelles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0704.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.05 Laitues (Lactuca sativa ) et chicorées (Cichorium spp. ), à l'état frais ou réfrigéré.
+- Laitues :
+0705.11.00.00 -- Pommées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0705.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Chicorées :
+0705.21.00.00 -- Witloof (Cichorium intybus var. foliosum)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0705.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+07.06 Carottes, navets, betteraves à salade, salsifis, céleris-raves, radis et racines
+comestibles similaires, à l'état frais ou réfrigéré.
+0706.10.00.00 - Carottes et navets
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0706.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.07
+0707.00.00.00 -Concombres et cornichons, à l'état frais ou réfrigéré.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.08 Légumes à cosse, écossés ou non, à l'état frais ou réfrigéré.
+0708.10.00.00 - Pois (Pisum sativum)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0708.20.00.00 - Haricots (Vigna spp., Phaseolus spp.)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0708.90.00.00 - Autres légumes à cosse
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.09 Autres légumes, à l'état frais ou réfrigéré.
+0709.20.00.00 - Asperges
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.30.00.00 - Aubergines
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.40.00.00 - Céleris autres que les céleris-raves
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Champignons et truffes :
+0709.51.00.00 -- Champignons du genre Agaricus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.52.00.00 --       Champignons du genre Boletus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.53.00.00 --       Champignons du genre Cantharellus
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.54.00.00 --       Shiitake (Lentinus edodes )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.55.00.00 --
+Matsutake
+(Tricholoma
+matsutake,
+Tricholoma
+magnivelare,
+Tricholoma
+anatolicum, Tricholoma dulciolens, Tricholoma caligatum)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.56.00.00 --       Truffes (Tuber spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0709.59.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+DFE **
+DD
+PC
+ Cat.
+RTL
+DROITS ET TAXES
+AC
+ ENTREE
+TVA
+Us
+CA

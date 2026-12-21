@@ -1,0 +1,336 @@
+93.05 Parties et accessoires des articles des n°s 93.01 à 93.04.
+- De revolvers ou pistolets :
+9305.10.10.00 -- Mécanismes de mise à feu
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.10.20.00 -- Carcasses
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.10.30.00 -- Canons
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.10.40.00 -- Pistons, crochets de verrouillage et amortisseurs à gaz
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.10.50.00 -- Chargeurs et leurs parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.10.60.00
+-- Silencieux (dispositifs amortisseurs du bruit de la détonation) et leurs parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.10.70.00 -- Crosses, plaquettes de crosse et plaques de couche
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.10.80.00 -- Coulisses (pour les pistolets) et barillets (pour les révolvers)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.10.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De fusils ou carabines du n° 93.03 :
+9305.20.10.00 -- Mécanismes de mise à feu
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.20.20.00 -- Carcasses
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.20.30.00 -- Canons rayés
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.20.40.00 -- Pistons, tenons de verrouillage et amortisseurs à gaz
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.20.50.00 -- Chargeurs et leurs parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.20.60.00
+-- Silencieux (Dispositifs amortisseurs du bruit de la détonation) et leurs parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.20.70.00 -- Dispositifs anti-lueur et leurs parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.20.80.00 -- Culasses, verrous (platines) et boîtes de culasse
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.20.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+-- Des armes de guerre du n° 93.01 :
+--- De mitrailleuses, de pistolets-mitrailleurs (mitraillettes), de fusils ou de
+carabines :
+9305.91.11.00 ---- Mécanismes de mise à feu
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.91.12.00 ---- Carcasses
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.91.13.00 ---- Canons
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.91.14.00 ---- Pistons, tenons de verrouillage et amortisseurs à gaz
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.91.15.00 ---- Chargeurs et leurs parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.91.16.00
+---- Silencieux (dispositifs amortisseurs du bruit de la détonation) et leurs parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.91.17.00 ---- Dispositifs anti-lueur et leurs parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.91.18.00 ---- Culasses, verrous (platines) et boîtes de culasse
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.91.19.00 ---- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.91.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9305.99.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+93.06 Bombes, grenades, torpilles, mines, missiles, cartouches et autres munitions et
+projectiles, et leurs parties, y compris les chevrotines, plombs de chasse et
+bourres pour cartouches.
+- Cartouches pour fusils ou carabines à canon lisse et leurs parties; plombs pour
+carabines à air comprimé :
+9306.21.00.00 -- Cartouches
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+9306.29.10.00 --- Parties de cartouche
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9306.29.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

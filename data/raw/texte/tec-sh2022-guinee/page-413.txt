@@ -1,0 +1,148 @@
+a)
+b)
+c)
+2.-
+3.-
+4.-
+5- 
+6-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+97.01
+Tableaux, peintures et dessins, faits entièrement à la main, à l'exclusion des dessins
+du n° 49.06 et des articles manufacturés décorés à la main; collages, mosaïques et
+tableautins similaires.
+- Ayant plus de 100 ans d’âge :
+9701.21.00.00 -- Tableaux, peintures et dessins
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9701.22.00.00 --       Mosaïques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9701.29.00.00 --       Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-        Autres :
+9701.91.00.00 --       Tableaux, peintures et dessins
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9701.92.00.00 --       Mosaïques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9701.99.00.00 --       Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+97.02 Gravures, estampes et lithographies originales.
+9702.10.00.00 -        Ayant plus de 100 ans d’âge
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9702.90.00.00 -        Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+97.03 Productions originales de l'art statuaire ou de la sculpture, en toutes matières. 
+9703.10.00.00 -       Ayant plus de 100 ans d’âge
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9703.90.00.00 -        Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+97.04
+Ne relèvent pas du n° 97.01 les mosaïques ayant un caractère commercial (reproductions en séries, moulages et œuvres artisanales, par exemple), même lorsque 
+ces ouvrages ont été conçus ou créés par des artistes.
+Les cadres qui entourent les tableaux, peintures, dessins, collages ou tableautins similaires, gravures, estampes ou lithographies sont classés avec ces articles 
+lorsque leur caractère et leur valeur sont en rapport avec ceux desdits articles.  Les cadres dont le caractère ou la valeur ne sont pas en rapport avec les articles visés 
+dans la présente Note suivent leur régime propre. 
+ ENTREE
+DD
+RTL
+AC
+On considère comme gravures, estampes et lithographies originales, au sens du n° 97.02, les épreuves tirées directement, en noir ou en couleurs, d'une ou plusieurs 
+planches entièrement exécutées à la main par l'artiste, quelle que soit la technique ou la matière employée, à l'exception de tout procédé mécanique ou 
+photomécanique.
+Ne relèvent pas du n° 97.03 les sculptures ayant un caractère commercial (reproductions en séries, moulages et œuvres artisanales, par exemple), même lorsque ces 
+ouvrages ont été conçus ou créés par des artistes.
+A) Sous réserve des Notes  1 à 4, les articles susceptibles de relever à la fois du présent Chapitre et d'autres Chapitres de la Nomenclature doivent être classés au 
+présent Chapitre.
+B)  Les articles susceptibles de relever à la fois du n° 97.06 et des n°s 97.01 à 97.05 doivent être classés aux n°s 97.01 à 97.05.
+les timbres-poste, timbres fiscaux, entiers postaux et analogues, non oblitérés, du n° 49.07;
+ les toiles peintes pour décors de théâtres, fonds d'ateliers ou usages analogues (n° 59.07) sauf si elles peuvent être classées dans le n° 97.06;
+ les perles fines ou de culture et les pierres gemmes (n°s 71.01 à 71.03).
+ Cat.
+TVA
+Us
+DROITS ET TAXES
+DFE **
+PC
+CA

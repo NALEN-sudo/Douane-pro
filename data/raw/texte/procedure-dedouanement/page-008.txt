@@ -1,0 +1,42 @@
+8
+1” cas : Le contenu du conteneur est suspect : dans ce cas, un contrôle
+physique conjoint est fait au port par le vérificateur, son assistant et l'agent de
+parc container. Au cas où la fraude suspectée est confirmée, le contentieux né
+ët d'abord géré par le Vérificateur et le Chef de Parc container en relation
+ävec le Chef de Visite et le Chef de Bureau. Ensuite le dossier est transmis au
+
+Chef du Parc conteneur pour la suite de la procédure d'enlèvement de la
+marchandise,
+
+2°" cas : Le contenu du container ou du colis est non suspect : Pour ce
+
+cas, le dossier de dédouanement est directement transmis au Chef du Parc
+ggrteneur.
+
+* 10. CHEF DU PARC A CONTENEUR : Contrôle du dossier et édition du Bon
+de Sortie Sydonia et du Petit Bon de Sortie
+
+À. la réception du dossier, et après le contrôle d'authenticité du
+justificatif de paiement, le Chef du Parc se connecte a Sydonia et édite le
+
+Bon de Sortie Sydonia (BSS) et le transmet au Guichet petit Bon de Sortie
+Partiel.
+
+5
+Pour des besoins de suivi réel du stock de conteneurs au parc, le petit Bon est
+
+édité par les agents de parc à partir de l'application informatique « Gestion du
+parc »,
+
+La délivrance de ce dernier bon de sortie consacre l'octroi de la main levée sur
+la marchandise, &.:
+
+Toutefois, pour les dossiers au circuit rouge, le Vérificateur et/ou son
+ASsistant sont obligés d'assister au dépotage du conteneur soit à quai, soit au
+magasin de l'importateur en dehors du port. Pour les marchandises soumises
+au paiement du TS, le dossier est transmis au Guichet TS (Travail
+Supplémentaire) pour la perception des frais de TS et éventuellement du droit
+de magasinage (DM) avant l'enlèvement et la sortie de la marchandise,
+
+HE
+

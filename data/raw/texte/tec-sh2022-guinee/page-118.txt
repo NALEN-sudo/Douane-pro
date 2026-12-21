@@ -1,0 +1,413 @@
+2915.21.00.00 -- Acide acétique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.24.00.00 -- Anhydride acétique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Esters de l'acide acétique :
+2915.31.00.00 -- Acétate d'éthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.32.00.00 -- Acétate de vinyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.33.00.00 -- Acétate de n -butyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.36.00.00 -- Acétate de dinosèbe (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.40.00.00 - Acides mono-, di- ou trichloroacétiques, leurs sels et leurs esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.50.00.00 - Acide propionique, ses sels et ses esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.60.00.00 - Acides butanoïques, acides pentanoïques, leurs sels et leurs esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.70.00.00 - Acide palmitique, acide stéarique, leurs sels et leurs esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.16 Acides monocarboxyliques acycliques non saturés et acides monocarboxyliques
+cycliques leurs anhydrides halogénures peroxydes et peroxyacides; leurs
+-
+Acides
+monocarboxyliques
+acycliques
+non
+saturés,
+leurs
+anhydrides,
+halogénures, peroxydes, peroxyacides et leurs dérivés :
+2916.11.00.00 -- Acide acrylique et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2916.12.00.00 -- Esters de l'acide acrylique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2916.13.00.00 -- Acide méthacrylique et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2916.14.00.00 -- Esters de l'acide méthacrylique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2916.15.00.00 -- Acides oléique, linoléique ou linolénique, leurs sels et leurs esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2916.16.00.00 -- Binapacryl (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2916.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2916.20.00.00 - Acides monocarboxyliques cyclaniques, cycléniques ou cycloterpéniques, leurs 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Acides
+monocarboxyliques
+aromatiques,
+leurs
+anhydrides,
+halogénures,
+2916.31.00.00 -- Acide benzoïque, ses sels et ses esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2916.32.00.00 -- Peroxyde de benzoyle et chlorure de benzoyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2916.34.00.00 -- Acide phénylacétique et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2916.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.17 Acides
+polycarboxyliques,
+leurs
+anhydrides,
+halogénures,
+peroxydes
+et
+peroxyacides; leurs dérivés halogénés, sulfonés, nitrés ou nitrosés.
+- Acides polycarboxyliques acycliques, leurs anhydrides, halogénures, peroxydes,
+2917.11.00.00 -- Acide oxalique, ses sels et ses esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.12.00.00 -- Acide adipique, ses sels et ses esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.13.00.00 -- Acide azélaïque, acide sébacique, leurs sels et leurs esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.14.00.00 -- Anhydride maléique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.20.00.00 - Acides polycarboxyliques cyclaniques, cycléniques ou cycloterpéniques, leurs 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Acides
+polycarboxyliques
+aromatiques,
+leurs
+anhydrides,
+halogénures,
+2917.32.00.00 -- Orthophtalates de dioctyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.33.00.00 -- Orthophtalates de dinonyle ou de didécyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.34.00.00 -- Autres esters de l'acide orthophtalique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.35.00.00 -- Anhydride phtalique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.36.00.00 -- Acide téréphtalique et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.37.00.00 -- Téréphtalate de diméthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2917.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

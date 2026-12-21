@@ -1,0 +1,259 @@
+8408.90.00.00 - Autres moteurs
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.09 Parties reconnaissables comme étant exclusivement ou principalement destinées
+aux moteurs des n°s 84.07 ou 84.08.
+8409.10.00.00 - De moteurs pour l'aviation
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8409.91.00.00 -- Reconnaissables comme étant exclusivement ou principalement destinées aux
+moteurs à piston à allumage par étincelles
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8409.99.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.10 Turbines hydrauliques, roues hydrauliques et leurs régulateurs.
+- Turbines et roues hydrauliques :
+8410.11.00.00 -- D'une puissance n'excédant pas 1.000 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8410.12.00.00 -- D'une puissance excédant 1.000 kW mais n'excédant pas 10.000 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8410.13.00.00 -- D'une puissance excédant 10.000 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8410.90.00.00 - Parties, y compris les régulateurs
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.11 Turboréacteurs, turbopropulseurs et autres turbines à gaz.
+- Turboréacteurs :
+8411.11.00.00 -- D'une poussée n'excédant pas 25 kN
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8411.12.00.00 -- D'une poussée excédant 25 kN
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Turbopropulseurs :
+8411.21.00.00 -- D'une puissance n'excédant pas 1.100 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8411.22.00.00 -- D'une puissance excédant 1.100 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres turbines à gaz :
+8411.81.00.00 -- D'une puissance n'excédant pas 5.000 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8411.82.00.00 -- D'une puissance excédant 5.000 kW
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8411.91.00.00 -- De turboréacteurs ou de turbopropulseurs
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8411.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.12 Autres moteurs et machines motrices.
+8412.10.00.00 - Propulseurs à réaction autres que les turboréacteurs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Moteurs hydrauliques :
+8412.21.00.00 -- A mouvement rectiligne (cylindres)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8412.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Moteurs pneumatiques :
+8412.31.00.00 -- A mouvement rectiligne (cylindres)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8412.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8412.80.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8412.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.13 Pompes pour liquides, même comportant un dispositif mesureur; élévateurs à
+liquides.
+- Pompes comportant un dispositif mesureur ou conçues pour comporter un tel
+dispositif :
+8413.11.00.00 -- Pompes pour la distribution de carburants ou de lubrifiants, des types utilisés
+dans les stations-service ou les garages
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

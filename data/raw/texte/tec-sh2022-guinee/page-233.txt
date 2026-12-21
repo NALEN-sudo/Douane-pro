@@ -1,0 +1,44 @@
+5703.90.00.00 - D'autres matières textiles
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+57.04 Tapis et autres revêtements de sol, en feutre, non touffetés ni floqués, même
+confectionnés.
+5704.10.00.00 - Carreaux dont la surface n'excède pas 0,3 m²
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5704.20.00.00 - Carreaux dont la surface excède 0,3 m² mais n'excède pas 1 m²
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5704.90.00.00 - Autres
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+57.05
+5705.00.00.00 Autres tapis et revêtements de sol en matières textiles, même confectionnés.
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+_________________

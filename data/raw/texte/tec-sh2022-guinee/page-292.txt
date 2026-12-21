@@ -1,0 +1,240 @@
+72.22 Barres et profilés en aciers inoxydables.
+- Barres simplement laminées ou filées à chaud :
+7222.11.00.00 -- De section circulaire
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7222.19.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7222.20.00.00 - Barres simplement obtenues ou parachevées à froid
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7222.30.00.00 - Autres barres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7222.40.00.00 - Profilés
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.23
+7223.00.00.00 Fils en aciers inoxydables.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+IV.- AUTRES ACIERS ALLIES;
+BARRES CREUSES POUR LE FORAGE
+EN ACIERS ALLIES OU NON ALLIES
+72.24 Autres aciers alliés en lingots ou autres formes primaires; demi-produits en autres
+aciers alliés.
+7224.10.00.00 - Lingots et autres formes primaires
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7224.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.25 Produits laminés plats en autres aciers alliés, d'une largeur de 600 mm ou plus.
+- En aciers au silicium dits «magnétiques» :
+7225.11.00.00 -- A grains orientés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7225.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7225.30.00.00 - Autres, simplement laminés à chaud, enroulés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7225.40.00.00 - Autres, simplement laminés à chaud, non enroulés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7225.50.00.00 - Autres, simplement laminés à froid
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7225.91.00.00 -- Zingués électrolytiquement
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7225.92.00.00 -- Autrement zingués
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7225.99.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.26 Produits laminés plats en autres aciers alliés, d'une largeur inférieure à 600 mm.
+- En aciers au silicium dits «magnétiques» :
+7226.11.00.00 -- A grains orientés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7226.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7226.20.00.00 - En aciers à coupe rapide
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7226.91.00.00 -- Simplement laminés à chaud
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7226.92.00.00 -- Simplement laminés à froid
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7226.99.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.27 Fil machine en autres aciers alliés.
+7227.10.00.00 - En aciers à coupe rapide
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7227.20.00.00 - En aciers silico-manganeux
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7227.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%

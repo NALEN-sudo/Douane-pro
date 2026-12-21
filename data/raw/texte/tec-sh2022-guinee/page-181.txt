@@ -1,0 +1,133 @@
+1
+2
+3
+4
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+44.01 Bois de chauffage en rondins, bûches, ramilles, fagots ou sous formes similaires;
+bois en plaquettes ou en particules; sciures, déchets et débris de bois, même
+agglomérés sous forme de bûches, briquettes, granulés ou sous formes
+similaires.
+- Bois de chauffage en rondins, bûches, ramilles, fagots ou sous formes
+similaires :
+4401.11.00.00 -- De conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4401.12.00.00 -- Autres que de conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Bois en plaquettes ou en particules :
+4401.21.00.00 -- De conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4401.22.00.00 -- Autres que de conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Sciures, déchets et débris de bois, agglomérés sous forme de bûches,
+briquettes, granulés ou sous formes similaires :
+4401.31.00.00 -- Granulés de bois
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4401.32.00.00 --     Briquettes de bois
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4401.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Sciures, déchets et débris de bois, non agglomérés
+4401.41.00.00 --      Sciures
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4401.49.00.00 --      Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Aux fins du n° 4401.31, l’expression granulés de bois désigne les sous-produits, tels que les éclats de coupe, les sciures ou les bois
+en plaquettes, issus de l’industrie mécanique de transformation du bois, de l’industrie du meuble ou d’autres activités de
+transformation du bois, agglomérés soit par simple pression, soit par adjonction d'un liant dans une proportion n'excédant pas 3 % en
+poids. Ces granulés sont de forme cylindrique, dont le  diamètre et la longueur n’excèdent pas respectivement 25 mm et 100 mm.
+Aux fins du n° 4401.32, l’expression briquettes de bois désigne les sous-produits, tels que les éclats de coupe, les sciures ou les
+bois en plaquettes, issus de l’industrie mécanique de transformation du bois, de l’industrie du meuble ou d’autres activités de
+transformation du bois, agglomérés soit par simple pression, soit par adjonction d’un liant dans une proportion n’excédant pas 3 %
+en poids. Ces briquettes sont présentées sous forme d’unités cubiques, polyédriques ou cylindriques et la dimension minimale de
+leur coupe transversale excède 25 mm.
+Aux fins du n° 4407.13, l’abréviation E-P-S fait référence aux bois provenant de peuplements mixtes d’épicéa, de pin et de sapin où
+la proportion de chaque essence varie et n’est pas connue. 
+Aux fins du n° 4407.14, la désignation Hem-fir fait référence aux bois provenant de peuplements mixtes d’hemlock de l’Ouest et de
+sapin où la proportion de chaque essence varie et n’est pas connue.
+DFE **
+TVA
+DD
+AC
+DROITS ET TAXES
+Us
+ Cat.
+ ENTREE
+CA
+PC
+RTL
+Note de sous-positions.

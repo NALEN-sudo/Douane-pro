@@ -1,0 +1,195 @@
+6801.00.00.00 Pavés, bordures de trottoirs et dalles de pavage, en pierres naturelles (autres que
+l'ardoise).
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+68.02 Pierres de taille ou de construction (autres que l'ardoise) travaillées et ouvrages
+en ces pierres, à l'exclusion de ceux du n° 68.01; cubes, dés et articles similaires
+pour mosaïques, en pierres naturelles (y compris l'ardoise), même sur support;
+granulés, éclats et poudres de pierres naturelles (y compris l'ardoise), colorés
+artificiellement.
+6802.10.00.00 - Carreaux, cubes, dés et articles similaires, même de forme autre que carrée ou
+rectangulaire, dont la plus grande surface peut être inscrite dans un carré dont le
+côté est inférieur à 7 cm; granulés, éclats et poudres, colorés artificiellement
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres pierres de taille ou de construction et ouvrages en ces pierres,
+simplement taillés ou sciés et à surface plane ou unie :
+6802.21.00.00 -- Marbre, travertin et albâtre
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6802.23.00.00 -- Granit
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6802.29.00.00 -- Autres pierres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+6802.91.00.00 -- Marbre, travertin et albâtre
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6802.92.00.00 -- Autres pierres calcaires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6802.93.00.00 -- Granit
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres pierres :
+6802.99.10.00 --- Stéatite naturelle
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6802.99.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+68.03
+6803.00.00.00 Ardoise naturelle travaillée et ouvrages en ardoise naturelle ou agglomérée
+(ardoisine).
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+68.04 Meules et articles similaires, sans bâtis, à moudre, à défibrer, à broyer, à aiguiser, 
+à polir, à rectifier, à trancher ou à tronçonner, pierres à aiguiser ou à polir à la
+main, et leurs parties, en pierres naturelles, en abrasifs naturels ou artificiels
+agglomérés ou en céramique, même avec parties en autres matières.
+6804.10.00.00 - Meules à moudre ou à défibrer
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres meules et articles similaires :
+6804.21.00.00 -- En diamant naturel ou synthétique, aggloméré
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6804.22.00.00 -- En autres abrasifs agglomérés ou en céramique
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6804.23.00.00 -- En pierres naturelles
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6804.30.00.00 - Pierres à aiguiser ou à polir à la main
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+68.05 Abrasifs naturels ou artificiels en poudre ou en grains, appliqués sur produits
+textiles, papier, carton ou autres matières, même découpés, cousus ou autrement 
+assemblés.
+6805.10.00.00 - Appliqués sur tissus en matières textiles seulement
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6805.20.00.00 - Appliqués sur papier ou carton seulement
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6805.30.00.00 - Appliqués sur d'autres matières
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%

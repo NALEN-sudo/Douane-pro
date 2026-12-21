@@ -1,0 +1,36 @@
+{
+ "source": "documents/official/exonerations/formulaires-actes-exo.pdf",
+ "sha256": "04f0e3e84dea08c001ce5eb9d2f81b96985b45007add1f0ebe961b0e541e5c54",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 75.7,
+   "caracteres": 1301
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 82.9,
+   "caracteres": 1472
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 75.8,
+   "caracteres": 1459
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 84.1,
+   "caracteres": 1810
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 78.1,
+   "caracteres": 1052
+  }
+ ]
+}

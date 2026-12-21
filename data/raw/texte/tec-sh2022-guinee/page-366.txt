@@ -1,0 +1,272 @@
+8541.41.00.00 -- Diodes émettrices de lumière (LED)
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8541.42.00.00 -- Cellules photovoltaïques non assemblées enmodules ni constituées en panneaux
+0
+u
+0
+2% ex
+18%
+0,50%
+0,25%
+2%
+8541.43.00.00 -- Cellules photovoltaïques assemblées en modules ou constituées en panneaux
+0
+u
+0
+2% ex
+18%
+0,50%
+0,25%
+2%
+8541.49.00.00 -- Autres
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres dispositifs à semi-conducteur :
+8541.51.00.00 --       Transducteurs à semi-conducteur
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8541.59.00.00 --       Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8541.60.00.00 - Cristaux piézo-électriques montés
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8541.90.00.00 - Parties
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.42 Circuits intégrés électroniques.
+- Circuits intégrés électroniques :
+8542.31.00.00 -- Processeurs et contrôleurs, même combinés avec des mémoires, des
+convertisseurs, des circuits logiques, des amplificateurs, des horloges, des
+circuits de synchronisation ou d'autres circuits
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8542.32.00.00 -- Mémoires
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8542.33.00.00 -- Amplificateurs
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8542.39.00.00 -- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8542.90.00.00 - Parties
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.43 Machines et appareils électriques ayant une fonction propre, non dénommés ni
+compris ailleurs dans le présent Chapitre.
+8543.10.00.00 - Accélérateurs de particules
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8543.20.00.00 - Générateurs de signaux
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8543.30.00.00 - Machines et appareils de galvanoplastie, électrolyse ou électrophorèse
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-
+Cigarettes électroniques et dispositifs de
+vaporisation électriques personnels
+similaires
+8543.40.10.00 --        Cigarettes électroniques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8543.40.90.00 --        Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8543.70.00.00 - Autres machines et appareils
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8543.90.00.00 - Parties
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.44 Fils, câbles (y compris les câbles coaxiaux) et autres conducteurs isolés pour
+l'électricité (même laqués ou oxydés anodiquement), munis ou non de pièces de
+connexion;
+câbles
+de
+fibres
+optiques,
+constitués
+de
+fibres
+gainées
+individuellement, même comportant des conducteurs électriques ou munis de
+pièces de connexion.
+- Fils pour bobinages :
+8544.11.00.00 -- En cuivre
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8544.19.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8544.20.00.00 - Câbles coaxiaux et autres conducteurs électriques coaxiaux
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8544.30.00.00 - Jeux de fils pour bougies d'allumage et autres jeux de fils des types utilisés
+dans les moyens de transport
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres conducteurs électriques, pour tensions n'excédant pas 1.000 V :
+8544.42.00.00 -- Munis de pièces de connexion
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8544.49.10.00 --- Autoporteurs en almelec isolés dont la partie métallique est composée de 7
+brins nus de diamètre Compris entre 3,15 et 3,55 mm
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8544.49.90.00 --- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

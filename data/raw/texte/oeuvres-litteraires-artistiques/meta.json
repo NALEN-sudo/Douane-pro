@@ -1,0 +1,54 @@
+{
+ "source": "documents/official/prohibitions/oeuvres-litteraires-artistiques.pdf",
+ "sha256": "ab7d55e377f07f531cbd9d15504a2de88069db743ed3502ae5ed444ae574a549",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 88.9,
+   "caracteres": 1560
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 91.4,
+   "caracteres": 2259
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 91.2,
+   "caracteres": 1743
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 84.2,
+   "caracteres": 1108
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 91.2,
+   "caracteres": 953
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 92.7,
+   "caracteres": 836
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 81.0,
+   "caracteres": 481
+  },
+  {
+   "page": 8,
+   "methode": "ocr",
+   "confiance": 76.7,
+   "caracteres": 432
+  }
+ ]
+}

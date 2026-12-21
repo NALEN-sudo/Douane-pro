@@ -1,0 +1,245 @@
+3206.20.00.00 - Pigments et préparations à base de composés du chrome
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres matières colorantes et autres préparations :
+3206.41.00.00 -- Outremer et ses préparations
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3206.42.00.00 -- Lithopone, autres pigments et préparations à base de sulfure de zinc
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+3206.49.10.00 --- Pigments et préparations à base de composés du cadmium
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3206.49.20.00 --- Pigments et préparations à base d'hexacyanoferrates (ferrocyanures ou
+ferricyanures)
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3206.49.90.00 --- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3206.50.00.00 - Produits inorganiques des types utilisés comme luminophores
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+32.07 Pigments, opacifiants et couleurs préparés, compositions vitrifiables, engobes,
+lustres liquides et préparations similaires, des types utilisés pour la céramique,
+l'émaillerie ou la verrerie; frittes de verre et autres verres, sous forme de poudre,
+de grenailles, de lamelles ou de flocons.
+3207.10.00.00 - Pigments, opacifiants et couleurs préparés et préparations similaires
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3207.20.00.00 - Compositions vitrifiables, engobes et préparations similaires
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3207.30.00.00 - Lustres liquides et préparations similaires
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3207.40.00.00 - Frittes et autres verres, sous forme de poudre, de grenailles, de lamelles ou de
+flocons
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+32.08 Peintures et vernis à base de polymères synthétiques ou de polymères naturels
+modifiés, dispersés ou dissous dans un milieu non aqueux; solutions définies à la
+Note 4 du présent Chapitre.
+3208.10.00.00 - A base de polyesters
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- A base de polymères acryliques ou vinyliques :
+3208.20.10.00 -- Vernis
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3208.20.20.00 -- Peintures
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3208.20.90.00 -- Solutions définies à la note 4 du présent chapitre
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3208.90.10.00 -- Vernis
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Peintures :
+3208.90.21.00 --- Peintures sèches en poudre
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3208.90.29.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3208.90.90.00 -- Solutions définies à la note 4 du présent chapitre
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+32.09 Peintures et vernis à base de polymères synthétiques ou de polymères naturels
+modifiés, dispersés ou dissous dans un milieu aqueux.
+- A base de polymères acryliques ou vinyliques :
+3209.10.10.00 -- Vernis
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3209.10.20.00 -- Peintures
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3209.90.10.00 -- Vernis
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3209.90.20.00 -- Peintures
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+32.10 Autres peintures et vernis; pigments à l'eau préparés des types utilisés pour le
+finissage des cuirs.
+3210.00.10.00 - Vernis
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3210.00.20.00 - Peintures
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%

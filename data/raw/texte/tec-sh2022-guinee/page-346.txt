@@ -1,0 +1,218 @@
+84.73 Parties
+et
+accessoires
+(autres
+que
+les
+coffrets,
+housses
+et
+similaires)
+reconnaissables comme étant exclusivement ou principalement destinés aux
+machines ou appareils des n°s 84.70 à 84.72.
+- Parties et accessoires des machines du n° 84.70 :
+8473.21.00.00 -- Des machines à calculer électroniques des n°s 8470.10, 8470.21 ou 8470.29
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8473.29.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8473.30.00.00 - Parties et accessoires des machines du n° 84.71
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8473.40.00.00 - Parties et accessoires des machines du n° 84.72
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8473.50.00.00 - Parties et accessoires qui peuvent être utilisés indifféremment avec les
+machines ou appareils de plusieurs des n°s 84.70 à 84.72
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.74 Machines et appareils à trier, cribler, séparer, laver, concasser, broyer, mélanger
+ou malaxer les terres, pierres, minerais ou autres matières minérales solides (y
+compris les poudres et les pâtes); machines à agglomérer, former ou mouler les
+combustibles minéraux solides, les pâtes céramiques, le ciment, le plâtre ou
+autres matières minérales en poudre ou en pâte; machines à former les moules
+de fonderie en sable.
+8474.10.00.00 - Machines et appareils à trier, cribler, séparer ou laver
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8474.20.00.00 - Machines et appareils à concasser, broyer ou pulvériser
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Machines et appareils à mélanger ou à malaxer :
+8474.31.00.00 -- Bétonnières et appareils à gâcher le ciment
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8474.32.00.00 -- Machines à mélanger les matières minérales au bitume
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8474.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8474.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8474.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+84.75 Machines pour l'assemblage des lampes, tubes ou valves électriques ou
+électroniques ou des lampes pour la production de la lumière-éclair, qui
+comportent une enveloppe en verre; machines pour la fabrication ou le travail à
+chaud du verre ou des ouvrages en verre.
+8475.10.00.00 - Machines pour l'assemblage des lampes, tubes ou valves électriques ou
+électroniques ou des lampes pour la production de la lumière-éclair, qui
+comportent une enveloppe en verre
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Machines pour la fabrication ou le travail à chaud du verre ou des ouvrages en
+verre :
+8475.21.00.00 -- Machines pour la fabrication des fibres optiques et de leurs ébauches
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8475.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8475.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.76 Machines automatiques de vente de produits (timbres-poste, cigarettes, denrées
+alimentaires, boissons, par exemple), y compris les machines pour changer la
+monnaie.
+- Machines automatiques de vente de boissons :
+8476.21.00.00 -- Comportant un dispositif de chauffage ou de réfrigération
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ ENTREE
+DD
+RTL
+CA
+DFE **
+ Cat.
+Us
+DROITS ET TAXES
+PC
+AC
+TVA

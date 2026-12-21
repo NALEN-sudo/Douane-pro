@@ -1,0 +1,260 @@
+-- Plaques, feuilles et bandes :
+4008.11.10.00 --- Des types utilisées pour les semelles
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4008.11.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4008.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En caoutchouc non alvéolaire :
+-- Plaques, feuilles et bandes :
+4008.21.10.00 --- Des types utilisées pour les semelles
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4008.21.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4008.29.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.09 Tubes et tuyaux en caoutchouc vulcanisé non durci, même pourvus de leurs
+accessoires (joints, coudes, raccords, par exemple.
+- Non renforcés à l'aide d'autres matières ni autrement associés à d'autres
+4009.11.00.00 -- Sans accessoires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4009.12.00.00 -- Avec accessoires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Renforcés seulement à l'aide de métal ou autrement associés seulement à du
+4009.21.00.00 -- Sans accessoires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4009.22.00.00 -- Avec accessoires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Renforcés seulement à l'aide de matières textiles ou autrement associés
+seulement à des matières textiles :
+4009.31.00.00 -- Sans accessoires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4009.32.00.00 -- Avec accessoires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Renforcés à l'aide d'autres matières ou autrement associés à d'autres matières :
+4009.41.00.00 -- Sans accessoires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4009.42.00.00 -- Avec accessoires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.10 Courroies transporteuses ou de transmission, en caoutchouc vulcanisé.
+- Courroies transporteuses :
+4010.11.00.00 -- Renforcées seulement de métal
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4010.12.00.00 -- Renforcées seulement de matières textiles
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4010.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Courroies de transmission :
+4010.31.00.00 -- Courroies de transmission sans fin, de section trapézoïdale, striées, d'une
+circonférence extérieure excédant 60 cm mais n'excédant pas 180 cm
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4010.32.00.00 -- Courroies de transmission sans fin, de section trapézoïdale autres que striées,
+d'une circonférence extérieure excédant 60 cm mais n'excédant pas 180 cm
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4010.33.00.00 -- Courroies de transmission sans fin, de section trapézoïdale, striées, d'une
+circonférence extérieure excédant 180 cm mais n'excédant pas 240 cm
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4010.34.00.00 -- Courroies de transmission sans fin, de section trapézoïdale, autres que striées,
+d'une circonférence extérieure excédant 180 cm mais n'excédant pas 240 cm
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4010.35.00.00 -- Courroies de transmission sans fin, crantées (synchrones), d'une circonférence
+extérieure excédant 60 cm mais n'excédant pas 150 cm
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4010.36.00.00 -- Courroies de transmission sans fin, crantées (synchrones), d'une circonférence
+extérieure excédant 150 cm mais n'excédant pas 198 cm
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4010.39.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.11 Pneumatiques neufs, en caoutchouc.

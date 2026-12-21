@@ -1,0 +1,244 @@
+3917.33.00.00 -- Autres, non renforcés d'autres matières ni autrement associés à d'autres
+matières, avec accessoires
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+3917.39.10.00 --- Boyaux en autres matières plastiques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3917.39.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Accessoires :
+3917.40.10.00 -- Pour canalisation d'eau
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3917.40.90.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.18 Revêtements de sols en matières plastiques, même auto-adhésifs, en rouleaux
+ou sous formes de carreaux ou de dalles; revêtements de murs ou de plafonds
+en matières plastiques définis dans la Note 9 du présent Chapitre.
+3918.10.00.00 - En polymères du chlorure de vinyle
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3918.90.00.00 - En autres matières plastiques
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.19 Plaques, feuilles, bandes, rubans, pellicules et autres formes plates, auto-
+adhésifs, en matières plastiques, même en rouleaux.
+3919.10.00.00 - En rouleaux d'une largeur n'excédant pas 20 cm
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3919.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.20 Autres plaques, feuilles, pellicules, bandes et lames, en matières plastiques non
+alvéolaires, non renforcées, ni stratifiées, ni munies d'un support, ni pareillement
+associées à d'autres matières.
+- En polymères de l'éthylène :
+3920.10.10.00 -- non imprimées
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.10.20.00 -- imprimées
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En polymères du propylène :
+3920.20.10.00 -- non imprimées
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.20.20.00 -- imprimées
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En polymères du styrène :
+3920.30.10.00 -- non imprimées
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.30.20.00 -- imprimées
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En polymères du chlorure de vinyle :
+3920.43.00.00 -- Contenant en poids au moins 6 % de plastifiants
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.49.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En polymères acryliques :
+3920.51.00.00 -- En poly(méthacrylate de méthyle)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.59.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En polycarbonates, en résines alkydes, en polyesters allyliques ou en autres
+polyesters :
+3920.61.00.00 -- En polycarbonates
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.62.00.00 -- En poly(éthylène téréphtalate)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.63.00.00 -- En polyesters non saturés
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.69.00.00 -- En autres polyesters
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En cellulose ou en ses dérivés chimiques :
+3920.71.00.00 -- En cellulose régénérée
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.73.00.00 -- En acétate de cellulose
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%

@@ -1,0 +1,277 @@
+9402.10.10.00 -- Fauteuils de dentistes et leurs parties 
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9402.10.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9402.90.00.00 - Autres
+2
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+94.03 Autres meubles et leurs parties.
+9403.10.00.00 - Meubles en métal des types utilisés dans les bureaux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9403.20.00.00 - Autres meubles en métal
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9403.30.00.00 - Meubles en bois des types utilisés dans les bureaux
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9403.40.00.00 - Meubles en bois des types utilisés dans les cuisines
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9403.50.00.00 - Meubles en bois des types utilisés dans les chambres à coucher
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9403.60.00.00 - Autres meubles en bois
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Meubles en matières plastiques :
+9403.70.10.00 -- Trotte-bébé
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9403.70.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Meubles en autres matières, y compris le rotin, l'osier, le bambou ou les
+matières similaires :
+9403.82.00.00 -- En bambou
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9403.83.00.00 -- En rotin
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9403.89.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+9403.91.00.00 --       En bois
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9403.99.00.00 --       Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+94.04 Sommiers;
+articles de literie et
+articles similaires
+(matelas, couvre-pieds,
+édredons, coussins, poufs, oreillers, par exemple) comportant des ressorts ou
+bien rembourrés ou garnis intérieurement de toutes matières, y compris ceux en
+caoutchouc alvéolaire ou en matières plastiques alvéolaires, recouverts ou non.
+9404.10.00.00 - Sommiers
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Matelas :
+9404.21.00.00 -- En caoutchouc alvéolaire ou en matières plastiques alvéolaires, recouverts ou
+non
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9404.29.00.00 -- En autres matières
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9404.30.00.00 - Sacs de couchage
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9404.40.00.00 -        Couvre-pieds, couvre-lits, édredons et couettes
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9404.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+94.05 Luminaires et appareils d’éclairage (y compris les projecteurs) et leurs parties, non
+dénommés ni compris ailleurs; lampes-réclames, enseignes
+lumineuses, plaques
+indicatrices lumineuses et articles similaires, possédant une source
+d'éclairage
+fixée à demeure, et leurs parties non dénommées ni comprises ailleurs.
+- Lustres et autres luminaires électriques à suspendre ou à fixer au plafond ou au mur, à
+l'exclusion de ceux des types utilisés pour l'éclairage des espaces et voies publiques :
+9405.11.00.00 -- Conçus pour être utilisés uniquement avec des
+sources lumineuses à diodes
+émettrices de  lumière (LED)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9405.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Lampes de table, lampes de bureau, lampes de chevet et lampadaires d’intérieur,
+électriques :
+9405.21.00.00 -- Conçus pour être utilisés uniquement avec des sources lumineuses à diodes émettrices
+de lumière (LED)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

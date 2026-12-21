@@ -1,0 +1,179 @@
+1.-
+a)
+b)
+c) les boyaux, vessies et estomacs d'animaux (n° 05.04), ni le sang d'animal (n°s 05.11 ou 30.02);
+d) les graisses animales autres que les produits du n° 02.09 (Chapitre 15).
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+02.01 Viandes des animaux de l’espèce bovine, fraîches ou réfrigérées.
+0201.10.00.00 - En carcasses ou demi-carcasses
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0201.20.00.00 - Autres morceaux non désossés
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0201.30.00.00 - Désossées
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+02.02 Viandes des animaux de l’espèce bovine, congelées.
+0202.10.00.00 - En carcasses ou demi-carcasses
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0202.20.00.00 - Autres morceaux non désossés
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0202.30.00.00 - Désossées
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+02.03 Viandes
+des
+animaux
+de
+l’espèce
+porcine,
+fraîches,
+réfrigérées
+ou
+congelées.
+- Fraîches ou réfrigérées :
+0203.11.00.00 -- En carcasses ou demi-carcasses
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0203.12.00.00 -- Jambons, épaules et leurs morceaux, non désossés
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0203.19.00.00 -- Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Congelées :
+0203.21.00.00 -- En carcasses ou demi-carcasses
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0203.22.00.00 -- Jambons, épaules et leurs morceaux, non désossés
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0203.29.00.00 -- Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+02.04 Viandes des animaux des espèces ovine ou caprine, fraîches, réfrigérées ou
+congelées.
+0204.10.00.00 - Carcasses et demi-carcasses d‟agneau, fraîches ou réfrigérées
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Autres viandes des animaux de l‟espèce ovine, fraîches ou réfrigérées :
+0204.21.00.00 -- En carcasses ou demi-carcasses
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+0204.22.00.00 -- En autres morceaux non désossés
+4
+kg
+35
+2%
+ex
+18%
+0,50% 0,25%
+2%
+CA
+Us
+PC
+TVA
+DROITS ET TAXES
+ ENTREE
+DD
+en ce qui concerne les n°s 02.01 à 02.08 et 02.10, les produits impropres à l'alimentation humaine;
+ Cat.
+Le présent Chapitre ne comprend pas :
+les insectes comestibles, non vivants (n° 04.10)
+_________________
+Chapitre 2
+Viandes et abats comestibles
+Note.
+RTL
+AC
+DFE **

@@ -1,0 +1,282 @@
+2837.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2837.20.00.00 - Cyanures complexes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[28.38]
+28.39 Silicates; silicates des métaux alcalins du commerce.
+- De sodium :
+2839.11.00.00 -- Métasilicates
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2839.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2839.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.40 Borates; peroxoborates (perborates).
+- Tétraborate de disodium (borax raffiné) :
+2840.11.00.00 -- Anhydre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2840.19.00.00 -- Autre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2840.20.00.00 - Autres borates
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2840.30.00.00 - Peroxoborates (perborates)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.41 Sels des acides oxométalliques ou peroxométalliques.
+2841.30.00.00 - Dichromate de sodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2841.50.00.00 - Autres chromates et dichromates; peroxochromates
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Manganites, manganates et permanganates :
+2841.61.00.00 -- Permanganate de potassium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2841.69.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2841.70.00.00 - Molybdates
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2841.80.00.00 - Tungstates (wolframates)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2841.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.42 Autres
+sels
+des
+acides
+ou
+peroxoacides
+inorganiques
+(y
+compris
+les
+aluminosilicates de constitution chimique définie ou non), autres que les azotures.
+2842.10.00.00 - Silicates doubles ou complexes, y compris les aluminosilicates de constitution
+chimique définie ou non
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2842.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+VI.- DIVERS
+28.43 Métaux précieux à l'état colloïdal; composés inorganiques ou organiques de
+métaux précieux, de constitution chimique définie ou non; amalgames de métaux
+précieux.
+2843.10.00.00 - Métaux précieux à l'état colloïdal
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Composés d'argent :
+2843.21.00.00 -- Nitrate d'argent
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2843.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2843.30.00.00 - Composés d'or
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2843.90.00.00 - Autres composés; amalgames
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.44 Eléments chimiques radioactifs et isotopes radioactifs (y compris les éléments
+2844.10.00.00 - Uranium naturel et ses composés; alliages, dispersions (y compris les cermets), 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2844.20.00.00 - Uranium enrichi en U 235 et ses composés; plutonium et ses composés; 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2844.30.00.00 - Uranium appauvri en U 235 et ses composés; thorium et ses composés; 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

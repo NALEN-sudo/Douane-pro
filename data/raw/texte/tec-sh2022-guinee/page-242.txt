@@ -1,0 +1,282 @@
+6003.30.00.00 - De fibres synthétiques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6003.40.00.00 - De fibres artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6003.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+60.04 Etoffes de bonneterie d‟une largeur excédant 30 cm, contenant en poids 5 % ou
+plus de fils d'élastomères ou de fils de caoutchouc, autres que celles du n° 60.01.
+6004.10.00.00 - Contenant en poids 5 % ou plus de fils d‟élastomères mais ne contenant pas de
+fils de caoutchouc
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6004.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+60.05 Etoffes de bonneterie-chaîne (y compris celles obtenues sur métiers à galonner),
+autres que celles des n°s 60.01 à 60.04.
+- De coton :
+6005.21.00.00 -- Ecrues ou blanchies
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.22.00.00 -- Teintes
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.23.00.00 -- En fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.24.00.00 -- Imprimées
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- De fibres synthétiques :
+6005.35.00.00 -- Etoffes mentionnées dans la Note 1 de sous-positions du présent Chapitre
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.36.00.00 -- Autres, écrues ou blanchies
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.37.00.00 -- Autres, teintes
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.38.00.00 -- Autres, en fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.39.00.00 -- Autres, imprimées
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- De fibres artificielles :
+6005.41.00.00 -- Ecrues ou blanchies
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.42.00.00 -- Teintes
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.43.00.00 -- En fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.44.00.00 -- Imprimées
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6005.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+60.06 Autres étoffes de bonneterie.
+6006.10.00.00 - De laine ou de poils fins
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- De coton :
+6006.21.00.00 -- Ecrues ou blanchies
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6006.22.00.00 -- Teintes
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6006.23.00.00 -- En fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6006.24.00.00 -- Imprimées
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- De fibres synthétiques :
+6006.31.00.00 -- Ecrues ou blanchies
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6006.32.00.00 -- Teintes
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6006.33.00.00 -- En fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6006.34.00.00 -- Imprimées
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- De fibres artificielles :
+6006.41.00.00 -- Ecrues ou blanchies
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6006.42.00.00 -- Teintes
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

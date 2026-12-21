@@ -1,0 +1,24 @@
+{
+ "source": "documents/official/prohibitions/arrete-interdiction-denrees-2024.pdf",
+ "sha256": "c738be94367baef3b9c436eaa3311175318c65a1340e36c54516c949ca2ad328",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 62.1,
+   "caracteres": 951
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 81.2,
+   "caracteres": 1706
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 71.5,
+   "caracteres": 1018
+  }
+ ]
+}

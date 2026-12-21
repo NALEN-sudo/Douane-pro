@@ -1,0 +1,308 @@
+- Pois (Pisum sativum) :
+0713.10.10.00 -- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0713.10.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Pois chiches :
+0713.20.10.00 -- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0713.20.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Haricots (Vigna spp., Phaseolus spp.) :
+-- Haricots des espèces Vigna mungo (L.) Hepper ou Vigna radiata (L.) Wilczek :
+0713.31.10.00 --- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0713.31.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Haricots «petits rouges» (haricots Adzuki) (Phaseolus ou Vigna angularis ) :
+0713.32.10.00 --- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0713.32.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Haricots communs (Phaseolus vulgaris ) :
+0713.33.10.00 --- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0713.33.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Pois Bambara (Pois de terre) (Vigna subterranea ou Voandzeia subterranea) :
+0713.34.10.00 --- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0713.34.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Dolique à œil noir (Pois du Brésil, Niébé) (Vigna unguiculata ) :
+0713.35.10.00 --- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0713.35.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0713.39.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Lentilles :
+0713.40.10.00 -- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0713.40.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Fèves (Vicia faba var. major) et féveroles (Vicia faba var. equina, Vicia faba var.
+minor) :
+0713.50.10.00 -- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0713.50.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+- Pois d‟Ambrevade ou pois d‟Angole (Cajanus cajan ) :
+0713.60.10.00 -- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0713.60.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0713.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.14 Racines de manioc, d'arrow-root ou de salep, topinambours, patates douces et
+0714.10.00.00 - Racines de manioc
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0714.20.00.00 - Patates douces
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0714.30.00.00 - Ignames (Dioscorea spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0714.40.00.00 - Colocases (Colocasia spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0714.50.00.00 - Yautias (Xanthosoma spp.)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0714.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+TVA
+PC
+RTL
+DFE **
+AC
+CA

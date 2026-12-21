@@ -1,0 +1,227 @@
+9020.00.00.00 Autres appareils respiratoires et masques à gaz, à l'exclusion des masques de
+protection dépourvus de mécanisme et d'élément filtrant amovible.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.21 Articles et appareils d'orthopédie, y compris les ceintures et bandages médico-
+chirurgicaux et les béquilles; attelles, gouttières et autres articles et appareils
+pour fractures; articles et appareils de prothèse; appareils pour faciliter l'audition
+aux sourds et autres appareils à tenir à la main, à porter sur la personne ou à
+implanter dans l'organisme, afin de compenser une déficience ou une infirmité.
+9021.10.00.00 - Articles et appareils d‟orthopédie ou pour fractures
+0
+kg
+0
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Articles et appareils de prothèse dentaire :
+9021.21.00.00 -- Dents artificielles
+0
+kg
+0
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+9021.29.00.00 -- Autres
+0
+kg
+0
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Autres articles et appareils de prothèse :
+9021.31.00.00 -- Prothèses articulaires
+0
+kg
+0
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+9021.39.00.00 -- Autres
+0
+kg
+0
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+9021.40.00.00 - Appareils pour faciliter l'audition aux sourds, à l'exclusion des parties et
+accessoires
+0
+u
+0
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+9021.50.00.00 - Stimulateurs cardiaques, à l'exclusion des parties et accessoires
+0
+u
+0
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+9021.90.00.00 - Autres
+0
+kg
+0
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+90.22
+Appareils à rayons X et appareils utilisant les
+radiations alpha, bêta ou , gamma
+ou d’autres
+radiations ionisantes, même à usage médical,
+chirurgical, dentaire
+ou
+vétérinaire,
+y
+compris
+les
+appareils
+de
+radiophotographie
+ou
+de
+radiothérapie, les tubes à rayons X et autres
+dispositifs générateurs de rayons
+X, les générateurs de tension, les pupitres de commande, les écrans, les tables,
+fauteuils et supports similaires d'examen ou de traitement.
+- Appareils à rayons X, même à usage médical, chirurgical, dentaire ou
+vétérinaire, y compris les appareils de radiophotographie ou de radiothérapie :
+9022.12.00.00 -- Appareils de tomographie pilotés par une machine automatique de traitement
+de l'information
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9022.13.00.00 -- Autres, pour l'art dentaire
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9022.14.00.00 -- Autres, pour usages médicaux, chirurgicaux ou vétérinaires
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9022.19.00.00 -- Pour autres usages
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Appareils utilisant les radiations alpha, bêta ou,
+gamma ou d’autres radiations
+ionisantes, même à usage médical, chirurgical, dentaire ou vétérinaire, y compris les
+appareils de  radiophotographie ou de radiothérapie :
+9022.21.00.00 -- A usage médical, chirurgical, dentaire ou vétérinaire
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9022.29.00.00 -- Pour autres usages
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9022.30.00.00 - Tubes à rayons X
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9022.90.00.00 - Autres, y compris les parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.23
+9023.00.00.00 Instruments,
+appareils
+et
+modèles
+conçus
+pour
+la
+démonstration
+(dans
+l'enseignement ou les expositions, par exemple), non susceptibles d'autres
+emplois.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

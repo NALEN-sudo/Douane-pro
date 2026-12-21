@@ -1,0 +1,268 @@
+2905.44.00.00 -- D-glucitol (sorbitol)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.45.00.00 -- Glycérol
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Dérivés halogénés, sulfonés, nitrés ou nitrosés des alcools acycliques :
+2905.51.00.00 -- Ethchlorvynol (DCI)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.59.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.06 Alcools cycliques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés.
+- Cyclaniques, cycléniques ou cycloterpéniques :
+2906.11.00.00 -- Menthol
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2906.12.00.00 -- Cyclohexanol, méthylcyclohexanols et diméthylcyclohexanols
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2906.13.00.00 -- Stérols et inositols
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2906.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Aromatiques :
+2906.21.00.00 -- Alcool benzylique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2906.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+III.- PHENOLS ET PHENOLS-ALCOOLS ET LEURS
+ DERIVES HALOGENES, SULFONES,
+NITRES OU NITROSES
+29.07 Phénols; phénols-alcools.
+- Monophénols :
+2907.11.00.00 -- Phénol (hydroxybenzène) et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2907.12.00.00 -- Crésols et leurs sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2907.13.00.00 -- Octylphénol, nonylphénol et leurs isomères; sels de ces produits
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2907.15.00.00 -- Naphtols et leurs sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2907.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Polyphénols; phénols-alcools :
+2907.21.00.00 -- Résorcinol et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2907.22.00.00 -- Hydroquinone et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2907.23.00.00 -- 4,4'-Isopropylidènediphénol (bisphénol A, diphénylolpropane) et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2907.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.08 Dérivés halogénés, sulfonés, nitrés ou nitrosés des phénols ou des phénols-
+alcools.
+- Dérivés seulement halogénés et leurs sels :
+2908.11.00.00 -- Pentachlorophénol (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2908.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2908.91.00.00 -- Dinosèbe (ISO) et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2908.92.00.00 -- 4,6-Dinitro-o -crésol (DNOC (ISO)) et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2908.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+IV.- ETHERS, PEROXYDES D'ALCOOLS, PEROXYDES D’ETHERS, PEROXYDES 
+D’ACETALS ET D’HEMI-ACETALS, PEROXYDES DE CETONES, EPOXYDES 
+AVEC TROIS ATOMES DANS LE CYCLE, ACETALS ET HEMI-ACETALS, ET 
+LEURS DERIVES  HALOGENES, SULFONES, NITRES OU NITROSES

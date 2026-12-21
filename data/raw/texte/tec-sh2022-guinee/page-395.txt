@@ -1,0 +1,101 @@
+9032.90.00.00 - Parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.33
+9033.00.00.00 Parties et accessoires non dénommés ni compris ailleurs dans le présent
+Chapitre, pour machines, appareils, instruments ou articles du Chapitre 90.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1.-
+2.-
+3.-
+4.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+91.01 Montres-bracelets, montres de poche et montres similaires (y compris les
+compteurs de temps des mêmes types), avec boîte en métaux précieux ou en
+plaqués ou doublés de métaux précieux.
+- Montres-bracelets, fonctionnant électriquement, même incorporant un compteur
+de temps :
+9101.11.00.00 -- A affichage mécanique seulement
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9101.19.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres montres-bracelets, même incorporant un compteur de temps :
+9101.21.00.00 -- A remontage automatique
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+TVA
+_________________
+_________________
+Chapitre 91
+Notes.
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+RTL
+DFE **
+CA
+PC
+AC
+Le présent Chapitre ne comprend pas :
+a) les verres d'horlogerie et les poids d'horloge (régime de la matière constitutive);
+b) les chaînes de montres (n°s 71.13 ou 71.17 selon le cas);
+c) les fournitures d'emploi général, au sens de la Note 2 de la Section XV, en métaux communs (Section XV) et les articles similaires en matières plastiques 
+(Chapitre 39) ou en métaux précieux ou en plaqués ou doublés de métaux précieux (généralement n° 71.15); les ressorts d'horlogerie (y compris les spiraux) relèvent 
+toutefois du n° 91.14;
+f) les roulements à billes (n° 84.82);
+g)les articles du Chapitre 85, non encore assemblés entre eux ou avec d'autres éléments de façon à former des mouvements d'horlogerie ou des parties 
+reconnaissables comme étant exclusivement ou principalement destinées à ces mouvements (Chapitre 85).
+Relèvent du n° 91.01 uniquement les montres dont la boîte est entièrement en métaux précieux ou en plaqués ou doublés de métaux précieux, ou en ces mêmes 
+matières associées à des perles fines ou de culture, à des pierres gemmes ou à des pierres synthétiques ou reconstituées des n°s 71.01 à 71.04. Les montres dont la 
+boîte est en métal commun incrusté de métaux précieux sont classées au n° 91.02.
+Pour l'application du présent Chapitre, on considère comme mouvements de montres des dispositifs dont la régulation est assurée par un balancier-spiral, un quartz 
+ou tout autre système propre à déterminer des intervalles de temps, avec un affichage ou un système qui permette d'incorporer un affichage mécanique.  L'épaisseur 
+de ces mouvements ne doit pas excéder 12 mm et leur largeur, leur longueur ou leur diamètre ne pas excéder 50 mm.
+Sous réserve des dispositions de la Note 1, les mouvements et pièces susceptibles d'être utilisés à la fois comme mouvements ou pièces d'horlogerie et pour d'autres 
+usages, en particulier dans les instruments de mesure ou de précision, sont classés dans le présent Chapitre.
+d) les billes de roulement (n°s 73.26 ou 84.82 selon le cas);
+e) les articles du n° 84.12 construits pour fonctionner sans échappement;
+Horlogerie

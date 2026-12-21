@@ -1,0 +1,292 @@
+7207.11.00.00 -- De section transversale carrée ou rectangulaire et dont la largeur est inférieure
+à deux fois l'épaisseur
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7207.12.00.00 -- Autres, de section transversale rectangulaire
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7207.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7207.20.00.00 - Contenant en poids 0,25 % ou plus de carbone
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.08 Produits laminés plats, en fer ou en aciers non alliés, d'une largeur de 600 mm ou
+plus, laminés à chaud, non plaqués ni revêtus.
+7208.10.00.00 - Enroulés, simplement laminés à chaud, présentant des motifs en relief
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, enroulés, simplement laminés à chaud, décapés :
+7208.25.00.00 -- D'une épaisseur de 4,75 mm ou plus
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7208.26.00.00 -- D'une épaisseur de 3 mm ou plus mais inférieure à 4,75 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7208.27.00.00 -- D'une épaisseur inférieure à 3 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, enroulés, simplement laminés à chaud :
+7208.36.00.00 -- D'une épaisseur excédant 10 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7208.37.00.00 -- D'une épaisseur de 4,75 mm ou plus mais n'excédant pas 10 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7208.38.00.00 -- D'une épaisseur de 3 mm ou plus mais inférieure à 4,75 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7208.39.00.00 -- D'une épaisseur inférieure à 3 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7208.40.00.00 - Non enroulés, simplement laminés à chaud, présentant des motifs en relief
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, non enroulés, simplement laminés à chaud :
+7208.51.00.00 -- D'une épaisseur excédant 10 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7208.52.00.00 -- D'une épaisseur de 4,75 mm ou plus mais n'excédant pas 10 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7208.53.00.00 -- D'une épaisseur de 3 mm ou plus mais inférieure à 4,75 mm
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7208.54.00.00 -- D'une épaisseur inférieure à 3 mm
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7208.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.09 Produits laminés plats, en fer ou en aciers non alliés, d'une largeur de 600 mm ou
+plus, laminés à froid, non plaqués ni revêtus.
+- Enroulés, simplement laminés à froid :
+7209.15.00.00 -- D'une épaisseur de 3 mm ou plus
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7209.16.00.00 -- D'une épaisseur excédant 1 mm mais inférieure à 3 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7209.17.00.00 -- D'une épaisseur de 0,5 mm ou plus mais n'excédant pas 1 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7209.18.00.00 -- D'une épaisseur inférieure à 0,5 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Non enroulés, simplement laminés à froid :
+7209.25.00.00 -- D'une épaisseur de 3 mm ou plus
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7209.26.00.00 -- D'une épaisseur excédant 1 mm mais inférieure à 3 mm
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7209.27.00.00 -- D'une épaisseur de 0,5 mm ou plus mais n'excédant pas 1 mm
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7209.28.00.00 -- D'une épaisseur inférieure à 0,5 mm
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7209.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.10 Produits laminés plats, en fer ou en aciers non alliés, d'une largeur de 600 mm ou
+plus, plaqués ou revêtus.
+- Etamés :
+7210.11.00.00 -- D'une épaisseur de 0,5 mm ou plus
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7210.12.00.00 -- D'une épaisseur inférieure à 0,5 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7210.20.00.00 - Plombés, y compris le fer terne
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7210.30.00.00 - Zingués électrolytiquement
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%

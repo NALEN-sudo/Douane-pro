@@ -1,0 +1,359 @@
+IX.- COMPOSES A FONCTIONS AZOTEES
+29.21 Composés à fonction amine.
+- Monoamines acycliques et leurs dérivés; sels de ces produits :
+2921.11.00.00 -- Mono-, di- ou triméthylamine et leurs sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.12.00.00 -- Chlorhydrate de 2-chloroéthyl (N,N-diméthylamine)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.13.00.00 -- Chlorhydrate de 2-chloroéthyl (N,N-diéthylamine)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.14.00.00 -- Chlorhydrate de 2-chloroéthyl (N,N-diisopropylamine)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Polyamines acycliques et leurs dérivés; sels de ces produits :
+2921.21.00.00 -- Ethylènediamine et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.22.00.00 -- Hexaméthylènediamine et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.30.00.00 - Monoamines et polyamines cyclaniques, cycléniques ou cycloterpéniques, et 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Monoamines aromatiques et leurs dérivés; sels de ces produits :
+2921.41.00.00 -- Aniline et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.42.00.00 -- Dérivés de l'aniline et leurs sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.43.00.00 -- Toluidines et leurs dérivés; sels de ces produits
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.44.00.00 -- Diphénylamine et ses dérivés; sels de ces produits
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.45.00.00 -- 1-Naphtylamine (alpha-naphtylamine), 2-naphtylamine (bêta-naphtylamine) et 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.46.00.00 -- Amfétamine (DCI), benzfétamine (DCI), dexamfétamine (DCI), étilamfétamine 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Polyamines aromatiques et leurs dérivés; sels de ces produits :
+2921.51.00.00 -- o-, m-, p-Phénylènediamine, diaminotoluènes, et leurs dérivés; sels de ces 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2921.59.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.22 Composés aminés à fonctions oxygénées.
+- Amino-alcools, autres que ceux contenant plus d'une sorte de fonction
+oxygénée, leurs éthers et leurs esters; sels de ces produits :
+2922.11.00.00 -- Monoéthanolamine et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.12.00.00 -- Diéthanolamine et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.14.00.00 -- Dextropropoxyphène (DCI) et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.15.00.00 -- Triéthanolamine
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.16.00.00 -- Sulfonate de perfluorooctane de diéthanolammonium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.17.00.00 -- Méthyldiéthanolamine et éthyldiéthanolamine
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.18.00.00 -- 2-(N,N-Diisopropylamino)éthanol
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Amino-naphtols et autres amino-phénols, autres que ceux contenant plus d'une
+2922.21.00.00 -- Acides aminohydroxynaphtalènesulfoniques et leurs sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Amino-aldéhydes, amino-cétones et amino-quinones, autres que ceux à
+2922.31.00.00 -- Amfépramone (DCI), méthadone (DCI) et norméthadone (DCI); sels de ces 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Amino-acides, autres que ceux contenant plus d'une sorte de fonction
+2922.41.00.00 -- Lysine et ses esters; sels de ces produits
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Acide glutamique et ses sels :
+2922.42.10.00 --- Monosodium de glutamate chimiquement raffiné en poudre ou en granules
+conditionné pour la vente au detail (par exemple A One)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.42.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.43.00.00 -- Acide anthranilique et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.44.00.00 -- Tilidine (DCI) et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

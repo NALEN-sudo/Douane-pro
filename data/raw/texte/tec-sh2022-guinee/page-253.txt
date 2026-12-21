@@ -1,0 +1,266 @@
+6208.22.00.00 -- De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6208.29.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6208.91.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6208.92.00.00 -- De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6208.99.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.09 Vêtements et accessoires du vêtement pour bébés.
+6209.20.00.00 - De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6209.30.00.00 - De fibres synthétiques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6209.90.00.00 - D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.10 Vêtements confectionnés en produits des n°s 56.02, 56.03, 59.03, 59.06 ou
+59.07.
+6210.10.00.00 - En produits des n°s 56.02 ou 56.03
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6210.20.00.00 - Autres vêtements, des types visés dans le n° 62.01
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6210.30.00.00 - Autres vêtements, des types visés dans le  n° 62.02
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6210.40.00.00 - Autres vêtements pour hommes ou garçonnets
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6210.50.00.00 - Autres vêtements pour femmes ou fillettes
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.11 Survêtements de sport (trainings), combinaisons et ensembles de ski, maillots,
+culottes et slips de bain; autres vêtements.
+- Maillots, culottes et slips de bain :
+6211.11.00.00 -- Pour hommes ou garçonnets
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6211.12.00.00 -- Pour femmes ou fillettes
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6211.20.00.00 - Combinaisons et ensembles de ski
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres vêtements, pour hommes ou garçonnets :
+6211.32.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6211.33.00.00 -- De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6211.39.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres vêtements, pour femmes ou fillettes :
+6211.42.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6211.43.00.00 -- De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6211.49.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.12 Soutiens-gorge, gaines, corsets, bretelles, jarretelles, jarretières et articles
+similaires et leurs parties, même en bonneterie.
+6212.10.00.00 - Soutiens-gorge et bustiers
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6212.20.00.00 - Gaines et gaines-culottes
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6212.30.00.00 - Combinés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6212.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.13 Mouchoirs et pochettes.
+6213.20.00.00 - De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6213.90.00.00 - D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.14 Châles, écharpes, foulards, cache-nez, cache-col, mantilles, voiles et voilettes, et
+articles similaires.

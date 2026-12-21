@@ -1,0 +1,369 @@
+-
+Dérivés
+halogénés
+des
+hydrocarbures
+cyclaniques,
+cycléniques
+ou
+2903.81.00.00 -- 1,2,3,4,5,6-Hexachlorocyclohexane (HCH (ISO)), y compris lindane (ISO, DCI)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.82.00.00 -- Aldrine (ISO), chlordane (ISO) et heptachlore (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.83.00.00 -- Mirex (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.89.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Dérivés halogénés des hydrocarbures aromatiques :
+2903.91.00.00 -- Chlorobenzène, o- dichlorobenzène et  p- dichlorobenzène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.92.00.00 -- Hexachlorobenzène (ISO) et DDT (ISO) (clofénotane (DCI), 1,1,1-trichloro-2,2-
+bis(p- chlorophényl)éthane)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.93.00.00 -- Pentachlorobenzène (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.94.00.00 -- Hexabromobiphényles
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.04 Dérivés sulfonés, nitrés ou nitrosés des hydrocarbures, même halogénés.
+2904.10.00.00 - Dérivés seulement sulfonés, leurs sels et leurs esters éthyliques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2904.20.00.00 - Dérivés seulement nitrés ou seulement nitrosés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Acide perfluorooctane sulfonique, ses sels et fluorure de perfluorooctane
+sulfonyle :
+2904.31.00.00 -- Acide perfluorooctane sulfonique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2904.32.00.00 -- Sulfonate de perfluorooctane d‟ammonium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2904.33.00.00 -- Sulfonate de perfluorooctane de lithium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2904.34.00.00 -- Sulfonate de perfluorooctane de potassium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2904.35.00.00 -- Autres sels d‟acide perfluorooctane sulfonique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2904.36.00.00 -- Fluorure de perfluorooctane sulfonyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2904.91.00.00 -- Trichloronitrométhane (chloropicrine)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2904.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+II.- ALCOOLS ET LEURS DERIVES
+HALOGENES, SULFONES, NITRES OU NITROSES
+29.05 Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés.
+- Monoalcools saturés :
+2905.11.00.00 -- Méthanol (alcool méthylique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.12.00.00 -- Propane-1-ol (alcool propylique) et propane-2-ol (alcool isopropylique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.13.00.00 -- Butane-1-ol (alcool n -butylique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.14.00.00 -- Autres butanols
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.16.00.00 -- Octanol (alcool octylique) et ses isomères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.17.00.00 --
+Dodécane-1-ol
+(alcool
+laurique),
+hexadécane-1-ol
+(alcool
+cétylique)
+et
+octadécane-1-ol (alcool stéarique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Monoalcools non saturés :
+2905.22.00.00 -- Alcools terpéniques acycliques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Diols :
+2905.31.00.00 -- Ethylène glycol (éthanediol)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.32.00.00 -- Propylène glycol (propane-1,2-diol)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres polyalcools :
+2905.41.00.00 -- 2-Ethyl-2-(hydroxyméthyl)propane-1,3-diol (triméthylolpropane)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.42.00.00 -- Pentaérythritol (pentaérythrite)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2905.43.00.00 -- Mannitol
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

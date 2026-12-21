@@ -1,0 +1,259 @@
+84.58 Tours (y compris les centres de tournage) travaillant par enlèvement de métal.
+- Tours horizontaux :
+8458.11.00.00 -- A commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8458.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres tours :
+8458.91.00.00 -- A commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8458.99.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.59 Machines (y compris les unités d'usinage à glissières) à percer, aléser, fraiser,
+fileter ou tarauder les métaux par enlèvement de matière, autres que les tours (y
+compris les centres de tournage) du n° 84.58.
+8459.10.00.00 - Unités d'usinage à glissières
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines à percer :
+8459.21.00.00 -- A commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8459.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres aléseuses-fraiseuses :
+8459.31.00.00 -- A commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8459.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines à aléser :
+8459.41.00.00 -- A commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8459.49.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Machines à fraiser, à console :
+8459.51.00.00 -- A commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8459.59.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines à fraiser :
+8459.61.00.00 -- A commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8459.69.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8459.70.00.00 - Autres machines à fileter ou à tarauder
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.60 Machines à ébarber, affûter, meuler, rectifier, roder, polir ou à faire d'autres
+opérations de finissage, travaillant des métaux ou des cermets à l'aide de
+meules, d'abrasifs ou de produits de polissage, autres que les machines à tailler
+ou à finir les engrenages du n° 84.61.
+- Machines à rectifier les surfaces planes :
+8460.12.00.00 -- A commande numérique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8460.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines à rectifier :
+8460.22.00.00 -- Machines à rectifier sans centre, à commande numerique 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8460.23.00.00 -- Autres machines à rectifier les surfaces cylindriques, à commande numérique 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8460.24.00.00 -- Autres, à commande numérique 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8460.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+TVA
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+DFE **
+AC
+RTL
+PC
+CA
+TVA
+AC
+RTL
+PC
+DFE 
+DD
+CA

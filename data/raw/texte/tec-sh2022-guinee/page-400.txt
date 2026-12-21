@@ -1,0 +1,274 @@
+93.01 Armes de guerre, autres que les revolvers, pistolets et armes blanches.
+9301.10.00.00 - Pièces d'artillerie (canons, obusiers et mortiers, par exemple)
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9301.20.00.00 -
+Tubes
+lance-missiles;
+lance-flammes;
+lance-grenades;
+lance-torpilles
+et
+lanceurs similaires
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+9301.90.10.00 -- Fusils et carabines comportant au moins un canon lisse, entièrement automatiques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres fusils et carabines :     
+9301.90.21.00 --- A culasse
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9301.90.22.00 --- Semi-automatiques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9301.90.23.00 ---     Entièrement automatiques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9301.90.29.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9301.90.30.00 -- Mitrailleuses
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Pistolets-mitrailleurs (Mitraillettes) :
+9301.90.41.00 --- Pistolets entièrement automatiques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9301.90.49.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9301.90.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+93.02 Revolvers et pistolets, autres que ceux des n°s 93.03 ou 93.04.
+9302.00.10.00 - Revolvers
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Pistolets, à canon simple :
+9302.00.21.00 -- Semi-automatiques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9302.00.29.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9302.00.30.00 - Pistolets, à plusieurs canons
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+93.03 Autres armes à feu et engins similaires utilisant la déflagration de la poudre (fusils
+et carabines de chasse, armes à feu ne pouvant être chargées que par le canon,
+pistolets lance-fusées et autres engins conçus uniquement pour lancer des
+fusées de signalisation, pistolets et revolvers pour le tir à blanc, pistolets
+d'abattage à cheville, canons lance-amarres, par exemple).
+9303.10.00.00 - Armes à feu ne pouvant être chargées que par le canon
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres fusils et carabines de chasse ou de tir sportif comportant au moins un
+canon lisse :
+-- Fusils et carabines, à canon simple :
+9303.20.11.00 --- A pompe
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9303.20.12.00 --- Semi-automatiques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9303.20.19.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9303.20.20.00 -- Fusils et carabines, à plusieurs canons, y compris les fusils-combinés
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres fusils et carabines de chasse ou de tir sportif :
+9303.30.10.00 -- A culasse à un coup
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9303.30.20.00 -- Semi-automatiques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9303.30.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9303.90.00.00 - Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+93.04
+9304.00.00.00 Autres armes (fusils, carabines et pistolets à ressort, à air comprimé ou à gaz,
+matraques, par exemple), à l'exclusion de celles du n° 93.07.
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

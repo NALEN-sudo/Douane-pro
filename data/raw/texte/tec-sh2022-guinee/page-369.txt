@@ -1,0 +1,91 @@
+1.-
+2.-
+3.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+86.01 Locomotives et locotracteurs, à source extérieure d'électricité ou à accumulateurs
+électriques.
+8601.10.00.00 - A source extérieure d'électricité
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8601.20.00.00 - A accumulateurs électriques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+86.02 Autres locomotives et locotracteurs; tenders.
+8602.10.00.00 - Locomotives diesel-électriques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8602.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ ENTREE
+Us
+DROITS ET TAXES
+DFE **
+DD
+RTL
+PC
+CA
+ Cat.
+c)duChapitre 89 s'ils sont conçus pour se déplacer au-dessus de l'eau, même s'ils peuvent se poser sur des plages ou des débarcadères ou se déplacer également au-
+dessus de surfaces glacées.
+a)les traverses en bois ou en béton pour voies ferrées ou similaires et les éléments en béton de voies de guidage pour aérotrains (n°s 44.06 ou 68.10);
+_________________
+Les parties et accessoires de véhicules à coussin d'air sont à classer dans les mêmes conditions que ceux des véhicules de la position dans laquelle ils sont rangés 
+par application des dispositions qui précèdent.
+b)les éléments de voies ferrées en fonte, fer ou acier du n° 73.02;
+c)les appareils électriques de signalisation, de sécurité, de contrôle ou de commande du n° 85.30.
+Relèvent notamment du n° 86.07 :
+a)les essieux, roues, essieux montés (trains de roulement), bandages, frettes, centres et autres parties de roues;
+Le matériel fixe pour voies d'aérotrains doit être considéré comme du matériel fixe de voies ferrées, et les appareils de signalisation, de sécurité, de contrôle ou de 
+commande pour voies d'aérotrains
+Le présent Chapitre ne comprend pas :
+Chapitre 86
+Véhicules et matériel pour voies ferrées ou similaires
+et leurs parties; appareils mécaniques
+(y compris électromécaniques)
+b)les châssis, bogies et bissels;
+c)les boîtes à essieux (boîtes à graisse ou à huile), les dispositifs de freinage de tous genres;
+d)les tampons de chocs, les crochets et autres systèmes d'attelage, les soufflets d'intercirculation
+e)les articles de carrosserie.
+Sous réserve des dispositions de la Note 1 ci-dessus, relèvent notamment du n° 86.08 :
+a)les voies assemblées, les plaques tournantes et ponts tournants, les butoirs et gabarits;
+b)les disques et plaques mobiles et les sémaphores, les appareils de commande pour passages à niveau, les appareils d'aiguillage au sol, les postes de manœuvre à 
+distance et autres appareils mécaniques (y compris électromécaniques) de signalisation, de sécurité, de contrôle ou de commande, même s'ils comportent des 
+dispositifs accessoires pour l'éclairage électrique, pour voies ferrées ou similaires, voies routières ou fluviales, aires ou parcs de stationnement, installations portuaires 
+ou aérodromes.
+AC
+TVA
+de signalisation pour voies de communications
+Notes.
+_________________

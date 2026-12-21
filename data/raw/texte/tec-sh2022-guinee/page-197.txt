@@ -1,0 +1,199 @@
+- Papiers et cartons des types utilisés pour l'écriture, l'impression ou d'autres fins
+graphiques, sans fibres obtenues par un procédé mécanique ou chimico-
+mécanique ou dont 10 % au plus en poids de la composition fibreuse totale sont
+constitués par de telles fibres :
+-- En rouleaux :
+4810.13.10.00 --- Imprimés
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4810.13.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4810.14.00.00 -- En feuilles dont un des côtés n'excède pas 435 mm et dont l'autre côté
+n'excède pas 297 mm à l'état non plié
+3
+kg
+20
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4810.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Papiers et cartons des types utilisés pour l'écriture, l'impression ou d'autres fins
+graphiques, dont plus de 10 % en poids de la composition fibreuse totale sont
+constitués par des fibres obtenues par un procédé mécanique :
+-- Papier couché léger, dit «L.W.C » :
+4810.22.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4810.22.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+-- Autres :
+4810.29.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4810.29.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Papiers et cartons Kraft autres que ceux des types utilisés pour l'écriture,
+l'impression ou d'autres fins graphiques :
+-- Blanchis uniformément dans la masse et dont plus de 95 % en poids de la
+composition fibreuse totale sont constitués par des fibres de bois obtenues par un
+procédé chimique, d'un poids au m² n'excédant pas 150 g :
+4810.31.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4810.31.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+-- Blanchis uniformément dans la masse et dont plus de 95 % en poids de la
+composition fibreuse totale sont constitués par des fibres de bois obtenues par un
+procédé chimique, d'un poids au m² excédant 150 g :
+4810.32.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4810.32.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+-- Autres :
+4810.39.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4810.39.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Autres papiers et cartons :
+-- Multicouches :
+4810.92.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4810.92.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+-- Autres :
+4810.99.10.00 --- En rouleau avec une largeur n'excédant pas 150 mm ou en feuilles de forme
+carrée ou rectangulaire dont un côté n‟excède pas 435 mm et les autres côtés
+n‟excédant pas 297 mm à l‟état non plié.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4810.99.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%

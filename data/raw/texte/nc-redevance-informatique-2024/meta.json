@@ -1,0 +1,18 @@
+{
+ "source": "documents/official/fiscalite/nc-redevance-informatique-2024.pdf",
+ "sha256": "956873d83de7abf60a97f8f0c9cbc40f93e29b930beb3952219ea99eb16383b0",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 82.4,
+   "caracteres": 1267
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 83.3,
+   "caracteres": 400
+  }
+ ]
+}

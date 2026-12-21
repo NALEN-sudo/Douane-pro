@@ -1,0 +1,276 @@
+4011.10.00.00 - Des types utilisés pour les voitures de tourisme (y compris les voitures du type
+«break» et les voitures de course)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4011.20.00.00 - Des types utilisés pour autobus ou camions
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4011.30.00.00 - Des types utilisés pour véhicules aériens
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4011.40.00.00 - Des types utilisés pour motocycles
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4011.50.00.00 - Des types utilisés pour bicyclettes
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4011.70.00.00 - Des types utilisés pour les véhicules et engins agricoles et forestiers
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4011.80.00.00 - Des types utilisés pour les véhicules et engins de génie civil, de travaux miniers
+et de manutention industrielle
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4011.90.00.00 - Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.12 Pneumatiques rechapés ou usagés en caoutchouc; bandages, bandes de
+roulement pour pneumatiques et «flaps» en caoutchouc.
+- Pneumatiques rechapés :
+4012.11.00.00 -- Des types utilisés pour les voitures de tourisme (y compris les voitures du type
+«break» et les voitures de course)
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4012.12.00.00 -- Des types utilisés pour autobus ou camions
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4012.13.00.00 -- Des types utilisés pour véhicules aériens
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4012.19.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Pneumatiques usagés :
+4012.20.10.00 -- Pour l'industrie de rechapage
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4012.20.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4012.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.13 Chambres à air, en caoutchouc.
+4013.10.00.00 - Des types utilisés pour les voitures de tourisme (y compris les voitures du type
+«break» et les voitures de course), les autobus ou les camions
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4013.20.00.00 - Des types utilisés pour bicyclettes
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4013.90.10.00 cm3)
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4013.90.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.14 Articles d'hygiène ou de pharmacie (y compris les tétines), en caoutchouc
+vulcanisé non durci, même avec parties en caoutchouc durci.
+4014.10.00.00 - Préservatifs
+0
+kg
+0
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Autres :
+4014.90.10.00 -- Tétines et articles similaires
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+4014.90.20.00 -- Poires à injections, poires compte-gouttes et articles similaires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4014.90.90.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+40.15 Vêtements et accessoires du vêtement (y compris les gants, mitaines et moufles)
+en caoutchouc vulcanisé non durci, pour tous usages.
+- Gants, mitaines et moufles :
+4015.12.00.00 --       Des types utilisés pour  la médecine, la chirurgie,l’art   dentaire ou l’art vétérinaire
+0
+kg
+0
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+4015.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4015.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

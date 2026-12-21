@@ -1,0 +1,261 @@
+- Autrement zingués :
+7210.41.00.00 -- Ondulés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+7210.49.10.00 --- Enroulés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7210.49.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7210.50.00.00 - Revêtus d'oxydes de chrome ou de chrome et oxydes de chrome
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Revêtus d'aluminium :
+-- Revêtus d'alliages d'aluminium et de zinc :
+7210.61.10.00 --- Enroulés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7210.61.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+7210.69.10.00 --- Enroulés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7210.69.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Peints, vernis ou revêtus de matières plastiques :
+7210.70.10.00 -- Enroulés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7210.70.90.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7210.90.10.00 -- Tôles ondulées revêtues d‟autres matières
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7210.90.90.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.11 Produits laminés plats, en fer ou en aciers non alliés, d'une largeur inférieure à
+600 mm, non plaqués ni revêtus.
+- Simplement laminés à chaud :
+7211.13.00.00 -- Laminés sur les quatre faces ou en cannelures fermées, d'une largeur
+excédant 150 mm et d'une épaisseur de 4 mm ou plus, non enroulés et ne
+présentant pas de motifs en relief
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7211.14.00.00 -- Autres, d'une épaisseur de 4,75 mm ou plus
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7211.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Simplement laminés à froid :
+7211.23.00.00 -- Contenant en poids moins de 0,25 % de carbone
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7211.29.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7211.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.12 Produits laminés plats, en fer ou en aciers non alliés, d'une largeur inférieure à
+600 mm, plaqués ou revêtus.
+7212.10.00.00 - Etamés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7212.20.00.00 - Zingués électrolytiquement
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7212.30.00.00 - Autrement zingués
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7212.40.00.00 - Peints, vernis ou revêtus de matières plastiques
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7212.50.00.00 - Autrement revêtus
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7212.60.00.00 - Plaqués
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.13 Fil machine en fer ou en aciers non alliés.
+7213.10.00.00 - Comportant des indentations, bourrelets, creux ou reliefs obtenus au cours du
+laminage
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, en aciers de décolletage :
+7213.20.10.00 -- De section circulaire d‟un diamètre n‟excédant pas 5,5 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7213.20.90.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%

@@ -1,0 +1,188 @@
+7315.90.00.00 - Autres parties
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.16
+7316.00.00.00 Ancres, grappins et leurs parties, en fonte, fer ou acier.
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.17 Pointes, clous, punaises, crampons appointés, agrafes ondulées ou biseautées et
+articles similaires, en fonte, fer ou acier, même avec tête en autre matière, à
+l'exclusion de ceux avec tête en cuivre.
+7317.00.10.00 - Clous et agrafes ondulées
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7317.00.90.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.18 Vis, boulons, écrous, tire-fond, crochets à pas de vis, rivets, goupilles, clavettes,
+rondelles (y compris les rondelles destinées à faire ressort) et articles similaires,
+en fonte, fer ou acier.
+- Articles filetés :
+7318.11.00.00 -- Tire-fond
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7318.12.00.00 -- Autres vis à bois
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7318.13.00.00 -- Crochets et pitons à pas de vis
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7318.14.00.00 -- Vis autotaraudeuses
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7318.15.00.00 -- Autres vis et boulons, même avec leurs écrous ou rondelles
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7318.16.00.00 -- Ecrous
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7318.19.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Articles non filetés :
+7318.21.00.00 -- Rondelles destinées à faire ressort et autres rondelles de blocage
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7318.22.00.00 -- Autres rondelles
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7318.23.00.00 -- Rivets
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7318.24.00.00 -- Goupilles et clavettes
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7318.29.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.19 Aiguilles à coudre, aiguilles à tricoter, passe-lacets, crochets, poinçons à broder
+et articles similaires, pour usage à la main, en fer ou en acier; épingles de sûreté
+et autres épingles en fer ou en acier, non dénommées ni comprises ailleurs.
+7319.40.00.00 - Epingles de sûreté et autres épingles
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7319.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.20 Ressorts et lames de ressorts, en fer ou en acier.
+7320.10.00.00 - Ressorts à lames et leurs lames
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7320.20.00.00 - Ressorts en hélice
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7320.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.21 Poêles, chaudières à foyer, cuisinières (y compris ceux pouvant être utilisés
+accessoirement pour le chauffage central), barbecues, braseros, réchauds à gaz,
+chauffe-plats et appareils non électriques similaires, à usage domestique, ainsi
+que leurs parties, en fonte, fer ou acier.
+- Appareils de cuisson et chauffe-plats :
+-- A combustibles gazeux ou à gaz et autres combustibles :
+--- A deux brûleurs au plus

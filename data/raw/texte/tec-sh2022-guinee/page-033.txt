@@ -1,0 +1,284 @@
+-- Sans addition de sucre ou d'autres édulcorants :
+0402.91.10.00 --- Conditionnés en emballages de 25 Kg ou plus
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0402.91.20.00 --- Conditionnés en emballages de moins de 25 kg
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0402.99.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+04.03 Yoghourt; babeurre, lait et crème caillés, képhir et autres laits et crèmes fermentés
+ou acidifiés, même concentrés ou additionnés de sucre ou d'autres édulcorants ou
+aromatisés ou additionnés de fruits ou de cacao.
+- Yoghourt :
+0403.20.10.00 --      Nature, non additionné de fruits ou de cacao
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0403.20.20.00 --     Additionné de fruits mais non additionné de cacao
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0403.20.30.00 --     Additionné de cacao mais non additionné de fruits
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0403.20.90.00 --     Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+-- Babeurre:
+0403.90.11.00 --- En poudre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0403.90.19.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+0403.90.91.00 --- En poudre
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0403.90.99.00 --- Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+04.04 Lactosérum, même concentré ou additionné de sucre ou d'autres édulcorants;
+produits consistant en composants naturels du lait, même additionnés de sucre
+ou d'autres édulcorants, non dénommés ni compris ailleurs.
+0404.10.00.00 - Lactosérum, modifié ou non, même concentré ou additionné de sucre ou
+d'autres édulcorants
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0404.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+04.05 Beurre et autres matières grasses provenant du lait; pâtes à tartiner laitières.
+0405.10.00.00 - Beurre
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0405.20.00.00 - Pâtes à tartiner laitières
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+0405.90.10.00 -- Huiles de beurre et matières grasses de beurre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0405.90.90.00 -- Autres.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+04.06 Fromages et caillebotte.
+0406.10.00.00 - Fromages frais (non affinés), y compris le fromage de lactosérum, et caillebotte
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0406.20.00.00 - Fromages râpés ou en poudre, de tous types
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0406.30.00.00 - Fromages fondus, autres que râpés ou en poudre
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0406.40.00.00 - Fromages à pâte persillée et autres fromages présentant des marbrures
+obtenues en utilisant du Penicillium roqueforti
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0406.90.00.00 - Autres fromages
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+04.07 Œufs d'oiseaux, en coquilles, frais, conservés ou cuits.
+- Œufs fertilisés destinés à l‟incubation :
+0407.11.00.00 -- De volailles de l'espèce Gallus domesticus
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0407.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Autres œufs frais :
+0407.21.00.00 -- De volailles de l'espèce Gallus domesticus
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+TVA
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+RTL
+AC
+DFE **
+PC
+CA
+ Cat.

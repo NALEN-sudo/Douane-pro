@@ -1,0 +1,118 @@
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+30.01 Glandes et autres organes à usages opothérapiques, à l'état desséché, même
+pulvérisés; extraits, à usages opothérapiques, de glandes ou d'autres organes ou
+de leurs sécrétions; héparine et ses sels; autres substances humaines ou
+animales
+préparées
+à
+des
+fins
+thérapeutiques
+ou
+prophylactiques
+non
+dénommées ni comprises ailleurs.
+3001.20.00.00 - Extraits de glandes ou d'autres organes ou de leurs sécrétions
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3001.90.00.00 - Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+30.02
+Sang humain; sang animal préparé en vue d'usages thérapeutiques, prophylactiques
+ou de diagnostic; antisérums, autres fractions du sang et produits immunologiques,
+même modifiés ou
+obtenus par voie biotechnologique; vaccins, toxines, cultures de
+micro-organismes (à
+l'exclusion des levures) et produits similaires;
+cultures
+de cellules, même modifiées.
+- Antisérums, autres fractions du sang et produits immunologiques, même modifiés ou
+obtenus par voie biotechnologique :
+3002.12.00.00 -- Antisérums et autres fractions du sang
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3002.13.00.00 -- Produits immunologiques, non mélangés et ni présentés sous forme de doses,
+ni conditionnés pour la vente au détail
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3002.14.00.00 -- Produits immunologiques, mélangés et non présentés sous forme de doses, ni
+conditionnés pour la vente au détail
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3002.15.00.00 -- Produits immunologiques, présentés sous forme de doses, ou conditionnés
+pour la vente au détail
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+-
+Vaccins, toxines, cultures de micro- organismes (à
+l'exclusion des levures) et
+produits similaires :
+a) comme produits non mélangés, les produits purs, que ces composés contiennent ou non des impuretés;
+b) comme produits mélangés :
+1) les solutions aqueuses et les autres solutions des produits du paragraphe a) ci-dessus;
+2) les produits des paragraphes a) et b) 1) ci-dessus additionnés d‟un stabilisant indispensable à leur conservation ou à leur transport;
+3) les produits des paragraphes a), b) 1) et b) 2) ci-dessus additionnés d‟autres additifs.
+ ENTREE
+2.- Les n°s 3003.60 et 3004.60 couvrent les médicaments contenant de l‟artémisinine (DCI) pour administration  par voie orale associée à d‟autres ingrédients pharmaceutiques actifs, 
+ou contenant l‟un des principes actifs suivants, même associés à d‟autres ingrédients pharmaceutiques actifs : de l‟amodiaquine (DCI); de l‟acide artélinique ou ses sels; de l‟arténimol 
+(DCI); de l‟artémotil (DCI); de l‟artéméther (DCI); de l‟artésunate (DCI); de la chloroquine (DCI); de la dihydroartémisinine (DCI); de la luméfantrine (DCI); de la méfloquine (DCI); de la 
+pipéraquine (DCI); de la pyriméthamine (DCI) ou de la sulfadoxine (DCI).
+ij) les préparations présentées sous forme de gel conçues pour être utilisées en médecine humaine ou vétérinaire comme lubrifiant pour certaines parties du corps lors 
+des opérations chirurgicales ou des examens médicaux ou comme agent de couplage entre le corps et les instruments médicaux;
+Us
+k) les déchets pharmaceutiques, c‟est-à-dire les produits pharmaceutiques impropres à leur usage initial en raison, par exemple, du dépassement de leur date de 
+péremption;
+l) les appareillages identifiables de stomie, à savoir les sacs, coupés de forme, pour colostomie, iléostomie et urostomie ainsi que leurs protecteurs cutanés adhésifs 
+ou plaques frontales.
+DROITS ET TAXES
+_________________
+ Cat.
+DFE **
+AC
+RTL
+DD
+Note de sous-positions.
+1.- Au sens des n°s 3002.13 et 3002.14, on considère :
+TVA
+CA
+PC

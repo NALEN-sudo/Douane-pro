@@ -1,0 +1,221 @@
+90.04 Lunettes (correctrices, protectrices ou autres) et articles similaires.
+9004.10.00.00 - Lunettes solaires
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+9004.90.10.00 -- Lunettes correctrices
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9004.90.90.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.05 Jumelles, longues-vues, lunettes astronomiques, télescopes optiques, et leurs
+bâtis; autres instruments d'astronomie et leurs bâtis, à l'exclusion des appareils
+de radio-astronomie.
+9005.10.00.00 - Jumelles
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9005.80.00.00 - Autres instruments
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9005.90.00.00 - Parties et accessoires (y compris les bâtis)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.06 Appareils photographiques; appareils et dispositifs, y compris les lampes et
+tubes, pour la production de la lumière-éclair en photographie, à l'exclusion des
+lampes et tubes à décharge du n° 85.39.
+9006.30.00.00 - Appareils photographiques spécialement conçus pour la photographie sous-
+marine ou aérienne, pour l'examen médical d'organes internes ou pour les
+laboratoires de médecine légale ou d'identité judiciaire
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9006.40.00.00 - Appareils photographiques à développement et tirage instantanés
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres appareils photographiques :
+9006.53.00.00 -- Pour pellicules en rouleaux d'une largeur de 35 mm.
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9006.59.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Appareils et dispositifs, y compris les lampes et tubes, pour la production de la
+lumière-éclair en photographie :
+9006.61.00.00 -- Appareils à tube à décharge pour la production de la lumière-éclair (dits
+«flashes électroniques»)
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9006.69.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties et accessoires :
+9006.91.00.00 -- D'appareils photographiques
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9006.99.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.07 Caméras et projecteurs cinématographiques, même incorporant des appareils
+d'enregistrement ou de reproduction du son.
+9007.10.00.00 - Caméras
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9007.20.00.00 - Projecteurs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties et accessoires :
+9007.91.00.00 -- De caméras
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9007.92.00.00 -- De projecteurs
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.08 Projecteurs d'images fixes; appareils photographiques d'agrandissement ou de
+réduction.
+9008.50.00.00 - Projecteurs et appareils d'agrandissement ou de réduction
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9008.90.00.00 - Parties et accessoires
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[90.09]

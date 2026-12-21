@@ -1,0 +1,218 @@
+44.09 Bois (y compris les lames et frises à parquet, non assemblées) profilés
+(languetés, rainés, bouvetés, feuillurés, chanfreinés, joints en V, moulurés,
+arrondis ou similaires) tout au long d‟une ou de plusieurs rives, faces ou bouts,
+même rabotés, poncés ou collés par assemblage en bout.
+4409.10.00.00 - De conifères
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres que de conifères :
+4409.21.00.00 -- En bambou
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4409.22.00.00 --  De bois tropicaux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4409.29.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.10 Panneaux de particules, panneaux dits «oriented strand board» (OSB) et
+panneaux similaires (par exemple «waferboard»), en bois ou en autres matières
+ligneuses, même agglomérées avec des résines ou d‟autres liants organiques.
+- De bois :
+4410.11.00.00 -- Panneaux de particules
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4410.12.00.00 -- Panneaux dits «oriented strand board» (OSB)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4410.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4410.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.11 Panneaux de fibres de bois ou d'autres matières ligneuses, même agglomérées
+avec des résines ou d'autres liants organiques.
+- Panneaux de densité moyenne (dits «MDF») :
+4411.12.00.00 -- D'une épaisseur n'excédant pas 5 mm
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4411.13.00.00 -- D'une épaisseur excédant 5 mm mais n'excédant pas 9 mm
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4411.14.00.00 -- D'une épaisseur excédant 9 mm
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4411.92.00.00 -- D'une masse volumique excédant 0,8 g/cm³
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4411.93.00.00 -- D'une masse volumique excédant 0,5 g/cm³ mais n'excédant pas 0,8 g/cm³
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4411.94.00.00 -- D'une masse volumique n'excédant pas 0,5 g/cm³
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.12 Bois contre-plaqués, bois plaqués et bois stratifiés similaires.
+4412.10.00.00 - En bambou
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres bois contre-plaqués constitués exclusivement de feuilles de bois (autres
+que bambou) dont chacune a une épaisseur n'excédant pas 6 mm :
+4412.31.00.00 -- Ayant au moins un pli extérieur en bois tropicaux
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4412.33.00.00
+-- Autres, ayant au moins un pli extérieur en bois
+autre que de conifères, des espèces
+aulne (Alnus
+spp.), frêne (Fraxinus spp.), hêtre (Fagus spp.), bouleau (Betula spp.),
+cerisier (Prunus spp.),châtaignier (Castanea spp.), orme (Ulmus spp.),
+eucalyptus
+(Eucalyptus spp.), caryer (Carya spp.), marronnier (Aesculus spp.), tilleul (Tilia
+spp.),
+érable (Acer spp.), chêne (Quercus spp.), platane (Platanus spp.), peuplier (Populus
+spp.),  robinier (Robinia spp.), tulipier (Liriodendron  spp.) ou noyer (Juglans spp.) 
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4412.34.00.00 -- Autres, ayant au moins un pli extérieur en bois autre que de conifères non
+dénommés dans le no 4412.33
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4412.39.00.00 -- Autres, ayant les deux plis extérieurs en bois de conifères
+3
+m3
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-         Bois de placage stratifié (lamibois (LVL)) :

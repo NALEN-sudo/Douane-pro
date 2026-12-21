@@ -1,0 +1,242 @@
+41.03 Autres cuirs et peaux bruts (frais, ou salés, séchés, chaulés, picklés ou
+autrement conservés, mais non tannés ni parcheminés ni autrement préparés),
+même épilés ou refendus, autres que ceux exclus par les Notes 1 b) ou 1 c) du
+présent Chapitre.
+4103.20.00.00 - De reptiles
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4103.30.00.00 - De porcins
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4103.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+41.04 Cuirs et peaux tannés ou en croûte de bovins (y compris les buffles) ou
+d‟équidés, épilés, même refendus, mais non autrement préparés.
+- A l'état humide (y compris wet-blue) :
+4104.11.00.00 -- Pleine fleur, non refendue; côtés fleur
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4104.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- A l'état sec (en croûte) :
+4104.41.00.00 -- Pleine fleur, non refendue; côtés fleur
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4104.49.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+41.05 Peaux tannées ou en croûte d‟ovins, épilées, même refendues, mais non
+autrement préparées.
+4105.10.00.00 - A l'état humide (y compris wet-blue)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4105.30.00.00 - A l'état sec (en croûte)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+41.06 Cuirs et peaux épilés d‟autres animaux et peaux d‟animaux dépourvus de poils,
+tannés ou en croûte, même refendus, mais non autrement préparés.
+- De caprins :
+4106.21.00.00 -- A l‟état humide (y compris wet-blue)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4106.22.00.00 -- A l'état sec (en croûte)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De porcins :
+4106.31.00.00 -- A l'état humide (y compris wet-blue)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4106.32.00.00 -- A l'état sec (en croûte)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4106.40.00.00 - De reptiles
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4106.91.00.00 -- A l'état humide (y compris wet-blue)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4106.92.00.00 -- A l'état sec (en croûte)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+41.07 Cuirs préparés après tannage ou après dessèchement et cuirs et peaux
+parcheminés, de bovins (y compris les buffles) ou d‟équidés, épilés, même
+refendus, autres que ceux du n° 41.14.
+- Cuirs et peaux entiers :
+4107.11.00.00 -- Pleine fleur, non refendue
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4107.12.00.00 -- Côtés fleur
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4107.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, y compris les bandes :
+4107.91.00.00 -- Pleine fleur, non refendue
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4107.92.00.00 -- Côtés fleur
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4107.99.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[41.08]
+[41.09]

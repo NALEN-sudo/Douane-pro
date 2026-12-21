@@ -1,0 +1,43 @@
+Liste C
+
+Liste des produits passibles de TCP
+
+No. Nomenclature | Désignation du produit DFI | DFI | Taux | Taux | Taux | Taux
+Ordre TEC [TN TCP |TCP |TCP |TCP
+2017 | 2018 | 2019 | 2020
+LA 1101.00.00.00 | Farine de froment(blé) ou de 20 20 |10 # 4 0
+méteil
+2 2009.11.90.00 | Autres (Jus d'orange) 20 20 |10 1 4 0
+3 9 | 2009.12.90.00 | Autres (Jus d'orange) 20 20 41H10 7 4 0
+4 2009.19.90.00 | Autres (Jus d'orange) 20 20 |10 7 4 (e]
+52 2009.21.90.00 | Autres (Jus pamplemousse ou 20 20 |10 7 4 (0)
+de pomelo)
+6 J 2009.29.90.00 | Autres (Jus de pamplemousse 20 20 |10 7 4 (e)
+ou de pomelo) x
+7 2009.31.90.00 | Autres (jus de tout autre 20 20 |10 7 4 (0)
+{ agrume)
+8 -? |2009.39.90.00 | Autres 20 20:21F10 7 4 ()
+9 # |2009.41.90.00 | Autres (jus d’ananas) 20 20: FLO 7 4 0
+10 ‘9 | 2009.49.90.00 | Autres 20 2040 7 4 0
+11 «4 |2009.50.90.00 | Autres (jus de tomate) 20 20-10 4 4 (0
+12 © 2009.61.90.00 | Autres (jus de raisin y compris 20 20 |10 7 4 0
+les mouts de raisin)
+13 Ÿ |2009.69.90.00 | Autres 20200 7 4 0
+14 5° | 2009.71.90.00 | Autres (jus de pomme) 2044) 204110 —|7 4 0
+15 -& |2009.79.90.00 | Autres 20 20 |10 7 4 (0)
+16 | 2009.81.90.00 | Autres (jus d'airelle rouge) 20208017 4 0
+17 Ÿ |2009.89.19.00 | Autres (jus de goyave) 20 20210 7 4 ()
+18 ! | 2009.89.29.00 | Autres (jus de tamarin) 20 20110 7 4 0
+19 * 2009.89.39.00 | Autres (jus de mangue) 20 20 |10 7 4 0
+20 .à 2009.89.99.00 | Autres (jus de tout autre fruit 20 20 |10 7 4 (e)
+ou légume)
+21 | 2009.90.90.00 | Autres (mélange de jus) 20 201110 |7 4 e)
+22% 2202.10.00.00 | Eaux, y compris les eaux 20 20% 10 7 4 (0)
+13 minérales et les eaux gazéifiées,
+additionnées de sucre ou
+d’autres édulcorants ou
+aromatisées
+23 2202.90.10.00 | Boissons énergisantes 20 202110 7 4 0
+24 !* | 3209.10.10.00 | Vernis 20 20/10 7 4 (0)
+25 ji) 3209.10.20.00 | Peinture 20 20 |10 4 4 (0)
+

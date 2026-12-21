@@ -1,0 +1,283 @@
+3907.10.00.00 - Polyacétals
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres polyéthers
+3907.21.00.00 --     Méthylphosphonate de bis(polyoxyéthylène)
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3907.29.00.00 --     Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3907.30.00.00 - Résines époxydes
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3907.40.00.00 - Polycarbonates
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3907.50.00.00 - Résines alkydes
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Poly(éthylène téréphtalate) :
+3907.61.00.00 -- D‟un indice de viscosité de 78 ml/g ou plus
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3907.69.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3907.70.00.00 - Poly(acide lactique)
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres polyesters :
+3907.91.00.00 -- Non saturés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3907.99.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.08 Polyamides sous formes primaires.
+3908.10.00.00 - Polyamide-6, -11, -12, -6,6, -6,9, -6,10 ou -6,12
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3908.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.09 Résines
+aminiques,
+résines
+phénoliques
+et
+polyuréthannes,
+sous
+formes
+3909.10.00.00 - Résines uréiques; résines de thiourée
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3909.20.00.00 - Résines mélaminiques
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres résines aminiques :
+3909.31.00.00 -- Poly(méthylène phényl isocyanate) (MDI brut, MDI polymérique)
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3909.39.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3909.40.00.00 - Résines phénoliques
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3909.50.00.00 - Polyuréthannes
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.10
+3910.00.00.00 Silicones sous formes primaires.
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.11 Résines de pétrole, résines de coumarone-indène, polyterpènes, polysulfures,
+polysulfones et autres produits mentionnés dans la Note 3 du présent Chapitre,
+non dénommés ni compris ailleurs, sous formes primaires.
+3911.10.00.00 - Résines de pétrole, résines de coumarone, résines d'indène, résines de
+coumarone-indène et polyterpènes
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3911.20.00.00 -         Poly(1,3-phénylène méthylphosphonate)
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3911.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.12 Cellulose et ses dérivés chimiques, non dénommés ni compris ailleurs, sous
+formes primaires.
+- Acétates de cellulose :
+3912.11.00.00 -- Non plastifiés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3912.12.00.00 -- Plastifiés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3912.20.00.00 - Nitrates de cellulose (y compris les collodions)
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Ethers de cellulose :
+3912.31.00.00 -- Carboxyméthylcellulose et ses sels
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3912.39.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3912.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%

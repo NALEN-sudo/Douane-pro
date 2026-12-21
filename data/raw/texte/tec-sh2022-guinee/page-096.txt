@@ -1,0 +1,216 @@
+2701.12.00.00 -- Houille bitumineuse
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2701.19.00.00 -- Autres houilles
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2701.20.00.00 - Briquettes, boulets et combustibles solides similaires obtenus à partir de la
+houille
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.02 Lignites, même agglomérés, à l' exclusion du jais.
+2702.10.00.00 - Lignites, même pulvérisés, mais non agglomérés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2702.20.00.00 - Lignites agglomérés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.03
+2703.00.00.00 Tourbe (y compris la tourbe pour litière), même agglomérée.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.04
+2704.00.00.00 Cokes et semi-cokes de houille, de lignite ou de tourbe, même agglomérés;
+charbon de cornue.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.05
+2705.00.00.00 Gaz de houille, gaz à l'eau, gaz pauvre et gaz similaires, à l'exclusion des gaz de
+pétrole et autres hydrocarbures gazeux.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.06
+2706.00.00.00 Goudrons de houille, de lignite ou de tourbe et autres goudrons minéraux, même
+déshydratés ou étêtés, y compris les goudrons reconstitués.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.07 Huiles et autres produits provenant de la distillation des goudrons de houille de
+haute
+température;
+produits
+analogues
+dans
+lesquels
+les
+constituants
+aromatiques prédominent en poids par rapport aux constituants non aromatiques.
+2707.10.00.00 - Benzol (benzène)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2707.20.00.00 - Toluol (toluène)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2707.30.00.00 - Xylol (xylènes)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2707.40.00.00 - Naphtalène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2707.50.00.00 - Autres mélanges d'hydrocarbures aromatiques distillant 65 % ou plus de leur
+volume (y compris les pertes) à 250 °C d'après
+la méthode
+ISO 3405
+(équivalente à la méthode ASTM D 86)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2707.91.00.00 -- Huiles de créosote
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2707.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.08 Brai et coke de brai de goudron de houille ou d'autres goudrons minéraux.
+2708.10.00.00 - Brai
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2708.20.00.00 - Coke de brai
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.09
+2709.00.00.00 Huiles brutes de pétrole ou de minéraux bitumineux.
+0
+kg
+0
+2%
+ex
+18%
+0,50%
+0,25%
+2%

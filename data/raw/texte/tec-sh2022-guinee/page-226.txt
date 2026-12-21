@@ -1,0 +1,215 @@
+- Autres fils :
+5509.91.00.00 -- Mélangés principalement ou uniquement avec de la laine ou des poils fins
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.92.00.00 -- Mélangés principalement ou uniquement avec du coton
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.99.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+55.10 Fils de fibres artificielles discontinues (autres que les fils à coudre), non
+conditionnés pour la vente au détail.
+- Contenant au moins 85 % en poids de fibres artificielles discontinues :
+5510.11.00.00 -- Simples
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5510.12.00.00 -- Retors ou câblés
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5510.20.00.00 - Autres fils, mélangés principalement ou uniquement avec de la laine ou des
+poils fins
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5510.30.00.00 - Autres fils, mélangés principalement ou uniquement avec du coton
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5510.90.00.00 - Autres fils
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+55.11 Fils de fibres synthétiques ou artificielles discontinues (autres que les fils à
+coudre), conditionnés pour la vente au détail.
+5511.10.00.00 - De fibres synthétiques discontinues, contenant au moins 85 % en poids de ces
+fibres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5511.20.00.00 - De fibres synthétiques discontinues, contenant moins de 85 % en poids de ces
+fibres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5511.30.00.00 - De fibres artificielles discontinues
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+55.12 Tissus de fibres synthétiques discontinues contenant au moins 85 % en poids de
+fibres synthétiques discontinues.
+- Contenant au moins 85 % en poids de fibres discontinues de polyester :
+5512.11.00.00 -- Ecrus ou blanchis
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+-- Autres :
+5512.19.10.00 --- Imprimés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5512.19.90.00 --- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Contenant au moins 85 % en poids de fibres discontinues acryliques ou
+modacryliques :
+5512.21.00.00 -- Ecrus ou blanchis
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+-- Autres :
+5512.29.10.00 --- Imprimés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5512.29.90.00 --- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+5512.91.00.00 -- Ecrus ou blanchis
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+-- Autres :
+5512.99.10.00 --- Imprimés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5512.99.90.00 --- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+55.13 Tissus de fibres synthétiques discontinues, contenant moins de 85 % en poids de
+ces fibres, mélangés principalement ou uniquement avec du coton, d'un poids
+n'excédant pas 170 g/m².
+- Ecrus ou blanchis :
+5513.11.00.00 -- En fibres discontinues de polyester, à armure toile
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5513.12.00.00 -- En fibres discontinues de polyester, à armure sergé, y compris le croisé, dont le
+rapport d'armure n'excède pas 4
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5513.13.00.00 -- Autres tissus de fibres discontinues de polyester
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5513.19.00.00 -- Autres tissus
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%

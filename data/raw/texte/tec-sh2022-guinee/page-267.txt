@@ -1,0 +1,186 @@
+68.06 Laines de laitier, de scories, de roche et laines minérales similaires; vermiculite
+expansée, argiles expansées, mousse de scories et produits minéraux similaires
+expansés; mélanges et ouvrages en matières minérales à usages d'isolants
+thermiques ou sonores ou pour l'absorption du son, à l'exclusion de ceux des
+n°s 68.11, 68.12 ou du Chapitre 69.
+6806.10.00.00 - Laines de laitier, de scories, de roche et laines minérales similaires, même
+mélangées entre elles, en masses, feuilles ou rouleaux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6806.20.00.00 - Vermiculite expansée, argiles expansées, mousse de scories et produits
+minéraux similaires expansés, même mélangés entre eux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6806.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+68.07 Ouvrages en asphalte ou en produits similaires (poix de pétrole, brais, par
+exemple).
+6807.10.00.00 - En rouleaux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6807.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+68.08
+6808.00.00.00 Panneaux, planches, carreaux, blocs et articles similaires, en fibres végétales, en
+paille ou en copeaux, plaquettes, particules, sciures ou autres déchets de bois,
+agglomérés avec du ciment, du plâtre ou d'autres liants minéraux.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+68.09 Ouvrages en plâtre ou en compositions à base de plâtre.
+- Planches, plaques, panneaux, carreaux et articles similaires, non ornementés :
+6809.11.00.00 -- Revêtus ou renforcés de papier ou de carton uniquement
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6809.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6809.90.00.00 - Autres ouvrages
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+68.10 Ouvrages en ciment, en béton ou en pierre artificielle, même armés.
+- Tuiles, carreaux, dalles, briques et articles similaires :
+6810.11.00.00 -- Blocs et briques pour la construction
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6810.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres ouvrages :
+6810.91.00.00 -- Eléments préfabriqués pour le bâtiment ou le génie civil
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+6810.99.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25% 2%
+68.11 Ouvrages en amiante-ciment, cellulose-ciment ou similaires.
+- Contenant de l'amiante :
+6811.40.10.00 -- Tuyaux, gaines et accessoires de tuyauterie pour canalisation d'eau
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25% 2%
+6811.40.90.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Ne contenant pas d'amiante :
+6811.81.00.00 -- Plaques ondulées
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+6811.82.00.00 -- Autres plaques, panneaux, carreaux, tuiles et articles similaires
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+-- Autres ouvrages :
+6811.89.10.00 --- Tuyaux, gaines et accessoires de tuyauterie pour canalisation d'eau
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25% 2%
+6811.89.90.00 --- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%

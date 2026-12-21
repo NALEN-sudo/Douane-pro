@@ -1,0 +1,223 @@
+8525.83.00.00 -- Autres, à vision nocturne, mentionnés dans la Note 3 de souspositions du présent
+Chapitre
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8525.89.00.00 --       Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.26 Appareils
+de
+radiodétection
+et
+de
+radiosondage
+(radar),
+appareils
+de
+radionavigation et appareils de radiotélécommande.
+8526.10.00.00 - Appareils de radiodétection et de radiosondage (radar)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8526.91.00.00 -- Appareils de radionavigation
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8526.92.00.00 -- Appareils de radiotélécommande
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.27 Appareils récepteurs pour la radiodiffusion, même combinés, sous une même
+enveloppe, à un appareil d'enregistrement ou de reproduction du son ou à un
+appareil d'horlogerie.
+- Appareils récepteurs de radiodiffusion pouvant fonctionner sans source
+d'énergie extérieure :
+8527.12.00.00 -- Radiocassettes de poche
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8527.13.00.00 -- Autres appareils combinés à un appareil d'enregistrement ou de reproduction
+du son
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8527.19.10.00 --- Présentés entièrement à l'état démonté ou non monté importés pour l'industrie
+de montage 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8527.19.20.00 --- Appareils récepteur
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8527.19.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Appareils récepteurs de radiodiffusion ne pouvant fonctionner qu'avec une
+source d'énergie extérieure, du type utilisé dans les véhicules automobiles :
+8527.21.00.00 -- Combinés à un appareil d'enregistrement ou de reproduction du son
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8527.29.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8527.91.00.00 -- Combinés à un appareil d'enregistrement ou de reproduction du son
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8527.92.00.00 -- Non combinés à un appareil d'enregistrement ou de reproduction du son mais
+combinés à un appareil d'horlogerie
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8527.99.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.28 Moniteurs et projecteurs, n'incorporant pas d' appareils de réception de télévision;
+appareils récepteurs de télévision, même incorporant un appareil récepteur de
+radiodiffusion ou un appareil d'enregistrement ou de reproduction du son ou des
+images.
+- Moniteurs à tube cathodique :
+8528.42.00.00 -- Aptes à être connectés directement à une machine automatique de traitement
+de l‟information du n° 84.71 et conçus pour être utilisés avec celle-ci
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8528.49.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres moniteurs :
+8528.52.00.00 -- Aptes à être connectés directement à une machine automatique de traitement
+de l‟information du n° 84.71 et conçus pour être utilisés avec celle-ci
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8528.59.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Projecteurs :

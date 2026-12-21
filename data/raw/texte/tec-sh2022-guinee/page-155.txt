@@ -1,0 +1,252 @@
+38.23 Acides gras monocarboxyliques industriels; huiles acides de raffinage; alcools
+gras industriels.
+- Acides gras monocarboxyliques industriels; huiles acides de raffinage :
+3823.11.00.00 -- Acide stéarique
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3823.12.00.00 -- Acide oléique
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3823.13.00.00 -- Tall acides gras
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3823.19.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3823.70.00.00 - Alcools gras industriels
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.24 Liants préparés pour moules ou noyaux de fonderie; produits chimiques et
+préparations des industries chimiques ou des industries connexes (y compris
+celles consistant en mélanges de produits naturels), non dénommés ni compris
+ailleurs.
+3824.10.00.00 - Liants préparés pour moules ou noyaux de fonderie
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.30.00.00 - Carbures métalliques non agglomérés mélangés entre eux ou avec des liants
+métalliques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.40.00.00 - Additifs préparés pour ciments, mortiers ou bétons
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.50.00.00 - Mortiers et bétons, non réfractaires
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.60.00.00 - Sorbitol autre que celui du n° 2905.44
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Marchandises mentionnées dans la Note 3 de sous-positions du présent
+Chapitre :
+3824.81.00.00 -- Contenant de l'oxiranne (oxyde d'éthylène)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.82.00.00 -- Contenant des polybromobiphényles (PBB), des polychloroterphényles (PCT)
+ou des polychlorobiphényles (PCB)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.83.00.00 -- Contenant du phosphate de tris(2,3-dibromopropyle)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.84.00.00
+-- Contenant de l‟aldrine (ISO), du camphéchlore (ISO) (toxaphène), du chlordane 
+(ISO), du chlordécone (ISO), du DDT (ISO) (clofénotane (DCI), 1,1,1-trichloro-2,2-
+bis(p-chlorophényl)éthane), de la dieldrine (ISO, DCI), de l‟endosulfan (ISO), de 
+l‟endrine (ISO) de l‟heptachlore (ISO) ou du    mirex (ISO)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.85.00.00 -- Contenant du 1,2,3,4,5,6-hexachlorocyclohexane (HCH (ISO)) y compris 
+lindane (ISO, DCI)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.86.00.00 -- Contenant du pentachlorobenzène (ISO) ou du hexachlorobenzène (ISO)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.87.00.00 -- Contenant de l‟acide perfluorooctane sulfonique, ses sels, des perfluorooctane 
+sulfonamides, ou du fluorure de perfluorooctane sulfonyle
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.88.00.00
+-- Contenant des éthers tétra-, penta-, hexa-, hepta- ou octabromodiphényliques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.89.00.00 --       Contenant des paraffines chlorées à chaîne courte
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3824.91.00.00 -- Mélanges et préparations constitués essentiellement de méthylphosphanate de
+(5-éthyl-2-méthyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)méthyle et de méthyle de
+méthylphosphonate
+de
+bis[(5-éthyl-2-méthyl-2-oxido-1,3,2-dioxaphosphinan-5-
+yl)méthyle]
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.92.00.00 --       Esters de polyglycol d'acide  méthylphosphonique.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+3824.99.10.00 --- Echangeurs d'ions
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.99.20.00 --- Encrivores
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.99.30.00 --- Correcteurs, liquides et non-liquides
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Autres :
+3824.99.91.00 ---- Contenant du tétrachlorure de carbone, du bromochlo-rométhane ou du 1,1,1-
+trichloroéthane (méthyle chloroforme)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%

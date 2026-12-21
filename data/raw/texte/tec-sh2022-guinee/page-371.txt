@@ -1,0 +1,107 @@
+1.-
+2.-
+3.-
+4.-
+Note de sous-positions. 
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+87.01 Tracteurs (à l'exclusion des chariots-tracteurs du n° 87.09).
+-        Tracteurs à essieu simple : 
+8701.10.10.00 --       Neufs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.10.20.00 --       Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Tracteurs routiers pour semi-remorques : 
+-- Uniquement à moteur à piston à allumage par compression (diesel ou semi- diesel) :
+8701.21.10.00 ---      Neufs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.21.20.00 ---      Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--
+Equipés à la fois, pour la propulsion, d’un
+moteur à piston à allumage par
+compression   (diesel ou semi-diesel) et d'un moteur électrique :
+8701.22.10.00 ---      Neufs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.22.20.00 ---      Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+PC
+DD
+RTL
+AC
+ Cat.
+DROITS ET TAXES
+ ENTREE
+DFE **
+CA
+Note additionnelle
+_________________
+Chapitre 87
+Voitures automobiles, tracteurs, cycles et autres véhicules
+terrestres, leurs parties et accessoires
+Notes.
+TVA
+Us
+Les châssis de voitures automobiles comportant une cabine entrent dans les n°s 87.02 à 87.04 et non dans le n° 87.06.
+Les engins et organes de travail conçus pour équiper les tracteurs du n° 87.01 en tant que matériel interchangeable suivent leur régime propre, même s'ils sont 
+présentés avec le tracteur, qu'ils soient montés ou non sur celui-ci.
+Le n° 87.12 comprend toutes les bicyclettes pour enfants.  Les autres cycles pour enfants relèvent du n° 95.03.
+Au sens des dispositions du présent tarif est considéré comme usagé, tout véhicule, déjà utilisé, ayant plus de (06) six mois d’âge à compter de sa date de mise en 
+circulation ou qui a parcouru au moins 6.000 kilomètres
+Le présent Chapitre ne comprend pas les véhicules conçus pour circuler uniquement sur rails.
+On entend par tracteurs , au sens du présent Chapitre, les véhicules moteurs essentiellement conçus pour tirer ou pousser d'autres engins, véhicules ou charges, 
+même s'ils comportent certains aménagements accessoires permettant le transport, en corrélation avec leur usage principal, d'outils, de semences, d'engrais, etc.
+b)  les pare-brises, vitres arrières et autres glaces, même encadrés, incorporant des dispositifs chauffants ou autres dispositifs électriques ou 
+électroniques,  pour autant qu’ils soient destinés exclusivement ou principalement aux véhicules automobiles des n°s 87.01 à 87.05.
+1.-  Le n° 8708.22 couvre : 
+  a)  les pare-brises, vitres arrières et autres glaces, encadrés; 

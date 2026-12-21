@@ -1,0 +1,210 @@
+73.12 Torons, câbles, tresses, élingues et articles similaires, en fer ou en acier, non
+isolés pour l'électricité.
+- Torons et câbles
+7312.10.10.00 -- Câbles de freins et de dérailleur pour cycles et motocycles
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres : 
+7312.10.91.00 --- Autres câbles en acier galvanisé pour l'électricité
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7312.10.99.00 --- Autres 
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7312.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.13
+7313.00.00.00 Ronces artificielles en fer ou en acier; torsades, barbelées ou non, en fils ou en
+feuillard de fer ou d'acier, des types utilisés pour les clôtures.
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.14 Toiles métalliques (y compris les toiles continues ou sans fin), grillages et treillis,
+en fils de fer ou d'acier; tôles et bandes déployées, en fer ou en acier.
+- Toiles métalliques tissées :
+7314.12.00.00 -- Toiles métalliques continues ou sans fin, pour machines, en aciers inoxydables
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7314.14.00.00 -- Autres toiles métalliques tissées, en aciers inoxydables
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7314.19.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7314.20.00.00 - Grillages et treillis, soudés aux points de rencontre, en fils dont la plus grande
+dimension de la coupe transversale est égale ou supérieure à 3 mm et dont les
+mailles ont une surface d'au moins 100 cm²
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres grillages et treillis, soudés aux points de rencontre :
+7314.31.00.00 -- Zingués
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7314.39.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres toiles métalliques, grillages et treillis :
+7314.41.00.00 -- Zingués
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7314.42.00.00 -- Recouverts de matières plastiques
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7314.49.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7314.50.00.00 - Tôles et bandes déployées
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.15 Chaînes, chaînettes et leurs parties, en fonte, fer ou acier.
+- Chaînes à maillons articulés et leurs parties :
+-- Chaînes à rouleaux :
+7315.11.10.00 --- Pour cycles et motocycles
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7315.11.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7315.12.00.00 -- Autres chaînes
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Parties :
+7315.19.10.00 --- Manilles
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7315.19.90.00 --- Autres parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7315.20.00.00 - Chaînes antidérapantes
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres chaînes et chaînettes :
+7315.81.00.00 -- Chaînes à maillons à étais
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7315.82.00.00 -- Autres chaînes, à maillons soudés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7315.89.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%

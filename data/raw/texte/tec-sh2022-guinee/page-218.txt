@@ -1,0 +1,154 @@
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+53.01 Lin brut ou travaillé mais non filé; étoupes et déchets de lin (y compris les déchets 
+de fils et les effilochés).
+5301.10.00.00 - Lin brut ou roui
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Lin brisé, teillé, peigné ou autrement travaillé, mais non filé :
+5301.21.00.00 -- Brisé ou teillé
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5301.29.00.00 -- Autre
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5301.30.00.00 - Etoupes et déchets de lin
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+53.02 Chanvre (Cannabis sativa L .) brut ou travaillé mais non filé; étoupes et déchets
+de chanvre (y compris les déchets de fils et les effilochés).
+5302.10.00.00 - Chanvre brut ou roui
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5302.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+53.03 Jute et autres fibres textiles libériennes (à l'exclusion du lin, du chanvre et de la
+ramie), bruts ou travaillés mais non filés; étoupes et déchets de ces fibres (y
+compris les déchets de fils et les effilochés).
+5303.10.00.00 - Jute et autres fibres textiles libériennes, bruts ou rouis
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5303.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+[53.04]
+53.05
+5305.00.00.00 Coco, abaca (chanvre de Manille ou Musa textilis Nee ), ramie et autres fibres
+textiles végétales non dénommées ni comprises ailleurs, bruts ou travaillés mais
+non filés; étoupes et déchets de ces fibres (y compris les déchets de fils et les
+effilochés).
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+53.06 Fils de lin.
+5306.10.00.00 - Simples
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5306.20.00.00 - Retors ou câblés
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+53.07 Fils de jute ou d'autres fibres textiles libériennes du n° 53.03.
+5307.10.00.00 - Simples
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5307.20.00.00 - Retors ou câblés
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+53.08 Fils d'autres fibres textiles végétales; fils de papier.
+5308.10.00.00 - Fils de coco
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5308.20.00.00 - Fils de chanvre
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+Autres fibres textiles végétales;
+ ENTREE
+PC
+CA
+Us
+DD
+DFE **
+Chapitre 53
+ Cat.
+RTL
+DROITS ET TAXES
+TVA
+AC
+fils de papier et tissus de fils de papier

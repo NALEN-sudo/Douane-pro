@@ -1,0 +1,277 @@
+5206.12.00.00 -- Titrant moins de 714,29 décitex mais pas moins de 232,56 décitex (excédant
+14 numéros métriques  mais n'excédant pas 43 numéros métriques)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.13.00.00 -- Titrant moins de 232,56 décitex mais pas moins de 192,31 décitex (excédant
+43 numéros métriques  mais n'excédant pas 52 numéros métriques)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.14.00.00 -- Titrant moins de 192,31 décitex mais pas moins de 125 décitex (excédant
+52 numéros métriques  mais n'excédant pas 80 numéros métriques)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.15.00.00 -- Titrant moins de 125 décitex  (excédant 80 numéros métriques)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Fils simples, en fibres peignées :
+5206.21.00.00 -- Titrant 714,29 décitex  ou plus (n'excédant pas 14 numéros métriques)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.22.00.00 -- Titrant moins de 714,29 décitex mais pas moins de 232,56 décitex (excédant
+14 numéros métriques  mais n'excédant pas 43 numéros métriques)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.23.00.00 -- Titrant moins de 232,56 décitex mais pas moins de 192,31 décitex (excédant
+43 numéros métriques  mais n'excédant pas 52 numéros métriques)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.24.00.00 -- Titrant moins de 192,31 décitex mais pas moins de 125 décitex (excédant
+52 numéros métriques  mais n'excédant pas 80 numéros métriques)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.25.00.00 -- Titrant moins de 125 décitex  (excédant 80 numéros métriques)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Fils retors ou câblés, en fibres non peignées :
+5206.31.00.00 -- Titrant en fils simples 714,29 décitex ou plus (n'excédant pas 14 numéros
+métriques  en fils simples)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.32.00.00 --
+Titrant en fils
+simples
+moins
+de 714,29 décitex
+mais
+pas
+moins de
+232,56 décitex
+(excédant
+14 numéros
+métriques
+mais
+n'excédant
+pas
+43 numéros métriques  en fils simples)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.33.00.00 --
+Titrant en fils
+simples
+moins
+de 232,56 décitex
+mais
+pas
+moins de
+192,31 décitex
+(excédant
+43 numéros
+métriques
+mais
+n'excédant
+pas
+52 numéros métriques  en fils simples)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.34.00.00 -- Titrant en fils simples moins de 192,31 décitex mais pas moins de 125 décitex
+(excédant 52 numéros métriques  mais n'excédant pas 80 numéros métriques  en 
+fils simples)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.35.00.00 -- Titrant en fils simples moins de 125 décitex (excédant 80 numéros métriques
+en fils simples)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Fils retors ou câblés, en fibres peignées :
+5206.41.00.00 -- Titrant en fils simples 714,29 décitex ou plus (n'excédant pas 14 numéros
+métriques  en fils simples)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.42.00.00 --
+Titrant en fils
+simples
+moins
+de 714,29 décitex
+mais
+pas
+moins de
+232,56 décitex
+(excédant
+14 numéros
+métriques
+mais
+n'excédant
+pas
+43 numéros métriques  en fils simples)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.43.00.00 --
+Titrant en fils
+simples
+moins
+de 232,56 décitex
+mais
+pas
+moins de
+192,31 décitex
+(excédant
+43 numéros
+métriques
+mais
+n'excédant
+pas
+52 numéros métriques  en fils simples)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.44.00.00 -- Titrant en fils simples moins de 192,31 décitex mais pas moins de 125 décitex
+(excédant 52 numéros métriques  mais n'excédant pas 80 numéros métriques  en 
+fils simples)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+5206.45.00.00 -- Titrant en fils simples moins de 125 décitex (excédant 80 numéros métriques
+en fils simples)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+52.07 Fils de coton (autres que les fils à coudre) conditionnés pour la vente au détail.
+5207.10.00.00 - Contenant au moins 85 % en poids de coton
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+5207.90.10.00 -- Fils pour la pêche
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25% 2%
+5207.90.90.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%

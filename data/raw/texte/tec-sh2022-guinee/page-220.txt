@@ -1,0 +1,138 @@
+1.-
+2-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+54.01 Fils à coudre de filaments synthétiques ou artificiels, même conditionnés pour la
+vente au détail.
+5401.10.00.00 - De filaments synthétiques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- De filaments artificiels :
+5401.20.10.00 -- Conditionnés pour la vente au détail
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5401.20.90.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+54.02 Fils de filaments synthétiques (autres que les fils à coudre), non conditionnés
+pour la vente au détail, y compris les monofilaments synthétiques de moins de
+67 décitex.
+- Fils à haute ténacité de nylon ou d'autres polyamides, même texturés :
+5402.11.00.00 -- D'aramides
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres :
+5402.19.10.00 --- De nylon
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.19.90.00 --- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.20.00.00 - Fils à haute ténacité de polyesters, même texturés 
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Fils texturés :
+5402.31.00.00 -- De nylon ou d'autres polyamides, titrant en fils simples 50 tex ou moins
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.32.00.00 -- De nylon ou d'autres polyamides, titrant en fils simples plus de 50 tex
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.33.00.00 -- De polyesters
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.34.00.00 -- De polypropylène
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.39.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+Notes.
+Filaments synthétiques ou artificiels; lames et formes similaires
+CA
+Chapitre 54
+Dans la Nomenclature, les termes fibres synthétiques ou artificielles s'entendent de fibres discontinues et de filaments de polymères organiques obtenus 
+industriellement :
+ ENTREE
+RTL
+_________________
+ Cat.
+Us
+DD
+AC
+DROITS ET TAXES
+DFE **
+PC
+TVA
+On considère comme synthétiques les fibres définies en a) et comme artificielles celles définies en b).  Les lames et formes similaires des n°s 54.04 ou 54.05 ne sont 
+pas considérées comme des fibres synthétiques ou artificielles.
+en matières textiles synthétiques ou artificielles
+Les n°s 54.02 et 54.03 ne comprennent pas les câbles de filaments synthétiques ou artificiels du Chapitre 55.
+Les termes synthétiques et artificielles s'appliquent également, dans le même sens, à l'expression matières textiles.
+b) par dissolution ou traitement chimique de polymères organiques naturels (cellulose, par exemple), pour obtenir des polymères tels que rayonne cupro-ammoniacale 
+(cupro) ou rayonne viscose, ou par modification chimique de polymères organiques naturels (cellulose, caséine et autres protéines, acide alginique, par exemple), pour 
+obtenir des polymères tels qu‟acétate de cellulose ou alginates.
+a) par polymérisation de monomères organiques, pour obtenir des polymères tels que polyamides, polyesters, polyoléfines ou polyuréthannes ou par modification 
+chimique de polymères obtenus par ce procédé (poly(alcool vinylique) obtenu par hydrolyse du poly(acétate de vinyle), par exemple;

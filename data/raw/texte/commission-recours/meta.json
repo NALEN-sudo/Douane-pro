@@ -1,0 +1,30 @@
+{
+ "source": "documents/official/contentieux/commission-recours.pdf",
+ "sha256": "f2237b0d8d9b8ddf4235c5f1a758e24e17b67dee1a7b92b9ebe18fff39ed73d1",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 87.0,
+   "caracteres": 1337
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 92.1,
+   "caracteres": 2357
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 93.9,
+   "caracteres": 2527
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 76.5,
+   "caracteres": 252
+  }
+ ]
+}

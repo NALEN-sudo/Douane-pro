@@ -1,0 +1,242 @@
+54.06
+5406.00.00.00 Fils de filaments synthétiques ou artificiels (autres que les fils à coudre),
+conditionnés pour la vente au détail.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+54.07 Tissus de fils de filaments synthétiques, y compris les tissus obtenus à partir des
+produits du n° 54.04.
+5407.10.00.00 - Tissus obtenus à partir de fils à haute ténacité de nylon ou d'autres polyamides
+ou de polyesters
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Tissus obtenus à partir de lames ou formes similaires :
+5407.20.10.00 -- En polypropylène utilisés comme support de tapis
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.20.90.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.30.00.00 - «Tissus» visés à la Note 9 de la Section XI
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres tissus, contenant au moins 85 % en poids de filaments de nylon ou
+d'autres polyamides :
+5407.41.00.00 -- Ecrus ou blanchis
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.42.00.00 -- Teints
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.43.00.00 -- En fils de diverses couleurs
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.44.00.00 -- Imprimés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres tissus, contenant au moins 85 % en poids de filaments de polyester
+texturés :
+5407.51.00.00 -- Ecrus ou blanchis
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.52.00.00 -- Teints
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.53.00.00 -- En fils de diverses couleurs
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.54.00.00 -- Imprimés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres tissus, contenant au moins 85 % en poids de filaments de polyester :
+5407.61.00.00 -- Contenant au moins 85 % en poids de filaments de polyester non texturés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.69.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres tissus, contenant au moins 85 % en poids de filaments synthétiques :
+5407.71.00.00 -- Ecrus ou blanchis
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.72.00.00 -- Teints
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.73.00.00 -- En fils de diverses couleurs
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.74.00.00 -- Imprimés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres tissus, contenant moins de 85 % en poids de filaments synthétiques et
+mélangés principalement ou uniquement avec du coton :
+5407.81.00.00 -- Ecrus ou blanchis
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.82.00.00 -- Teints
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.83.00.00 -- En fils de diverses couleurs
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.84.00.00 -- Imprimés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres tissus :
+5407.91.00.00 -- Ecrus ou blanchis
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.92.00.00 -- Teints
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.93.00.00 -- En fils de diverses couleurs
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+5407.94.00.00 -- Imprimés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+54.08 Tissus de fils de filaments artificiels, y compris les tissus obtenus à partir des
+produits du n° 54.05.
+5408.10.00.00 - Tissus obtenus à partir de fils à haute ténacité de rayonne viscose
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%

@@ -1,0 +1,129 @@
+10.-
+11.-
+1.-
+2.-
+3.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+I.- PERLES FINES OU DE CULTURE,
+PIERRES GEMMES OU SIMILAIRES
+71.01 Perles fines ou de culture, même travaillées ou assorties mais non enfilées, ni
+montées ni serties; perles fines ou de culture, enfilées temporairement pour la
+facilité du transport.
+7101.10.00.00 - Perles fines
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Perles de culture :
+7101.21.00.00 -- Brutes
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7101.22.00.00 -- Travaillées
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+71.02 Diamants, même travaillés, mais non montés ni sertis.
+7102.10.00.00 - Non triés
+1
+carat
+5 2%
+ex
+18%
+0,50%
+0,25% 3%
+- Industriels :
+7102.21.00.00 -- Bruts ou simplement sciés, clivés ou débrutés
+1
+carat
+5 2%
+ex
+18%
+0,50%
+0,25% 3%
+7102.29.00.00 -- Autres
+2
+carat
+10 2%
+ex
+18%
+0,50%
+0,25% 3%
+- Non industriels :
+7102.31.00.00 -- Bruts ou simplement sciés, clivés ou débrutés
+1
+carat
+5 2%
+ex
+18%
+0,50%
+0,25% 3%
+7102.39.00.00 -- Autres
+2
+carat
+10 2%
+ex
+18%
+0,50%
+0,25% 3%
+71.03 Pierres gemmes (précieuses ou fines) autres que les diamants, même travaillées
+ou assorties mais non enfilées, ni montées, ni serties; pierres gemmes
+(précieuses
+ou
+fines)
+autres
+que
+les
+diamants,
+non
+assorties,
+enfilées
+temporairement pour la facilité du transport.
+7103.10.00.00 - Brutes ou simplement sciées ou dégrossies
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autrement travaillées :
+ ENTREE
+PC
+CA
+TVA
+_________________
+ Cat.
+DROITS ET TAXES
+Us
+Notes de sous-positions.
+Au sens du n° 71.14, on entend par articles d'orfèvrerie, les objets tels que ceux pour le service de la table, de la toilette, les garnitures de bureau, les services de 
+fumeurs, les objets d'ornement intérieur, les articles pour l'exercice des cultes.
+Au sens du n° 71.17, on entend par bijouterie de fantaisie, les articles de la nature de ceux définis à la Note 9 a) (exception faite des boutons et autres articles du 
+n° 96.06, des peignes de coiffure, barrettes et similaires ainsi que des épingles à cheveux du n° 96.15), ne comportant pas de perles fines ou de culture, de pierres 
+gemmes, de pierres synthétiques ou reconstituées, ni - si ce n'est sous forme de garnitures ou d'accessoires de minime importance - de métaux précieux ou de 
+doublés ou plaqués de métaux précieux.
+DD
+AC
+Au sens des n°s 7106.10, 7108.11, 7110.11, 7110.21, 7110.31 et 7110.41, les termes poudres et en poudre couvrent les produits qui passent à travers un tamis d'une 
+ouverture de maille de 0,5 mm dans une proportion égale ou supérieure à 90 % en poids.
+Nonobstant les dispositions de la Note 4 B) du présent Chapitre, au sens des n°s 7110.11 et 7110.19, le terme platine ne couvre pas l'iridium, l'osmium, le palladium, 
+le rhodium et le ruthénium.
+Aux fins du classement des alliages dans les sous-positions du n° 71.10, chaque alliage est à classer avec celui des métaux : platine, palladium, rhodium, iridium, 
+osmium ou ruthénium qui prédomine en poids sur chacun de ces autres métaux.
+DFE **
+RTL

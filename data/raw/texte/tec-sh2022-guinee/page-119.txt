@@ -1,0 +1,295 @@
+29.18 Acides carboxyliques contenant des fonctions oxygénées supplémentaires et
+leurs
+anhydrides,
+halogénures,
+peroxydes
+et
+peroxyacides;
+leurs
+dérivés
+halogénés, sulfonés, nitrés ou nitrosés.
+- Acides carboxyliques à fonction alcool mais sans autre fonction oxygénée, leurs
+2918.11.00.00 -- Acide lactique, ses sels et ses esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.12.00.00 -- Acide tartrique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.13.00.00 -- Sels et esters de l'acide tartrique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.14.00.00 -- Acide citrique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.15.00.00 -- Sels et esters de l'acide citrique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.16.00.00 -- Acide gluconique, ses sels et ses esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.17.00.00 -- Acide 2,2-diphényl-2-hydroxyacétique (acide benzilique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.18.00.00 -- Chlorobenzilate (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Acides carboxyliques à fonction phénol mais sans autre fonction oxygénée,
+2918.21.00.00 -- Acide salicylique et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.22.00.00 -- Acide o-acétylsalicylique, ses sels et ses esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.23.00.00 -- Autres esters de l'acide salicylique et leurs sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.30.00.00 - Acides carboxyliques à fonction aldéhyde ou cétone mais sans autre fonction 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2918.91.00.00 -- 2,4,5-T (ISO) (acide 2,4,5-trichlorophénoxyacétique), ses sels et ses esters
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2918.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+VIII.- ESTERS DES ACIDES INORGANIQUES
+ DES NON-METAUX ET LEURS SELS,
+ ET LEURS DERIVES HALOGENES,
+ SULFONES, NITRES OU NITROSES
+29.19 Esters phosphoriques et leurs sels, y compris les lactophosphates; leurs dérivés
+halogénés, sulfonés, nitrés ou nitrosés.
+2919.10.00.00 - Phosphate de tris(2,3-dibromopropyle)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2919.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.20 Esters des autres acides inorganiques des non-métaux (à l‟exclusion des esters
+des halogénures d‟hydrogène) et leurs sels; leurs dérivés halogénés, sulfonés,
+nitrés ou nitrosés.
+- Esters thiophosphoriques (phosphorothioates) et leurs sels; leurs dérivés
+halogénés, sulfonés, nitrés ou nitrosés :
+2920.11.00.00 -- Parathion (ISO) et parathion-méthyle (ISO) (méthyle parathion)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2920.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Esters de phosphites et leurs sels ; leurs dérivés halogénés, sulfonés, nitrés ou
+nitrosés :
+2920.21.00.00 -- Phosphite de diméthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2920.22.00.00 -- Phosphite de diéthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2920.23.00.00 -- Phosphite de triméthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2920.24.00.00 -- Phosphite de triéthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2920.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2920.30.00.00 - Endosulfan (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2920.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

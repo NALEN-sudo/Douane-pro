@@ -1,0 +1,192 @@
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+34.01 Savons; produits et préparations organiques tensio-actifs à usage de savon, en
+barres, en pains, en morceaux ou en sujets frappés, même contenant du savon;
+produits et préparations organiques tensio-actifs destinés au lavage de la peau,
+sous forme de liquide ou de crème, conditionnés pour la vente au détail, même
+contenant du savon; papier, ouates, feutres et nontissés, imprégnés, enduits ou
+recouverts de savon ou de détergents.
+- Savons, produits et préparations organiques tensio-actifs en barres, en pains,
+en morceaux ou en sujets frappés, et papier, ouates, feutres et nontissés,
+imprégnés, enduits ou recouverts de savon ou de détergents :
+-- De toilette (y compris ceux à usages médicaux) :
+3401.11.10.00 --- A usages médicaux
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3401.11.90.00 --- Autres
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+3401.19.10.00 --- Savons de ménage
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3401.19.20.00 --- Produits et préparations tensio-actifs
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3401.19.90.00 --- Autres
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3401.20.00.00 - Savons sous autres formes
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3401.30.00.00 - Produits et préparations organiques tensio-actifs destinés au lavage de la peau,
+sous forme de liquide ou de crème, conditionnés pour la vente au détail, même
+contenant du savon
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+34.02
+Agents de surface organiques (autres que les savons); préparations tensio-actives,
+préparations pour lessives (y compris les préparations auxiliaires de lavage) et
+préparations de nettoyage, même  contenant du savon, autres que celles du n° 34.01.
+- Agents de surface organiques anioniques, même   conditionnés pour la vente au détail :
+--       Acides sulfoniques d’alkylbenzènes linéaires et leurs sels :
+3402.31.10.00 ---       Conditionnés pour la vente au détail
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3402.31.90.00 ---      Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+--        Autres :
+3402.39.10.00 ---       Conditionnés pour la vente au détail
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3402.39.90.00 ---       Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres agents de surface organiques, même    conditionnés pour la vente au détail :
+--   Cationiques :
+3402.41.10.00 ---       Conditionnés pour la vente au détail
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3402.41.90.00 ---       Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+--         Non-ioniques :
+3402.42.10.00 ---       Conditionnés pour la vente au détail
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3402.42.90.00 ---       Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+--        Autres :
+3402.49.10.00 ---     Conditionnés pour la vente au détail
+4
+kg
+35 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3402.49.90.00 ---     Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+DFE **
+ ENTREE
+AC
+CA
+PC
+DD
+RTL
+ Cat.
+DROITS ET TAXES
+TVA
+Us

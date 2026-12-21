@@ -1,0 +1,156 @@
+{
+ "source": "documents/official/organisation/attributions-organisation-dgd.pdf",
+ "sha256": "70b1102eb874857ab2f37328233c87e3b0f2556811ff3bc9978d06bfceb50160",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 80.2,
+   "caracteres": 1622
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 88.8,
+   "caracteres": 2118
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 85.1,
+   "caracteres": 1584
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 85.8,
+   "caracteres": 1857
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 88.7,
+   "caracteres": 1830
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 88.4,
+   "caracteres": 1872
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 86.3,
+   "caracteres": 1962
+  },
+  {
+   "page": 8,
+   "methode": "ocr",
+   "confiance": 87.0,
+   "caracteres": 1764
+  },
+  {
+   "page": 9,
+   "methode": "ocr",
+   "confiance": 87.9,
+   "caracteres": 916
+  },
+  {
+   "page": 10,
+   "methode": "ocr",
+   "confiance": 86.7,
+   "caracteres": 1369
+  },
+  {
+   "page": 11,
+   "methode": "ocr",
+   "confiance": 86.8,
+   "caracteres": 1451
+  },
+  {
+   "page": 12,
+   "methode": "ocr",
+   "confiance": 87.8,
+   "caracteres": 2113
+  },
+  {
+   "page": 13,
+   "methode": "ocr",
+   "confiance": 88.0,
+   "caracteres": 2017
+  },
+  {
+   "page": 14,
+   "methode": "ocr",
+   "confiance": 92.2,
+   "caracteres": 1846
+  },
+  {
+   "page": 15,
+   "methode": "ocr",
+   "confiance": 88.5,
+   "caracteres": 1937
+  },
+  {
+   "page": 16,
+   "methode": "ocr",
+   "confiance": 86.8,
+   "caracteres": 1665
+  },
+  {
+   "page": 17,
+   "methode": "ocr",
+   "confiance": 89.3,
+   "caracteres": 2140
+  },
+  {
+   "page": 18,
+   "methode": "ocr",
+   "confiance": 90.4,
+   "caracteres": 1398
+  },
+  {
+   "page": 19,
+   "methode": "ocr",
+   "confiance": 89.7,
+   "caracteres": 1760
+  },
+  {
+   "page": 20,
+   "methode": "ocr",
+   "confiance": 88.0,
+   "caracteres": 1043
+  },
+  {
+   "page": 21,
+   "methode": "ocr",
+   "confiance": 90.7,
+   "caracteres": 1709
+  },
+  {
+   "page": 22,
+   "methode": "ocr",
+   "confiance": 86.5,
+   "caracteres": 1210
+  },
+  {
+   "page": 23,
+   "methode": "ocr",
+   "confiance": 86.6,
+   "caracteres": 1631
+  },
+  {
+   "page": 24,
+   "methode": "ocr",
+   "confiance": 81.7,
+   "caracteres": 1116
+  },
+  {
+   "page": 25,
+   "methode": "ocr",
+   "confiance": 79.5,
+   "caracteres": 168
+  }
+ ]
+}

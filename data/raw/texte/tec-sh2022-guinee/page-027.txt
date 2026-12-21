@@ -1,0 +1,217 @@
+0305.44.00.00 -- Tilapias (Oreochromis spp .), siluridés (Pangasius spp., Silurus spp., Clarias
+spp., Ictalurus spp. ), carpes (Cyprinus spp., Carassius spp., Ctenopharyngodon
+idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla
+catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama
+spp .), anguilles (Anguilla spp .), perches du Nil (Lates niloticus ) et poissons tête
+de serpent (Channa spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.49.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Poissons séchés, autres que les abats de poissons comestibles, même salés
+mais non fumés :
+0305.51.00.00 -- Morues (Gadus morhua, Gadus ogac, Gadus macrocephalus )
+3 kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.52.00.00 -- Tilapias (Oreochromis spp .), siluridés (Pangasius spp., Silurus spp., Clarias
+spp., Ictalurus spp .), carpes (Cyprinus spp., Carassius spp., Ctenopharyngodon
+idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla
+3 kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.53.00.00 --
+Poissons
+des
+familles
+Bregmacerotidae,
+Euclichthyidae,
+Gadidae,
+Macrouridae, Melanonidae, Merlucciidae, Moridae et Muraenolepididae, autres
+que morues (Gadus morhua, Gadus ogac, Gadus macrocephalus )
+3 kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.54.00.00 -- Harengs (Clupea harengus, Clupea pallasii ), anchois (Engraulis spp .), 
+sardines (Sardina pilchardus, Sardinops spp. ), sardinelles (Sardinella spp .), 
+sprats
+ou
+esprots
+(Sprattus
+sprattus ),
+maquereaux
+(Scomber
+scombrus,
+Scomber
+australasicus,
+Scomber
+japonicus ),
+maquereaux
+indo-pacifiques
+(Rastrelliger spp .), thazards (Scomberomorus spp .), chinchards (Trachurus 
+spp .), carangues (Caranx spp .), mafous (Rachycentron canadum ), castagnoles
+argentées (Pampus spp. ), balaous du Pacifique (Cololabis saira ), comètes
+(Decapterus spp .), capelans (Mallotus villosu s), espadons (Xiphias gladius ), 
+thonines orientales (Euthynnus affinis ), bonites (Sarda spp .), makaires, marlins,
+voiliers (Istiophoridae )
+3 kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.59.00.00 -- Autres
+3 kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Poissons salés mais non séchés ni fumés et poissons en saumure, autres que
+les abats de poissons comestibles :
+0305.61.00.00 -- Harengs (Clupea harengus, Clupea pallasii )
+3 kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0305.62.00.00 -- Morues (Gadus morhua, Gadus ogac, Gadus macrocephalus )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.63.00.00 -- Anchois (Engraulis spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.64.00.00 -- Tilapias (Oreochromis spp .), siluridés (Pangasius spp., Silurus spp., Clarias
+spp., Ictalurus spp. ), carpes (Cyprinus spp., Carassius spp., Ctenopharyngodon
+idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla
+catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama
+spp .), anguilles (Anguilla spp .), perches du Nil (Lates niloticus ) et poissons tête
+de serpent (Channa spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.69.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Nageoires, têtes, queues, vessies natatoires et autres abats de poissons
+comestibles :
+0305.71.00.00 -- Ailerons de requins
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Têtes, queues et vessies natatoires de poissons :
+0305.72.10.00 --- Têtes de morues
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.72.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.79.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+DFE **
+CA
+RTL
+AC
+TVA
+PC

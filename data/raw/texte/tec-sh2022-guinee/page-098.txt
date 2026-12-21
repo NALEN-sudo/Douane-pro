@@ -1,0 +1,197 @@
+27.11 Gaz de pétrole et autres hydrocarbures gazeux.
+- Liquéfiés :
+2711.11.00.00 -- Gaz naturel
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2711.12.00.00 -- Propane
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2711.13.00.00 -- Butanes
+0
+kg
+0
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2711.14.00.00 -- Ethylène, propylène, butylène et butadiène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2711.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- A l'état gazeux :
+2711.21.00.00 -- Gaz naturel
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2711.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.12 Vaseline; paraffine, cire de pétrole micro-cristalline, «slack wax», ozokérite, cire
+de lignite, cire de tourbe, autres cires minérales et produits similaires obtenus par
+synthèse ou par d'autres procédés, même colorés.
+2712.10.00.00 - Vaseline
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2712.20.00.00 - Paraffine contenant en poids moins de 0,75 % d'huile
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2712.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.13 Coke de pétrole, bitume de pétrole et autres résidus des huiles de pétrole ou de
+minéraux bitumineux.
+- Coke de pétrole :
+2713.11.00.00 -- Non calciné
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2713.12.00.00 -- Calciné
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2713.20.00.00 - Bitume de pétrole
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2713.90.00.00 - Autres résidus des huiles de pétrole ou de minéraux bitumineux
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.14 Bitumes et asphaltes, naturels; schistes et sables bitumineux; asphaltites et
+roches asphaltiques.
+2714.10.00.00 - Schistes et sables bitumineux
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2714.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.15
+2715.00.00.00 Mélanges bitumineux à base d'asphalte ou de bitume naturels, de bitume de
+pétrole, de goudron minéral ou de brai de goudron minéral (mastics bitumineux,
+«cut-backs», par exemple).
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+27.16
+2716.00.00.00 Energie électrique. (position facultative)
+1
+1000 
+kWh
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

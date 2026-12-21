@@ -1,0 +1,336 @@
+0304.51.00.00 -- Tilapias (Oreochromis spp .), siluridés (Pangasius spp., Silurus spp., Clarias
+spp., Ictalurus spp .), carpes (Cyprinus spp., Carassius spp., Ctenopharyngodon
+idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla
+catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama
+spp .), anguilles (Anguilla spp. ), perches du Nil (Lates niloticus ) et poissons tête
+de serpent (Channa spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.52.00.00 -- Salmonidés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.53.00.00 -- Poissons des familles Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae,
+Melanonidae, Merlucciidae, Moridae et Muraenolepididae
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.54.00.00 -- Espadons (Xiphias gladius )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.55.00.00 -- Légines (Dissostichus spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.56.00.00 --  Squales
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.57.00.00 --  Raies (Rajidae )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.59.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Filets de tilapias (Oreochromis spp .), siluridés (Pangasius spp., Silurus spp.,
+Clarias
+spp.,
+Ictalurus
+spp. ),
+carpes
+(Cyprinus
+spp.,
+Carassius
+spp.,
+Ctenopharyngodon
+idellus,
+Hypophthalmichthys
+spp.,
+Cirrhinus
+spp.,
+Mylopharyngodon
+piceus,
+Catla
+catla,
+Labeo
+spp.,
+Osteochilus
+hasselti,
+Leptobarbus hoeveni, Megalobrama spp .), anguilles (Anguilla spp .), perches du
+Nil (Lates niloticus ) et poissons tête de serpent (Channa spp .), congelés :
+0304.61.00.00 -- Tilapias (Oreochromis spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.62.00.00 -- Siluridés (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.63.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.69.00.00 -- Perches du Nil (Lates niloticus )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Filets de poissons des familles Bregmacerotidae, Euclichthyidae, Gadidae,
+Macrouridae,
+Melanonidae,
+Merlucciidae,
+Moridae
+et
+Muraenolepididae , 
+congelés :
+0304.71.00.00 -- Morues (Gadus morhua, Gadus ogac, Gadus macrocephalus )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.72.00.00 -- Eglefins (Melanogrammus aeglefinus )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.73.00.00 -- Lieus noirs (Pollachius virens )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.74.00.00 -- Lieus d‟Alaska (Theragra chalcogramma )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0304.75.00.00 -- Merlus (Merluccius spp., Urophycis spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.79.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Filets d‟autres poissons, congelés :
+0304.81.00.00 -- Saumons du Pacifique (Oncorhynchus nerka, Oncorhynchus gorbuscha,
+Oncorhynchus
+keta,
+Oncorhynchus
+tschawytscha,
+Oncorhynchus
+kisutch,
+Oncorhynchus masou et Oncorhynchus rhodurus ), saumons de l'Atlantique
+(Salmo salar ) et saumons du Danube (Hucho hucho )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.82.00.00 --
+Truites
+(Salmo
+trutta,
+Oncorhynchus
+mykiss,
+Oncorhynchus
+clarki,
+Oncorhynchus
+aguabonita,
+Oncorhynchus
+gilae,
+Oncorhynchus
+apache et
+Oncorhynchus chrysogaster )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.83.00.00 --
+Poissons
+plats
+(Pleuronectidae,
+Bothidae,
+Cynoglossidae,
+Soleidae,
+Scophthalmidae et Citharidae )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.84.00.00 -- Espadons (Xiphias gladius )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.85.00.00 -- Légines (Dissostichus spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.86.00.00 -- Harengs (Clupea harengus, Clupea pallasii )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.87.00.00
+-- Thons (du genre Thunnus ), listaos (bonites à ventre rayé) (Katsuwonus pelamis)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+DROITS ET TAXES
+ ENTREE
+AC
+TVA
+PC
+ Cat.
+Us
+DD
+DFE **
+RTL
+CA

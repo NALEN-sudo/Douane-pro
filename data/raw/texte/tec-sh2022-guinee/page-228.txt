@@ -1,0 +1,171 @@
+55.16 Tissus de fibres artificielles discontinues.
+- Contenant au moins 85 % en poids de fibres artificielles discontinues :
+5516.11.00.00 -- Ecrus ou blanchis
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.12.00.00 -- Teints
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.13.00.00 -- En fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.14.00.00 -- Imprimés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Contenant moins de 85 % en poids de fibres artificielles discontinues,
+mélangées principalement ou uniquement avec des filaments synthétiques ou
+artificiels :
+5516.21.00.00 -- Ecrus ou blanchis
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.22.00.00 -- Teints
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.23.00.00 -- En fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.24.00.00 -- Imprimés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Contenant moins de 85 % en poids de fibres artificielles discontinues,
+mélangées principalement ou uniquement avec de la laine ou des poils fins :
+5516.31.00.00 -- Ecrus ou blanchis
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.32.00.00 -- Teints
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.33.00.00 -- En fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.34.00.00 -- Imprimés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Contenant moins de 85 % en poids de fibres artificielles discontinues,
+mélangées principalement ou uniquement avec du coton :
+5516.41.00.00 -- Ecrus ou blanchis
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.42.00.00 -- Teints
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.43.00.00 -- En fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.44.00.00 -- Imprimés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+5516.91.00.00 -- Ecrus ou blanchis
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.92.00.00 -- Teints
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.93.00.00 -- En fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5516.94.00.00 -- Imprimés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+_________________

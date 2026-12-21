@@ -1,0 +1,233 @@
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+11.01
+1101.00.00.00 Farines de froment (blé) ou de méteil.
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+11.02 Farines de céréales autres que de froment (blé) ou de méteil.
+1102.20.00.00 - Farine de maïs
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres
+1102.90.10.00 -- De mil ou de sorgho
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1102.90.90.00 -- D'autres céréales
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+11.03 Gruaux, semoules et agglomérés sous forme de pellets, de céréales.
+- Gruaux et semoules :
+1103.11.00.00 -- De froment (blé)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1103.13.00.00 -- De maïs
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1103.19.00.00 -- D'autres céréales
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1103.20.00.00 - Agglomérés sous forme de pellets
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+11.04 Grains de céréales autrement travaillés (mondés, aplatis, en flocons, perlés,
+tranchés ou concassés, par exemple), à l'exception du riz du n° 10.06; germes de
+céréales, entiers, aplatis, en flocons ou moulus.
+- Grains aplatis ou en flocons :
+1104.12.00.00 -- D'avoine
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1104.19.00.00 -- D'autres céréales
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres grains travaillés (mondés, perlés, tranchés ou concassés, par exemple) :
+1104.22.00.00 -- D'avoine
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1104.23.00.00 -- De maïs
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1104.29.00.00 -- D'autres céréales
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1104.30.00.00 - Germes de céréales, entiers, aplatis, en flocons ou moulus
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+11.05 Farine, semoule, poudre, flocons, granulés et agglomérés sous forme de pellets,
+de pommes de terre.
+1105.10.00.00 - Farine, semoule et poudre
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1105.20.00.00 - Flocons, granulés et agglomérés sous forme de pellets
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+11.06 Farines, semoules et poudres de légumes à cosse secs du n° 07.13, de sagou ou
+des racines ou tubercules du n° 07.14 et des produits du Chapitre 8.
+1106.10.00.00 - Des légumes à cosse secs du n° 07.13
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De sagou ou des racines ou tubercules du n° 07.14
+-- Demanioc :
+1106.20.11.00 --- Farine et poudre
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1106.20.12.00 --- Semoule
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1106.20.20.00 -- D'igname
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+ ENTREE
+DROITS ET TAXES
+Us
+DD
+RTL
+DFE **
+CA
+ Cat.
+AC
+_________________
+TVA
+PC

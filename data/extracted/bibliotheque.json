@@ -1,0 +1,6423 @@
+{
+ "documents": [
+  {
+   "code": "src-tec-sh2022-guinee",
+   "source_id": "tec-sh2022-guinee",
+   "titre": "Tarif extérieur commun CEDEAO, version SH 2022 (version Guinée)",
+   "titre_court": "Tarif extérieur commun CEDEAO, version SH 2022 (version Guinée)",
+   "type": "tarif",
+   "reference": "TEC CEDEAO, version SH 2022 (Guinée)",
+   "date_document": null,
+   "categorie": "tarif",
+   "modules": [
+    "05",
+    "06",
+    "07",
+    "09",
+    "10"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/Copie-de-TEC-version-SH-2022-GP.pdf",
+   "fichier": "documents/official/tarif/tec-sh2022-guinee.pdf",
+   "sha256": "305caa525d340046dd206c34525798f8800bb04f1daa9fe764cd4eb8eba659c9",
+   "taille": 9493340,
+   "telecharge_le": "2026-12-21T00:37:39.166280+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 414,
+   "pages_ocr": 6,
+   "confiance_ocr_moyenne": 88.9,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/tec-sh2022-guinee",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 94.2
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 4,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 5,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 6,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 7,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 8,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 9,
+     "methode": "ocr",
+     "confiance": null
+    },
+    {
+     "page": 10,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 11,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 12,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 13,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 14,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 15,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 16,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 17,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 18,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 19,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 20,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 21,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 22,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 23,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 24,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 25,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 26,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 27,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 28,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 29,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 30,
+     "methode": "ocr",
+     "confiance": 82.0
+    },
+    {
+     "page": 31,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 32,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 33,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 34,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 35,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 36,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 37,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 38,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 39,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 40,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 41,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 42,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 43,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 44,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 45,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 46,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 47,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 48,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 49,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 50,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 51,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 52,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 53,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 54,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 55,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 56,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 57,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 58,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 59,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 60,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 61,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 62,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 63,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 64,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 65,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 66,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 67,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 68,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 69,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 70,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 71,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 72,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 73,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 74,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 75,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 76,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 77,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 78,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 79,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 80,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 81,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 82,
+     "methode": "ocr",
+     "confiance": null
+    },
+    {
+     "page": 83,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 84,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 85,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 86,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 87,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 88,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 89,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 90,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 91,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 92,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 93,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 94,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 95,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 96,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 97,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 98,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 99,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 100,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 101,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 102,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 103,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 104,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 105,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 106,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 107,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 108,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 109,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 110,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 111,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 112,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 113,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 114,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 115,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 116,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 117,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 118,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 119,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 120,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 121,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 122,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 123,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 124,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 125,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 126,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 127,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 128,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 129,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 130,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 131,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 132,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 133,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 134,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 135,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 136,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 137,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 138,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 139,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 140,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 141,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 142,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 143,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 144,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 145,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 146,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 147,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 148,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 149,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 150,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 151,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 152,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 153,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 154,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 155,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 156,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 157,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 158,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 159,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 160,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 161,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 162,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 163,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 164,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 165,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 166,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 167,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 168,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 169,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 170,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 171,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 172,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 173,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 174,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 175,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 176,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 177,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 178,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 179,
+     "methode": "ocr",
+     "confiance": 90.5
+    },
+    {
+     "page": 180,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 181,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 182,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 183,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 184,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 185,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 186,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 187,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 188,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 189,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 190,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 191,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 192,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 193,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 194,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 195,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 196,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 197,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 198,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 199,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 200,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 201,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 202,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 203,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 204,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 205,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 206,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 207,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 208,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 209,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 210,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 211,
+     "methode": "ocr",
+     "confiance": 88.9
+    },
+    {
+     "page": 212,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 213,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 214,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 215,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 216,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 217,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 218,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 219,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 220,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 221,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 222,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 223,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 224,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 225,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 226,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 227,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 228,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 229,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 230,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 231,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 232,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 233,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 234,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 235,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 236,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 237,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 238,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 239,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 240,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 241,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 242,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 243,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 244,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 245,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 246,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 247,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 248,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 249,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 250,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 251,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 252,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 253,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 254,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 255,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 256,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 257,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 258,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 259,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 260,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 261,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 262,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 263,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 264,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 265,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 266,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 267,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 268,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 269,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 270,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 271,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 272,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 273,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 274,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 275,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 276,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 277,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 278,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 279,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 280,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 281,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 282,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 283,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 284,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 285,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 286,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 287,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 288,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 289,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 290,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 291,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 292,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 293,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 294,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 295,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 296,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 297,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 298,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 299,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 300,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 301,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 302,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 303,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 304,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 305,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 306,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 307,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 308,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 309,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 310,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 311,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 312,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 313,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 314,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 315,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 316,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 317,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 318,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 319,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 320,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 321,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 322,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 323,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 324,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 325,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 326,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 327,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 328,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 329,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 330,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 331,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 332,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 333,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 334,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 335,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 336,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 337,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 338,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 339,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 340,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 341,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 342,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 343,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 344,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 345,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 346,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 347,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 348,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 349,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 350,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 351,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 352,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 353,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 354,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 355,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 356,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 357,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 358,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 359,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 360,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 361,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 362,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 363,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 364,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 365,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 366,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 367,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 368,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 369,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 370,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 371,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 372,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 373,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 374,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 375,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 376,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 377,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 378,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 379,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 380,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 381,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 382,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 383,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 384,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 385,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 386,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 387,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 388,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 389,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 390,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 391,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 392,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 393,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 394,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 395,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 396,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 397,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 398,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 399,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 400,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 401,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 402,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 403,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 404,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 405,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 406,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 407,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 408,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 409,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 410,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 411,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 412,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 413,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 414,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-nc-000001-2024-tec",
+   "source_id": "nc-000001-2024-tec",
+   "titre": "Note circulaire N°000001/MB/DGD/SC/DU du 03 janvier 2024 portant nouvelles dispositions sur le Tarif extérieur commun",
+   "titre_court": "Note circulaire N°000001/MB/DGD/SC/DU du 03 janvier 2024 portant nouvelles dispo",
+   "type": "note_circulaire",
+   "reference": "Note circulaire N°000001/MB/DGD/SC/DU du 3 janvier 2024",
+   "date_document": "2024-01-03",
+   "categorie": "tarif",
+   "modules": [
+    "07",
+    "08",
+    "09"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/01/NOTE-CIRCULAIRE-N-000001-MB-DGD-SC-DU-03-JAN-2024-PORTANT-NOUVELLES-DISPOSITIONS-SUR-LE-TARIF-EXTERIEUR-COMMUN.pdf",
+   "fichier": "documents/official/tarif/nc-000001-2024-tec.pdf",
+   "sha256": "88815bd6d042b8ce29e7137a58bec6ba3847178070611445113b1e3d82beb7dd",
+   "taille": 1846901,
+   "telecharge_le": "2026-12-21T00:37:40.659288+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 6,
+   "pages_ocr": 6,
+   "confiance_ocr_moyenne": 83.5,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/nc-000001-2024-tec",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 70.3
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 84.0
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 85.2
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 86.7
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 86.6
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 88.5
+    }
+   ]
+  },
+  {
+   "code": "src-arrete-application-tec",
+   "source_id": "arrete-application-tec",
+   "titre": "Arrêté portant application du TEC de la CEDEAO en République de Guinée",
+   "titre_court": "Arrêté portant application du TEC de la CEDEAO en République de Guinée",
+   "type": "arrete",
+   "reference": "Arrêté portant entrée en vigueur du TEC de la CEDEAO en Guinée",
+   "date_document": null,
+   "categorie": "tarif",
+   "modules": [
+    "07",
+    "08"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/APPLICATION-DU-TEC.pdf",
+   "fichier": "documents/official/tarif/arrete-application-tec.pdf",
+   "sha256": "3aea3577e70e0afac8c8d906b431acf1a9e7e6234b123a295d1694f37904a8c3",
+   "taille": 6233669,
+   "telecharge_le": "2026-12-21T00:37:42.756986+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 14,
+   "pages_ocr": 14,
+   "confiance_ocr_moyenne": 86.2,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/arrete-application-tec",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 78.0
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 92.1
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 90.3
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 92.9
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 86.9
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 91.6
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 90.6
+    },
+    {
+     "page": 8,
+     "methode": "ocr",
+     "confiance": 88.0
+    },
+    {
+     "page": 9,
+     "methode": "ocr",
+     "confiance": 80.1
+    },
+    {
+     "page": 10,
+     "methode": "ocr",
+     "confiance": 90.8
+    },
+    {
+     "page": 11,
+     "methode": "ocr",
+     "confiance": 81.7
+    },
+    {
+     "page": 12,
+     "methode": "ocr",
+     "confiance": 80.3
+    },
+    {
+     "page": 13,
+     "methode": "ocr",
+     "confiance": 82.7
+    },
+    {
+     "page": 14,
+     "methode": "ocr",
+     "confiance": 81.3
+    }
+   ]
+  },
+  {
+   "code": "src-lfi-2026",
+   "source_id": "lfi-2026",
+   "titre": "Loi L/2026/010/CNT du 31 mars 2026 portant loi de finances initiale pour 2026 (JO spécial n°04-2026)",
+   "titre_court": "Loi L/2026/010/CNT du 31 mars 2026 portant loi de finances initiale pour 2026 (J",
+   "type": "loi",
+   "reference": "Loi L/2026/010/CNT du 31 mars 2026 portant loi de finances initiale pour 2026",
+   "date_document": "2026-03-31",
+   "categorie": "fiscalite",
+   "modules": [
+    "08",
+    "09",
+    "10",
+    "18"
+   ],
+   "source": "Journal officiel de la République de Guinée (journal-officiel.sgg.gov.gn)",
+   "url": "https://journal-officiel.sgg.gov.gn/JO/2026/guinee-jo-2026-04-sp.pdf",
+   "fichier": "documents/official/fiscalite/lfi-2026.pdf",
+   "sha256": "f43f45d73014e65ecd7090f6b6f1cab073deba2ae6aa8e461a4170469693099a",
+   "taille": 13389212,
+   "telecharge_le": "2026-12-21T00:37:44.804529+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 28,
+   "pages_ocr": 23,
+   "confiance_ocr_moyenne": 90.2,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/lfi-2026",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 93.4
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 92.0
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 91.7
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 88.7
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 88.0
+    },
+    {
+     "page": 8,
+     "methode": "ocr",
+     "confiance": 89.4
+    },
+    {
+     "page": 9,
+     "methode": "ocr",
+     "confiance": 89.3
+    },
+    {
+     "page": 10,
+     "methode": "ocr",
+     "confiance": 89.5
+    },
+    {
+     "page": 11,
+     "methode": "ocr",
+     "confiance": 88.3
+    },
+    {
+     "page": 12,
+     "methode": "ocr",
+     "confiance": 88.8
+    },
+    {
+     "page": 13,
+     "methode": "ocr",
+     "confiance": 89.3
+    },
+    {
+     "page": 14,
+     "methode": "ocr",
+     "confiance": 88.9
+    },
+    {
+     "page": 15,
+     "methode": "ocr",
+     "confiance": 92.3
+    },
+    {
+     "page": 16,
+     "methode": "ocr",
+     "confiance": 92.6
+    },
+    {
+     "page": 17,
+     "methode": "ocr",
+     "confiance": 92.3
+    },
+    {
+     "page": 18,
+     "methode": "ocr",
+     "confiance": 92.3
+    },
+    {
+     "page": 19,
+     "methode": "ocr",
+     "confiance": 93.6
+    },
+    {
+     "page": 20,
+     "methode": "ocr",
+     "confiance": 93.0
+    },
+    {
+     "page": 21,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 22,
+     "methode": "ocr",
+     "confiance": 88.1
+    },
+    {
+     "page": 23,
+     "methode": "ocr",
+     "confiance": 92.5
+    },
+    {
+     "page": 24,
+     "methode": "ocr",
+     "confiance": 90.7
+    },
+    {
+     "page": 25,
+     "methode": "ocr",
+     "confiance": 91.3
+    },
+    {
+     "page": 26,
+     "methode": "ocr",
+     "confiance": 78.4
+    },
+    {
+     "page": 27,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 28,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-code-douanes-consolide-2017",
+   "source_id": "code-douanes-consolide-2017",
+   "titre": "Code des douanes, version modifiée par la loi de finances 2017 (Journal officiel)",
+   "titre_court": "Code des douanes, version modifiée par la loi de finances 2017 (Journal officiel",
+   "type": "code",
+   "reference": "Loi L/2015/007/AN du 25 mai 2015, modifiée par la loi de finances 2017 (consolidation)",
+   "date_document": null,
+   "categorie": "juridique",
+   "modules": [
+    "02"
+   ],
+   "source": "Journal officiel de la République de Guinée (journal-officiel.sgg.gov.gn)",
+   "url": "https://journal-officiel.sgg.gov.gn/codes/guinee-code-2015-douanes.pdf",
+   "fichier": "documents/official/juridique/code-douanes-consolide-2017.pdf",
+   "sha256": "94d31499fc975daa851a43c96341251c347c7205b47147bd47672cda01dbbfcc",
+   "taille": 639779,
+   "telecharge_le": "2026-12-21T00:37:45.717532+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 117,
+   "pages_ocr": 0,
+   "confiance_ocr_moyenne": null,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/code-douanes-consolide-2017",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 4,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 5,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 6,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 7,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 8,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 9,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 10,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 11,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 12,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 13,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 14,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 15,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 16,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 17,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 18,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 19,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 20,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 21,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 22,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 23,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 24,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 25,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 26,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 27,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 28,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 29,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 30,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 31,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 32,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 33,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 34,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 35,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 36,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 37,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 38,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 39,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 40,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 41,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 42,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 43,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 44,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 45,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 46,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 47,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 48,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 49,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 50,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 51,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 52,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 53,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 54,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 55,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 56,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 57,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 58,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 59,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 60,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 61,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 62,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 63,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 64,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 65,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 66,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 67,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 68,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 69,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 70,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 71,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 72,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 73,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 74,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 75,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 76,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 77,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 78,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 79,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 80,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 81,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 82,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 83,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 84,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 85,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 86,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 87,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 88,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 89,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 90,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 91,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 92,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 93,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 94,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 95,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 96,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 97,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 98,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 99,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 100,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 101,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 102,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 103,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 104,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 105,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 106,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 107,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 108,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 109,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 110,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 111,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 112,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 113,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 114,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 115,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 116,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 117,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-code-douanes-dgd",
+   "source_id": "code-douanes-dgd",
+   "titre": "Code des douanes de Guinée (copie publiée par la DGD)",
+   "titre_court": "Code des douanes de Guinée (copie publiée par la DGD)",
+   "type": "code",
+   "reference": "Code des douanes de Guinée (copie publiée par la DGD)",
+   "date_document": null,
+   "categorie": "juridique",
+   "modules": [
+    "02"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/CODE-DES-DOUANESDE-GUINEE.pdf",
+   "fichier": "documents/official/juridique/code-douanes-dgd.pdf",
+   "sha256": "2780a3c26944d57bb05371b134f7197c176eccdcc593f3fa8a5ddb954795ee3a",
+   "taille": 371961,
+   "telecharge_le": "2026-12-21T00:37:46.922186+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 28,
+   "pages_ocr": 0,
+   "confiance_ocr_moyenne": null,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/code-douanes-dgd",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 4,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 5,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 6,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 7,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 8,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 9,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 10,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 11,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 12,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 13,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 14,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 15,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 16,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 17,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 18,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 19,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 20,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 21,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 22,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 23,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 24,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 25,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 26,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 27,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 28,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-arrete-517-2020-regimes",
+   "source_id": "arrete-517-2020-regimes",
+   "titre": "Arrêté A/2020/517/MB/CAB/SGG portant codification des régimes douaniers, statistiques et fiscaux",
+   "titre_court": "Arrêté A/2020/517/MB/CAB/SGG portant codification des régimes douaniers, statist",
+   "type": "arrete",
+   "reference": "Arrêté A/2020/517/MB/CAB/SGG portant codification des régimes",
+   "date_document": null,
+   "categorie": "regimes",
+   "modules": [
+    "11",
+    "14"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/ARRETE-N%C2%B0517-portant-TABLE_DES_REGIMES-DOUANIERSvf.doc",
+   "fichier": "documents/official/regimes/arrete-517-2020-regimes.doc",
+   "sha256": "be3b2339ad833f4043d262988a16e9ac71f67ca95fe99f1c567fef05a9462b84",
+   "taille": 1068032,
+   "telecharge_le": "2026-12-21T00:37:48.825838+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 1,
+   "pages_ocr": 0,
+   "confiance_ocr_moyenne": null,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/arrete-517-2020-regimes",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "conversion",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-regime-admission-temporaire",
+   "source_id": "regime-admission-temporaire",
+   "titre": "Texte relatif au régime de l'admission temporaire",
+   "titre_court": "Texte relatif au régime de l'admission temporaire",
+   "type": "texte_reglementaire",
+   "reference": "Admission temporaire",
+   "date_document": null,
+   "categorie": "regimes",
+   "modules": [
+    "11"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/REGIME-AT.pdf",
+   "fichier": "documents/official/regimes/regime-admission-temporaire.pdf",
+   "sha256": "6abb7f1322295e62d9bd5221d9675a639a4a76d67feb69fec5d08609031aa755",
+   "taille": 7149609,
+   "telecharge_le": "2026-12-21T00:37:50.642285+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 18,
+   "pages_ocr": 18,
+   "confiance_ocr_moyenne": 92.6,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/regime-admission-temporaire",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 89.8
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 92.8
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 93.7
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 92.5
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 92.6
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 93.1
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 92.9
+    },
+    {
+     "page": 8,
+     "methode": "ocr",
+     "confiance": 92.9
+    },
+    {
+     "page": 9,
+     "methode": "ocr",
+     "confiance": 93.5
+    },
+    {
+     "page": 10,
+     "methode": "ocr",
+     "confiance": 94.2
+    },
+    {
+     "page": 11,
+     "methode": "ocr",
+     "confiance": 93.8
+    },
+    {
+     "page": 12,
+     "methode": "ocr",
+     "confiance": 93.4
+    },
+    {
+     "page": 13,
+     "methode": "ocr",
+     "confiance": 93.8
+    },
+    {
+     "page": 14,
+     "methode": "ocr",
+     "confiance": 92.7
+    },
+    {
+     "page": 15,
+     "methode": "ocr",
+     "confiance": 92.5
+    },
+    {
+     "page": 16,
+     "methode": "ocr",
+     "confiance": 92.7
+    },
+    {
+     "page": 17,
+     "methode": "ocr",
+     "confiance": 90.8
+    },
+    {
+     "page": 18,
+     "methode": "ocr",
+     "confiance": 89.4
+    }
+   ]
+  },
+  {
+   "code": "src-entrepot-industriel",
+   "source_id": "entrepot-industriel",
+   "titre": "Texte relatif à l'entrepôt industriel",
+   "titre_court": "Texte relatif à l'entrepôt industriel",
+   "type": "texte_reglementaire",
+   "reference": "Entrepôt industriel",
+   "date_document": null,
+   "categorie": "regimes",
+   "modules": [
+    "11"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/ENTREPOT-INDUSTRIEL.pdf",
+   "fichier": "documents/official/regimes/entrepot-industriel.pdf",
+   "sha256": "6ea3c37aa15c33f2ffe7a00bf9f812d38a4335e1548b003e36ac25b76fb471fd",
+   "taille": 1894699,
+   "telecharge_le": "2026-12-21T00:37:52.103736+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 5,
+   "pages_ocr": 5,
+   "confiance_ocr_moyenne": 91.1,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/entrepot-industriel",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 87.4
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 91.1
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 92.8
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 93.5
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 90.6
+    }
+   ]
+  },
+  {
+   "code": "src-entrepots-stockage",
+   "source_id": "entrepots-stockage",
+   "titre": "Texte relatif aux entrepôts de stockage",
+   "titre_court": "Texte relatif aux entrepôts de stockage",
+   "type": "texte_reglementaire",
+   "reference": "Entrepôts de stockage",
+   "date_document": null,
+   "categorie": "regimes",
+   "modules": [
+    "11"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/ENTREPOTS-DE-STOCKAGE.pdf",
+   "fichier": "documents/official/regimes/entrepots-stockage.pdf",
+   "sha256": "8cc313a7dde35d5ba2477f06200013ebbadf25cc7d6ffca22a5cf646413fcd1a",
+   "taille": 12930900,
+   "telecharge_le": "2026-12-21T00:37:54.350044+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 20,
+   "pages_ocr": 20,
+   "confiance_ocr_moyenne": 80.8,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/entrepots-stockage",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 82.4
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 82.3
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 81.3
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 80.5
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 80.4
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 82.6
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 77.5
+    },
+    {
+     "page": 8,
+     "methode": "ocr",
+     "confiance": 77.6
+    },
+    {
+     "page": 9,
+     "methode": "ocr",
+     "confiance": 81.7
+    },
+    {
+     "page": 10,
+     "methode": "ocr",
+     "confiance": 84.9
+    },
+    {
+     "page": 11,
+     "methode": "ocr",
+     "confiance": 82.2
+    },
+    {
+     "page": 12,
+     "methode": "ocr",
+     "confiance": 78.5
+    },
+    {
+     "page": 13,
+     "methode": "ocr",
+     "confiance": 78.1
+    },
+    {
+     "page": 14,
+     "methode": "ocr",
+     "confiance": 82.4
+    },
+    {
+     "page": 15,
+     "methode": "ocr",
+     "confiance": 77.9
+    },
+    {
+     "page": 16,
+     "methode": "ocr",
+     "confiance": 84.7
+    },
+    {
+     "page": 17,
+     "methode": "ocr",
+     "confiance": 80.9
+    },
+    {
+     "page": 18,
+     "methode": "ocr",
+     "confiance": 79.2
+    },
+    {
+     "page": 19,
+     "methode": "ocr",
+     "confiance": 81.1
+    },
+    {
+     "page": 20,
+     "methode": "ocr",
+     "confiance": 80.1
+    }
+   ]
+  },
+  {
+   "code": "src-exonerations-exceptionnelles",
+   "source_id": "exonerations-exceptionnelles",
+   "titre": "Texte relatif aux exonérations exceptionnelles",
+   "titre_court": "Texte relatif aux exonérations exceptionnelles",
+   "type": "texte_reglementaire",
+   "reference": "Exonérations exceptionnelles",
+   "date_document": null,
+   "categorie": "exonerations",
+   "modules": [
+    "18"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/EXO-EXCEPTIONNELLES.pdf",
+   "fichier": "documents/official/exonerations/exonerations-exceptionnelles.pdf",
+   "sha256": "a432fae0285f290f5902b2bb8257bdeda95981eeb2510c788f4245ee645cecab",
+   "taille": 2765657,
+   "telecharge_le": "2026-12-21T00:37:55.827531+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 5,
+   "pages_ocr": 5,
+   "confiance_ocr_moyenne": 83.9,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/exonerations-exceptionnelles",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 75.5
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 81.8
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 86.8
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 88.5
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 86.8
+    }
+   ]
+  },
+  {
+   "code": "src-formulaires-actes-exo",
+   "source_id": "formulaires-actes-exo",
+   "titre": "Formulaires des actes d'exonération",
+   "titre_court": "Formulaires des actes d'exonération",
+   "type": "formulaire",
+   "reference": "Formulaires des actes d'exonération",
+   "date_document": null,
+   "categorie": "exonerations",
+   "modules": [
+    "18",
+    "19"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/FORMULAIRES-ACTES-DEXO.pdf",
+   "fichier": "documents/official/exonerations/formulaires-actes-exo.pdf",
+   "sha256": "04f0e3e84dea08c001ce5eb9d2f81b96985b45007add1f0ebe961b0e541e5c54",
+   "taille": 2068052,
+   "telecharge_le": "2026-12-21T00:37:57.415725+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 5,
+   "pages_ocr": 5,
+   "confiance_ocr_moyenne": 79.3,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/formulaires-actes-exo",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 75.7
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 82.9
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 75.8
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 84.1
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 78.1
+    }
+   ]
+  },
+  {
+   "code": "src-decret-205-intrants",
+   "source_id": "decret-205-intrants",
+   "titre": "Décret D/97/205 portant exonération des intrants et matériels agricoles, de pêche et d'élevage",
+   "titre_court": "Décret D/97/205 portant exonération des intrants et matériels agricoles, de pêch",
+   "type": "decret",
+   "reference": "Décret D/97/205 (intrants agricoles, de pêche et d'élevage)",
+   "date_document": null,
+   "categorie": "exonerations",
+   "modules": [
+    "18"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/D-205-INTRANTS.pdf",
+   "fichier": "documents/official/exonerations/decret-205-intrants.pdf",
+   "sha256": "782b4dacd8b34d1cb756af8c1947682cd8654a201acd934321cb7e717ef9bda8",
+   "taille": 1505875,
+   "telecharge_le": "2026-12-21T00:37:58.870708+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 4,
+   "pages_ocr": 4,
+   "confiance_ocr_moyenne": 73.5,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/decret-205-intrants",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 71.8
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 74.1
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 77.7
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 70.6
+    }
+   ]
+  },
+  {
+   "code": "src-decret-039-ong",
+   "source_id": "decret-039-ong",
+   "titre": "Décret relatif au régime des ONG",
+   "titre_court": "Décret relatif au régime des ONG",
+   "type": "decret",
+   "reference": "Décret relatif au régime des ONG",
+   "date_document": null,
+   "categorie": "exonerations",
+   "modules": [
+    "18"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/D-039-ONG.pdf",
+   "fichier": "documents/official/exonerations/decret-039-ong.pdf",
+   "sha256": "095267d9a0c5b48407247c9abb0c03bc75891cd91dac6bc668e52fcc3db3225c",
+   "taille": 1385194,
+   "telecharge_le": "2026-12-21T00:38:00.339409+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 3,
+   "pages_ocr": 3,
+   "confiance_ocr_moyenne": 62.0,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/decret-039-ong",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 66.3
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 60.9
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 58.9
+    }
+   ]
+  },
+  {
+   "code": "src-glossaire-douanier",
+   "source_id": "glossaire-douanier",
+   "titre": "Glossaire des termes douaniers",
+   "titre_court": "Glossaire des termes douaniers",
+   "type": "publication_omd",
+   "reference": "OMD, Glossaire des termes douaniers internationaux (2018)",
+   "date_document": null,
+   "categorie": "dictionnaire",
+   "modules": [
+    "21"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/GLOSSAIRE-DES-TERMES-DOUANIERS.pdf",
+   "fichier": "documents/official/dictionnaire/glossaire-douanier.pdf",
+   "sha256": "e9ca6ba45db3768380f4d0d530f7d4d02a92739248f141bd09cda4f0c83231cc",
+   "taille": 523391,
+   "telecharge_le": "2026-12-21T00:38:01.555338+00:00",
+   "droits": "reference_seulement",
+   "note_droits": "Publication de l'Organisation mondiale des douanes : tous droits de reproduction réservés. Référencée avec son lien, sans reproduction du texte.",
+   "statut": "a_verifier",
+   "pages": 41,
+   "pages_ocr": 0,
+   "confiance_ocr_moyenne": null,
+   "texte_inclus": false,
+   "dossier_texte": null,
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 4,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 5,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 6,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 7,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 8,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 9,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 10,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 11,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 12,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 13,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 14,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 15,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 16,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 17,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 18,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 19,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 20,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 21,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 22,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 23,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 24,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 25,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 26,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 27,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 28,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 29,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 30,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 31,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 32,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 33,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 34,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 35,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 36,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 37,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 38,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 39,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 40,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 41,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-procedure-dedouanement",
+   "source_id": "procedure-dedouanement",
+   "titre": "Procédure de dédouanement",
+   "titre_court": "Procédure de dédouanement",
+   "type": "procedure",
+   "reference": "Procédure de dédouanement",
+   "date_document": null,
+   "categorie": "procedures",
+   "modules": [
+    "13"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/PROCEDURE-DEDOUANEMENT.pdf",
+   "fichier": "documents/official/procedures/procedure-dedouanement.pdf",
+   "sha256": "5ef696ab95777ece593cd680a55f4efe18bf85d9d70f071034ee4a9d542c9604",
+   "taille": 4573014,
+   "telecharge_le": "2026-12-21T00:38:03.271552+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 10,
+   "pages_ocr": 10,
+   "confiance_ocr_moyenne": 91.8,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/procedure-dedouanement",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 86.7
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 90.5
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 93.9
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 91.9
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 92.1
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 92.9
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 91.3
+    },
+    {
+     "page": 8,
+     "methode": "ocr",
+     "confiance": 92.4
+    },
+    {
+     "page": 9,
+     "methode": "ocr",
+     "confiance": 92.5
+    },
+    {
+     "page": 10,
+     "methode": "ocr",
+     "confiance": 94.1
+    }
+   ]
+  },
+  {
+   "code": "src-dedouanement-bureaux-informatises",
+   "source_id": "dedouanement-bureaux-informatises",
+   "titre": "Dédouanement dans les bureaux informatisés",
+   "titre_court": "Dédouanement dans les bureaux informatisés",
+   "type": "procedure",
+   "reference": "Dédouanement dans les bureaux informatisés",
+   "date_document": null,
+   "categorie": "procedures",
+   "modules": [
+    "13",
+    "14"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/08/Dedouanement-dans-les-bureaux-informatises.pdf",
+   "fichier": "documents/official/procedures/dedouanement-bureaux-informatises.pdf",
+   "sha256": "3fcf4e2aac43eaf877c1e14644e2382881081b4b404dff73f7f20e5a887c0609",
+   "taille": 631317,
+   "telecharge_le": "2026-12-21T00:38:04.596601+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 7,
+   "pages_ocr": 7,
+   "confiance_ocr_moyenne": 90.9,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/dedouanement-bureaux-informatises",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 80.6
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 93.0
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 94.0
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 92.3
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 93.1
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 90.3
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 92.7
+    }
+   ]
+  },
+  {
+   "code": "src-nc-000005-2024-exportation",
+   "source_id": "nc-000005-2024-exportation",
+   "titre": "Note circulaire N°000005/MB/DGD/SC/DU du 22 janvier 2024 portant procédure générale d'exportation des marchandises par le port de Conakry",
+   "titre_court": "Note circulaire N°000005/MB/DGD/SC/DU du 22 janvier 2024 portant procédure génér",
+   "type": "note_circulaire",
+   "reference": "Note circulaire N°000005/MB/DGD/SC/DU du 22 janvier 2024",
+   "date_document": "2024-01-22",
+   "categorie": "procedures",
+   "modules": [
+    "13"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/01/NOTE-CIRCULAIRE-N-000005-MB-DGD-SC-DU-22-JAN-2024-PORTANT-PROCEDURE-GENERALE-DEXPORTATION-DES-MARCHANDISES-PAR-LE-PORT-DE-CONAKRY.pdf",
+   "fichier": "documents/official/procedures/nc-000005-2024-exportation.pdf",
+   "sha256": "b7458a19fba8de974ba4e2ff5413fe3fdbbf5ace60f48000f6457e6602a8dac8",
+   "taille": 1328817,
+   "telecharge_le": "2026-12-21T00:38:06.048486+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 4,
+   "pages_ocr": 0,
+   "confiance_ocr_moyenne": null,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/nc-000005-2024-exportation",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 4,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-manuel-transit",
+   "source_id": "manuel-transit",
+   "titre": "Manuel sur le transit",
+   "titre_court": "Manuel sur le transit",
+   "type": "publication_omd",
+   "reference": "OMD, Manuel sur le transit",
+   "date_document": null,
+   "categorie": "procedures",
+   "modules": [
+    "11",
+    "13"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/MANUEL-SUR-LE-TRANSIT.pdf",
+   "fichier": "documents/official/procedures/manuel-transit.pdf",
+   "sha256": "d5e728c358e1810ee3163511174aa2ca1307007db45843cfcb7cf3aba8aa6eeb",
+   "taille": 3738470,
+   "telecharge_le": "2026-12-21T00:38:07.626001+00:00",
+   "droits": "reference_seulement",
+   "note_droits": "Publication de l'Organisation mondiale des douanes : tous droits de reproduction réservés. Référencée avec son lien, sans reproduction du texte.",
+   "statut": "a_verifier",
+   "pages": 142,
+   "pages_ocr": 11,
+   "confiance_ocr_moyenne": 70.3,
+   "texte_inclus": false,
+   "dossier_texte": null,
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 87.0
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 4,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 5,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 6,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 7,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 8,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 9,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 10,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 11,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 12,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 13,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 14,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 15,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 16,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 17,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 18,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 19,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 20,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 21,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 22,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 23,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 24,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 25,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 26,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 27,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 28,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 29,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 30,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 31,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 32,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 33,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 34,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 35,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 36,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 37,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 38,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 39,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 40,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 41,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 42,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 43,
+     "methode": "ocr",
+     "confiance": 40.5
+    },
+    {
+     "page": 44,
+     "methode": "ocr",
+     "confiance": 46.7
+    },
+    {
+     "page": 45,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 46,
+     "methode": "ocr",
+     "confiance": 95.3
+    },
+    {
+     "page": 47,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 48,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 49,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 50,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 51,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 52,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 53,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 54,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 55,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 56,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 57,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 58,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 59,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 60,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 61,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 62,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 63,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 64,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 65,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 66,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 67,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 68,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 69,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 70,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 71,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 72,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 73,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 74,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 75,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 76,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 77,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 78,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 79,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 80,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 81,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 82,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 83,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 84,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 85,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 86,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 87,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 88,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 89,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 90,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 91,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 92,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 93,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 94,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 95,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 96,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 97,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 98,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 99,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 100,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 101,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 102,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 103,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 104,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 105,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 106,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 107,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 108,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 109,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 110,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 111,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 112,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 113,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 114,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 115,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 116,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 117,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 118,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 119,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 120,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 121,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 122,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 123,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 124,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 125,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 126,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 127,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 128,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 129,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 130,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 131,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 132,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 133,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 134,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 135,
+     "methode": "ocr",
+     "confiance": 81.3
+    },
+    {
+     "page": 136,
+     "methode": "ocr",
+     "confiance": 42.9
+    },
+    {
+     "page": 137,
+     "methode": "ocr",
+     "confiance": 89.4
+    },
+    {
+     "page": 138,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 139,
+     "methode": "ocr",
+     "confiance": 88.2
+    },
+    {
+     "page": 140,
+     "methode": "ocr",
+     "confiance": 33.7
+    },
+    {
+     "page": 141,
+     "methode": "ocr",
+     "confiance": 92.3
+    },
+    {
+     "page": 142,
+     "methode": "ocr",
+     "confiance": 76.4
+    }
+   ]
+  },
+  {
+   "code": "src-mainlevee",
+   "source_id": "mainlevee",
+   "titre": "Mainlevée",
+   "titre_court": "Mainlevée",
+   "type": "publication_omd",
+   "reference": "OMD, document sur la mainlevée (2019)",
+   "date_document": null,
+   "categorie": "procedures",
+   "modules": [
+    "13",
+    "14"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/MAINLEVEE.pdf",
+   "fichier": "documents/official/procedures/mainlevee.pdf",
+   "sha256": "126dcd1dd2ac8e6f1f38174af9aa95cf254b81efc7cd740b44b52a2836ca8f1a",
+   "taille": 267141,
+   "telecharge_le": "2026-12-21T00:38:08.706890+00:00",
+   "droits": "reference_seulement",
+   "note_droits": "Publication de l'Organisation mondiale des douanes : tous droits de reproduction réservés. Référencée avec son lien, sans reproduction du texte.",
+   "statut": "a_verifier",
+   "pages": 3,
+   "pages_ocr": 0,
+   "confiance_ocr_moyenne": null,
+   "texte_inclus": false,
+   "dossier_texte": null,
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-controle-a-posteriori",
+   "source_id": "controle-a-posteriori",
+   "titre": "Le contrôle a posteriori",
+   "titre_court": "Le contrôle a posteriori",
+   "type": "publication_omd",
+   "reference": "OMD, Directives aux fins du contrôle a posteriori (2012, mise à jour 2018)",
+   "date_document": null,
+   "categorie": "procedures",
+   "modules": [
+    "13"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/LE-CONTROLE-A-POSTERIORI.pdf",
+   "fichier": "documents/official/procedures/controle-a-posteriori.pdf",
+   "sha256": "4f57adfcb73f4c780b36868f46666086fb63ccf79974135b1d0e39f0f0ae8446",
+   "taille": 1272946,
+   "telecharge_le": "2026-12-21T00:38:10.149721+00:00",
+   "droits": "reference_seulement",
+   "note_droits": "Publication de l'Organisation mondiale des douanes : tous droits de reproduction réservés. Référencée avec son lien, sans reproduction du texte.",
+   "statut": "a_verifier",
+   "pages": 28,
+   "pages_ocr": 1,
+   "confiance_ocr_moyenne": 92.7,
+   "texte_inclus": false,
+   "dossier_texte": null,
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 92.7
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 4,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 5,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 6,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 7,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 8,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 9,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 10,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 11,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 12,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 13,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 14,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 15,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 16,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 17,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 18,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 19,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 20,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 21,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 22,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 23,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 24,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 25,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 26,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 27,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 28,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-dde-ddi",
+   "source_id": "dde-ddi",
+   "titre": "Texte relatif aux déclarations descriptives d'importation et d'exportation (DDI/DDE)",
+   "titre_court": "Texte relatif aux déclarations descriptives d'importation et d'exportation (DDI/",
+   "type": "procedure",
+   "reference": "Déclarations descriptives d'importation et d'exportation (DDI/DDE)",
+   "date_document": null,
+   "categorie": "procedures",
+   "modules": [
+    "13",
+    "15"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/DDE-DDI.pdf",
+   "fichier": "documents/official/procedures/dde-ddi.pdf",
+   "sha256": "52e3b5ba6b2c49d07631727d1aa0b7b51e89c07fb67832724f383a864d52c514",
+   "taille": 2831925,
+   "telecharge_le": "2026-12-21T00:38:11.683973+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 8,
+   "pages_ocr": 8,
+   "confiance_ocr_moyenne": 85.8,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/dde-ddi",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 81.5
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 89.6
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 81.5
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 83.0
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 88.3
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 86.9
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 86.2
+    },
+    {
+     "page": 8,
+     "methode": "ocr",
+     "confiance": 89.2
+    }
+   ]
+  },
+  {
+   "code": "src-transaction",
+   "source_id": "transaction",
+   "titre": "Texte relatif à la transaction en matière douanière",
+   "titre_court": "Texte relatif à la transaction en matière douanière",
+   "type": "texte_reglementaire",
+   "reference": "Transaction en matière douanière",
+   "date_document": null,
+   "categorie": "contentieux",
+   "modules": [
+    "16"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/TRANSACTION.pdf",
+   "fichier": "documents/official/contentieux/transaction.pdf",
+   "sha256": "c691e282ffe40b384f9ceea4d212b315a9280aef60a9fd5781f0706ce465a3f1",
+   "taille": 1176653,
+   "telecharge_le": "2026-12-21T00:38:13.138122+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 3,
+   "pages_ocr": 3,
+   "confiance_ocr_moyenne": 91.2,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/transaction",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 91.0
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 87.6
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 94.9
+    }
+   ]
+  },
+  {
+   "code": "src-bareme-transactionnel",
+   "source_id": "bareme-transactionnel",
+   "titre": "Barème transactionnel",
+   "titre_court": "Barème transactionnel",
+   "type": "instruction",
+   "reference": "Barème transactionnel (instruction de la Direction nationale des douanes)",
+   "date_document": null,
+   "categorie": "contentieux",
+   "modules": [
+    "16"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/BAREME-TRANSACTIONNEL.pdf",
+   "fichier": "documents/official/contentieux/bareme-transactionnel.pdf",
+   "sha256": "49ab6d69ea1156f05445fb795f518b3123e905fec6440eecfbd40207fe6adfde",
+   "taille": 690730,
+   "telecharge_le": "2026-12-21T00:38:14.457460+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 2,
+   "pages_ocr": 2,
+   "confiance_ocr_moyenne": 69.2,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/bareme-transactionnel",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 65.7
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 72.6
+    }
+   ]
+  },
+  {
+   "code": "src-saisie-inconnus-minuties",
+   "source_id": "saisie-inconnus-minuties",
+   "titre": "Saisies sur inconnus et minuties",
+   "titre_court": "Saisies sur inconnus et minuties",
+   "type": "texte_reglementaire",
+   "reference": "Saisies sur inconnus et minuties",
+   "date_document": null,
+   "categorie": "contentieux",
+   "modules": [
+    "16"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/SAISIE-SUR-INCONNUE-ET-MINUTIE.pdf",
+   "fichier": "documents/official/contentieux/saisie-inconnus-minuties.pdf",
+   "sha256": "2275a02adbfab5247797baafbbc9dc393561c50c0627e89d2f80622bfd3147d1",
+   "taille": 446542,
+   "telecharge_le": "2026-12-21T00:38:15.658061+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 2,
+   "pages_ocr": 2,
+   "confiance_ocr_moyenne": 90.0,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/saisie-inconnus-minuties",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 90.2
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 89.7
+    }
+   ]
+  },
+  {
+   "code": "src-repartition-amendes-confiscations",
+   "source_id": "repartition-amendes-confiscations",
+   "titre": "Répartition du produit des amendes et confiscations",
+   "titre_court": "Répartition du produit des amendes et confiscations",
+   "type": "texte_reglementaire",
+   "reference": "Répartition du produit des amendes et confiscations",
+   "date_document": null,
+   "categorie": "contentieux",
+   "modules": [
+    "16"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/REPARTITION-AMANDE-ET-CONFISCATION.pdf",
+   "fichier": "documents/official/contentieux/repartition-amendes-confiscations.pdf",
+   "sha256": "5a1c056eb4f2141e64f4c952811beaecfdd25b028621ef6ad6a18454014d025b",
+   "taille": 2861080,
+   "telecharge_le": "2026-12-21T00:38:17.133882+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 6,
+   "pages_ocr": 6,
+   "confiance_ocr_moyenne": 90.3,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/repartition-amendes-confiscations",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 90.9
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 89.1
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 90.7
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 84.9
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 92.8
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 93.2
+    }
+   ]
+  },
+  {
+   "code": "src-commission-recours",
+   "source_id": "commission-recours",
+   "titre": "Commission de recours en matière de douane",
+   "titre_court": "Commission de recours en matière de douane",
+   "type": "texte_reglementaire",
+   "reference": "Commission de recours en matière de douane",
+   "date_document": null,
+   "categorie": "contentieux",
+   "modules": [
+    "16"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/COMMISSION-DE-RECOURS-EN-DOUANE.pdf",
+   "fichier": "documents/official/contentieux/commission-recours.pdf",
+   "sha256": "f2237b0d8d9b8ddf4235c5f1a758e24e17b67dee1a7b92b9ebe18fff39ed73d1",
+   "taille": 1334890,
+   "telecharge_le": "2026-12-21T00:38:18.591494+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 4,
+   "pages_ocr": 4,
+   "confiance_ocr_moyenne": 87.4,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/commission-recours",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 87.0
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 92.1
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 93.9
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 76.5
+    }
+   ]
+  },
+  {
+   "code": "src-arrete-interdiction-denrees-2024",
+   "source_id": "arrete-interdiction-denrees-2024",
+   "titre": "Arrêté portant interdiction temporaire de certaines denrées alimentaires",
+   "titre_court": "Arrêté portant interdiction temporaire de certaines denrées alimentaires",
+   "type": "arrete",
+   "reference": "Arrêté portant interdiction temporaire de certaines denrées alimentaires",
+   "date_document": null,
+   "categorie": "prohibitions",
+   "modules": [
+    "17"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/05/ARRETE-PORTANT-INTERDICTION-TEMPORAIRE-DE-CERTAINES-DENREES-ALIMENTAIRES.pdf",
+   "fichier": "documents/official/prohibitions/arrete-interdiction-denrees-2024.pdf",
+   "sha256": "c738be94367baef3b9c436eaa3311175318c65a1340e36c54516c949ca2ad328",
+   "taille": 855881,
+   "telecharge_le": "2026-12-21T00:38:19.937622+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 3,
+   "pages_ocr": 3,
+   "confiance_ocr_moyenne": 71.6,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/arrete-interdiction-denrees-2024",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 62.1
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 81.2
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 71.5
+    }
+   ]
+  },
+  {
+   "code": "src-marchandises-controle-circulation",
+   "source_id": "marchandises-controle-circulation",
+   "titre": "Marchandises à contrôler à la circulation",
+   "titre_court": "Marchandises à contrôler à la circulation",
+   "type": "texte_reglementaire",
+   "reference": "Marchandises à contrôler à la circulation",
+   "date_document": null,
+   "categorie": "prohibitions",
+   "modules": [
+    "17"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/MARCHANDISES-A-CONTROLER-A-LA-CIRCULATION.pdf",
+   "fichier": "documents/official/prohibitions/marchandises-controle-circulation.pdf",
+   "sha256": "93e4d98900eea6aaf6c8c462a16622d32d375f9bd77088df83e2a73899bcdce9",
+   "taille": 1079500,
+   "telecharge_le": "2026-12-21T00:38:21.275986+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 3,
+   "pages_ocr": 3,
+   "confiance_ocr_moyenne": 89.3,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/marchandises-controle-circulation",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 84.9
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 91.8
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 91.2
+    }
+   ]
+  },
+  {
+   "code": "src-oeuvres-litteraires-artistiques",
+   "source_id": "oeuvres-litteraires-artistiques",
+   "titre": "Protection des œuvres littéraires et artistiques",
+   "titre_court": "Protection des œuvres littéraires et artistiques",
+   "type": "texte_reglementaire",
+   "reference": "Protection des œuvres littéraires et artistiques",
+   "date_document": null,
+   "categorie": "prohibitions",
+   "modules": [
+    "17"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/OEUVRES-LITTERAIRES-ET-ARTISTIQUES.pdf",
+   "fichier": "documents/official/prohibitions/oeuvres-litteraires-artistiques.pdf",
+   "sha256": "ab7d55e377f07f531cbd9d15504a2de88069db743ed3502ae5ed444ae574a549",
+   "taille": 2320851,
+   "telecharge_le": "2026-12-21T00:38:22.845474+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 8,
+   "pages_ocr": 8,
+   "confiance_ocr_moyenne": 87.2,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/oeuvres-litteraires-artistiques",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 88.9
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 91.4
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 91.2
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 84.2
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 91.2
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 92.7
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 81.0
+    },
+    {
+     "page": 8,
+     "methode": "ocr",
+     "confiance": 76.7
+    }
+   ]
+  },
+  {
+   "code": "src-attributions-organisation-dgd",
+   "source_id": "attributions-organisation-dgd",
+   "titre": "Attributions et organisation de la Direction générale des douanes",
+   "titre_court": "Attributions et organisation de la Direction générale des douanes",
+   "type": "organisation",
+   "reference": "Attributions et organisation de la DGD",
+   "date_document": null,
+   "categorie": "organisation",
+   "modules": [
+    "22",
+    "04"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/ATTRIBUTION-ET-ORGANISATION-DGD.pdf",
+   "fichier": "documents/official/organisation/attributions-organisation-dgd.pdf",
+   "sha256": "70b1102eb874857ab2f37328233c87e3b0f2556811ff3bc9978d06bfceb50160",
+   "taille": 10829026,
+   "telecharge_le": "2026-12-21T00:38:24.958869+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 25,
+   "pages_ocr": 25,
+   "confiance_ocr_moyenne": 87.1,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/attributions-organisation-dgd",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 80.2
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 88.8
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 85.1
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 85.8
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 88.7
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 88.4
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 86.3
+    },
+    {
+     "page": 8,
+     "methode": "ocr",
+     "confiance": 87.0
+    },
+    {
+     "page": 9,
+     "methode": "ocr",
+     "confiance": 87.9
+    },
+    {
+     "page": 10,
+     "methode": "ocr",
+     "confiance": 86.7
+    },
+    {
+     "page": 11,
+     "methode": "ocr",
+     "confiance": 86.8
+    },
+    {
+     "page": 12,
+     "methode": "ocr",
+     "confiance": 87.8
+    },
+    {
+     "page": 13,
+     "methode": "ocr",
+     "confiance": 88.0
+    },
+    {
+     "page": 14,
+     "methode": "ocr",
+     "confiance": 92.2
+    },
+    {
+     "page": 15,
+     "methode": "ocr",
+     "confiance": 88.5
+    },
+    {
+     "page": 16,
+     "methode": "ocr",
+     "confiance": 86.8
+    },
+    {
+     "page": 17,
+     "methode": "ocr",
+     "confiance": 89.3
+    },
+    {
+     "page": 18,
+     "methode": "ocr",
+     "confiance": 90.4
+    },
+    {
+     "page": 19,
+     "methode": "ocr",
+     "confiance": 89.7
+    },
+    {
+     "page": 20,
+     "methode": "ocr",
+     "confiance": 88.0
+    },
+    {
+     "page": 21,
+     "methode": "ocr",
+     "confiance": 90.7
+    },
+    {
+     "page": 22,
+     "methode": "ocr",
+     "confiance": 86.5
+    },
+    {
+     "page": 23,
+     "methode": "ocr",
+     "confiance": 86.6
+    },
+    {
+     "page": 24,
+     "methode": "ocr",
+     "confiance": 81.7
+    },
+    {
+     "page": 25,
+     "methode": "ocr",
+     "confiance": 79.5
+    }
+   ]
+  },
+  {
+   "code": "src-organisation-generale",
+   "source_id": "organisation-generale",
+   "titre": "Organisation générale",
+   "titre_court": "Organisation générale",
+   "type": "organisation",
+   "reference": "Organisation générale",
+   "date_document": null,
+   "categorie": "organisation",
+   "modules": [
+    "22"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/ORGANISATION-GENERALE-DE-LA.P.pdf",
+   "fichier": "documents/official/organisation/organisation-generale.pdf",
+   "sha256": "49ea74d461e2ccce1697dff8597964ec694f6d36eab851ba1bbc6e3ac50846a3",
+   "taille": 5622919,
+   "telecharge_le": "2026-12-21T00:38:26.676854+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 21,
+   "pages_ocr": 21,
+   "confiance_ocr_moyenne": 93.4,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/organisation-generale",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 93.5
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 92.4
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 95.3
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 89.5
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 95.3
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 94.2
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 94.4
+    },
+    {
+     "page": 8,
+     "methode": "ocr",
+     "confiance": 92.2
+    },
+    {
+     "page": 9,
+     "methode": "ocr",
+     "confiance": 92.1
+    },
+    {
+     "page": 10,
+     "methode": "ocr",
+     "confiance": 94.4
+    },
+    {
+     "page": 11,
+     "methode": "ocr",
+     "confiance": 92.9
+    },
+    {
+     "page": 12,
+     "methode": "ocr",
+     "confiance": 92.2
+    },
+    {
+     "page": 13,
+     "methode": "ocr",
+     "confiance": 94.3
+    },
+    {
+     "page": 14,
+     "methode": "ocr",
+     "confiance": 91.8
+    },
+    {
+     "page": 15,
+     "methode": "ocr",
+     "confiance": 94.5
+    },
+    {
+     "page": 16,
+     "methode": "ocr",
+     "confiance": 94.4
+    },
+    {
+     "page": 17,
+     "methode": "ocr",
+     "confiance": 93.3
+    },
+    {
+     "page": 18,
+     "methode": "ocr",
+     "confiance": 94.9
+    },
+    {
+     "page": 19,
+     "methode": "ocr",
+     "confiance": 93.2
+    },
+    {
+     "page": 20,
+     "methode": "ocr",
+     "confiance": 93.5
+    },
+    {
+     "page": 21,
+     "methode": "ocr",
+     "confiance": 93.9
+    }
+   ]
+  },
+  {
+   "code": "src-regles-origine-omc",
+   "source_id": "regles-origine-omc",
+   "titre": "Accord sur les règles d'origine (OMC)",
+   "titre_court": "Accord sur les règles d'origine (OMC)",
+   "type": "accord_international",
+   "reference": "OMC, Accord sur les règles d'origine",
+   "date_document": null,
+   "categorie": "origine-valeur",
+   "modules": [
+    "12"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/REGLES-DORIGINES.pdf",
+   "fichier": "documents/official/origine-valeur/regles-origine-omc.pdf",
+   "sha256": "2a6ed90ee8a19663db10b960f91a7bf70d99d4394d8d3d950618768c6eb4c6e7",
+   "taille": 118297,
+   "telecharge_le": "2026-12-21T00:38:27.646728+00:00",
+   "droits": "texte_juridique_international",
+   "note_droits": "Accord de l'OMC : conditions de reproduction à vérifier.",
+   "statut": "a_verifier",
+   "pages": 15,
+   "pages_ocr": 0,
+   "confiance_ocr_moyenne": null,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/regles-origine-omc",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 4,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 5,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 6,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 7,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 8,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 9,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 10,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 11,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 12,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 13,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 14,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 15,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-accord-evaluation-omc",
+   "source_id": "accord-evaluation-omc",
+   "titre": "Accord sur l'évaluation en douane (OMC)",
+   "titre_court": "Accord sur l'évaluation en douane (OMC)",
+   "type": "accord_international",
+   "reference": "OMC, Accord sur la mise en œuvre de l'article VII du GATT de 1994",
+   "date_document": null,
+   "categorie": "origine-valeur",
+   "modules": [
+    "12"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/ACCORD-SUR-LEVALUATION-EN-DOUANE.pdf",
+   "fichier": "documents/official/origine-valeur/accord-evaluation-omc.pdf",
+   "sha256": "b0f3766039b744ae1355e39679142a93a684260d0960d6d60e9296b08f09d078",
+   "taille": 204622,
+   "telecharge_le": "2026-12-21T00:38:28.733494+00:00",
+   "droits": "texte_juridique_international",
+   "note_droits": "Accord de l'OMC : conditions de reproduction à vérifier.",
+   "statut": "a_verifier",
+   "pages": 14,
+   "pages_ocr": 0,
+   "confiance_ocr_moyenne": null,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/accord-evaluation-omc",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 4,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 5,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 6,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 7,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 8,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 9,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 10,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 11,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 12,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 13,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 14,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-code-douanes-cedeao",
+   "source_id": "code-douanes-cedeao",
+   "titre": "Code des douanes de la CEDEAO",
+   "titre_court": "Code des douanes de la CEDEAO",
+   "type": "reglement_communautaire",
+   "reference": "Code des douanes de la CEDEAO",
+   "date_document": null,
+   "categorie": "juridique",
+   "modules": [
+    "02",
+    "12"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/CODE-DOUANES-CEDEAO.docx",
+   "fichier": "documents/official/juridique/code-douanes-cedeao.docx",
+   "sha256": "e46dc3ee1b4e804ab5d8168dc3aa0fbe357b1893ea3325c948287315815d464d",
+   "taille": 267408,
+   "telecharge_le": "2026-12-21T00:38:29.850184+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 1,
+   "pages_ocr": 0,
+   "confiance_ocr_moyenne": null,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/code-douanes-cedeao",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "conversion",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-profession-commissionnaire",
+   "source_id": "profession-commissionnaire",
+   "titre": "Exercice de la profession de commissionnaire en douane",
+   "titre_court": "Exercice de la profession de commissionnaire en douane",
+   "type": "texte_reglementaire",
+   "reference": "Profession de commissionnaire en douane",
+   "date_document": null,
+   "categorie": "procedures",
+   "modules": [
+    "13"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/PROFESSION-COMMISSIONNAIRE-EN-DOUANE.pdf",
+   "fichier": "documents/official/procedures/profession-commissionnaire.pdf",
+   "sha256": "7e6ff9c926d493d4d959042e27665b0d58fea3c3ac0a9830c611b9b44577dafc",
+   "taille": 4028716,
+   "telecharge_le": "2026-12-21T00:38:31.507142+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 8,
+   "pages_ocr": 8,
+   "confiance_ocr_moyenne": 91.9,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/profession-commissionnaire",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 90.8
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 91.8
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 90.3
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 92.7
+    },
+    {
+     "page": 5,
+     "methode": "ocr",
+     "confiance": 93.3
+    },
+    {
+     "page": 6,
+     "methode": "ocr",
+     "confiance": 93.5
+    },
+    {
+     "page": 7,
+     "methode": "ocr",
+     "confiance": 91.7
+    },
+    {
+     "page": 8,
+     "methode": "ocr",
+     "confiance": 91.4
+    }
+   ]
+  },
+  {
+   "code": "src-besc",
+   "source_id": "besc",
+   "titre": "Bordereau électronique de suivi des cargaisons (BESC)",
+   "titre_court": "Bordereau électronique de suivi des cargaisons (BESC)",
+   "type": "texte_reglementaire",
+   "reference": "Bordereau électronique de suivi des cargaisons (BESC)",
+   "date_document": null,
+   "categorie": "procedures",
+   "modules": [
+    "13",
+    "15"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/BORDEREAU-ELECTRONIQUE-SUIVI-CARGAISON.pdf",
+   "fichier": "documents/official/procedures/besc.pdf",
+   "sha256": "0523cf794e278f0c29558a10019673a9a07d359cfcab044dd748e390613e8661",
+   "taille": 1411780,
+   "telecharge_le": "2026-12-21T00:38:32.965409+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 4,
+   "pages_ocr": 4,
+   "confiance_ocr_moyenne": 88.7,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/besc",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 81.2
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 90.3
+    },
+    {
+     "page": 3,
+     "methode": "ocr",
+     "confiance": 93.4
+    },
+    {
+     "page": 4,
+     "methode": "ocr",
+     "confiance": 90.0
+    }
+   ]
+  },
+  {
+   "code": "src-rpa-institution",
+   "source_id": "rpa-institution",
+   "titre": "Institution de la redevance (RPA)",
+   "titre_court": "Institution de la redevance (RPA)",
+   "type": "texte_reglementaire",
+   "reference": "Institution de la redevance pour prestation administrative (RPA)",
+   "date_document": null,
+   "categorie": "fiscalite",
+   "modules": [
+    "08"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/RPA-INSTITUTION.pdf",
+   "fichier": "documents/official/fiscalite/rpa-institution.pdf",
+   "sha256": "56585bca4de804b282e65561b35cd9740d53a1e5e6a643d432f3d8df1181087b",
+   "taille": 2513183,
+   "telecharge_le": "2026-12-21T00:38:34.437142+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 2,
+   "pages_ocr": 2,
+   "confiance_ocr_moyenne": 57.6,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/rpa-institution",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 55.0
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 60.2
+    }
+   ]
+  },
+  {
+   "code": "src-nc-redevance-informatique-2024",
+   "source_id": "nc-redevance-informatique-2024",
+   "titre": "Note circulaire portant augmentation du montant de la Redevance informatique (RI) par déclaration",
+   "titre_court": "Note circulaire portant augmentation du montant de la Redevance informatique (RI",
+   "type": "note_circulaire",
+   "reference": "Note circulaire portant augmentation de la redevance informatique par déclaration",
+   "date_document": null,
+   "categorie": "fiscalite",
+   "modules": [
+    "08",
+    "09"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/05/Note-circulaire-portant-augmentation-du-montant-de-la-Redevance-Informatique-RI-par-declaration.pdf",
+   "fichier": "documents/official/fiscalite/nc-redevance-informatique-2024.pdf",
+   "sha256": "956873d83de7abf60a97f8f0c9cbc40f93e29b930beb3952219ea99eb16383b0",
+   "taille": 495388,
+   "telecharge_le": "2026-12-21T00:38:35.649739+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 2,
+   "pages_ocr": 2,
+   "confiance_ocr_moyenne": 82.8,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/nc-redevance-informatique-2024",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 82.4
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 83.3
+    }
+   ]
+  },
+  {
+   "code": "src-lfi-2020",
+   "source_id": "lfi-2020",
+   "titre": "Loi de finances initiale 2020",
+   "titre_court": "Loi de finances initiale 2020",
+   "type": "loi",
+   "reference": "Loi de finances initiale 2020",
+   "date_document": null,
+   "categorie": "fiscalite",
+   "modules": [
+    "08"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/LFI-2020.pdf",
+   "fichier": "documents/official/fiscalite/lfi-2020.pdf",
+   "sha256": "f1675c312c1d0c39a5a32d0b3d37920a33884f8fca1e380712f50a0897c37b51",
+   "taille": 149147,
+   "telecharge_le": "2026-12-21T00:38:36.736204+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 6,
+   "pages_ocr": 0,
+   "confiance_ocr_moyenne": null,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/lfi-2020",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 2,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 3,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 4,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 5,
+     "methode": "texte",
+     "confiance": null
+    },
+    {
+     "page": 6,
+     "methode": "texte",
+     "confiance": null
+    }
+   ]
+  },
+  {
+   "code": "src-arrete-application-lfi-2020",
+   "source_id": "arrete-application-lfi-2020",
+   "titre": "Arrêté d'application de la LFI 2020",
+   "titre_court": "Arrêté d'application de la LFI 2020",
+   "type": "arrete",
+   "reference": "Arrêté d'application de la LFI 2020",
+   "date_document": null,
+   "categorie": "fiscalite",
+   "modules": [
+    "08"
+   ],
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/APPLICATION-LFI-2020.pdf",
+   "fichier": "documents/official/fiscalite/arrete-application-lfi-2020.pdf",
+   "sha256": "0d3be0c67fd2ac08ced89a9fb0757b75b3141bb0dadbdf745a0778a09fea89d9",
+   "taille": 644339,
+   "telecharge_le": "2026-12-21T00:38:38.078604+00:00",
+   "droits": "texte_officiel",
+   "note_droits": null,
+   "statut": "a_verifier",
+   "pages": 2,
+   "pages_ocr": 2,
+   "confiance_ocr_moyenne": 69.8,
+   "texte_inclus": true,
+   "dossier_texte": "data/raw/texte/arrete-application-lfi-2020",
+   "pages_detail": [
+    {
+     "page": 1,
+     "methode": "ocr",
+     "confiance": 78.7
+    },
+    {
+     "page": 2,
+     "methode": "ocr",
+     "confiance": 61.0
+    }
+   ]
+  }
+ ]
+}

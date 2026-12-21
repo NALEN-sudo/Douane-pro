@@ -1,0 +1,158 @@
+1.-
+2.-
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+10.01 Froment (blé) et méteil.
+- Froment (blé) dur :
+1001.11.00.00 -- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1001.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Autres :
+1001.91.00.00 -- De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1001.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+10.02 Seigle.
+1002.10.00.00 - De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1002.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+10.03 Orge.
+1003.10.00.00 - De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1003.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+10.04 Avoine.
+1004.10.00.00 - De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1004.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+10.05 Maïs.
+1005.10.00.00 - De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1005.90.00.00 - Autre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________
+On considère comme froment (blé) dur le froment de l'espèce Triticum durum et les hybrides dérivés du croisement interspécifique du Triticum durum qui présentent 
+le même nombre (28) de chromosomes que celui-ci.
+RTL
+CA
+TVA
+A) Les produits mentionnés dans les libellés de positions du présent Chapitre ne relèvent de ces positions que si les grains sont présents, même en épis ou sur tiges.
+Notes.
+B) Le présent Chapitre ne comprend pas les grains qui ont été mondés ou autrement travaillés. Toutefois, le riz décortiqué, blanchi, poli, glacé, étuvé ou en brisures 
+reste compris dans le n°   10.06.  De même, le quinoa dont le péricarpe a été entièrement ou partiellement enlevé afin de séparer la saponine, mais qui n‟a pas subi 
+d‟autres ouvraisons, reste compris dans le n° 10.08.
+_________________
+Le n° 10.05 ne comprend pas le maïs doux (Chapitre 7).
+PC
+Chapitre 10
+DFE **
+Note de sous-positions.
+DROITS ET TAXES
+DD
+ Cat.
+ ENTREE
+Us
+AC
+Céréales

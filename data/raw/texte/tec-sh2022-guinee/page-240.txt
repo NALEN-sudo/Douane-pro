@@ -1,0 +1,42 @@
+- Tissus et feutres sans fin ou munis de moyens de jonction, des types utilisés sur
+les machines à papier ou sur des machines similaires (à pâte, à amiante-ciment,
+par exemple) :
+5911.31.00.00 -- D'un poids au m² inférieur à 650 g
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+5911.32.00.00 -- D'un poids au m² égal ou supérieur à 650 g
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+5911.40.00.00
+- Toiles filtrantes, tissus épais et étreindelles des types utilisés sur des presses d'huilerie
+ou pour des usages techniques analogues, y compris ceux  en cheveux
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+5911.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

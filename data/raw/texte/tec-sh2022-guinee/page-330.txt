@@ -1,0 +1,286 @@
+- Meubles congélateurs-conservateurs du type coffre, d'une capacité n'excédant
+pas 800 l :
+8418.30.10.00 -- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8418.30.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Meubles
+congélateurs-conservateurs
+du
+type
+armoire,
+d'une
+capacité
+n'excédant pas 900 l :
+8418.40.10.00 -- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8418.40.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres meubles (coffres, armoires, vitrines, comptoirs et similaires), pour la
+conservation et l'exposition de produits, incorporant un équipement pour la
+production du froid :
+8418.50.10.00 -- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8418.50.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres matériel, machines et appareils pour la production du froid; pompes à
+chaleur :
+8418.61.00.00 --
+Pompes
+à
+chaleur
+autres
+que
+les
+machines
+et
+appareils
+pour
+le
+conditionnement de l'air du n° 84.15
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8418.69.00.00 -- Autres
+3
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8418.91.00.00 -- Meubles conçus pour recevoir un équipement pour la production du froid
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8418.99.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.19 Appareils,
+dispositifs
+ou
+équipements
+de
+laboratoire,
+même
+chauffés
+électriquement (à l'exclusion des fours et autres appareils du n° 85.14), pour le
+traitement de matières par des opérations impliquant un changement de
+température telles que le chauffage, la cuisson, la torréfaction, la distillation, la
+rectification, la stérilisation, la pasteurisation, l'étuvage, le séchage, l'évaporation,
+la vaporisation, la condensation ou le refroidissement, autres que les appareils
+domestiques;
+chauffe-eau
+non
+électriques,
+à
+chauffage
+instantané
+ou
+à
+accumulation.
+- Chauffe-eau non électriques, à chauffage instantané ou à accumulation :
+8419.11.00.00 -- A chauffage instantané, à gaz
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8419.12.00.00 --       Chauffe-eau solaires
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8419.19.00.00 -- Autres 
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8419.20.00.00 - Stérilisateurs médico-chirurgicaux ou de laboratoires
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Séchoirs :
+8419.33.00.00 --
+Appareils
+de lyophilisation,
+appareils de
+cryodessiccation
+et
+séchoirs à
+pulvérisation  
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8419.34.00.00 --       Autres, pour produits agricoles
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8419.35.00.00 --       Autres, pour le bois, la pâte à papier, le papier ou    le carton
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8419.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8419.40.00.00 - Appareils de distillation ou de rectification
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8419.50.00.00 - Echangeurs de chaleur
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8419.60.00.00 - Appareils et dispositifs pour la liquéfaction de l'air ou d'autres gaz
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres appareils et dispositifs :
+8419.81.00.00 -- Pour la préparation de boissons chaudes ou la cuisson ou le chauffage des
+aliments
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

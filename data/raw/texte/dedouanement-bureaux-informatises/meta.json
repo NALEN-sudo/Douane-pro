@@ -1,0 +1,48 @@
+{
+ "source": "documents/official/procedures/dedouanement-bureaux-informatises.pdf",
+ "sha256": "3fcf4e2aac43eaf877c1e14644e2382881081b4b404dff73f7f20e5a887c0609",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 80.6,
+   "caracteres": 1367
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 93.0,
+   "caracteres": 2475
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 94.0,
+   "caracteres": 2716
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 92.3,
+   "caracteres": 2575
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 93.1,
+   "caracteres": 2966
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 90.3,
+   "caracteres": 724
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 92.7,
+   "caracteres": 2110
+  }
+ ]
+}

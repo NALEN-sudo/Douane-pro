@@ -1,0 +1,18 @@
+{
+ "source": "documents/official/fiscalite/rpa-institution.pdf",
+ "sha256": "56585bca4de804b282e65561b35cd9740d53a1e5e6a643d432f3d8df1181087b",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 55.0,
+   "caracteres": 1463
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 60.2,
+   "caracteres": 1103
+  }
+ ]
+}

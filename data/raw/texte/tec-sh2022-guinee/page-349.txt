@@ -1,0 +1,237 @@
+8483.40.00.00 - Engrenages et roues de friction, autres que les roues dentées et autres organes
+élémentaires de transmission présentés séparément; broches filetées à billes ou
+à rouleaux; réducteurs, multiplicateurs et variateurs de vitesse, y compris les
+convertisseurs de couple
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8483.50.00.00 - Volants et poulies, y compris les poulies à moufles
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8483.60.00.00 - Embrayages et organes d'accouplement, y compris les joints d'articulation
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8483.90.00.00 - Roues dentées et autres organes élémentaires de transmission présentés
+séparément; parties
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+84.84 Joints métalloplastiques; jeux ou assortiments de joints de composition différente
+présentés
+en
+pochettes,
+enveloppes
+ou
+emballages
+analogues;
+joints
+d'étanchéité mécaniques.
+8484.10.00.00 - Joints métalloplastiques
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8484.20.00.00 - Joints d'étanchéité mécaniques
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8484.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+84.85 Machines pour la fabrication additive.
+8485.10.00.00 -         Par dépôt métallique
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8485.20.00.00 -         Par dépôt de matières plastiques ou de   caoutchouc
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8485.30.00.00 -         Par dépôt de plâtre, de ciment, de céramique ou  de     verre
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8485.80.00.00 -         Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8485.90.00.00 -         Parties.
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+84.86 Machines et appareils utilisés exclusivement ou principalement pour la fabrication
+des lingots, des plaquettes ou des dispositifs à semi-conducteur, des circuits
+intégrés électroniques ou des dispositifs d'affichage à écran plat; machines et
+appareils visés à la Note 11 C) du présent Chapitre; parties et accessoires.
+8486.10.00.00 - Machines et appareils pour la fabrication de lingots ou de plaquettes
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Machines et appareils pour la fabrication de dispositifs à semi-conducteur ou
+des circuits intégrés électroniques :
+-- Appareils pour la projection ou la réalisation des tracés de circuits sur les
+matières semi-conductrices sensibilisées :
+8486.20.11.00 --- Appareils pour l'écriture directe sur disque
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8486.20.12.00 --- Photorépéteurs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8486.20.19.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8486.20.90.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Machines et appareils pour la fabrication de dispositifs d'affichage à écran plat :
+8486.30.10.00 -- Pour laboratoires photographiques ou cinématographi-ques; négatoscopes
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8486.30.90.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8486.40.00.00 - Machines et appareils visés à la Note 11 C) du  présent Chapitre
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties et accessoires :
+8486.90.10.00 -- Des machines ou appareils du 8486.20 et 8486.30
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+PC
+DD
+CA
+ Cat.
+AC
+RTL
+DFE **
+DROITS ET TAXES
+TVA
+Us
+ ENTREE

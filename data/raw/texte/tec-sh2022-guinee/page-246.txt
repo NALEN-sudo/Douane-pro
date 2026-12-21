@@ -1,0 +1,249 @@
+6104.44.00.00 -- De fibres artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6104.49.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Jupes et jupes-culottes :
+6104.51.00.00 -- De laine ou de poils fins
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6104.52.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6104.53.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6104.59.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Pantalons, salopettes à bretelles, culottes et shorts :
+6104.61.00.00 -- De laine ou de poils fins
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6104.62.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6104.63.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6104.69.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.05 Chemises et chemisettes, en bonneterie, pour hommes ou garçonnets.
+6105.10.00.00 - De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6105.20.00.00 - De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6105.90.00.00 - D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.06 Chemisiers, blouses, blouses-chemisiers et chemisettes, en bonneterie, pour
+femmes ou fillettes.
+6106.10.00.00 - De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6106.20.00.00 - De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6106.90.00.00 - D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.07 Slips, caleçons, chemises de nuit, pyjamas, peignoirs de bain, robes de chambre
+et articles similaires, en bonneterie, pour hommes ou garçonnets.
+- Slips et caleçons :
+6107.11.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6107.12.00.00 -- De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6107.19.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Chemises de nuit et pyjamas :
+6107.21.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6107.22.00.00 -- De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6107.29.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6107.91.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6107.99.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.08 Combinaisons ou fonds de robes, jupons, slips, chemises de nuit, pyjamas,
+déshabillés, peignoirs de bain, robes de chambre et articles similaires, en
+bonneterie, pour femmes ou fillettes.
+- Combinaisons ou fonds de robes et jupons :
+6108.11.00.00 -- De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6108.19.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Slips et culottes :

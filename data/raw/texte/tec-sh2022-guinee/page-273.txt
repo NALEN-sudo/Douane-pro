@@ -1,0 +1,202 @@
+70.05 Glace (verre flotté et verre douci ou poli sur une ou deux faces) en plaques ou en
+feuilles, même à couche absorbante, réfléchissante ou non réfléchissante, mais
+non autrement travaillée.
+7005.10.00.00 - Glace non armée, à couche absorbante, réfléchissante ou non réfléchissante
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autre glace non armée :
+7005.21.00.00 -- Colorée dans la masse, opacifiée, plaquée (doublée) ou simplement doucie
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7005.29.00.00 -- Autre
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7005.30.00.00 - Glace armée
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.06
+7006.00.00.00 Verre des n°s 70.03, 70.04 ou 70.05, courbé, biseauté, gravé, percé, émaillé ou
+autrement travaillé, mais non encadré ni associé à d'autres matières.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.07 Verre de sécurité, consistant en verres trempés ou formés de feuilles contre-
+llé
+- Verres trempés :
+7007.11.00.00 -- De dimensions et formats permettant leur emploi dans les automobiles,
+véhicules aériens, bateaux ou autres véhicules
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7007.19.00.00 -- Autres
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Verres formés de feuilles contre-collées :
+7007.21.00.00 -- De dimensions et formats permettant leur emploi dans les automobiles,
+véhicules aériens, bateaux ou autres véhicules
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7007.29.00.00 -- Autres
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.08
+7008.00.00.00 Vitrages isolants à parois multiples.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.09 Miroirs en verre, même encadrés, y compris les miroirs rétroviseurs.
+- Miroirs rétroviseurs pour véhicules :
+7009.10.10.00 -- Pour motocycles et cycles
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7009.10.90.00 -- Pour autres véhicules 
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7009.91.00.00 -- Non encadrés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7009.92.00.00 -- Encadrés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.10 Bonbonnes, bouteilles, flacons, bocaux, pots, emballages tubulaires, ampoules et
+autres récipients de transport ou d'emballage, en verre; bocaux à conserves en
+verre; bouchons, couvercles et autres dispositifs de fermeture, en verre.
+7010.10.00.00 - Ampoules
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7010.20.00.00 - Bouchons, couvercles et autres dispositifs de fermeture
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+-- D'une contenance excédant 1 l :
+7010.90.11.00 --- Bouteilles, bonbonnes et flacons 
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7010.90.12.00 --- Bocaux, pots et autres récipients similaires y compris les bocaux à conserves
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7010.90.19.00 --- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- D'une contenance excédant 0,33 l mais n'excédant pas 1 l :
+7010.90.21.00 --- Bouteilles, bonbonnes et flacons 
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%

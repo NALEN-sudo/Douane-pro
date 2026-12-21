@@ -1,0 +1,50 @@
+ 
+4) Les actionneurs à semi-conducteur sont un type de dispositifs à semi-conducteur constitués par des structures microélectroniques et mécaniques qui sont créées 
+dans la masse ou à la sur-face d‟un semi-conducteur et dont la fonction est de convertir les signaux électriques en mouvement physique. 
+1°) les circuits intégrés monolithiques dans lesquels les éléments du circuit (diodes, transistors, résis-tances, capacités, inductances, etc.) sont créés dans la masse 
+(essentiellement) et à la surface d'un matériau semi-conducteur (par exemple, silicium dopé, arséniure de gallium, silicium-germanium, phosphorure d'indium), formant 
+un tout indisso-ciable;
+3) Les capteurs à semi-conducteur sont un type de dispositifs à semiconducteur   
+constitués par des structures microélectroniques ou mécaniques qui sont créées dans la masse ou à la sur-face d‟un semi-conducteur et dont la fonction est de 
+détecter des quantités physiques ou chimiques et de les convertir en signaux électriques produits par les variations résultantes de propriétés électriques ou une 
+déformation de la structure mécanique. 
+ 
+5) Les résonateurs à semi-conducteurs sont un type de dispositifs à semi-conducteur constitués par des structures microélectroniques et mécaniques qui sont créées 
+dans la masse ou à la surface d‟un semi-conducteur et dont la fonction est de générer une oscillation mécanique ou électrique d‟une fréquence prédéfinie qui dépend 
+de la géométrie physique de ces structures en réponse à un signal électrique externe. 
+2) Les phénomènes physiques ou chimiques ont trait à des phénomènes tels que la pres-sion, les ondes sonores, l‟accélération, la vibration, le mouvement, 
+l‟orientation, la contrainte, l‟intensité de champ magnétique, l'intensité de champ électrique, la lu-mière, la radioactivité, l‟humidité, le fluage, la concentration de produits 
+chimiques, etc. 
+2°) Les diodes émettrices de lumière (LED) sont des dispositifs à semi-conducteur fabriqués à partir de matériaux semi-conducteurs, qui transforment l'énergie 
+électrique en rayonnements visibles, infrarouges ou ultraviolets, même connectées électriquement entre elles et même combinées avec des diodes de protection.  Les 
+diodes émettrices de lumière (LED) du n° 85.41 ne comportent pas d'élé-ments dans le but de fournir l‟alimentation ou de contrôler la puissance;
+a) 1°) Dispositifs à semi-conducteur, les dispositifs dont le fonctionnement repose sur la variation de la résistivité sous l‟influence d'un champ électrique ou les 
+transducteurs à semi-conducteur. 
+ 
+Les dispositifs à semi-conducteur peuvent également inclure un assemblage de plusieurs éléments, même équipés de dispositifs actifs ou passifs dont la fonction est 
+auxiliaire. 
+ 
+Les transducteurs à semi-conducteur, aux fins de cette définition, sont les capteurs à semi-conducteur, les actionneurs à semi-conducteur, les résonateurs à semi-
+conducteur et les oscillateurs à semi-conducteur, qui sont des types de dispositifs discrets à semi-conducteur, qui remplissent une fonction intrinsèque, qui peuvent 
+convertir tout type de phénomène physique ou chimique ou une action en signal électrique ou convertir un signal électrique en tout type de phénomène physique ou 
+une action.  
+ 
+Tous les éléments composant un transducteur sont réunis de façon pratiquement indissociable et peuvent également comprendre des matériaux indissociables 
+nécessaires à la construction ou au fonctionnement d'un dispositif à semi-conducteur.   
+ 
+1) L‟expression à semi-conducteur signifie construit ou fabriqué sur un substrat de 
+semi-conducteur ou constitué de matériaux à base de semi-conducteur, fabriqués  au moyen de la techno-logie de semiconducteurs, dans lesquels le substrat ou 
+matériaux semi- conducteur joue un rôle critique et irremplaçable sur la fonction et les 
+performances du transducteur et dont le fonctionnement est basé sur les propriétés semi conductrices, physiques, électriques, chimiques et optiques. 
+  b) Circuits intégrés :
+2°) les circuits intégrés hybrides réunissant, de façon pratiquement indissociable, par interconnexions ou câbles de liaison, sur un même substrat isolant (verre, 
+céramique, etc.) des éléments passifs (résistances, capacités, inductances, etc.), obtenus par la technologie des circuits à couche mince ou épaisse et des éléments 
+actifs (diodes, transistors, circuits intégrés monoli-thiques, etc.) obtenus par la technologie des semi-conducteurs. Ces circuits peuvent inclure également des 
+composants discrets; 
+6) Les oscillateurs à semi-conducteurs sont un type de dispositifs à semi-conducteur constitués par des structures microélectroniques ou mécaniques qui sont créées 
+dans la masse ou à la surface d‟un semi-conducteur et dont la fonction est de générer une oscillation mécanique ou électrique d‟une fréquence prédéfinie qui dépend 
+de la géométrie physique de ces structures. 
+ 
+Aux fins de la présente définition : 
+3°) les circuits intégrés à puces multiples constitués de deux ou plusieurs circuits intégrés monolithiques interconnectés, combinés de façon pratiquement 
+indissociables, reposant ou non sur un ou plusieurs subs-trats isolants et comportant ou non des broches, mais sans autres éléments de circuit actifs ou passifs.

@@ -1,0 +1,204 @@
+6113.00.00.00 Vêtements confectionnés en étoffes de bonneterie des n°s 59.03, 59.06 ou 59.07.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.14 Autres vêtements, en bonneterie.
+6114.20.00.00 - De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6114.30.00.00 - De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6114.90.00.00 - D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.15 Collants (bas-culottes), bas, mi-bas, chaussettes et autres articles chaussants, y
+compris les collants (bas-culottes), bas et mi-bas à compression dégressive (les
+bas  à varices, par exemple), en bonneterie.
+6115.10.00.00 - Collants (bas-culottes), bas et mi-bas à compression dégressive (les bas à
+varices, par exemple)
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres collants (bas-culottes) :
+6115.21.00.00 -- De fibres synthétiques, titrant en fils simples moins de 67 décitex
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6115.22.00.00 -- De fibres synthétiques, titrant en fils simples 67 décitex  ou plus
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6115.29.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6115.30.00.00 - Autres bas et mi-bas de femmes titrant en fils simples moins de 67 décitex
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6115.94.00.00 -- De laine ou de poils fins
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6115.95.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6115.96.00.00 -- De fibres synthétiques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6115.99.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.16 Gants, mitaines et moufles, en bonneterie.
+6116.10.00.00 - Imprégnés, enduits, recouverts de matières
+plastiques ou de caoutchouc ou stratifiés
+avec ces mêmes matières
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6116.91.00.00 -- De laine ou de poils fins
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6116.92.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6116.93.00.00 -- De fibres synthétiques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6116.99.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.17 Autres accessoires confectionnés du vêtement, en bonneterie; parties de
+vêtements ou d'accessoires du vêtement, en bonneterie.
+6117.10.00.00 - Châles, écharpes, foulards, cache-nez, cache-col, mantilles, voiles, voilettes et
+articles similaires
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6117.80.00.00 - Autres accessoires
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6117.90.00.00 - Parties
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+_________________

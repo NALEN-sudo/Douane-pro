@@ -1,0 +1,90 @@
+{
+ "source": "documents/official/tarif/arrete-application-tec.pdf",
+ "sha256": "3aea3577e70e0afac8c8d906b431acf1a9e7e6234b123a295d1694f37904a8c3",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 78.0,
+   "caracteres": 1418
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 92.1,
+   "caracteres": 2275
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 90.3,
+   "caracteres": 1952
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 92.9,
+   "caracteres": 2369
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 86.9,
+   "caracteres": 582
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 91.6,
+   "caracteres": 1415
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 90.6,
+   "caracteres": 1607
+  },
+  {
+   "page": 8,
+   "methode": "ocr",
+   "confiance": 88.0,
+   "caracteres": 1486
+  },
+  {
+   "page": 9,
+   "methode": "ocr",
+   "confiance": 80.1,
+   "caracteres": 1332
+  },
+  {
+   "page": 10,
+   "methode": "ocr",
+   "confiance": 90.8,
+   "caracteres": 238
+  },
+  {
+   "page": 11,
+   "methode": "ocr",
+   "confiance": 81.7,
+   "caracteres": 1723
+  },
+  {
+   "page": 12,
+   "methode": "ocr",
+   "confiance": 80.3,
+   "caracteres": 482
+  },
+  {
+   "page": 13,
+   "methode": "ocr",
+   "confiance": 82.7,
+   "caracteres": 1832
+  },
+  {
+   "page": 14,
+   "methode": "ocr",
+   "confiance": 81.3,
+   "caracteres": 1505
+  }
+ ]
+}

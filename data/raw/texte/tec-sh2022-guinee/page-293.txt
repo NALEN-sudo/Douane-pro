@@ -1,0 +1,167 @@
+72.28 Barres et profilés en autres aciers alliés; barres creuses pour le forage en aciers
+alliés ou non alliés.
+7228.10.00.00 - Barres en aciers à coupe rapide
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7228.20.00.00 - Barres en aciers silico-manganeux
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7228.30.00.00 - Autres barres, simplement laminées ou filées à chaud
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7228.40.00.00 - Autres barres, simplement forgées
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7228.50.00.00 - Autres barres, simplement obtenues ou parachevées à froid
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7228.60.00.00 - Autres barres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7228.70.00.00 - Profilés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7228.80.00.00 - Barres creuses pour le forage
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+72.29 Fils en autres aciers alliés.
+7229.20.00.00 - En aciers silico-manganeux
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7229.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+73.01 Palplanches en fer ou en acier, même percées ou faites d'éléments assemblés;
+profilés obtenus par soudage, en fer ou en acier.
+7301.10.00.00 - Palplanches
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7301.20.00.00 - Profilés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.02 Eléments de voies ferrées, en fonte, fer ou acier : rails, contre-rails et
+crémaillères, aiguilles, pointes de cœur, tringles d'aiguillage et autres éléments de
+croisement ou changement de voies, traverses, éclisses, coussinets, coins,
+selles d'assise, plaques de serrage, plaques et barres d'écartement et autres
+pièces spécialement conçues pour la pose, le jointement ou la fixation des rails.
+7302.10.00.00 - Rails
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7302.30.00.00 - Aiguilles, pointes de cœur, tringles d'aiguillage et autres éléments de croisement
+ou de changement de voies
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7302.40.00.00 - Eclisses et selles d'assise
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+RTL
+DROITS ET TAXES
+Us
+ ENTREE
+_________________
+                Notes.
+DFE **
+TVA
+AC
+PC
+DD
+Aux fins du présent Chapitre, le terme fils s'entend des produits obtenus à chaud ou à froid dont la coupe transversale, de forme quelconque, n'excède pas 16 mm 
+dans sa plus grande dimension.
+Dans ce Chapitre, on entend par fontes les produits obtenus par moulage dans lesquels le fer prédomine en poids sur chacun des autres éléments et qui ne répondent 
+pas à la composition chimique des aciers visée à la Note 1 d) du Chapitre 72.
+_________________
+Ouvrages en fonte, fer ou acier
+ Cat.
+Chapitre 73
+CA

@@ -1,0 +1,269 @@
+8466.91.00.00 -- Pour machines du n° 84.64
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8466.92.00.00 -- Pour machines du n° 84.65
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8466.93.00.00 -- Pour machines des n°s 84.56 à 84.61
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8466.94.00.00 -- Pour machines des n°s 84.62 ou 84.63
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.67 Outils pneumatiques, hydrauliques ou à moteur (électrique ou non électrique)
+incorporé, pour emploi à la main.
+- Pneumatiques :
+8467.11.00.00 -- Rotatifs (même à percussion)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8467.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- A moteur électrique incorporé :
+8467.21.00.00 -- Perceuses de tous genres, y compris les perforatrices rotatives
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8467.22.00.00 -- Scies et tronçonneuses
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8467.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres outils :
+8467.81.00.00 -- Tronçonneuses à chaîne
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8467.89.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8467.91.00.00 -- De tronçonneuses à chaîne
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8467.92.00.00 -- D'outils pneumatiques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8467.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.68 Machines et appareils pour le brasage ou le soudage, même pouvant couper,
+autres que ceux du n° 85.15; machines et appareils aux gaz pour la trempe
+superficielle.
+8468.10.00.00 - Chalumeaux guidés à la main
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8468.20.00.00 - Autres machines et appareils aux gaz
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8468.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8468.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[84.69]
+84.70 Machines
+à calculer
+et
+machines
+de poche permettant
+d'enregistrer, de
+reproduire et d'afficher des informations, comportant une fonction de calcul;
+machines comptables, machines à affranchir, à établir les tickets et machines
+similaires, comportant un dispositif de calcul; caisses enregistreuses.
+8470.10.00.00 -
+Calculatrices
+électroniques
+pouvant
+fonctionner
+sans
+source
+d'énergie
+électrique extérieure et machines de poche comportant une fonction de calcul
+permettant d'enregistrer, de reproduire et d'afficher des informations
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines à calculer électroniques :
+8470.21.00.00 -- Comportant un organe imprimant
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8470.29.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8470.30.00.00 - Autres machines à calculer
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8470.50.00.00 - Caisses enregistreuses
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8470.90.00.00 - Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

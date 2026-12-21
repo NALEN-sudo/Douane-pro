@@ -1,0 +1,354 @@
+--- Arabica :
+0901.11.11.00 ---- Cerises
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.12.00 ---- Extra prima, prima, supérieur
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.13.00 ---- Courant, limite, sous limite
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.19.00 ---- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Robusta :
+0901.11.21.00 ---- Cerises
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.22.00 ---- Extra prima, prima, Supérieur excellence grade zéro
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.23.00 ---- Extra prima, courant excellence, limite, sous limite grade quatre
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.24.00 ---- Courant extra prima, limite, sous limite grade deux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+---- Extra prima, prima, supérieur :
+0901.11.25.10 -----  grade un
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.25.20 -----  grade deux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.25.90 -----  grade trois
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+---- Courant, limite, sous limite :
+0901.11.26.10 ----- grade un
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.26.20 ----- grade trois
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.26.30 ----- grade quatre
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.26.90 ----- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.27.00 ---- Café vert brisures
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.28.00 ---- Café grains noirs
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.29.00 ---- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Arabusta :
+0901.11.31.00 ---- Cerises
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.32.00 ---- Extra prima, prima, supérieur
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.33.00 ---- Courant, limite, sous limite
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.34.00 ---- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Liberica :
+0901.11.41.00 ---- Cerises
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0901.11.42.00 ---- Extra prima, prima, supérieur
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.43.00 ---- Courant, limite, sous limite
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.44.00 ---- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Autres espèces :
+0901.11.51.00 ---- Cerises
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.52.00 ---- Extra prima, prima, supérieur
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.53.00 ---- Courant, limite, sous limite
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.11.54.00 ---- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Décaféiné :
+0901.12.10.00 --- Robusta
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.12.20.00 --- Arabusta
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.12.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Café torréfié :
+ ENTREE
+ Cat.
+DROITS ET TAXES
+AC
+DD
+TVA
+DFE **
+CA
+PC
+RTL
+Us

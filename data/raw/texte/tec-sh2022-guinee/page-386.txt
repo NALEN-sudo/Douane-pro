@@ -1,0 +1,125 @@
+8903.99.00.00 --       Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+89.04
+8904.00.00.00 Remorqueurs et bateaux-pousseurs.
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+89.05 Bateaux-phares, bateaux-pompes, bateaux-dragueurs, pontons-grues et autres
+bateaux pour lesquels la navigation n'est qu'accessoire par rapport à la fonction
+principale; docks flottants; plates-formes de forage ou d'exploitation, flottantes ou
+submersibles.
+8905.10.00.00 - Bateaux-dragueurs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8905.20.00.00 - Plates-formes de forage ou d'exploitation, flottantes ou submersibles
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8905.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+89.06 Autres bateaux, y compris les navires de guerre et les bateaux de sauvetage
+autres qu'à rames.
+8906.10.00.00 - Navires de guerre
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8906.90.00.00 - Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+89.07 Autres engins flottants (radeaux, réservoirs, caissons, coffres d'amarrage,
+bouées et balises, par exemple).
+8907.10.00.00 - Radeaux gonflables
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8907.90.00.00 - Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+89.08
+8908.00.00.00 Bateaux et autres engins flottants à dépecer.
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1.-
+                  Notes.
+OU DE CINEMATOGRAPHIE, DE MESURE, DE CONTROLE OU DE PRECISION;
+INSTRUMENTS ET APPAREILS MEDICO-CHIRURGICAUX; HORLOGERIE;
+Instruments et appareils d'optique, de photographie ou de cinématographie,
+INSTRUMENTS ET APPAREILS D'OPTIQUE, DE PHOTOGRAPHIE
+_________________
+Section XVIII
+ INSTRUMENTS DE MUSIQUE; PARTIES ET ACCESSOIRES DE CES
+INSTRUMENTS OU APPAREILS
+Chapitre 90
+de mesure, de contrôle ou de précision;
+instruments et appareils médico-chirurgicaux;
+parties et accessoires de ces instruments ou appareils
+Le présent Chapitre ne comprend pas :
+a)les articles à usages techniques, en caoutchouc vulcanisé, non durci (n° 40.16), en cuir naturel ou reconstitué (n° 42.05), en matières textiles (n° 59.11);

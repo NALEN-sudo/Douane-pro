@@ -1,0 +1,298 @@
+8506.30.00.00 - A l'oxyde de mercure
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8506.40.00.00 - A l'oxyde d'argent
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8506.50.00.00 - Au lithium
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8506.60.00.00 - A l'air-zinc
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8506.80.00.00 - Autres piles et batteries de piles
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8506.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.07 Accumulateurs électriques, y compris leurs séparateurs, même de forme carrée
+ou rectangulaire.
+8507.10.00.00 - Au plomb, des types utilisés pour le démarrage des moteurs à piston
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8507.20.00.00 - Autres accumulateurs au plomb
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8507.30.00.00 - Au nickel-cadmium
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8507.50.00.00 - Au nickel-hydrure métallique
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8507.60.00.00 - Au lithium-ion
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8507.80.00.00 - Autres accumulateurs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8507.90.00.00 - Parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.08 Aspirateurs.
+- A moteur électrique incorporé :
+8508.11.00.00 -- D'une puissance n'excédant pas 1.500 W et dont le volume du réservoir
+n'excède pas 20 l
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8508.19.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8508.60.00.00 - Autres aspirateurs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8508.70.00.00 - Parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.09 Appareils électromécaniques à moteur électrique incorporé, à usage domestique,
+autres que les aspirateurs du n° 85.08.
+8509.40.00.00 - Broyeurs et mélangeurs pour aliments; presse-fruits et presse-légumes
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8509.80.00.00 - Autres appareils
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8509.90.00.00 - Parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.10 Rasoirs, tondeuses et appareils à épiler, à moteur électrique incorporé.
+8510.10.00.00 - Rasoirs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8510.20.00.00 - Tondeuses
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8510.30.00.00 - Appareils à épiler
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8510.90.00.00 - Parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.11 Appareils et dispositifs électriques d'allumage ou de démarrage pour moteurs à
+allumage par étincelles ou par compression (magnétos, dynamos-magnétos,
+bobines d'allumage, bougies d'allumage ou de chauffage, démarreurs, par
+exemple); génératrices (dynamos, alternateurs, par exemple) et conjoncteurs-
+disjoncteurs utilisés avec ces moteurs.
+8511.10.00.00 - Bougies d'allumage
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8511.20.00.00 - Magnétos; dynamos-magnétos; volants magnétiques
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8511.30.00.00 - Distributeurs; bobines d'allumage
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8511.40.00.00 - Démarreurs, même fonctionnant comme génératrices
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8511.50.00.00 - Autres génératrices
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%

@@ -1,0 +1,76 @@
+j : - Ebauches de pioches, de pics, 10 0 HET 3 6 10
+8201.30.10.00 de houes et de râteaux
+1 | 60 8201.30.90.00 | Autres 20 0 5 1015 * 259
+61 8201.40.10.00 | - Ebauches de machettes 10 0 0 S5;1|.6 10
+i 62 8201.40.20.00 | — Autres ébauches 10 0 0- | 3 6 10
+63 8201.40.90.00 | — Autres ER E 1062118. 50
+| 64 8201.50.10.00 - Ebauches 10 0 (0) 3 6 10
+| 65 8201.50.90.00 20 5 10 15 |20
+66 8201.60.10.00 | - Ebauches | 10 0 3 6 10
+| 67 8201.60.90.00 | — Autres 20 5 | 10015 12
+68 8201.90.10.00 | Ebauches 10 0 3 Ge lo
+| 69 8201.90.90.00 | Autres 20 5 EC CRET
+70 8407.21.00.00 -- Du type hors-borq 5 0 2 3 5
+71 8424.41.00.00 — Pulvérisateurs portables 5 0 2 3 5
+| 72 |64244000 00 5 0
+| 73
+
+fast
+
+— Pour l'agriculture ou l'horticulture
+
+8424.89.00.00
+
+8432.10.00.00
+
+| 8436.21.00.00
+
+-- Autres
+
+Charrues
+
+-- Couveuses et éleveuses
+
+| 8443.31.10.00
+
+| Incorporant une fonction de copie
+
+Machines à copier 20
+
+78 8443.32.10.00
+| 79 8443.39.10.00
+Fo
+
+| 8470.10.00.00
+[81 |8470210000
+32 8470.29.00.00
+= — 8470.30.00.00
+| 8470.50.00.00
+
+8470.90.00.00
+
+8486.20.11.00
+
+20
+
+| Machines à copier
+
+20
+Appareils pour l'écriture directe sur
+
+20
+Calculatrices électroniques 20
+pouvant fonctionner sans
+Comportant un Organe imprimant sd
+ETES
+Autres machines à calculer 20
+Caisses enregistreuses 20
+20
+
+10 15 20
+10 15 20
+10 15 20
+10 15 20
+10 15 20
+10 15 20
+

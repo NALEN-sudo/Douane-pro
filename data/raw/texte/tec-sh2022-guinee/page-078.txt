@@ -1,0 +1,128 @@
+1.-
+ h) les enzymes préparées du n° 35.07.
+2.-
+3.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+21.01 Extraits, essences et concentrés de café, de thé ou de maté et préparations à
+base de ces produits ou à base de café, thé ou maté; chicorée torréfiée et autres
+succédanés torréfiés du café et leurs extraits, essences et concentrés.
+- Extraits, essences et concentrés de café et préparations à base de ces extraits,
+essences ou concentrés ou à base de café :
+2101.11.00.00 -- Extraits, essences et concentrés
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2101.12.00.00 -- Préparations à base d'extraits, essences ou concentrés ou à base de café
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2101.20.00.00 - Extraits, essences et concentrés de thé ou de maté et préparations à base de
+ces extraits, essences ou concentrés ou à base de thé ou de maté
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2101.30.00.00 - Chicorée torréfiée et autres succédanés torréfiés du café et leurs extraits,
+essences et concentrés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+21.02 Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts (à
+l'exclusion des vaccins du n° 30.02); poudres à lever préparées.
+2102.10.00.00 - Levures vivantes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2102.20.00.00 - Levures mortes; autres micro-organismes monocellulaires morts
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2102.30.00.00 - Poudres à lever préparées
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+21.03 Préparations pour sauces et sauces préparées; condiments et assaisonnements,
+composés; farine de moutarde et moutarde préparée.
+2103.10.00.00 - Sauce de soja
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+TVA
+AC
+RTL
+PC
+CA
+DD
+DFE **
+ d) les épices et autres produits des n°s 09.04 à 09.10;
+Us
+Les extraits des succédanés visés à la Note 1 b) ci-dessus relèvent du n° 21.01.
+Au sens du n° 21.04, on entend par préparations alimentaires composites homogénéisées , des préparations consistant en un mélange finement homogénéisé de 
+plusieurs substances de base, telles que viande, poisson, légumes, fruits, conditionnées pour la vente au détail comme aliments pour nourrissons et enfants en bas 
+âge ou pour usages diététiques, en récipients d'un contenu d'un poids net n'excédant pas 250 g.  Pour l'application de cette définition, il est fait abstraction des divers 
+ingrédients ajoutés, le cas échéant, au mélange, en faible quantité, comme assaisonnement ou en vue d'en assurer la conservation ou à d'autres fins.  Ces 
+préparations peuvent contenir, en faible quantité, des fragments visibles.
+Le présent Chapitre ne comprend pas :
+ f) les produits du n° 24.04 ;
+ e) les préparations alimentaires, autres que les produits décrits aux n°s 21.03 ou 21.04, contenant plus de 20 % en poids de saucisse, de saucisson, de viande, 
+d'abats, de sang, d‟insectes, de poisson, de crustacés, de mollusques, d'autres invertébrés aquatiques ou d'une combinaison de ces produits (Chapitre 16);
+ b) les succédanés torréfiés du café contenant du café, en quelque proportion que ce soit  (n° 09.01);
+ ENTREE
+ c) le thé aromatisé (n° 09.02);
+DROITS ET TAXES
+ Cat.
+ a) les mélanges de légumes du n° 07.12;
+Notes.
+Chapitre 21
+Préparations alimentaires diverses
+ g) les levures conditionnées comme médicaments et les autres produits des n°s 30.03 ou 30.04;

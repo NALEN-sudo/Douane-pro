@@ -1,0 +1,266 @@
+--
+Equipés à la fois, pour la propulsion, d’un
+moteur à piston à allumage par
+étincelles et  d'un moteur électrique :
+8701.23.10.00 ---      Neufs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.23.20.00 ---      Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--       Uniquement à moteur électrique pour la  propulsion :
+8701.24.10.00 ---      Neufs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.24.20.00 ---      Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--       Autres :
+8701.29.10.00 ---      Neufs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.29.20.00 ---      Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Tracteurs à chenilles:
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.30.10.00 -- Neufs 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.30.20.00 -- Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, d’une puissance de moteur :
+-- N’excédant pas 18 KW :
+---      Neufs :
+8701.91.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.91.19.00 ---- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.91.90.00 --- Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Excédant 18 KW mais n’excédant pas 37  KW :
+--- Neufs :
+8701.92.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.92.19.00 ---- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.92.90.00 --- Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Excédant 37 KW mais n’excédant pas 75KW :
+--- Neufs :
+8701.93.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.93.19.00 ---- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.93.90.00 --- Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Excédant 75 KW mais n’excédant pas 130 KW :
+--- Neufs :
+8701.94.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.94.19.00 ---- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.94.90.00 --- Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Excédant 130 KW :
+--- Neufs :
+8701.95.11.00 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.95.19.00 ---- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8701.95.90.00 --- Usagés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+87.02 Véhicules automobiles pour le transport de dix personnes ou plus, chauffeur inclus.
+- Uniquement  à moteur à piston à allumage   par compression (diesel ou semi-diesel) :
+-- Neufs : 
+--- Comportant 10 à 22 places assises, chauffeur    inclus :

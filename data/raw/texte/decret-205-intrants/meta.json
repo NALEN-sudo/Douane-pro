@@ -1,0 +1,30 @@
+{
+ "source": "documents/official/exonerations/decret-205-intrants.pdf",
+ "sha256": "782b4dacd8b34d1cb756af8c1947682cd8654a201acd934321cb7e717ef9bda8",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 71.8,
+   "caracteres": 1423
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 74.1,
+   "caracteres": 2472
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 77.7,
+   "caracteres": 2048
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 70.6,
+   "caracteres": 685
+  }
+ ]
+}

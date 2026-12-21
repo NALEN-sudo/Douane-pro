@@ -1,0 +1,302 @@
+- Non imprégnées :
+4406.11.00.00 -- De conifères
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4406.12.00.00 -- Autres que de conifères
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4406.91.00.00 -- De conifères
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4406.92.00.00 -- Autres que de conifères
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.07 Bois sciés ou dédossés longitudinalement, tranchés ou déroulés, même rabotés,
+poncés ou collés par assemblage en bout, d'une épaisseur excédant 6 mm.
+- De conifères :
+4407.11.00.00 -- De pin (Pinus spp .),
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.12.00.00 -- De sapin (Abies spp .) et d‟épicéa (Picea spp .)
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.13.00.00 --    De E-P-S (épicéa (Picea spp .), pin (Pinus  spp .) et sapin (Abies spp.))
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.14.00.00 --    De Hem-fir (hemlock de l'Ouest (Tsuga    heterophylla) et sapin (Abies spp.))
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.19.00.00 -- Autres
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De bois tropicaux :
+4407.21.00.00 -- Mahogany (Swietenia spp.)
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.22.00.00 -- Virola, Imbuia et Balsa
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.23.00.00 --     Teak
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.25.00.00 -- Dark Red Meranti, Light Red Meranti et Meranti Bakau
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.26.00.00 -- White Lauan, White Meranti, White Seraya, Yellow Meranti et Alan
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.27.00.00 -- Sapelli
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.28.00.00 -- Iroko
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.29.00.00 -- Autres
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4407.91.00.00 -- De chêne (Quercus spp.)
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.92.00.00 -- De hêtre (Fagus spp.)
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.93.00.00 -- D'érable (Acer spp.)
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.94.00.00 -- De cerisier '(Prunus spp.)
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.95.00.00 -- De frêne (Fraxinus spp.)
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.96.00.00 -- De bouleau (Betula spp .)
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.97.00.00 -- De peuplier (Populus spp.)
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4407.99.00.00 -- Autres
+2
+m3
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.08 Feuilles pour placage (y compris celles obtenues par tranchage de bois stratifié),
+feuilles pour contre-plaqués ou pour bois stratifiés similaires et autres bois, sciés
+longitudinalement, tranchés ou déroulés, même rabotés, poncés, assemblés bord
+à bord ou en bout, d‟une épaisseur n‟excédant pas 6 mm.
+4408.10.00.00 - De conifères
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De bois tropicaux :
+4408.31.00.00 -- Dark Red Meranti, Light Red Meranti et Meranti Bakau
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4408.39.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4408.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

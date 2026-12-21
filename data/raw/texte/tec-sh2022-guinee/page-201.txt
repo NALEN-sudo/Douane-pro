@@ -1,0 +1,105 @@
+1.-
+2.-
+3.-
+4.-
+5.-
+6.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+49.01 Livres, brochures et imprimés similaires même sur feuillets isolés.
+4901.10.00.00 - En feuillets isolés, même pliés
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+- Autres :
+4901.91.00.00 -- Dictionnaires et encyclopédies, même en fascicules
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+-- Autres :
+4901.99.10.00 --- Livres, brochures et imprimés similaires scolaires ou scientifiques
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+4901.99.90.00 --- Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+49.02 Journaux et publications périodiques imprimés, même illustrés ou contenant de la
+publicité.
+4902.10.00.00 - Paraissant au moins quatre fois par semaine
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+4902.90.00.00 - Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+TVA
+c) les livres présentés en fascicules ou en feuilles distinctes de tout format, constituant une œuvre complète ou une partie d'une œuvre et destinés à être brochés, 
+cartonnés ou reliés.
+AC
+DFE **
+Chapitre 49
+Toutefois, les gravures et illustrations ne comportant pas de texte et présentées en feuilles distinctes de tout format relèvent du n° 49.11.
+RTL
+c)les cartes à jouer et autres articles du Chapitre 95;
+b)les planches illustrées présentées en même temps qu'un livre et comme complément de celui-ci;
+a)les négatifs et positifs photographiques sur supports transparents (Chapitre 37);
+Us
+ Cat.
+ ENTREE
+CA
+PC
+Entrent également dans le n° 49.01 :
+a)les recueils de gravures, de reproductions d'œuvres d'art, de dessins, etc., constituant des ouvrages complets, paginés et susceptibles de former un livre, lorsque
+les gravures sont accompagnées d'un texte se rapportant à ces œuvres ou à leur auteur;
+Sous réserve de la Note 3 du présent Chapitre, le n° 49.01 ne couvre pas les publications qui sont consacrées essentiellement à la publicité (brochures, prospectus,
+catalogues commerciaux, annuaires publiés par des associations commerciales, propagande touristique, par exemple). Ces publications relèvent du n° 49.11.
+Au sens du n° 49.03, on considère comme albums ou livres d'images pour enfants les albums ou livres pour enfants dont l'illustration constitue l'attrait principal et dont
+le texte n'a qu'un intérêt secondaire.
+DROITS ET TAXES
+DD
+Au sens du Chapitre 49, le terme imprimé signifie également reproduit au moyen d'un duplicateur, obtenu par un procédé commandé par une machine automatique de 
+traitement de l'information, par gaufrage, photographie, photocopie, thermocopie ou dactylographie.
+Les journaux et publications périodiques cartonnés ou reliés ainsi que les collections de journaux ou de publications périodiques présentées sous une même
+couverture relèvent du n° 49.01, qu'ils contiennent ou non de la publicité.
+Produits de l'édition, de la presse ou des autres industries
+graphiques; textes manuscrits ou dactylographiés et plans
+Notes.
+b)les cartes, plans et globes, en relief, même imprimés (n° 90.23);
+Le présent Chapitre ne comprend pas :
+d)les gravures, estampes et lithographies originales (n° 97.02), les timbres-poste, timbres fiscaux, marques postales, enveloppes premier jour, entiers postaux et 
+analogues du n° 97.04, ainsi que les objets d'antiquité ayant plus de 100 ans d'âge et autres articles du Chapitre 97.

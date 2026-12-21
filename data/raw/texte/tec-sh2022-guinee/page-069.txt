@@ -1,0 +1,174 @@
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+18.01 Cacao en fèves et brisures de fèves, bruts ou torréfiés.
+- Cacao en fève :
+1801.00.11.00 -- Qualité supérieur
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1801.00.12.00 -- Qualité courant
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1801.00.19.00 -- Autres qualités
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1801.00.20.00 - Torréfié
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1801.00.30.00 - Brisures de fèves
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+18.02
+1802.00.00.00 Coques, pellicules (pelures) et autres déchets de cacao.
+1
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+18.03 Pâte de cacao, même dégraissée.
+1803.10.00.00 - Non dégraissée
+1
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1803.20.00.00 - Complètement ou partiellement dégraissée
+1
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+18.04 Beurre, graisse et huile de cacao.
+1804.00.10.00 - Graisse et huile de cacao.
+1
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1804.00.20.00 - Beurre naturel de cacao.
+1
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1804.00.90.00 - Autre beurre de cacao et cacao désodorisé.
+1
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+18.05 Poudre de cacao, sans addition de sucre ou d'autres édulcorants.
+1805.00.10.00 - Présentée en emballages immédiats d'un contenu net de 2kg ou moins
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1805.00.90.00 - Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+18.06 Chocolat et autres préparations alimentaires contenant du cacao.
+1806.10.00.00 - Poudre de cacao, avec addition de sucre ou d'autres édulcorants
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Le n° 18.06 comprend les sucreries contenant du cacao, ainsi que, sous réserve des dispositions de la Note 1 du présent Chapitre, les autres préparations 
+alimentaires contenant du cacao.
+Us
+Cacao et ses préparations
+DROITS ET TAXES
+ ENTREE
+PC
+RTL
+ Cat.
+Notes.
+DD
+AC
+TVA
+Chapitre 18
+1.- Le présent Chapitre ne comprend pas : 
+         a)  les préparations alimentaires contenant plus de 20 % en poids de saucisse, de saucisson, de 
+              viande, d'abats, de sang, d‟insectes, de poisson ou de crustacés, de mollusques ou d'autres 
+              invertébrés aquatiques ou une combinaison de ces produits (Chapitre 16); 
+b)      les préparations des n°s 04.03, 19.01, 19.02, 19.04, 19.05, 21.05, 22.02, 22.08, 30.03 ou 30.04
+DFE **
+CA

@@ -1,0 +1,558 @@
+{
+ "source": "documents/official/juridique/code-douanes-consolide-2017.pdf",
+ "nature": "Consolidation droit-afrique.com « modifié par la loi de finances 2017 », hébergée sur journal-officiel.sgg.gov.gn",
+ "statut": "a_verifier",
+ "articles_2017": 466,
+ "articles_2015": 467,
+ "absents_2017": [
+  "330"
+ ],
+ "nouveaux_2017": [],
+ "modifies": [
+  {
+   "article": "23",
+   "mots_differents": 59,
+   "ratio": 0.167,
+   "differences": [
+    {
+     "op": "replace",
+     "avant": "sans préjudice",
+     "apres": "les marchandises qui ne figurent pas au tarif"
+    },
+    {
+     "op": "replace",
+     "avant": "règles générales d interprétation du système harmonisé de désignation et de codification des marchandises une",
+     "apres": "douanes sont assimilées aux objets les plus analogues par"
+    },
+    {
+     "op": "delete",
+     "avant": "détermine en tant que de besoin la position tarifaire dans laquelle doivent être classées notamment les marchandises qui ne sont pas spécifiquement désignées dans la nomenclature ou qui sont susceptibles d être rangées dans plusieurs positions",
+     "apres": ""
+    }
+   ],
+   "texte_2017": "Les marchandises qui ne figurent pas au Tarif des Douanes sont assimilées aux \nobjets les plus analogues par Décision du Directeur Général des Douanes.",
+   "page_pdf": 8,
+   "marque_lf2017": false
+  },
+  {
+   "article": "24",
+   "mots_differents": 148,
+   "ratio": 0.09,
+   "differences": [
+    {
+     "op": "replace",
+     "avant": "le service",
+     "apres": "la position du tarif"
+    },
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "dans laquelle une marchandise doit être comprise lorsque cette marchandise"
+    },
+    {
+     "op": "replace",
+     "avant": "tenu sur demande",
+     "apres": "susceptible"
+    },
+    {
+     "op": "delete",
+     "avant": "un importateur d un exportateur ou de son représentant selon les formes et modalités prescrites par arrêté du ministre en charge des douanes de rendre avant l importation ou l exportation des marchandises une décision anticipée sur le classement tarifaire des marchandises l arrêté prévu à l alinéa 1 du présent article prévoit la durée de validité des décisions les cas où elles peuvent",
+     "apres": ""
+    },
+    {
+     "op": "replace",
+     "avant": "reportées ou refusées ainsi que la possibilité pour le service des douanes de les subordonner à la fourniture de renseignements complémentaires la décision prévue à l alinéa 1 du présent article lie l administration des douanes à moins que les règles applicables au moment de leur signature ne soient modifiées par voie législative ou réglementaire par un accord international ou",
+     "apres": "rangée dans plusieurs positions tarifaires est déterminée"
+    },
+    {
+     "op": "replace",
+     "avant": "judiciaire applicable en guinée",
+     "apres": "de classement du directeur général des douanes"
+    }
+   ],
+   "texte_2017": "La position du Tarif des Douanes dans laquelle une marchandise doit être comprise, \nlorsque cette marchandise est susceptible d’être rangée dans plusieurs positions tarifaires, \nest déterminée par une Décision de classement du Directeur Général des Douanes.",
+   "page_pdf": 8,
+   "marque_lf2017": false
+  },
+  {
+   "article": "59",
+   "mots_differents": 5,
+   "ratio": 0.978,
+   "differences": [
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "l f 2017"
+    },
+    {
+     "op": "replace",
+     "avant": "territoriale",
+     "apres": "territoire"
+    },
+    {
+     "op": "replace",
+     "avant": "mille",
+     "apres": "milles"
+    }
+   ],
+   "texte_2017": "(L.F.2017) 1) Le rayon des douanes comprend une zone maritime et une zone \nterrestre. \n\n2) La zone maritime du rayon des Douanes est comprise entre le littoral et la limite \nextérieure de la mer territoire située en mer à 12 milles marins des côtes. \n3) La zone terrestre s’étend : \na) sur les frontières maritimes, entre le littoral et une ligne tracée à 25 kilomètres en deçà \ndu rivage de la mer et des rives des fleuves et rivières affluant à la mer, jusqu’au dernier \nbureau de douane situé en amont, ainsi que dans un rayon de 25 kilomètres autour de ce \nbureau ; \nb) sur les frontières de terre, entre la limite du territoire étranger et une ligne tracée à 50 \nkilomètres vers l’intérieur du pays. \n4) Pour faciliter la répression de la fraude, la profondeur de la zone terrestre peut être \naugmentée par Arrêté du Ministre en charge des Douanes. \n5) Les distances sont calculées à vol d’oiseau sans égard aux sinuosités des routes.",
+   "page_pdf": 20,
+   "marque_lf2017": true
+  },
+  {
+   "article": "75",
+   "mots_differents": 6,
+   "ratio": 0.954,
+   "differences": [
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "l f 2017"
+    },
+    {
+     "op": "replace",
+     "avant": "tous",
+     "apres": "tout"
+    },
+    {
+     "op": "replace",
+     "avant": "mesurée",
+     "apres": "mesurés"
+    },
+    {
+     "op": "replace",
+     "avant": "des",
+     "apres": "les"
+    }
+   ],
+   "texte_2017": "(L.F.2017) 1) Les Agents des Douanes peuvent visiter tout navires se trouvant dans \nla zone maritime du rayon des Douanes. \n2) Dans une zone contiguë comprise entre 12 et 24 milles marins mesurés à partir des \nlignes de base de la mer territoriale et sous réserve de délimitation avec les Etats voisins, le \nservice des Douanes peut exercer les contrôles nécessaires en vue : \n\nde prévenir les infractions aux lois et règlements que l’Administration des Douanes est \nchargée d’appliquer sur le territoire douanier ; \n\nde poursuivre les infractions à ces mêmes lois et règlements commises sur le territoire \nDouanier.",
+   "page_pdf": 24,
+   "marque_lf2017": true
+  },
+  {
+   "article": "81",
+   "mots_differents": 7,
+   "ratio": 0.969,
+   "differences": [
+    {
+     "op": "delete",
+     "avant": "1",
+     "apres": ""
+    },
+    {
+     "op": "replace",
+     "avant": "quel",
+     "apres": "quelque"
+    },
+    {
+     "op": "replace",
+     "avant": "transport",
+     "apres": "transports"
+    },
+    {
+     "op": "replace",
+     "avant": "au",
+     "apres": "ou le sont en"
+    }
+   ],
+   "texte_2017": "1) Afin de procéder aux investigations nécessaires à la recherche et à la \nconstatation des infractions prévues au présent Code, les Agents des Douanes ayant qualité \npour verbaliser ont accès aux locaux et lieux à usage professionnel ainsi qu’aux terrains et \naux Entrepôts où marchandises et documents se rapportant à ces infractions sont \nsusceptibles d’être détenus quelque qu’en soit le support. Aux mêmes fins, ils ont accès aux \nmoyens de transports à usage professionnel et à leur chargement. Cet accès a lieu entre 8 \nheures et 18 heures ou, en dehors de ces heures, lorsque l’accès au public est autorisé ou le \nsont en cours des activités de production, de fabrication, de conditionnement, de transport, \nde manutention, d’entreposage ou de commercialisation. \n2) Au cours de leur investigation, les Agents des Douanes peuvent effectuer un prélèvement \nd’échantillon et procéder à la retenue des documents pour les besoins d’enquêtes ou en \nprendre copie quel qu’en soit le support.",
+   "page_pdf": 26,
+   "marque_lf2017": false
+  },
+  {
+   "article": "86",
+   "mots_differents": 9,
+   "ratio": 0.996,
+   "differences": [
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "2"
+    },
+    {
+     "op": "delete",
+     "avant": "3",
+     "apres": ""
+    },
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "de"
+    },
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "de"
+    },
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "de"
+    },
+    {
+     "op": "replace",
+     "avant": "point",
+     "apres": "présent"
+    },
+    {
+     "op": "delete",
+     "avant": "du présent article",
+     "apres": ""
+    }
+   ],
+   "texte_2017": "1) \nSans \npréjudice \nde \nl’application \ndes \ndispositions \ndes \narticles \n73,74,75,76,77,78,79,80,81,82,83,84 et 85 afin de constater les délits douaniers, si la peine \nencourue est égale ou supérieure à deux ans d’emprisonnement, les Agents des Douanes \nhabilités par le Ministre chargé des Douanes dans des conditions fixées par Décret \nprocèdent sur l’ensemble du territoire national, après en avoir informé le Procureur de la \nRépublique et sauf opposition de ce magistrat, à la surveillance de personnes contre \nlesquelles il existe une ou plusieurs raisons plausibles de les soupçonner d’être les auteurs \nd’un délit douanier ou d’y avoir participé comme complices ou intéressés à la fraude au sens \ndes articles 343 et 344 du présent Code. \nLes mêmes dispositions sont applicables pour la surveillance de l’acheminement ou du \ntransport des objets, biens ou produits tirés de la commission de ces infractions ou servant \nà les commettre. \nL’information préalable prévue par le premier alinéa doit être donnée, par tout moyen, \nselon le cas, au Procureur de la République près le Tribunal de Première Instance dans le \nressort duquel les opérations de surveillance sont susceptibles de débuter ou au Procureur \nde la République saisi en application des dispositions du Code de Procédure Pénale. \n2.-Lorsque les investigations le justifient, le Procureur de la République peut autoriser qu’il \nsoit procédé, sous son contrôle, à une opération d’infiltration dans les conditions prévues \npar le présent article afin : \na) De constater les infractions douanières d’importation, d’exportation ou de détention de \nsubstances ou plantes classées comme stupéfiants ; \nb) D’identifier les auteurs et complices de ces infractions ainsi que ceux qui y ont participé \ncomme intéressés au sens des articles 343 et 344 ; \nc) D’effectuer les saisies prévues par le présent Code. \nL’infiltration consiste, pour un agent des douanes spécialement habilité dans des conditions \nfixées par Décret, agissant sous la responsabilité d’un Agent de hiérarchie A chargé de \ncoordonner l’opération, à surveiller des personnes suspectées de commettre un délit \ndouanier en se faisant passer, auprès de ces personnes, comme un de leurs coauteurs, \ncomplices ou intéressés à la fraude. L’Agent des Douanes est à cette fin autorisé à faire usage \nd’une identité d’emprunt et à commettre si nécessaire les actes mentionnés ci-après. A \npeine de nullité, ces actes ne peuvent constituer une incitation à commettre des infractions. \nL’infiltration fait l’objet d’un rapport rédigé par l’agent de hiérarchie A ayant coordonné \nl’opération qui comprend les éléments strictement nécessaires à la constatation des \ninfractions et ne mettant pas en danger la sécurité de l’agent infiltré et des personnes \nrequises au sens du point 3. \n3) Les Agents des Douanes autorisés à procéder à une opération d’infiltration peuvent, sans \nêtre pénalement responsables de ces actes et sur l’ensemble du territoire national : \n\na) Acquérir, détenir, transporter, livrer ou délivrer des substances, biens, produits, \ndocuments ou informations tirés de la commission des infractions ; \nb) Utiliser ou mettre à disposition des personnes se livrant à ces infractions des moyens de \ncaractère juridique ainsi que des moyens de transport, de dépôt, d’hébergement, de \nconservation et de télécommunication. \nL’exonération de responsabilité prévue au premier alinéa est également applicable, pour les \nactes commis à seule fin de procéder à l’opération d’infiltration, aux personnes requises par \nles Agents des Douanes pour permettre la réalisation de cette opération. \n4) A peine de nullité, l’autorisation donnée en application du 2 est délivrée par écrit et doit \nêtre spécialement motivée. \nElle mentionne la ou les infractions qui justifient le recours à cette procédure et l’identité de \nl’Agent des Douanes sous la responsabilité duquel se déroule l’opération. \nCette autorisation fixe la durée de l’opération d’infiltration, qui ne peut excéder quatre mois. \nL’opération peut être renouvelée dans les mêmes conditions de forme et de durée. Le \nmagistrat qui a autorisé l’opération peut, à tout moment, ordonner son interruption avant \nl’expiration de la durée fixée. \nL’autorisation est versée au dossier de la procédure après achèvement de l’opération \nd’infiltration. \n5) L’identité réelle des Agents des Douanes ayant effectué l’infiltration sous une identité \nd’emprunt ne doit apparaître à aucun stade de la procédure. \nLa révélation de l’identité de ces agents est punie de cinq ans d’emprisonnement et de \n200.000.000 de francs guinéens d’amende. \nLorsque cette révélation a causé des violences, coups et blessures à l’encontre de ces \npersonnes ou de leurs conjoints, enfants et ascendants directs, les peines sont portées à sept \nans d’emprisonnement et à 300.000.000 de francs guinéens d’amende. \nLorsque cette révélation a causé la mort de ces personnes ou de leurs conjoints, enfants et \nascendants directs, les peines sont portées à dix ans d’emprisonnement et à 350.000.000 de \nfrancs guinéens d’amende, sans préjudice, le cas échéant, de l’application des dispositions \ndu Code Pénal. \n6) En cas de décision d’interruption de l’opération ou à l’issue du délai fixé par la décision \nautorisant l’opération et en l’absence de prolongation, l’agent infiltré peut poursuivre les \nactivités mentionnées au 3, sans en être pénalement responsable, afin de lui permettre de \ncesser sa surveillance dans des conditions assurant sa sécurité sans que cette durée puisse \nexcéder quatre mois. Le magistrat ayant délivré l’autorisation prévue au 2 en est informé \ndans les meilleurs délais. Si, à l’issue du délai de quatre mois, l’agent infiltré ne peut cesser \nsa surveillance dans des conditions assurant sa sécurité, ce magistrat en autorise la \nprolongation pour une durée de quatre mois au plus. \n7) L’Agent des Douanes sous la responsabilité duquel se déroule l’opération d’infiltration \npeut seul être entendu en qualité de témoin sur l’opération. \n\nToutefois, s’il ressort du rapport mentionné au 2 que la personne mise en examen ou \ncomparaissant devant la juridiction de jugement est directement mise en cause par des \nconstatations effectuées par un agent ayant personnellement réalisé les opérations \nd’infiltration, cette personne peut demander à être confrontée avec cet agent dans les \nconditions prévues par le Code de Procédure Pénale. \nLes questions posées à l’agent infiltré à l’occasion de cette confrontation ne doivent pas \navoir pour objet ni pour effet de révéler, directement ou indirectement, sa véritable identité. \n8) Lorsque la surveillance prévue au 1 doit être poursuivie dans un Etat étranger, elle est \nautorisée par le Procureur de la République. Les procès-verbaux d’exécution de \nl’observation ou rapports y afférents ainsi que l’autorisation d’en poursuivre l’exécution sur \nle territoire d’un Etat étranger sont versés au dossier de la procédure. \nAvec l’accord préalable du Ministre de la Justice saisi d’une demande d’entraide judiciaire à \ncette fin, les Agents des Douanes étrangers peuvent poursuivre sur le territoire de la \nRépublique, sous la direction d’Agents des Douanes Guinéens, des opérations d’infiltration \nconformément aux dispositions du présent article. L’accord du Ministre de la Justice peut \nêtre assorti de conditions. L’opération doit ensuite être autorisée par le Procureur de la \nRépublique près le Tribunal de Première Instance, dans les conditions prévues au 2. \nLe Ministre de la Justice ne peut donner son accord que si les agents étrangers sont affectés \ndans leur pays à un service spécialisé et exercent des missions similaires à celles des agents \nnationaux spécialement habilités mentionnés au 2. \nAvec l’accord des autorités judiciaires étrangères, les Agents des Douanes étrangers \nmentionnés au deuxième alinéa du présent 8 peuvent également, conformément aux \ndispositions du présent article, participer sous la direction d’Agents des Douanes Guinéens à \ndes opérations d’infiltration conduites sur le territoire de la République dans le cadre d’une \nprocédure douanière nationale. \n9) Aucune condamnation ne peut être prononcée sur le seul fondement de déclarations \nfaites par des Agents des Douanes ayant procédé à une infiltration. \nLes dispositions du présent 9 ne sont cependant pas applicables lorsque les Agents des \nDouanes déposent sous leur véritable identité.",
+   "page_pdf": 29,
+   "marque_lf2017": false
+  },
+  {
+   "article": "113",
+   "mots_differents": 5,
+   "ratio": 0.955,
+   "differences": [
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "des articles"
+    },
+    {
+     "op": "replace",
+     "avant": "ne sont",
+     "apres": "n est"
+    },
+    {
+     "op": "replace",
+     "avant": "tenus",
+     "apres": "tenu"
+    }
+   ],
+   "texte_2017": "1) Les marchandises ayant fait l’objet d’une déclaration sommaire, en vertu des \ndispositions des articles du présent Code, doivent être présentées, à première réquisition \ndes Agents des Douanes, par le transporteur ou son mandataire. \nToutefois, le transporteur ou son mandataire n’est pas tenu de l’obligation au point 1 du \nprésent article, s’il justifie que les marchandises ont été réglementairement enlevées, \ntransbordées ou placées dans un magasin ou une aire de dédouanement, d’en assumer \nl’entière responsabilité à l’égard de l’Administration des Douanes.",
+   "page_pdf": 37,
+   "marque_lf2017": false
+  },
+  {
+   "article": "116",
+   "mots_differents": 4,
+   "ratio": 0.984,
+   "differences": [
+    {
+     "op": "replace",
+     "avant": "autres pour",
+     "apres": "autre par"
+    },
+    {
+     "op": "replace",
+     "avant": "archéologie",
+     "apres": "archéologique"
+    },
+    {
+     "op": "replace",
+     "avant": "atteinte",
+     "apres": "atteintes"
+    }
+   ],
+   "texte_2017": "1) Les marchandises qui sont introduites dans le territoire douanier sont, dès \ncette introduction, soumises à la surveillance douanière et peuvent faire l’objet de contrôle \ndouanier. Le cas échéant, elles peuvent être l’objet d’interdiction ou de restrictions justifiées, \nentre autre, par des raisons de moralité publique, d’ordre public, de sécurité publique, de \nprotection de la santé et de la vie des personnes et des animaux ou de préservation des \nvégétaux, de protection de l’environnement, de protection des trésors nationaux ayant une \n\nvaleur artistique, historique ou archéologique et la protection de la propriété industrielle ou \ncommerciale, y compris le contrôle des précurseurs chimiques, des marchandises portant \natteintes à certains droits de propriété intellectuelle et des sommes d’argent liquide entrant \ndans le territoire douanier, ainsi que la mise en œuvre de mesures de conservation et de \ngestion des ressources de pêche et de mesures de politique commerciale. \n2) Elles restent sous cette surveillance aussi longtemps qu’il est nécessaire pour déterminer \nleur statut douanier et ne peuvent y être soustraites sans l’autorisation des autorités \ndouanières. \n3) Elles restent sous surveillance douanière, soit jusqu’à ce qu’elles changent de statut \ndouanier, soit jusqu’à ce qu’elles soient réexportées ou détruites. \n4) Le Détenteur des marchandises faisant l’objet d’une surveillance douanière peut, à tout \nmoment, avec l’autorisation des autorités douanières, examiner ces marchandises ou les \néchantillonner, notamment afin d’en déterminer le classement tarifaire, la valeur en douane \nou le statut douanier.",
+   "page_pdf": 37,
+   "marque_lf2017": false
+  },
+  {
+   "article": "133",
+   "mots_differents": 4,
+   "ratio": 0.992,
+   "differences": [
+    {
+     "op": "delete",
+     "avant": "3",
+     "apres": ""
+    },
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "et"
+    },
+    {
+     "op": "replace",
+     "avant": "sommaire",
+     "apres": "sommaires"
+    },
+    {
+     "op": "delete",
+     "avant": "5",
+     "apres": ""
+    }
+   ],
+   "texte_2017": "1) La déclaration en détail doit être déposée dans un Bureau de Douane ouvert à \nl’opération envisagée. \n2) A l’importation, elle doit être déposée : \n\na) lorsqu’il n’y a pas de déclaration sommaire, dès l’arrivée des marchandises au Bureau \ndes Douanes ou, si ces marchandises sont arrivées avant l’ouverture du Bureau, dès \ncette ouverture ; \n\nb) dans le cas contraire, dans un délai de trois jours francs après l’arrivée des \nmarchandises au Bureau, non compris les dimanches et jours fériés, et pendant les \nheures d’ouverture du Bureau des Douanes. \n3) La déclaration en détail peut être déposée avant l’arrivée des marchandises au Bureau. \nDes circulaires du Directeur Général des Douanes fixent les conditions d’application de cette \ndisposition et notamment les conditions et délais dans lesquels il doit être justifié de \nl’arrivée des marchandises au bureau. \n\nDans les Bureaux de Douane équipés de systèmes informatiques pour le dédouanement des \nmarchandises, le dépôt des déclarations en détail s’effectue par procédés électroniques ou \ninformatiques, sauf dérogation prévue par Décision du Directeur Général des Douanes. \nLe dépôt des documents annexés aux déclarations sommaires, aux acquits à caution et aux \ndéclarations en détail susvisés peut, sur autorisation de l’Administration des Douanes, \ns’effectuer par des procédés électroniques ou informatiques. \nLa signature manuscrite du déclarant peut être remplacée par une signature électronique. \nLes déclarations déposées par anticipation au bénéfice des dérogations prévues ci-dessus, \nne prennent effet, avec toutes les conséquences attachées à l’enregistrement, qu’au jour de \nl’arrivée des marchandises. \n4) Pour l’application des points 1, 2 et 3, la déclaration transmise par voie électronique est \nconsidérée comme déposée au moment de son enregistrement par le système informatique \ndouanier. \n5) A l’exportation, la déclaration en détail doit être déposée dans les mêmes conditions que \ncelles prévues au point 2 a) du présent article.",
+   "page_pdf": 41,
+   "marque_lf2017": false
+  },
+  {
+   "article": "137",
+   "mots_differents": 4,
+   "ratio": 0.953,
+   "differences": [
+    {
+     "op": "replace",
+     "avant": "de",
+     "apres": "des"
+    },
+    {
+     "op": "delete",
+     "avant": "2",
+     "apres": ""
+    },
+    {
+     "op": "replace",
+     "avant": "trois 3",
+     "apres": "cinq"
+    }
+   ],
+   "texte_2017": "1) Toute personne physique ou morale qui accomplit pour autrui des opérations \nde douane, doit les inscrire sur des répertoires annuels dans les conditions fixées par le \nDirecteur Général des Douanes. \n\n2) Elle est tenue de conserver lesdits répertoires ainsi que les correspondances et \ndocuments relatifs à ces opérations douanières pendant cinq ans à compter de la date \nd’enregistrement des déclarations de douane correspondantes.",
+   "page_pdf": 42,
+   "marque_lf2017": false
+  },
+  {
+   "article": "167",
+   "mots_differents": 4,
+   "ratio": 0.947,
+   "differences": [
+    {
+     "op": "delete",
+     "avant": "1",
+     "apres": ""
+    },
+    {
+     "op": "replace",
+     "avant": "un",
+     "apres": "tel"
+    },
+    {
+     "op": "replace",
+     "avant": "ii",
+     "apres": "il"
+    },
+    {
+     "op": "replace",
+     "avant": "acquits",
+     "apres": "acquit"
+    }
+   ],
+   "texte_2017": "1) Le Directeur Général des Douanes peut autoriser le remplacement de l’acquit-\nà-caution par tel document qui en tiendra lieu, valable pour une opération et présentant les \nmêmes garanties. \n2) Il peut également prescrire l’établissement d’acquit-à-caution ou de documents en tenant \nlieu, pour garantir l’arrivée à destination de certaines marchandises, l’accomplissement de \ncertaines formalités ou la production de certains documents.",
+   "page_pdf": 50,
+   "marque_lf2017": false
+  },
+  {
+   "article": "175",
+   "mots_differents": 4,
+   "ratio": 0.987,
+   "differences": [
+    {
+     "op": "delete",
+     "avant": "douane de",
+     "apres": ""
+    },
+    {
+     "op": "delete",
+     "avant": "douane de",
+     "apres": ""
+    }
+   ],
+   "texte_2017": "1) Les transports en Transit sont effectués dans les conditions prévues par le \nchapitre 1 ci- dessus. \n2) Ils doivent être accomplis dans les délais fixés par le service des Douanes qui peut, en \noutre, imposer un itinéraire aux transporteurs. \n3) Les marchandises présentées au départ au service des Douanes doivent être \nreprésentées, en même temps que les acquits-à-caution ou les documents en tenant lieu : \n\na) en cours de route, à toute réquisition du service des Douanes ; \n\nb) à destination, au Bureau des Douanes ou dans les lieux désignés par le service des \nDouanes. \n4) Dès que les marchandises sont placées sous son contrôle, le Bureau de destination prend \nsans délai toutes les mesures nécessaires pour l’apurement de l’opération de Transit \ndouanier après s’être assuré que toutes les conditions ont été remplies. \n5) Il est donné décharge des engagements souscrits lorsque, au Bureau de destination \nl’opération de Transit a été apurée.",
+   "page_pdf": 52,
+   "marque_lf2017": false
+  },
+  {
+   "article": "190",
+   "mots_differents": 5,
+   "ratio": 0.828,
+   "differences": [
+    {
+     "op": "delete",
+     "avant": "sous chapitre entrepôt de stockage",
+     "apres": ""
+    }
+   ],
+   "texte_2017": "L’Entrepôt de douane comprend : \n\nl’Entrepôt de stockage ; \n\n\nl’Entrepôt industriel.",
+   "page_pdf": 54,
+   "marque_lf2017": false
+  },
+  {
+   "article": "253",
+   "mots_differents": 10,
+   "ratio": 0.933,
+   "differences": [
+    {
+     "op": "delete",
+     "avant": "1",
+     "apres": ""
+    },
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "sous section 2 autres admissions temporaires en l état"
+    }
+   ],
+   "texte_2017": "1) Les matériels, équipements d’entreprises et les véhicules utilitaires importés \nsous le régime de l’Admission Temporaire, acquittent lors de leur entrée sur le territoire \ndouanier, des droits et taxes dont ils sont passibles sur la base de la valeur amortissable \npendant la durée de l’Admission Temporaire. \n2) Les modalités d’application du présent article sont déterminées par Arrêté conjoint des \nMinistres en charge des Douanes et des Travaux Publics. \nSous‐Section 2 ‐ Autres Admissions Temporaires en l’état",
+   "page_pdf": 66,
+   "marque_lf2017": false
+  },
+  {
+   "article": "301",
+   "mots_differents": 4,
+   "ratio": 0.971,
+   "differences": [
+    {
+     "op": "replace",
+     "avant": "personne",
+     "apres": "personnes"
+    },
+    {
+     "op": "replace",
+     "avant": "société",
+     "apres": "de sociétés"
+    },
+    {
+     "op": "replace",
+     "avant": "établie",
+     "apres": "établies"
+    }
+   ],
+   "texte_2017": "1) Les marchandises soumises à la formalité du passavant provenant de \nl’intérieur du territoire douanier, qui pénètrent dans la zone terrestre ou maritime du rayon \ndes douanes doivent être conduites au Bureau de Douane le plus proche pour y être \ndéclarées dans la même forme que pour l’acquittement des droits et taxes. \n\n2) Les transporteurs desdites marchandises doivent présenter aux Agents des Douanes à la \npremière réquisition : \n\na) les titres de transport dont ils sont porteurs ; \n\nb) le cas échéant, les autres expéditions accompagnant les marchandises ; \n\nc) les quittances attestant que ces marchandises ont été régulièrement importées ou des \nfactures d’achat, bordereaux de fabrication ou toutes autres justifications d’origine \némanant de personnes ou de sociétés régulièrement établies à l’intérieur du territoire \ndouanier.",
+   "page_pdf": 78,
+   "marque_lf2017": false
+  },
+  {
+   "article": "345",
+   "mots_differents": 5,
+   "ratio": 0.943,
+   "differences": [
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "sous section 2 responsabilité civile"
+    }
+   ],
+   "texte_2017": "Ceux qui ont acheté ou détenu, même en dehors du rayon des douanes, des \nmarchandises importées en contrebande ou sans déclaration, en quantité supérieure à celle \ndes \nbesoins \nde \nleur \nconsommation \nfamiliale, \nsont \npassibles \ndes \nsanctions \ncontraventionnelles de la quatrième classe. \nSous‐Section 2 ‐ Responsabilité civile",
+   "page_pdf": 87,
+   "marque_lf2017": false
+  },
+  {
+   "article": "347",
+   "mots_differents": 8,
+   "ratio": 0.963,
+   "differences": [
+    {
+     "op": "replace",
+     "avant": "355 1",
+     "apres": "3551"
+    },
+    {
+     "op": "delete",
+     "avant": "un pour cent",
+     "apres": ""
+    },
+    {
+     "op": "delete",
+     "avant": "un pour cent",
+     "apres": ""
+    }
+   ],
+   "texte_2017": "1) Lorsqu’une saisie opérée en vertu de l’article 3551 ci-dessous, n’est pas fondée, \nle propriétaire des marchandises a droit à un intérêt d’indemnité à raison de 1 % par mois \nde la valeur des objets saisis, depuis l’époque de la retenue jusqu’à celle de la remise ou de \nl’offre qui lui en a été faite. \n2) Si les marchandises saisies ont été vendues par application de l’article 459 ci-dessous, le \npropriétaire des marchandises a droit au remboursement du montant de l’adjudication \nmajoré de l’indemnité de 1 % par mois calculée depuis l’époque de la saisie jusqu’à celle du \nremboursement ou de l’offre qui lui en a été faite.",
+   "page_pdf": 87,
+   "marque_lf2017": false
+  },
+  {
+   "article": "370",
+   "mots_differents": 4,
+   "ratio": 0.969,
+   "differences": [
+    {
+     "op": "delete",
+     "avant": "2",
+     "apres": ""
+    },
+    {
+     "op": "delete",
+     "avant": "3",
+     "apres": ""
+    },
+    {
+     "op": "replace",
+     "avant": "prohibée",
+     "apres": "prohibées"
+    },
+    {
+     "op": "replace",
+     "avant": "taxée",
+     "apres": "taxées"
+    }
+   ],
+   "texte_2017": "1) Les Tribunaux ne peuvent admettre contre les procès-verbaux de douane \nd’autres nullités que celles résultant de l’omission des formalités prescrites par les articles \n356 à 363, 365 et 366 ci-dessus. \n2) Les procès-verbaux nuls en la forme ne valent que comme témoignages écrits. \n3) Toutefois, sera nulle et de nul effet, toute saisie de marchandise non prohibées à \nl’importation ou à l’exportation ou non fortement taxées qui aurait dépassé un Bureau de \nDouane sur la façade duquel le tableau prévu à l’article 60-3 ci-dessus n’aurait pas été \napposé.",
+   "page_pdf": 94,
+   "marque_lf2017": false
+  },
+  {
+   "article": "422",
+   "mots_differents": 9,
+   "ratio": 0.985,
+   "differences": [
+    {
+     "op": "delete",
+     "avant": "2",
+     "apres": ""
+    },
+    {
+     "op": "delete",
+     "avant": "3",
+     "apres": ""
+    },
+    {
+     "op": "delete",
+     "avant": "2",
+     "apres": ""
+    },
+    {
+     "op": "replace",
+     "avant": "francs guinéens",
+     "apres": "de gnf"
+    },
+    {
+     "op": "replace",
+     "avant": "données",
+     "apres": "donné"
+    },
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "c troisième classe"
+    }
+   ],
+   "texte_2017": "1) Sont passibles de la confiscation de l’objet de fraude, de la confiscation des \nmoyens de transport, de la confiscation des objets servant à masquer la fraude, d’une \namende égale au quadruple de la valeur des objets confisqués et d’un emprisonnement de \nsix mois à trois ans : \na) Les délits de contrebande de marchandises prohibées ou fortement taxées à l’entrée ou \nsoumises à des taxes intérieures de consommation commis par trois individus ou plus, quel \nque soit le moyen de transport utilisé. \nb) Lorsque les faits de contrebande, d’importation ou d’exportation sans déclaration portent \natteinte à la propriété intellectuelle, ou portent sur des marchandises dangereuses pour la \nsanté, la moralité ou la sécurité publique, dont la liste est fixée par Arrêté du Ministre en \ncharge des Douanes, quel que soit le nombre de personnes. \n2) Est puni d’un emprisonnement de trois mois à deux ans et d’une amende de 10,000.000 à \n50.000.000 de GNF quiconque : \n\nAccède ou tente d’accéder frauduleusement à tout ou partie d’un système informatique \ndouanier ; \n\n\nSe maintient ou tente de se maintenir frauduleusement dans tout ou partie d’un système \ninformatique douanier ; \n\nEntrave ou fausse ou tente d’entraver ou de fausser le fonctionnement d’un système \ninformatique douanier ; \n\nIntroduit ou tente d’introduire frauduleusement des donné dans un système \ninformatique douanier ; \n\nIntercepte ou tente d’intercepter frauduleusement par des moyens techniques des \ndonnées informatisées lors de leur transmission non publique à destination, en \nprovenance ou à l’intérieur d’un système informatique douanier ; \n\nEndommage ou tente d’endommager, efface ou tente d’effacer, détériore ou tente de \ndétériorer, altère ou tente d’altérer, modifie ou tente de modifier, frauduleusement des \ndonnées douanières informatisées \n\nProduit ou fabrique un ensemble de données numérisées par l’introduction, l’effacement \nou la suppression frauduleuse de données informatisées stockées, traitées ou \ntransmises par un système informatique douanier, engendrant des données \ncontrefaites, dans l’intention qu’elles soient prises en compte ou utilisées à des fins \nlégales comme si elles étaient originales ; \n\nObtient frauduleusement, pour soi-même ou pour autrui, un avantage quelconque, par \nl’introduction, l’altération, l’effacement ou la suppression de données informatisées ou \npar toute forme d’atteinte au fonctionnement d’un système informatique douanier. \n3) Est puni des mêmes peines, celui qui se procure ou tente de se procurer \nfrauduleusement, pour soi-même ou pour autrui, un avantage quelconque en s’introduisant \ndans un système informatique douanier. \nC‐Troisième classe",
+   "page_pdf": 106,
+   "marque_lf2017": false
+  },
+  {
+   "article": "429",
+   "mots_differents": 10,
+   "ratio": 0.953,
+   "differences": [
+    {
+     "op": "replace",
+     "avant": "dûment",
+     "apres": "dément"
+    },
+    {
+     "op": "insert",
+     "avant": "",
+     "apres": "des navires"
+    },
+    {
+     "op": "replace",
+     "avant": "tout navire",
+     "apres": "moins de 500 tonneaux de jauge nette"
+    }
+   ],
+   "texte_2017": "Sont réputés faire l’objet d’une importation sans déclaration : \n1) Les marchandises déclarées pour l’exportation temporaire ou pour l’obtention d’un \npassavant de circulation dans le rayon en cas de non représentation ou de différence dans la \nnature ou l’espèce entre lesdites marchandises et celles présentées au départ ; \n2) Les objets découverts à bord des navires se trouvant dans les limites des ports et rades \nde commerce, indépendamment des objets régulièrement manifestés ou composant la \ncargaison et des provisions de bord dément représentées avant visite ; \n3) Les marchandises spécialement désignées par Arrêté du Ministre en charge des Douanes \ndécouvertes à bord des navires de moins de 500 tonneaux de jauge nette naviguant ou se \ntrouvant à l’ancre dans la zone maritime du rayon des Douanes. ; \n4) Les marchandises trouvées dans les zones franches en infraction aux articles 276 et 277 \nci-dessus.",
+   "page_pdf": 109,
+   "marque_lf2017": false
+  }
+ ]
+}

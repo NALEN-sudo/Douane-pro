@@ -1,0 +1,189 @@
+25.12
+2512.00.00.00 Farines siliceuses fossiles (kieselguhr, tripolite, diatomite, par exemple) et autres
+terres siliceuses analogues, d'une densité apparente n'excédant pas 1, même
+calcinées.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.13 Pierre ponce; émeri; corindon naturel, grenat naturel et autres abrasifs naturels,
+même traités thermiquement.
+2513.10.00.00 - Pierre ponce
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2513.20.00.00 - Emeri, corindon naturel, grenat naturel et autres abrasifs naturels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.14
+2514.00.00.00 Ardoise, même dégrossie ou simplement débitée, par sciage ou autrement, en
+blocs ou en plaques de forme carrée ou rectangulaire.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.15 Marbres, travertins, écaussines et autres pierres calcaires de taille ou de
+construction d'une densité apparente égale ou supérieure à 2,5, et albâtre, même
+dégrossis ou simplement débités, par sciage ou autrement, en blocs ou en
+plaques de forme carrée ou rectangulaire.
+- Marbres et travertins :
+2515.11.00.00 -- Bruts ou dégrossis
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2515.12.00.00 -- Simplement débités, par sciage ou autrement, en blocs ou en plaques de forme
+carrée ou rectangulaire
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2515.20.00.00 - Ecaussines et autres pierres calcaires de taille ou de construction; albâtre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.16 Granit, porphyre, basalte, grès et autres pierres de taille ou de construction,
+même dégrossis ou simplement débités, par sciage ou autrement, en blocs ou en
+plaques de forme carrée ou rectangulaire.
+- Granit :
+2516.11.00.00 -- Brut ou dégrossi
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2516.12.00.00 -- Simplement débité, par sciage ou autrement, en blocs ou en plaques de forme
+carrée ou rectangulaire
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2516.20.00.00 - Grès
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2516.90.00.00 - Autres pierres de taille ou de construction
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+25.17 Cailloux, graviers, pierres concassées, des types généralement utilisés pour le
+bétonnage ou pour l'empierrement des routes, des voies ferrées ou autres
+ballasts, galets et silex, même traités thermiquement; macadam de laitier, de
+scories ou de déchets industriels similaires, même comprenant des matières
+reprises dans la première partie du libellé; tarmacadam; granules, éclats et
+poudres de pierres des n°s 25.15 ou 25.16, même traités thermiquement.
+2517.10.00.00 - Cailloux, graviers, pierres concassées, des types généralement utilisés pour le
+bétonnage ou pour l'empierrement des routes, des voies ferrées ou autres
+ballasts, galets et silex, même traités thermiquement
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2517.20.00.00 - Macadam de laitier, de scories ou de déchets industriels similaires, même
+comprenant des matières citées dans le n° 2517.10
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2517.30.00.00 - Tarmacadam
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Granules, éclats et poudres de pierres des n°s 25.15 ou 25.16, même traités
+thermiquement :
+2517.41.00.00 -- De marbre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2517.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

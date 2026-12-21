@@ -1,0 +1,130 @@
+4704.29.00.00 -- Autres que de conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+47.05
+4705.00.00.00 Pâtes de bois obtenues par la combinaison d'un traitement mécanique et d'un
+traitement chimique.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+47.06 Pâtes de fibres obtenues à partir de papier ou de carton recyclés (déchets et
+rebuts) ou d'autres matières fibreuses cellulosiques.
+4706.10.00.00 - Pâtes de linters de coton
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4706.20.00.00 - Pâtes de fibres obtenues à partir de papier ou de carton recyclés (déchets et
+rebuts)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4706.30.00.00 - Autres, de bambou
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4706.91.00.00 -- Mécaniques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4706.92.00.00 -- Chimiques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4706.93.00.00 -- Obtenues par la combinaison d'un traitement mécanique et d'un traitement
+chimique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+47.07 Papiers ou cartons à recycler (déchets et rebuts).
+4707.10.00.00 - Papiers ou cartons Kraft écrus ou papiers ou cartons ondulés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4707.20.00.00 - Autres papiers ou cartons obtenus principalement à partir de pâte chimique
+blanchie, non colorés dans la masse
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4707.30.00.00 - Papiers ou cartons obtenus principalement à partir de pâte mécanique
+(journaux, périodiques et imprimés similaires, par exemple)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4707.90.00.00 - Autres, y compris les déchets et rebuts non triés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

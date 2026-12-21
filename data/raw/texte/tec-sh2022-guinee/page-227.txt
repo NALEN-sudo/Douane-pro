@@ -1,0 +1,244 @@
+- Teints :
+5513.21.00.00 -- En fibres discontinues de polyester, à armure toile
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5513.23.00.00 -- Autres tissus de fibres discontinues de polyester
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5513.29.00.00 -- Autres tissus
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- En fils de diverses couleurs :
+5513.31.00.00 -- En fibres discontinues de polyester, à armure toile
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5513.39.00.00 -- Autres tissus
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Imprimés :
+5513.41.00.00 -- En fibres discontinues de polyester, à armure toile
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5513.49.00.00 -- Autres tissus
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+55.14 Tissus de fibres synthétiques discontinues, contenant moins de 85 % en poids de
+ces fibres, mélangés principalement ou uniquement avec du coton, d'un poids
+excédant 170 g/m².
+- Ecrus ou blanchis :
+5514.11.00.00 -- En fibres discontinues de polyester, à armure toile
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5514.12.00.00 -- En fibres discontinues de polyester, à armure sergé, y compris le croisé, dont le
+rapport d'armure n'excède pas 4
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5514.19.00.00 -- Autres tissus
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+- Teints :
+5514.21.00.00 -- En fibres discontinues de polyester, à armure toile
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5514.22.00.00 -- En fibres discontinues de polyester, à armure sergé, y compris le croisé, dont le
+rapport d'armure n'excède pas 4
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5514.23.00.00 -- Autres tissus de fibres discontinues de polyester
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5514.29.00.00 -- Autres tissus
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5514.30.00.00 - En fils de diverses couleurs
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Imprimés :
+5514.41.00.00 -- En fibres discontinues de polyester, à armure toile
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5514.42.00.00 -- En fibres discontinues de polyester, à armure sergé, y compris le croisé, dont le
+rapport d'armure n'excède pas 4
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5514.43.00.00 -- Autres tissus de fibres discontinues de polyester
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5514.49.00.00 -- Autres tissus
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+55.15 Autres tissus de fibres synthétiques discontinues.
+- De fibres discontinues de polyester :
+5515.11.00.00 -- Mélangées principalement ou uniquement avec des fibres discontinues de
+rayonne viscose
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5515.12.00.00 -- Mélangées principalement ou uniquement avec des filaments synthétiques ou
+artificiels
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5515.13.00.00 -- Mélangées principalement ou uniquement avec de la laine ou des poils fins
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5515.19.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- De fibres discontinues acryliques ou modacryliques :
+5515.21.00.00 -- Mélangées principalement ou uniquement avec des filaments synthétiques ou
+artificiels
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5515.22.00.00 -- Mélangées principalement ou uniquement avec de la laine ou des poils fins
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5515.29.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres tissus :
+5515.91.00.00 -- Mélangés principalement ou uniquement avec des filaments synthétiques ou
+artificiels
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+5515.99.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%

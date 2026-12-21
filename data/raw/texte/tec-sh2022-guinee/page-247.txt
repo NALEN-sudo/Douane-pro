@@ -1,0 +1,265 @@
+6108.21.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6108.22.00.00 -- De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6108.29.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Chemises de nuit et pyjamas :
+6108.31.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6108.32.00.00 -- De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6108.39.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6108.91.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6108.92.00.00 -- De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6108.99.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.09 T-shirts et maillots de corps, en bonneterie.
+6109.10.00.00 - De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6109.90.00.00 - D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.10 Chandails, pull-overs, cardigans, gilets et articles similaires, y compris les sous-
+pulls, en bonneterie.
+- De laine ou de poils fins :
+6110.11.00.00 -- De laine
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6110.12.00.00 -- De chèvre de Cachemire
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6110.19.00.00 -- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6110.20.00.00 - De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6110.30.00.00 - De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6110.90.00.00 - D‟autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.11 Vêtements et accessoires du vêtement, en bonneterie, pour bébés.
+6111.20.00.00 - De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6111.30.00.00 - De fibres synthétiques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6111.90.00.00 - D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.12 Survêtements de sport (trainings), combinaisons et ensembles de ski, maillots,
+culottes et slips de bain, en bonneterie.
+- Survêtements de sport (trainings) :
+6112.11.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6112.12.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6112.19.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6112.20.00.00 - Combinaisons et ensembles de ski
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Maillots, culottes et slips de bain pour hommes ou garçonnets :
+6112.31.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6112.39.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Maillots, culottes et slips de bain, pour femmes ou fillettes :
+6112.41.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6112.49.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+61.13

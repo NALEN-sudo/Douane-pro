@@ -1,0 +1,262 @@
+8532.10.00.00 - Condensateurs fixes conçus pour les réseaux électriques de 50/60 Hz et
+capables d‟absorber une puissance réactive égale ou supérieure à 0,5 kvar
+(condensateurs de puissance)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres condensateurs fixes :
+8532.21.00.00 -- Au tantale
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8532.22.00.00 -- Electrolytiques à l'aluminium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8532.23.00.00 -- A diélectrique en céramique, à une seule couche
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8532.24.00.00 -- A diélectrique en céramique, multicouches
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8532.25.00.00 -- A diélectrique en papier ou en matières plastiques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8532.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8532.30.00.00 - Condensateurs variables ou ajustables
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8532.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.33 Résistances électriques
+non chauffantes
+(y compris
+les rhéostats
+et les
+potentiomètres).
+8533.10.00.00 - Résistances fixes au carbone, agglomérées ou à couche
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres résistances fixes :
+8533.21.00.00 -- Pour une puissance n'excédant pas 20 W
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8533.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Résistances variables (y compris les rhéostats et les potentiomètres) bobinées :
+8533.31.00.00 -- Pour une puissance n'excédant pas 20 W
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8533.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8533.40.00.00 - Autres résistances variables (y compris les rhéostats et les potentiomètres)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8533.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.34
+8534.00.00.00 Circuits imprimés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.35 Appareillage pour la coupure, le sectionnement, la protection, le branchement, le
+raccordement
+ou
+la
+connexion
+des
+circuits
+électriques
+(interrupteurs,
+commutateurs, coupe-circuit, parafoudres, limiteurs de tension, parasurtenseurs,
+prises de courant et autres connecteurs, boîtes de jonction, par exemple), pour
+une tension excédant 1.000 volts.
+8535.10.00.00 - Fusibles et coupe-circuit à fusibles
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Disjoncteurs :
+8535.21.00.00 -- Pour une tension inférieure à 72,5 kV
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8535.29.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8535.30.00.00 - Sectionneurs et interrupteurs
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8535.40.00.00 - Parafoudres, limiteurs de tension et parasurtenseurs
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8535.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.36 Appareillage pour la coupure, le sectionnement, la protection, le branchement, le
+raccordement
+ou
+la
+connexion
+des
+circuits
+électriques
+(interrupteurs,
+commutateurs, relais, coupe-circuit, parasurtenseurs, fiches et prises de courant,
+douilles pour lampes et autres connecteurs, boîtes de jonction, par exemple),
+pour une tension n'excédant pas 1.000 volts; connecteurs pour fibres optiques,
+faisceaux ou câbles de fibres optiques.

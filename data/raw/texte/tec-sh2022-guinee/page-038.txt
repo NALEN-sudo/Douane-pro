@@ -1,0 +1,127 @@
+0603.15.00.00 -- Lis (Lilium spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0603.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0603.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+06.04 Feuillages, feuilles, rameaux et autres parties de plantes, sans fleurs ni boutons
+de fleurs, et herbes, mousses et lichens, pour bouquets ou pour ornements, frais,
+séchés, blanchis, teints, imprégnés ou autrement préparés.
+0604.20.00.00 - Frais
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0604.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1.-
+2.-
+3.-
+a) des légumes à cosse secs, écossés (n° 07.13);
+b) du maïs doux sous les formes spécifiées dans les n°s 11.02 à 11.04;
+d) des farines, semoules et poudres de légumes à cosse secs du n° 07.13 
+(n° 11.06).
+4.-
+5- Le n° 07.11 comprend les légumes qui ont subi un traitement ayant 
+exclusivement pour effet de les conserver provisoirement pendant le transport et 
+le stockage avant leur utilisation (au moyen de gaz sulfureux ou dans l‟eau salée, 
+soufrée ou additionnée d‟autres substances servant à assurer provisoirement leur 
+conservation, par exemple), pour autant, cependant, qu‟ils soient, dans cet état, 
+impropres à l‟alimentation.
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+07.01 Pommes de terre, à l'état frais ou réfrigéré.
+0701.10.00.00 - De semence
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+0701.90.00.00 - Autres
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0702.00.00.00 Tomates, à l'état frais ou réfrigéré.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+07.03 Oignons, échalotes, aulx, poireaux et autres légumes alliacés, à l'état frais ou
+réfrigéré.
+Dans les n°s 07.09, 07.10, 07.11 et 07.12 la désignation légumes comprend également les champignons comestibles, les truffes, les olives, les câpres, les courgettes, 
+les courges, les aubergines, le maïs doux (Zea mays var. saccharata) , les piments du genre Capsicum ou du genre Pimenta , les fenouils et des plantes potagères 
+comme le persil, le cerfeuil, l'estragon, le cresson et la marjolaine cultivée (Majoranahortensis ou Origanum majorana) .
+c) de la farine, de la semoule, de la poudre, des flocons, des granulés et des agglomérés sous forme de pellets, de pommes de terre (n° 11.05);
+Les piments du genre Capsicum ou du genre Pimenta séchés ou broyés ou pulvérisés sont toutefois exclus du présent Chapitre (n° 09.04).
+Notes.
+Chapitre 7
+Le présent Chapitre ne comprend pas les produits fourragers du n° 12.14.
+ ENTREE
+RTL
+_________________
+Le n° 07.12 comprend tous les légumes secs des espèces classées dans les n°s 07.01 à 07.11, à l'exclusion :
+PC
+DFE **
+ Cat.
+Us
+DD
+_________________
+TVA
+CA
+AC
+DROITS ET TAXES
+Légumes, plantes, racines et tubercules alimentaires

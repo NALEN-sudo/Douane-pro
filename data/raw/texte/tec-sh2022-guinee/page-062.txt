@@ -1,0 +1,214 @@
+1509.90.10.00 -- Conditionnées pour la vente au détail en emballages immédiats d'un contenu
+net inférieur ou égal à 5 litres
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1509.90.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+15.10 Autres huiles et leurs fractions, obtenues exclusivement à partir d'olives, même
+raffinées, mais non chimiquement modifiées et mélanges de ces huiles ou
+fractions avec des huiles ou fractions du n° 15.09.
+1510.10.00.00 -         Huile de grignons d’olive brute 
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-        Autres :
+1510.90.10.00 --
+Conditionnées pour la vente au détail en emballages immédiats d'un contenu net
+inférieur  ou égal à 5 litres
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1510.90.90.00 --       Autres
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+15.11 Huile de palme et ses fractions, même raffinées, mais non chimiquement
+modifiées.
+1511.10.00.00 - Huile brute
+2 kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+1511.90.10.00 -- Fractions d'huiles non alimentaires, même désodorisées ou blanchies
+2 kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+1511.90.91.00 --- Conditionnées pour la vente au détail en emballages immédiats d'un contenu
+net inférieur ou égal à 5 litres 
+4 kg
+35
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1511.90.99.00 --- Autres
+4 kg
+35
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+15.12 Huiles de tournesol, de carthame ou de coton et leurs fractions, même raffinées,
+mais non chimiquement modifiées.
+- Huile de tournesol ou de carthame et leurs fractions :
+1512.11.00.00 -- Huiles brutes
+2 kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1512.19.00.00 -- Autres
+3 kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Huile de coton et ses fractions :
+1512.21.00.00 -- Huile brute, même dépourvue de gossypol
+2 kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1512.29.00.00 -- Autres
+4 kg
+35
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+15.13 Huiles de coco (huile de coprah), de palmiste ou de babassu et leurs fractions,
+même raffinées, mais non chimiquement modifiées.
+- Huile de coco (huile de coprah) et ses fractions :
+1513.11.00.00 -- Huile brute
+2 kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1513.19.00.00 -- Autres
+4 kg
+35
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Huiles de palmiste ou de babassu et leurs fractions :
+1513.21.00.00 -- Huiles brutes
+2 kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1513.29.00.00 -- Autres
+3 kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+15.14 Huiles de navette, de colza ou de moutarde et leurs fractions, même raffinées,
+mais non chimiquement modifiées.
+- Huile de navette ou de colza à faible teneur en acide érucique et leurs fractions :
+1514.11.00.00 -- Huiles brutes
+2 kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1514.19.00.00 -- Autres
+3 kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+Us
+TVA
+ Cat.
+AC
+DFE **
+ ENTREE
+DD
+PC
+CA
+DROITS ET TAXES
+RTL

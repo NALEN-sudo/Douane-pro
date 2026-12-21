@@ -1,0 +1,205 @@
+7307.22.00.00 -- Coudes, courbes et manchons, filetés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+7307.23.00.00 -- Accessoires à souder bout à bout
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+7307.29.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+7307.91.00.00 #NOM?
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+7307.92.00.00 -- Coudes, courbes et manchons, filetés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+7307.93.00.00 -- Accessoires à souder bout à bout
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+7307.99.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+73.08 Constructions et parties de constructions (ponts et éléments de ponts, portes
+d'écluses, tours, pylônes, piliers, colonnes, charpentes, toitures, portes et
+fenêtres
+et
+leurs
+cadres,
+chambranles
+et
+seuils,
+rideaux
+de
+fermeture,
+balustrades, par exemple), en fonte, fer ou acier, à l'exception des constructions
+préfabriquées du n° 94.06; tôles, barres, profilés, tubes et similaires, en fonte, fer
+ou acier, préparés en vue de leur utilisation dans la construction.
+7308.10.00.00 - Ponts et éléments de ponts
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Tours et pylônes
+7308.20.10.00 --Des types utilisés pour le transport de l'énergie électrique
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7308.20.90.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7308.30.00.00 - Portes, fenêtres et leurs cadres et chambranles et seuils
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7308.40.00.00 - Matériel d'échafaudage, de coffrage, d'étançonnement ou d'étayage
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+7308.90.10.00 -- Poteaux d'éclairage d'une hauteur de feu égale ou supérieure à 8 m
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres :
+7308.90.91.00 --- Buses métalliques
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7308.90.99.00 --- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.09 Réservoirs, foudres, cuves et récipients similaires pour toutes matières (à
+l'exception des gaz comprimés ou liquéfiés), en fonte, fer ou acier, d'une
+contenance excédant 300 l, sans dispositifs mécaniques ou thermiques, même
+avec revêtement intérieur ou calorifuge.
+7309.00.10.00 - Réservoirs, silos, bacs d'une capacité minimale de 50 000 l
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7309.00.90.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.10 Réservoirs, fûts, tambours, bidons, boîtes et récipients similaires, pour toutes
+matières (à l'exception des gaz comprimés ou liquéfiés), en fonte, fer ou acier,
+d'une
+contenance
+n'excédant
+pas
+300 l,
+sans
+dispositifs
+mécaniques
+ou
+thermiques, même avec revêtement intérieur ou calorifuge.
+7310.10.00.00 - D'une contenance de 50 l ou plus
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- D'une contenance de moins de 50 l :
+7310.21.00.00 -- Boîtes à fermer par soudage ou sertissage
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7310.29.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.11
+7311.00.00.00 Récipients pour gaz comprimés ou liquéfiés, en fonte, fer ou acier.
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%

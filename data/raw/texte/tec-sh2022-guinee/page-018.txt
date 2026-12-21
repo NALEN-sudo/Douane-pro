@@ -1,0 +1,227 @@
+0207.53.00.00 -- Foies gras, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.54.00.00 -- Autres, frais ou réfrigérés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.55.00.00 -- Autres, congelés
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0207.60.00.00 - De pintades
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+02.08 Autres viandes et abats comestibles, frais, réfrigérés ou congelés.
+0208.10.00.00 - De lapins ou de lièvres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0208.30.00.00 - De primates
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0208.40.00.00 - De baleines, dauphins et marsouins (mammifères de l‟ordre Cetacea); de
+lamantins et dugongs (mammifères de l‟ordre Sirenia); d‟otaries et phoques, lions
+de mer et morses (mammifères du sous-ordre Pinnipedia)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0208.50.00.00 - De reptiles (y compris les serpents et les tortues de mer)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0208.60.00.00 - De chameaux et d'autres camélidés (Camelidae )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0208.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+02.09 Lard sans parties maigres, graisse de porc et graisse de volailles non fondues ni
+autrement extraites, frais, réfrigérés, congelés, salés ou en saumure, séchés ou
+fumés.
+0209.10.00.00 - De porc
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0209.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+02.10 Viandes et abats comestibles, salés ou en saumure, séchés ou fumés; farines et
+poudres, comestibles, de viandes ou d'abats.
+- Viandes de l'espèce porcine :
+0210.11.00.00 -- Jambons, épaules et leurs morceaux, non désossés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0210.12.00.00 -- Poitrines (entrelardées) et leurs morceaux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0210.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0210.20.00.00 - Viandes de l'espèce bovine
+4
+kg
+35
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, y compris les farines et poudres, comestibles, de viandes ou d'abats :
+0210.91.00.00 -- De primates
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0210.92.00.00 -- De baleines, dauphins et marsouins (mammifères de l‟ordre Cetacea); de
+lamantins et dugongs (mammifères de l‟ordre Sineria); d‟otaries et phoques, lions
+de mer et morses (mammifères du sous-ordre Pinnipedia)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0210.93.00.00 -- De reptiles (y compris les serpents et les tortues de mer)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0210.99.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+DFE **
+PC
+CA
+TVA
+DROITS ET TAXES
+ ENTREE
+DD
+RTL
+ Cat.
+AC
+Us

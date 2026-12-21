@@ -1,0 +1,323 @@
+28.33 Sulfates; aluns; peroxosulfates (persulfates).
+- Sulfates de sodium :
+2833.11.00.00 -- Sulfate de disodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2833.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres sulfates :
+2833.21.00.00 -- De magnésium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2833.22.00.00 -- D'aluminium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2833.24.00.00 -- De nickel
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2833.25.00.00 -- De cuivre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2833.27.00.00 -- De baryum
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2833.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2833.30.00.00 - Aluns
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2833.40.00.00 - Peroxosulfates (persulfates)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.34 Nitrites; nitrates.
+2834.10.00.00 - Nitrites
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Nitrates :
+2834.21.00.00 -- De potassium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2834.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.35 Phosphinates
+(hypophosphites),
+phosphonates
+(phosphites)
+et
+phosphates;
+2835.10.00.00 - Phosphinates (hypophosphites) et phosphonates (phosphites)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Phosphates :
+2835.22.00.00 -- De mono- ou de disodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2835.24.00.00 -- De potassium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2835.25.00.00 -- Hydrogénoorthophosphate de calcium («phosphate dicalcique»)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2835.26.00.00 -- Autres phosphates de calcium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2835.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Polyphosphates :
+2835.31.00.00 -- Triphosphate de sodium (tripolyphosphate de sodium)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2835.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.36 Carbonates;
+peroxocarbonates
+(percarbonates);
+carbonate
+d'ammonium
+du
+commerce contenant du carbamate d'ammonium.
+2836.20.00.00 - Carbonate de disodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2836.30.00.00 - Hydrogénocarbonate (bicarbonate) de sodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2836.40.00.00 - Carbonates de potassium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2836.50.00.00 - Carbonate de calcium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2836.60.00.00 - Carbonate de baryum
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2836.91.00.00 -- Carbonates de lithium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2836.92.00.00 -- Carbonate de strontium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2836.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.37 Cyanures, oxycyanures et cyanures complexes.
+- Cyanures et oxycyanures :
+2837.11.00.00 -- De sodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

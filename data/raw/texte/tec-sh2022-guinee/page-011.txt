@@ -1,0 +1,42 @@
+ASTM American Society for Testing Materials (Société américaine pour l‟Essai des
+matériaux)
+Bq Becquerel
+°C degré(s) Celsius
+cg centigrammes(s)
+cm centimètre(s)
+cm2 centimètre(s) carré(s)
+cm3 centimètre(s) cube(s)
+cN centinewton(s)
+g gramme(s)
+Hz hertz
+IR infrarouge(s)
+kcal kilocalorie(s)
+kg kilogramme(s)
+kgf kilogramme-force
+kN kilonewtons(s)
+kPa kilopascal(s)
+kV kilovolt(s)
+kVA kilovolt(s) Ŕ ampère(s)
+kvar kilovolt(s) Ŕ ampère(s) Ŕ réactif(s)
+kW kilowatt(s)
+l litre(s)
+m mètre(s)
+m- méta-
+m2 mètre(s) carré(s)
+µCi microcurie
+mm millimètre(s)
+mN millinewton(s)
+MPa mégapascal(s)
+N newton(s)
+n° numéro
+o- ortho-
+p- para-
+t tonne(s)
+UV ultraviolet(s)
+V volt(s)
+vol. volume
+W watt(s)
+% pour cent
+x° x degré(s)
+______________
+ABREVIATIONS ET SYMBOLES

@@ -1,0 +1,24 @@
+{
+ "source": "documents/official/prohibitions/marchandises-controle-circulation.pdf",
+ "sha256": "93e4d98900eea6aaf6c8c462a16622d32d375f9bd77088df83e2a73899bcdce9",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 84.9,
+   "caracteres": 1712
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 91.8,
+   "caracteres": 1597
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 91.2,
+   "caracteres": 513
+  }
+ ]
+}

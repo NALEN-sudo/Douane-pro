@@ -1,0 +1,213 @@
+7321.11.11.00 ---- Présentés entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7321.11.19.00 ---- Autres
+3
+u
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+--- Autres :
+7321.11.91.00 ---- Présentés entièrement à l‟état démonté ou non monté importés pour
+l‟industrie du montage
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7321.11.99.00 ---- Autres
+3
+u
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+-- A combustibles liquides :
+7321.12.10.00 --- A deux brûleurs au plus
+3
+u
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7321.12.90.00 --- Autres
+3
+u
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7321.19.00.00 -- Autres, y compris les appareils à combustibles solides
+3
+u
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres appareils :
+7321.81.00.00 -- A combustibles gazeux ou à gaz et autres combustibles
+3
+u
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7321.82.00.00 -- A combustibles liquides
+3
+u
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7321.89.00.00 -- Autres, y compris les appareils à combustibles solides
+3
+u
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7321.90.00.00 - Parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+73.22 Radiateurs pour le chauffage central, à chauffage non électrique, et leurs parties,
+en fonte, fer ou acier; générateurs et distributeurs d'air chaud (y compris les
+distributeurs pouvant également fonctionner comme distributeurs d'air frais ou
+conditionné), à chauffage non électrique, comportant un ventilateur ou une
+soufflerie à moteur, et leurs parties, en fonte, fer ou acier.
+- Radiateurs et leurs parties :
+7322.11.00.00 -- En fonte
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7322.19.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7322.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.23 Articles de ménage ou d'économie domestique et leurs parties, en fonte, fer ou
+acier; paille de fer ou d'acier; éponges, torchons, gants et articles similaires pour
+le récurage, le polissage ou usages analogues, en fer ou en acier.
+7323.10.00.00 - Paille de fer ou d'acier; éponges, torchons, gants et articles similaires pour le
+récurage, le polissage ou usages analogues
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+7323.91.00.00 -- En fonte, non émaillés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7323.92.00.00 -- En fonte, émaillés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7323.93.00.00 -- En aciers inoxydables
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7323.94.00.00 -- En fer ou en acier, émaillés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres ;
+7323.99.10.00 --- Articles galvanisés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7323.99.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.24 Articles d'hygiène ou de toilette, et leurs parties, en fonte, fer ou acier.
+7324.10.00.00 - Eviers et lavabos en aciers inoxydables
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Baignoires :
+7324.21.00.00 -- En fonte, même émaillées
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7324.29.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres, y compris les parties :

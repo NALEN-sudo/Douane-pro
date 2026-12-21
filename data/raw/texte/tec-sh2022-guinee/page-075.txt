@@ -1,0 +1,269 @@
+20.08 Fruits
+et
+autres
+parties
+comestibles
+de
+plantes,
+autrement
+préparés
+ou
+conservés, avec ou sans addition de sucre ou d'autres édulcorants ou d'alcool,
+non dénommés ni compris ailleurs.
+- Fruits à coques, arachides et autres graines, même mélangés entre eux :
+-- Arachides :
+2008.11.10.00 --- Beurre d'arachide
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.11.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.19.00.00 -- Autres, y compris les mélanges
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.20.00.00 - Ananas
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.30.00.00 - Agrumes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.40.00.00 - Poires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.50.00.00 - Abricots
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.60.00.00 - Cerises
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.70.00.00 - Pêches, y compris les brugnons et nectarines
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.80.00.00 - Fraises
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, y compris les mélanges à l'exception de ceux du n° 2008.19 :
+2008.91.00.00 -- Cœurs de palmiers
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.93.00.00 -- Canneberges (Vaccinium macrocarpon, Vaccinium oxycoccos); airelles rouges
+(Vaccinium vitis-idaea)”.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.97.00.00 -- Mélanges
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2008.99.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+20.09
+Jus de fruits (y compris les moûts de raisin et l’eau de noix de coco) ou de légumes,
+non fermentés, sans addition d’alcool, avec ou sans addition de sucre ou d'autres
+édulcorants.
+- Jus d'orange :
+-- Congelés :
+2009.11.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.11.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Non congelés, d‟une valeur Brix n‟excédant pas 20 :
+2009.12.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.12.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2009.19.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.19.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Jus de pamplemousse; jus de pomelo :
+-- D‟une valeur Brix n‟excédant pas 20 :
+2009.21.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.21.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2009.29.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.29.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Jus de tout autre agrume :
+-- D‟une valeur Brix n‟excédant pas 20 :

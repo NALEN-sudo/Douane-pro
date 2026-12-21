@@ -1,0 +1,168 @@
+26.02
+2602.00.00.00 Minerais de manganèse et leurs concentrés, y compris les minerais de
+manganèse ferrugineux et leurs concentrés d'une teneur en manganèse de 20 %
+ou plus en poids, sur produit sec.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.03
+2603.00.00.00 Minerais de cuivre et leurs concentrés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.04
+2604.00.00.00 Minerais de nickel et leurs concentrés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.05
+2605.00.00.00 Minerais de cobalt et leurs concentrés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.06
+2606.00.00.00 Minerais d'aluminium et leurs concentrés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.07
+2607.00.00.00 Minerais de plomb et leurs concentrés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.08
+2608.00.00.00 Minerais de zinc et leurs concentrés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.09
+2609.00.00.00 Minerais d'étain et leurs concentrés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.10
+2610.00.00.00 Minerais de chrome et leurs concentrés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.11
+2611.00.00.00 Minerais de tungstène et leurs concentrés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.12
+Minerais d'uranium ou de thorium et leurs concentrés.
+2612.10.00.00 - Minerais d'uranium et leurs concentrés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2612.20.00.00 - Minerais de thorium et leurs concentrés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.13 Minerais de molybdène et leurs concentrés.
+2613.10.00.00 - Grillés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2613.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.14
+2614.00.00.00 Minerais de titane et leurs concentrés.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+26.15 Minerais de niobium, de tantale, de vanadium ou de zirconium et leurs
+concentrés.

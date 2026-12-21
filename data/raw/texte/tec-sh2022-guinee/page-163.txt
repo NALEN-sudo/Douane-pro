@@ -1,0 +1,210 @@
+39.13 Polymères naturels (acide alginique, par exemple) et polymères naturels modifiés
+(protéines durcies, dérivés chimiques du caoutchouc naturel, par exemple), non
+dénommés ni compris ailleurs, sous formes primaires.
+3913.10.00.00 - Acide alginique, ses sels et ses esters
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3913.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.14
+3914.00.00.00 Echangeurs d'ions à base de polymères des n°s 39.01 à 39.13, sous formes
+primaires.
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+II.- DECHETS, ROGNURES ET DEBRIS;
+ DEMI-PRODUITS; OUVRAGES
+39.15 Déchets, rognures et débris de matières plastiques.
+3915.10.00.00 - De polymères de l'éthylène
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3915.20.00.00 - De polymères du styrène
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3915.30.00.00 - De polymères du chlorure de vinyle
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3915.90.00.00 - D'autres matières plastiques
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.16 Monofilaments dont la plus grande dimension de la coupe transversale excède
+1 mm (monofils), joncs, bâtons et profilés, même ouvrés en surface mais non
+autrement travaillés, en matières plastiques.
+3916.10.00.00 - En polymères de l'éthylène
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3916.20.00.00 - En polymères du chlorure de vinyle
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3916.90.00.00 - En autres matières plastiques
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.17 Tubes et tuyaux et leurs accessoires (joints, coudes, raccords, par exemple), en
+matières plastiques.
+3917.10.00.00 - Boyaux artificiels en protéines durcies ou en matières plastiques cellulosiques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Tubes et tuyaux rigides :
+-- En polymères de l'éthylène :
+3917.21.10.00 --- Pour canalisation d'eau
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3917.21.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- En polymères du propylène :
+3917.22.10.00 --- Pour canalisation d'eau
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3917.22.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- En polymères du chlorure de vinyle :
+3917.23.10.00 --- Pour canalisation d'eau
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3917.23.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- En autres matières plastiques :
+3917.29.10.00 --- Pour canalisation d'eau
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3917.29.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres tubes et tuyaux :
+3917.31.00.00 -- Tubes et tuyaux souples pouvant supporter au minimum une pression de
+27 6 MPa
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3917.32.00.00 -- Autres, non renforcés d'autres matières ni autrement associés à d'autres
+matières, sans accessoires
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%

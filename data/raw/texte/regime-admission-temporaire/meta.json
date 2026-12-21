@@ -1,0 +1,114 @@
+{
+ "source": "documents/official/regimes/regime-admission-temporaire.pdf",
+ "sha256": "6abb7f1322295e62d9bd5221d9675a639a4a76d67feb69fec5d08609031aa755",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 89.8,
+   "caracteres": 1613
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 92.8,
+   "caracteres": 2505
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 93.7,
+   "caracteres": 2082
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 92.5,
+   "caracteres": 2455
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 92.6,
+   "caracteres": 2528
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 93.1,
+   "caracteres": 2785
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 92.9,
+   "caracteres": 2114
+  },
+  {
+   "page": 8,
+   "methode": "ocr",
+   "confiance": 92.9,
+   "caracteres": 1980
+  },
+  {
+   "page": 9,
+   "methode": "ocr",
+   "confiance": 93.5,
+   "caracteres": 2549
+  },
+  {
+   "page": 10,
+   "methode": "ocr",
+   "confiance": 94.2,
+   "caracteres": 2610
+  },
+  {
+   "page": 11,
+   "methode": "ocr",
+   "confiance": 93.8,
+   "caracteres": 2162
+  },
+  {
+   "page": 12,
+   "methode": "ocr",
+   "confiance": 93.4,
+   "caracteres": 2546
+  },
+  {
+   "page": 13,
+   "methode": "ocr",
+   "confiance": 93.8,
+   "caracteres": 2245
+  },
+  {
+   "page": 14,
+   "methode": "ocr",
+   "confiance": 92.7,
+   "caracteres": 2176
+  },
+  {
+   "page": 15,
+   "methode": "ocr",
+   "confiance": 92.5,
+   "caracteres": 1785
+  },
+  {
+   "page": 16,
+   "methode": "ocr",
+   "confiance": 92.7,
+   "caracteres": 2307
+  },
+  {
+   "page": 17,
+   "methode": "ocr",
+   "confiance": 90.8,
+   "caracteres": 2453
+  },
+  {
+   "page": 18,
+   "methode": "ocr",
+   "confiance": 89.4,
+   "caracteres": 1684
+  }
+ ]
+}

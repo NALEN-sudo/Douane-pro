@@ -1,0 +1,211 @@
+48.05 Autres papiers et cartons, non couchés ni enduits, en rouleaux ou en feuilles,
+n'ayant pas subi d'ouvraison complémentaire ou de traitements autres que ceux
+stipulés dans la Note 3 du présent Chapitre.
+- Papier pour cannelure :
+4805.11.00.00 -- Papier mi-chimique pour cannelure
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4805.12.00.00 -- Papier paille pour cannelure
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4805.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Testliner (fibres récupérées) :
+4805.24.00.00 -- D'un poids au m² n'excédant pas 150 g
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4805.25.00.00 -- D'un poids au m² excédant 150 g
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4805.30.00.00 - Papier sulfite d'emballage
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4805.40.00.00 - Papier et carton filtre
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4805.50.00.00 - Papier et carton feutre, papier et carton laineux
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Autres :
+4805.91.00.00 -- D'un poids au m² n'excédant pas 150 g
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4805.92.00.00 -- D'un poids au m² excédant 150 g, mais inférieur à 225 g
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4805.93.00.00 -- D'un poids au m² égal ou supérieur à 225 g
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+48.06 Papiers et cartons sulfurisés, papiers ingraissables, papiers-calques et papier dit
+«cristal» et autres papiers calandrés transparents ou translucides, en rouleaux ou
+en feuilles.
+4806.10.00.00 - Papiers et cartons sulfurisés (parchemin végétal)
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4806.20.00.00 - Papiers ingraissables (greaseproof)
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4806.30.00.00 - Papiers-calques
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4806.40.00.00 - Papier dit «cristal» et autres papiers calandrés transparents ou translucides
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+48.07
+4807.00.00.00 Papiers et cartons assemblés à plat par collage, non couchés ni enduits à la
+surface ni imprégnés, même renforcés intérieurement, en rouleaux ou en feuilles.
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+48.08 Papiers et cartons ondulés (même avec recouvrement par collage), crêpés,
+plissés, gaufrés, estampés ou perforés, en rouleaux ou en feuilles, autres que les
+papiers des types décrits dans le libellé du n° 48.03.
+4808.10.00.00 - Papiers et cartons ondulés, même perforés
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4808.40.00.00 - Papiers Kraft, crêpés ou plissés, même gaufrés, estampés ou perforés
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4808.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+48.09 Papiers carbone, papiers dits «autocopiants» et autres papiers pour duplication
+ou reports (y compris les papiers couchés, enduits ou imprégnés pour stencils ou
+pour plaques offset), même imprimés, en rouleaux ou en feuilles.
+4809.20.00.00 - Papiers dits «autocopiants»
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4809.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50% 0,25%
+2%
+48.10 Papiers et cartons couchés au kaolin ou à d'autres substances inorganiques sur
+une ou sur les deux faces, avec ou sans liants, à l'exclusion de tout autre
+couchage ou enduction, même coloriés en surface, décorés en surface ou
+imprimés, en rouleaux ou en feuilles de forme carrée ou rectangulaire, de tout
+format.

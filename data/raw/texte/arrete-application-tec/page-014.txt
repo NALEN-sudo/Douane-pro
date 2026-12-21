@@ -1,0 +1,35 @@
+26 : |3209.90.10.00 | Autres vernis 20 20 |10 : |7
+27-09 | 3209.90.20.00 | Autres peintures 20 20 |10 7
+28 -!) | 3210.00.10.00 | Vernis 20 20 |10 7
+29: |3210.00.20.00 | peinture 20 20 |10 7
+30 ’ 3923.21..00.00 | Articles de Transport ou 20 20 | 15 10
++ d'Emballage en polymère de
+l’éthylène
+SL 3923.29.00.00 | Articles de Transport ou 20 2OMLS 10
+F d'Emballage en
+autres Matières plastiques
+32, |3924.10.00.00 | Vaisselles et autres articles pour | 20 207: 10 ÿ/
+le service de la table ou de la
+cuisine
+33 3924.90.10.00 | Cuvettes et seaux 20 20 |10 7
+34 -b | 4412.10.00.00 | Contreplaqués en bambou 20 20: | 10 7
+35 : | 4412.31,00.00 | Autres ayant au moins un pli 20 20-110"107
+extérieur en bois tropicaux
+36 ) | 4412.32.00.00 | Autres de conifères 20 20 |10 7
+37 .; |4412.39.00.00 | Autres 20 20: 1510 7
+38 à 4412.94.00.00 | Autres à âme panneautée, 20 20 |10 7
+lattée ou lamellée.
+39 { |4412.99.00.00 | Autres 202120 MORE
+40 S 7304.90.00.00 | Autres tubes, tuyaux 20 20 |10 7
+41 À |7317.00.10.00 | Clous et agrafes ondulées 20 20 |10 7
+42 : | 7317.0090.00 | Autres 20 20: | 10 7
+43 7606.12.10.00 | Tôles en aluminium ondulées 20 20 |10 7
+44 {\|7606.92.10.00 | Tôles ondulées en alliages 2052 2000087
+d'aluminium
+45 . |8716.80.21.00 | Brouettes 20 20m 10 7
+46 D | 9401.80.00.00 | Autres sièges 20 201 TS 10
+47 ,:, | 9403.70.90.00 | Autres meubles en matières 20 20: | 15 10
+plastiques
+48 + 9403.81.00.00 | Meubles en bambou ou en rotin | 20 20:10 7
+49 -) |9403.89.00.00 | Autres meubles 202 | 2004107
+

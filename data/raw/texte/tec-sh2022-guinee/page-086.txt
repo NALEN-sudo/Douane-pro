@@ -1,0 +1,81 @@
+2403.99.90.00 --- Autres
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+24.04
+Produits contenant du tabac, du tabac reconstitué, de la nicotine ou des succédanés
+de tabac ou de
+nicotine, destinés à une inhalation sans
+combustion; autres
+produits contenant de la
+nicotine, destinés à l’absorption de la nicotine dans le
+corps humain.
+-           Produits destinés à une inhalation sans    combustion :
+2404.11.00.00 --         Contenant du tabac ou du tabac reconstitué
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+2404.12.00.00 --         Autres, contenant de la nicotine
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+2404.19.00.00 --         Autres
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+-          Autres :
+2404.91.00.00 --         Pour une application orale
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+2404.92.00.00 --         Pour une application percutanée
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+2404.99.00.00 --         Autres
+3
+kg
+20
+2%
+35%
+18%
+0,50%
+0,25%
+2%
+_________________

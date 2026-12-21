@@ -1,0 +1,315 @@
+- Seiches et sépioles ;calmars et encornets :
+0307.42.00.00 -- Vivants, frais ou réfrigérés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.43.00.00 -- Congelés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.49.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Poulpes ou pieuvres (Octopus spp .) :
+0307.51.00.00 -- Vivants, frais ou réfrigérés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.52.00.00 --  Congelés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.59.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.60.00.00 - Escargots autres que de mer
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Clams, coques et arches (familles Arcidae, Arcticidae, Cardiidae, Donacidae,
+Hiatellidae,
+Mactridae,
+Mesodesmatidae,
+Myidae,
+Semelidae,
+Solecurtidae,
+Solenidae, Tridacnidae et  Veneridae ) :
+0307.71.00.00 -- Vivants, frais ou réfrigérés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.72.00.00 --  Congelés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.79.00.00 -- Autres
+3
+Kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Ormeaux (Haliotis spp .) et strombes (Strombus spp .) :
+0307.81.00.00 -- Ormeaux (Haliotis spp.) vivants, frais ou réfrigérés
+3
+Kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.82.00.00 --  Strombes (Strombus spp .) vivants, frais ou réfrigérés
+3
+Kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.83.00.00 --  Ormeaux (Haliotis spp .) congelés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.84.00.00 --  Strombes (Strombus spp .) congelés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.87.00.00 --  Autres ormeaux (Haliotis spp.)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.88.00.00 -- Autres strombes (Strombus spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+- Autres :
+0307.91.00.00 -- Vivants, frais ou réfrigérés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.92.00.00 --  Congelés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0307.99.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+03.08
+Invertébrés aquatiques autres que les crustacés et mollusques, vivants, frais, 
+réfrigérés, congelés, séchés, salés ou en saumure; invertébrés aquatiques autres que 
+les crustacés et mollusques, fumés, même cuits avant ou pendant le fumage .
+- Bêches-de-mer (Stichopus japonicus, Holothuroidea ) :
+0308.11.00.00 -- Vivantes, fraîches ou réfrigérées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0308.12.00.00 -- Congelées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0308.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Oursins (Strongylocentrotus spp., Paracentrotus lividus, Loxechinus albus,
+0308.21.00.00 -- Vivants, frais ou réfrigérés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0308.22.00.00 --  Congelés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0308.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0308.30.00.00 - Méduses (Rhopilema spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0308.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+03.09 Farines, poudres et agglomérés sous forme de pellets de poisson, crustacés, 
+mollusques et autres invertébrés aquatiques, propres à l’alimentation humaine.
+0309.10.00.00 -         De poisson
+2
+Kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+RTL
+PC
+DFE **
+AC
+TVA
+CA

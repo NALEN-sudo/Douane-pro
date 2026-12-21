@@ -1,0 +1,270 @@
+95.06 Articles et matériel pour la culture physique, la gymnastique, l'athlétisme, les
+autres sports (y compris le tennis de table) ou les jeux de plein air, non
+dénommés ni compris ailleurs dans le présent Chapitre; piscines et pataugeoires.
+- Skis de neige et autre matériel pour la pratique du ski de neige :
+9506.11.00.00 -- Skis
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.12.00.00 -- Fixations pour skis
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Skis nautiques, aquaplanes, planches à voile et autre matériel pour la pratique
+des sports nautiques :
+9506.21.00.00 -- Planches à voile
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.29.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Clubs de golf et autre matériel pour le golf :
+9506.31.00.00 -- Clubs complets
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.32.00.00 -- Balles
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.39.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.40.00.00 - Articles et matériel pour le tennis de table
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Raquettes de tennis, de badminton ou similaires, même non cordées :
+9506.51.00.00 -- Raquettes de tennis, même non cordées
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.59.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Ballons et balles, autres que les balles de golf ou de tennis de table :
+9506.61.00.00 -- Balles de tennis
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.62.00.00 -- Gonflables
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.69.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.70.00.00 - Patins à glace et patins à roulettes, y compris les chaussures auxquelles sont
+fixés des patins
+3
+2u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+9506.91.00.00 -- Articles et matériel pour la culture physique, la gymnastique ou l'athlétisme
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9506.99.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+95.07 Cannes à pêche, hameçons et autres articles pour la pêche à la ligne; épuisettes
+pour tous usages; leurres (autres que ceux des n°s 92.08 ou 97.05) et articles de
+chasse similaires.
+9507.10.00.00 - Cannes à pêche
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+9507.20.00.00 - Hameçons, même montés sur avançons
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+9507.30.00.00 - Moulinets pour la pêche
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+9507.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+95.08
+Cirques ambulants et ménageries ambulantes;
+manèges pour parcs de loisirs et
+attractions de parcs aquatiques; attractions foraines, y compris les stands de tir;
+théâtres ambulants.
+9508.10.00.00 - Cirques ambulants et ménageries ambulantes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-   Manèges pour parcs de loisirs et attractions de  parcs aquatiques :
+9508.21.00.00 --         Montagnes russes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9508.22.00.00 --         Carrousels, balançoires et manèges
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9508.23.00.00 --         Autos tamponneuses
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

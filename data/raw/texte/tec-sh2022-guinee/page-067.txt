@@ -1,0 +1,186 @@
+1.-
+a)les sucreries contenant du cacao (n° 18.06);
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+17.01 Sucres de canne ou de betterave et saccharose chimiquement pur, à l'état solide.
+- Sucres bruts sans addition d'aromatisants ou de colorants :
+1701.12.00.00 -- De betterave
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1701.13.00.00 -- Sucre de canne mentionné dans la Note 2 de sous-positions du présent
+Chapitre
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres sucres de canne :
+1701.14.10.00 --- Destinés à l‟industrie de raffinerie du sucre
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1701.14.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+-- Additionnés d'aromatisants ou de colorants :
+1701.91.10.00 --- En poudre, en granulés ou cristallisés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1701.91.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+1701.99.10.00 --- En poudre, en granulés ou cristallisés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1701.99.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+17.02 Autres sucres, y compris le lactose, le maltose, le glucose et le fructose
+(lévulose) chimiquement purs, à l'état solide; sirops de sucres sans addition
+d'aromatisants ou de colorants; succédanés du miel, même mélangés de miel
+naturel; sucres et mélasses caramélisés.
+- Lactose et sirop de lactose :
+1702.11.00.00 -- Contenant en poids 99 % ou plus de lactose, exprimé en lactose anhydre
+calculé sur matière sèche
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1702.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1702.20.00.00 - Sucre et sirop d'érable
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1702.30.00.00 - Glucose et sirop de glucose, ne contenant pas de fructose ou contenant en
+poids à l'état sec moins de 20 % de fructose
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1702.40.00.00 - Glucose et sirop de glucose, contenant en poids à l'état sec de 20 % inclus à
+50 % exclus de fructose, à l'exception du sucre inverti (ou interverti)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1702.50.00.00 - Fructose chimiquement pur
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+RTL
+DFE **
+CA
+AC
+TVA
+b)les sucres chimiquement purs (autres que le saccharose, le lactose, le maltose, le glucose et le fructose (lévulose)) et les autres produits du n° 29.40;
+c)les médicaments et autres produits du Chapitre 30.
+ ENTREE
+PC
+DD
+Chapitre 17
+Au sens des n°s 1701.12, 1701.13 et 1701.14, on entend par sucre brut le sucre contenant en poids, à l'état sec, un pourcentage de saccharose correspondant à une 
+lecture au polarimètre inférieure à 99,5°.
+Le n° 1701.13 couvre uniquement le sucre de canne, obtenu sans centrifugation, contenant en poids, à l'état sec, un pourcentage de saccharose correspondant à une 
+lecture au polarimètre égale ou supérieure à 69° mais inférieure à 93°.  Le produit ne présente que des microcristaux naturels xénomorphes, invisibles à l‟œil nu, 
+entourés de résidus de mélasse et autres composants du sucre de canne.
+Note.
+Le présent Chapitre ne comprend pas :
+Notes de sous-positions.
+Sucres et sucreries
+ Cat.
+Us
+DROITS ET TAXES

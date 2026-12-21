@@ -1,0 +1,219 @@
+3809.91.00.00 -- Des types utilisés dans l'industrie textile ou dans les industries similaires
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3809.92.00.00 -- Des types utilisés dans l'industrie du papier ou dans les industries similaires
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3809.93.00.00 -- Des types utilisés dans l'industrie du cuir ou dans les industries similaires
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.10 Préparations pour le décapage des métaux; flux à souder ou à braser et autres
+préparations auxiliaires pour le soudage ou le brasage des métaux; pâtes et
+poudres à souder ou à braser composées de métal et d'autres produits;
+préparations des types utilisés pour l'enrobage ou le fourrage des électrodes ou
+des baguettes de soudage.
+3810.10.00.00 - Préparations pour le décapage des métaux; pâtes et poudres à souder ou à
+braser composées de métal et d'autres produits
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3810.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.11 Préparations
+antidétonantes,
+inhibiteurs
+d'oxydation,
+additifs
+peptisants,
+améliorants de viscosité, additifs anti-corrosifs et autres additifs préparés, pour
+huiles minérales (y compris l'essence) ou pour autres liquides utilisés aux mêmes
+fins que les huiles minérales.
+- Préparations antidétonantes :
+3811.11.00.00 -- A base de composés du plomb
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3811.19.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Additifs pour huiles lubrifiantes :
+3811.21.00.00 -- Contenant des huiles de pétrole ou de minéraux bitumineux
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3811.29.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3811.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.12 Préparations dites «accélérateurs de vulcanisation»; plastifiants composites pour
+caoutchouc
+ou
+matières
+plastiques,
+non
+dénommés
+ni
+compris
+ailleurs;
+préparations antioxydantes et autres stabilisateurs composites pour caoutchouc
+ou matières plastiques.
+3812.10.00.00 - Préparations dites «accélérateurs de vulcanisation»
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3812.20.00.00 - Plastifiants composites pour caoutchouc ou matières plastiques
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Préparations antioxydantes et autres stabilisateurs composites pour caoutchouc
+ou matières plastiques :
+3812.31.00.00 -- Mélanges d‟oligomères de 2,2,4-trimethyl-1,2-dihydroquinoline (TMQ)
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3812.39.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.13 Compositions et charges pour appareils extincteurs; grenades et bombes
+extinctrices.
+3813.00.10.00 - Contenant du bromochlorodifluorométhane, du bromotrifluo-rométhane ou des
+dibromotétrafluoroéthanes
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3813.00.20.00 - Contenant des hydrobromofluorocarbures du méthane, de l'éthane ou du
+propane (HBFC)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3813.00.30.00 - Contenant des hydrochlorofluorocarbures du méthane, de l'éthane ou du
+propane (HCFC)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3813.00.40.00 - Contenant du bromochlorométhane
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3813.00.90.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.14 Solvants et diluants organiques composites, non dénommés ni compris ailleurs;
+préparations conçues pour enlever les peintures ou les vernis.
+3814.00.10.00 - Contenant des chlorofluorocarbures du méthane, de l'éthane ou du propane
+(CFC), même contenant des hydrochlorofluorocarbures (HCFC)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%

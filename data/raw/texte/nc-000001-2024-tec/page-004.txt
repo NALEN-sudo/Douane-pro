@@ -1,0 +1,53 @@
+ANNEXE N° 3 : Liste B
+Liste des produits passibles de TAI
+
+N° | Code tarifaire Libellé DD DD TAI
+TEC TN 2024
+| 1 |2710.12.50.00 Essence d'auto Ordinaire 10 | 20 10
+2 |2710.19.12.00 | Pétrole lampant 5 20 15
+3 |2710.19.19.00 | Autres{Huiles moyennes ) 10 20 10
+4 |2710.19.21.00 | Gas-oil 10 20 10
+5 |2710.19.32.00 | Huiles lubrifiantes pour frein hydraulique 10 20 | 10
+| 6 |2710.1 9.33.00 | Graisse 10 20 10
+|_7 |2710.19.39.00 Huile de moteur à deux temps 10 20 10
+8 |[2710.19.39.00 | Autres huiles lubrifiantes 10 20 10
+9 |2710.20.00.00 | Huiles de pétrole ou de minéraux bitumeux 10 20 10
+et préparations non dénommées ni
+comprises ailleurs …
+10 | 2710.91.00.00 | Déchets d'huiles. 10 20 10
+11 | 2710.99.00.00 | Autres déchets d'huiles 10 | 20 10
+
+ANNEXE N° 4 :LISTE C
+LISTE DES PRODUITS PASSIBLES DE TCP
+
+DD DD TauxTEC
+TÈC T.N 2024
+
+N° | Nomenclature Désignation du produit
+1] |1101.00.00.00 | Farine de froment(Blé) ou de méteil 20 20 10
+2 |2009.69.90.00 | Autres 20 20 10
+_S5 3204.90.00.00 | Autres (colorants) 5 D 10
+4 | 3208.20.10.00 | --Vernis (A base de polymères acryliques ou 20 20 10
+vinyliques)
+5 |3210.00.90.00 | - Autres : 20 20.1]. 00
+68 |3214.10.10.00 | --Mastic de Vitrier, ciment de résine et autres 10 10 10
+7 |[3214.10.20.00 | --Enduits utilisés en peinture 10 | 10 10
+8g | 321490.00.00 | -Autres mastics 10 10 10
+|_9 3814.00.90.00 | -Autres (diluants) 10 10 10
+10 | 3917.21.10.00 | ---Pour canalisation d'eau 20 20 10
+11 [3917.21.90.00 | --Autres (Tubes ef Tuyaux rigides en polymères 20 20 10
+de l'éthylène)
+12 | 3917.22.10.00 | ---Pour canalisation d'eau 20 20 10
+13 | 3917.22.90.00 | -—-Autres (Tubes et tuyaux en polymères de 20 20 10
+propylène)
+14 | 3917.23.10.00 | —- Pour canalisation d'eau 20 20 10
+15 | 3917.23.90.00 | ---Autres (tubes et tuyaux en polychlorovinyl 20 20 10
+PVC) |
+16 | 3917.29.10.00 | --- Pour canalisation d'eau 20 20 10
+170) 3917.29.90.00 | --- AUîres 20 20 10
+18 | 3917.31.00.00 | - Aulres fubes et tuyaux en polypropylène 20 20 10
+Résine (PPR)
+19 | 3917.32.00.00 | -— Auires, non renforcés d'autres matières ni
+Page 8/10
+
+AN

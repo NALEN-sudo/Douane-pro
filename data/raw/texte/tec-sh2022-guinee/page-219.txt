@@ -1,0 +1,79 @@
+- Autres :
+5308.90.10.00 -- Fils de sisal ou d'autres fibres végétales du genre agaves
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5308.90.90.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+53.09 Tissus de lin.
+- Contenant au moins 85 % en poids de lin :
+5309.11.00.00 -- Ecrus ou blanchis
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5309.19.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Contenant moins de 85 % en poids de lin :
+5309.21.00.00 -- Ecrus ou blanchis
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5309.29.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+53.10 Tissus de jute ou d'autres fibres textiles libériennes du n° 53.03.
+5310.10.00.00 - Ecrus
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5310.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+53.11
+5311.00.00.00 Tissus d'autres fibres textiles végétales; tissus de fils de papier.
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+_________________

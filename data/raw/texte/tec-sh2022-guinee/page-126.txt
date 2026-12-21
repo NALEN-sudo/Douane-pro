@@ -1,0 +1,169 @@
+2939.59.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Alcaloïdes de l'ergot de seigle et leurs dérivés; sels de ces produits :
+2939.61.00.00 -- Ergométrine (DCI) et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2939.62.00.00 -- Ergotamine (DCI) et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2939.63.00.00 -- Acide lysergique et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2939.69.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, d‟origine végétale :
+2939.72.00.00 -- Cocaïne, ecgonine; sels, esters et autres dérivés de ces produits
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2939.79.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2939.80.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+XIII.- AUTRES COMPOSES ORGANIQUES
+29.40
+2940.00.00.00 Sucres chimiquement purs, à l‟exception du saccharose, du lactose, du maltose,
+du glucose et du fructose (lévulose); éthers, acétals et esters de sucres et leurs
+sels, autres que les produits des n°s 29.37, 29.38 et 29.39.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.41 Antibiotiques.
+2941.10.00.00 - Pénicillines et leurs dérivés, à structure d'acide pénicillanique; sels de ces
+produits
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+2941.20.00.00 - Streptomycines et leurs dérivés; sels de ces produits
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+2941.30.00.00 - Tétracyclines et leurs dérivés; sels de ces produits
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+2941.40.00.00 - Chloramphénicol et ses dérivés; sels de ces produits
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+2941.50.00.00 - Erythromycine et ses dérivés; sels de ces produits
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+2941.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+29.42
+2942.00.00.00 Autres composés organiques.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

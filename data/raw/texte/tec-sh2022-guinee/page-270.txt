@@ -1,0 +1,197 @@
+6903.10.00.00 - Contenant en poids plus de 50 % de carbone    libre
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6903.20.00.00 - Contenant en poids plus de 50 % d'alumine (A12O3) ou d'un mélange ou
+combinaison d'alumine et de silice (SiO2)
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6903.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+II.- AUTRES PRODUITS CERAMIQUES
+69.04 Briques de construction, hourdis, cache-poutrelles et articles similaires, en
+céramique.
+6904.10.00.00 - Briques de construction
+3
+1000u 20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6904.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+69.05 Tuiles, éléments de cheminée, conduits de fumée, ornements architectoniques,
+en céramique, et autres poteries de bâtiment.
+6905.10.00.00 - Tuiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6905.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+69.06
+6906.00.00.00 Tuyaux, gouttières et accessoires de tuyauterie, en céramique.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+69.07 Carreaux et dalles de pavement ou de revêtement, en céramique; cubes, dés et
+articles similaires pour mosaïques, en céramique, même sur un support; pièces
+de finition, en céramique. 
+- Carreaux et dalles de pavement ou de revêtement, autres que ceux des n°s
+6907.30 et 6907.40 :
+6907.21.00.00 -- D‟un coefficient d‟absorption d‟eau en poids inférieur ou égal à 0,5 %
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6907.22.00.00 -- D‟un coefficient d‟absorption d‟eau en poids supérieur à 0,5% mais inférieur ou
+égal à 10 %
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6907.23.00.00 -- D‟un coefficient d‟absorption d‟eau en poids supérieur à 10 %
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6907.30.00.00 - Cubes, dés et articles similaires pour mosaïques, autres que ceux du n°
+6907.40
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6907.40.00.00 - Pièces de finition
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+[69.08]
+69.09 Appareils et articles pour usages chimiques ou autres usages techniques, en
+céramique; auges, bacs et récipients similaires pour l'économie rurale, en
+céramique; cruchons et récipients similaires de transport ou d'emballage, en
+céramique.
+- Appareils et articles pour usages chimiques ou autres usages techniques :
+6909.11.00.00 -- En porcelaine
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6909.12.00.00 -- Articles ayant une dureté équivalente à 9 ou davantage sur l'échelle de Mohs
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6909.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6909.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+69.10 Eviers, lavabos, colonnes de lavabos, baignoires, bidets, cuvettes d'aisance,
+réservoirs de chasse, urinoirs et appareils fixes similaires pour usages sanitaires,
+en céramique
+6910.10.00.00 - En porcelaine
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6910.90.00.00 - Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

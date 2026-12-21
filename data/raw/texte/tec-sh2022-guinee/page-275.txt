@@ -1,0 +1,231 @@
+70.15 Verres d'horlogerie et verres analogues, verres de lunetterie commune ou
+médicale, bombés, cintrés, creusés ou similaires, non travaillés optiquement;
+sphères (boules) creuses et leurs segments, en verre, pour la fabrication de ces
+verres.
+7015.10.00.00 - Verres de lunetterie médicale
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+7015.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.16 Pavés, dalles, briques, carreaux, tuiles et autres articles, en verre pressé ou
+moulé, même armé, pour le bâtiment ou la construction; cubes, dés et autre
+verrerie, même sur support, pour mosaïques ou décorations similaires; verres
+assemblés en vitraux; verre dit «multicellulaire» ou verre «mousse» en blocs,
+panneaux, plaques, coquilles ou formes similaires.
+7016.10.00.00 - Cubes, dés et autre verrerie, même sur support, pour mosaïques ou
+décorations similaires
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7016.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.17 Verrerie de laboratoire, d'hygiène ou de pharmacie, même graduée ou jaugée.
+7017.10.00.00 - En quartz ou en autre silice fondus
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+7017.20.00.00 - En autre verre d'un coefficient de dilatation linéaire n'excédant pas 5 x 10-6 par
+Kelvin entre 0 °C et 300 °C
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+7017.90.00.00 - Autre
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.18 Perles de verre, imitations de perles fines ou de culture, imitations de pierres
+gemmes et articles similaires de verroterie, et leurs ouvrages autres que la
+bijouterie de fantaisie; yeux en verre autres que de prothèse; statuettes et autres
+objets d'ornementation, en verre travaillé au chalumeau (verre filé), autres que la
+bijouterie de fantaisie; microsphères de verre d'un diamètre n'excédant pas
+1 mm.
+7018.10.00.00 - Perles de verre, imitations de perles fines ou de culture, imitations de pierres
+gemmes et articles similaires de verroterie
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7018.20.00.00 - Microsphères de verre d'un diamètre n'excédant pas 1 mm
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7018.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.19 Fibres de verre (y compris la laine de verre) et
+ouvrages en ces matières (fils,
+stratifils (rovings), tissus, par exemple). 
+- Mèches, stratifils (rovings), fils coupés ou non et mats en ces matières :
+7019.11.00.00 -- Fils coupés (chopped strands), d'une longueur n'excédant pas 50 mm
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.12.00.00 -- Stratifils (rovings)
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.13.00.00 --        Autres fils, mèches
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.14.00.00 --        Mats liés mécaniquement
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.15.00.00 --        Mats liés chimiquement
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.19.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-         Etoffes liées mécaniquement :
+7019.61.00.00 --       Tissus de stratifils (rovings) à maille fermée
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.62.00.00 --       Autres étoffes de stratifils (rovings) à maille   fermée
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.63.00.00 --       Tissus de fils à maille fermée, à armure toile non enduits ni stratifiés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.64.00.00 --       Tissus de fils à maille fermée, à armure toile, enduits ou stratifiés
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.65.00.00 --       Tissus à maille ouverte d'une largeur n'excédant pas 30 cm
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.66.00.00 --        Tissus à maille ouverte d'une largeur excédant   30 cm
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7019.69.00.00 --        Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

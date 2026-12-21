@@ -1,0 +1,227 @@
+7305.12.00.00 -- Soudés longitudinalement, autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7305.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7305.20.00.00 - Tubes et tuyaux de cuvelage des types utilisés pour l'extraction du pétrole ou du
+gaz
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres, soudés :
+-- Soudés longitudinalement :
+7305.31.10.00 --- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7305.31.90.00 --- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+-- Autres :
+7305.39.10.00 --- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7305.39.90.00 --- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+7305.90.10.00 -- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7305.90.90.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+73.06 Autres tubes, tuyaux et profilés creux (soudés, rivés, agrafés ou à bords
+simplement rapprochés, par exemple), en fer ou en acier.
+- Tubes et tuyaux des types utilisés pour oléoducs ou gazoducs :
+7306.11.00.00 -- Soudés, en aciers inoxydables
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7306.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Tubes et tuyaux de cuvelage ou de production des types utilisés pour
+l'extraction du pétrole ou du gaz :
+7306.21.00.00 -- Soudés, en aciers inoxydables
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7306.29.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres, soudés, de section circulaire, en fer ou en aciers non alliés :
+7306.30.10.00 -- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7306.30.90.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres, soudés, de section circulaire, en aciers inoxydables :
+7306.40.10.00 -- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7306.40.90.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres, soudés, de section circulaire, en autres aciers alliés :
+7306.50.10.00 -- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7306.50.90.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres, soudés, de section non circulaire :
+7306.61.00.00 -- De section carrée ou rectangulaire
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+7306.69.00.00 -- De section non circulaire, autre que carrée ou rectangulaire
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+7306.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+73.07 Accessoires de tuyauterie (raccords, coudes, manchons, par exemple), en fonte,
+fer ou acier.
+- Moulés :
+-- En fonte non malléable :
+7307.11.10.00 --- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7307.11.90.00 --- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+7307.19.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres, en aciers inoxydables :
+7307.21.00.00 -- Brides
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%

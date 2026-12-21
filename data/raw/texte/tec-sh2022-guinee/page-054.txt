@@ -1,0 +1,206 @@
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+1106.20.91.00 --- Farine de taro
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1106.20.99.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Des produits du Chapitre 8 :
+1106.30.10.00 -- Farine de banane plantain
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1106.30.90.00 --Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+11.07 Malt, même torréfié.
+1107.10.00.00 - Non torréfié
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1107.20.00.00 - Torréfié
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+11.08 Amidons et fécules; inuline.
+- Amidons et fécules :
+-- Amidon de froment (blé) :
+1108.11.10.00 --- Du type destiné exclusivment à l'industrie pharmaceutique
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1108.11.90.00 --- Autres:
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Amidon de maïs :
+1108.12.10.00 --- Du type destiné exclusivment à l'industrie pharmaceutique
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1108.12.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Fécule de pommes de terre :
+1108.13.10.00 --- Du type destiné exclusivment à l'industrie pharmaceutique
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1108.13.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Fécule de manioc (cassave) :
+1108.14.10.00 --- Du type destiné exclusivment à l'industrie pharmaceutique
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1108.14.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres amidons et fécules :
+1108.19.10.00 --- Des types destinés exclusivment à l'industrie pharmaceutique
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1108.19.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1108.20.00.00 - Inuline
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+11.09
+1109.00.00.00 Gluten de froment (blé), même à l'état sec.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ Cat.
+_________________
+TVA
+PC
+DD
+Us
+ ENTREE
+CA
+DROITS ET TAXES
+DFE **
+RTL
+AC

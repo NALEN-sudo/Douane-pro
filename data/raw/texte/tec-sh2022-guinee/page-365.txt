@@ -1,0 +1,231 @@
+8539.49.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Sources lumineuses à diodes émettrices de lumière (LED) :
+8539.51.00.00 --       Modules à diodes émettrices de lumière  (LED)
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8539.52.00.00 --        Lampes et tubes à diodes émettrices de lumière (LED)
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8539.90.00.00 - Parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.40 Lampes, tubes et valves électroniques à cathode chaude, à cathode froide ou à
+photocathode (lampes, tubes et valves à vide, à vapeur ou à gaz, tubes
+redresseurs à vapeur de mercure, tubes cathodiques, tubes et valves pour
+caméras de télévision, par exemple), autres que ceux du n° 85.39.
+- Tubes cathodiques pour récepteurs de télévision, y compris les tubes pour
+moniteurs vidéo :
+8540.11.00.00 -- En couleurs
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8540.12.00.00 -- En monochromes
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8540.20.00.00 - Tubes pour caméras de télévision; tubes convertisseurs ou intensificateurs
+d'images; autres tubes à photocathode
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8540.40.00.00 - Tubes de visualisation des données graphiques en monochromes; tubes de
+visualisation des données graphiques, en couleurs avec un écran phosphorique
+d'espacement à points inférieur à 0,4 mm
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8540.60.00.00 - Autres tubes cathodiques
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Tubes
+pour
+hyperfréquences
+(magnétrons,
+klystrons,
+tubes
+à
+ondes
+progressives, carcinotrons, par exemple), à l'exclusion des tubes commandés par 
+grille :
+8540.71.00.00 -- Magnétrons
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8540.79.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres lampes, tubes et valves :
+8540.81.00.00 -- Tubes de réception ou d'amplification
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8540.89.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8540.91.00.00 -- De tubes cathodiques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8540.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.41
+Dispositifs à semi-conducteur (par exemple, diodes, transistors, transducteurs à
+semi-conducteur); dispositifs photosensibles à semi-conducteur, y compris les
+cellules photovoltaïques même assemblées en modules ou constituées en panneaux;
+diodes émettrices de lumière (LED), même assemblées avec d’autres diodes
+émettrices de lumière (LED); cristaux piézo-électriques montés.
+8541.10.00.00 - Diodes, autres que les photodiodes et les diodes émettrices de lumière (LED)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Transistors, autres que les photo-transistors :
+8541.21.00.00 -- A pouvoir de dissipation inférieur à 1 W
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8541.29.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8541.30.00.00 - Thyristors, diacs et triacs, autres que les dispositifs photosensibles
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Dispositifs
+photosensibles
+à
+semi-conducteur,
+y
+compris
+les
+cellules
+photovoltaïques même assemblées en modules ou constituées en panneaux;
+diodes émettrices de lumière (LED) :

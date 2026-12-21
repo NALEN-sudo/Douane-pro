@@ -1,0 +1,309 @@
+2922.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2922.50.00.00 - Amino-alcools-phénols, amino-acides-phénols et autres composés aminés à 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.23 Sels
+et
+hydroxydes
+d'ammonium
+quaternaires;
+lécithines
+et
+autres
+2923.10.00.00 - Choline et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2923.20.00.00 - Lécithines et autres phosphoaminolipides
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2923.30.00.00 - Sulfonate de perfluorooctane de tétraéthylammonium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2923.40.00.00 - Sulfonate de perfluorooctane de didécyldiméthylammonium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2923.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.24 Composés à fonction carboxyamide; composés à fonction amide de l'acide
+- Amides (y compris les carbamates) acycliques et leurs dérivés; sels de ces
+2924.11.00.00 -- Méprobamate (DCI)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2924.12.00.00 -- Fluoroacétamide (ISO), monocrotophos (ISO) et phosphamidon (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2924.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Amides (y compris les carbamates) cycliques et leurs dérivés; sels de ces
+2924.21.00.00 -- Uréines et leurs dérivés; sels de ces produits
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2924.23.00.00 -- Acide 2-acétamidobenzoïque (acide N-acétylanthranilique) et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2924.24.00.00 -- Ethinamate (DCI)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2924.25.00.00 -- Alachlor (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2924.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.25 Composés à fonction carboxyimide (y compris la saccharine et ses sels) ou à
+fonction imine.
+- Imides et leurs dérivés; sels de ces produits :
+2925.11.00.00 -- Saccharine et ses sels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2925.12.00.00 -- Glutéthimide (DCI)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2925.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Imines et leurs dérivés; sels de ces produits :
+2925.21.00.00 -- Chlordiméforme (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2925.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.26 Composés à fonction nitrile.
+2926.10.00.00 - Acrylonitrile
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2926.20.00.00 - 1-Cyanoguanidine (dicyandiamide)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2926.30.00.00 - Fenproporex (DCI) et ses sels; méthadone (DCI) intermédiaire (4-cyano-2- 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2926.40.00.00 - alpha-Phenylacétoacétonitrile
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2926.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.27
+2927.00.00.00 Composés diazoïques, azoïques ou azoxyques.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.28
+2928.00.00.00 Dérivés organiques de l'hydrazine ou de l'hydroxylamine.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.29 Composés à autres fonctions azotées.
+2929.10.00.00 - Isocyanates
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2929.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+X.- COMPOSES ORGANO-INORGANIQUES,
+ COMPOSES HETEROCYCLIQUES,

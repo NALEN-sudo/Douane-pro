@@ -1,0 +1,212 @@
+8805.10.00.00 - Appareils et dispositifs pour le lancement de véhicules aériens et leurs parties;
+appareils et dispositifs pour l'appontage de véhicules aériens et appareils et
+dispositifs similaires, et leurs parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Appareils au sol d'entraînement au vol et leurs parties :
+8805.21.00.00 -- Simulateurs de combat aérien et leurs parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8805.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+88.06 Véhicules aériens sans pilote.
+8806.10.00.00 -        Conçus pour le transport de passagers
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-        Autres, conçus uniquement pour être téléguidés :
+8806.21.00.00 --       D’un poids maximal au décollage n’excédant pas 250 g
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8806.22.00.00 --       D’un poids maximal au décollage excédant  250 g mais n’excédant pas 7 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8806.23.00.00 --       D’un poids maximal au décollage excédant 7  kg mais n’excédant pas 25 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8806.24.00.00 --       D’un poids maximal au décollage excédant  25 kg mais n’excédant pas 150 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8806.29.00.00 --       Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-         Autres :
+8806.91.00.00 --       D’un poids maximal au décollage n’excédant  pas 250 g
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8806.92.00.00 --       D’un poids maximal au décollage excédant  250 g mais n’excédant pas 7 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8806.93.00.00 --       D’un poids maximal au décollage excédant 7  kg mais n’excédant pas 25 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8806.94.00.00 --       D’un poids maximal au décollage excédant 25 kg mais n’excédant pas 150 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8806.99.00.00 --       Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+88.07 Parties des appareils des n°s 88.01, 88.02 ou 88.06.
+8807.10.00.00 -          Hélices et rotors, et leurs parties 
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8807.20.00.00 -          Trains d'atterrissage et leurs parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8807.30.00.00 -          Autres parties d'avions, d'hélicoptères ou de   véhicules aériens sans pilote 
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8807.90.00.00 -          Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+89.01 Paquebots, bateaux de croisières, transbordeurs, cargos, péniches et bateaux
+similaires pour le transport de personnes ou de marchandises.
+DFE **
+Navigation maritime ou fluviale
+PC
+CA
+ Cat.
+_________________
+RTL
+DD
+Chapitre 89
+_________________
+                Note.
+TVA
+AC
+Us
+DROITS ET TAXES
+ ENTREE
+Les bateaux incomplets ou non finis et les coques de bateaux même présentés à l'état démonté ou non monté, ainsi que les bateaux complets démontés ou non 
+montés, sont classés, en cas de doute sur l'espèce des bateaux auxquels ils se rapportent, sous le n° 89.06.

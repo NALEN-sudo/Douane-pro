@@ -1,0 +1,336 @@
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+I.- HYDROCARBURES ET LEURS DERIVES
+HALOGENES, SULFONES, NITRES OU NITROSES
+29.01 Hydrocarbures acycliques.
+2901.10.00.00 - Saturés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Non saturés :
+2901.21.00.00 -- Ethylène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2901.22.00.00 -- Propène (propylène)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2901.23.00.00 -- Butène (butylène) et ses isomères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2901.24.00.00 -- Buta-1,3-diène et isoprène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2901.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.02 Hydrocarbures cycliques.
+- Cyclaniques, cycléniques ou cycloterpéniques :
+2902.11.00.00 -- Cyclohexane
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2902.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2902.20.00.00 - Benzène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2902.30.00.00 - Toluène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Xylènes :
+2902.41.00.00 -- o -Xylène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2902.42.00.00 -- m -Xylène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2902.43.00.00 -- p -Xylène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2902.44.00.00 -- Isomères du xylène en mélange
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2902.50.00.00 - Styrène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2902.60.00.00 - Ethylbenzène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2902.70.00.00 - Cumène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2902.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.03 Dérivés halogénés des hydrocarbures.
+- Dérivés chlorés saturés des hydrocarbures acycliques :
+2903.11.00.00 -- Chlorométhane (chlorure de méthyle) et chloroéthane (chlorure d'éthyle)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.12.00.00 -- Dichlorométhane (chlorure de méthylène)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.13.00.00 -- Chloroforme (trichlorométhane)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.14.00.00 -- Tétrachlorure de carbone
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.15.00.00 -- Dichlorure d‟éthylène (ISO) (1,2-dichloroéthane)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2903.19.10.00 --- 1,1,1-Trichloroéthane (méthyle chloroforme)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.19.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Dérivés chlorés non saturés des hydrocarbures acycliques :
+2903.21.00.00 -- Chlorure de vinyle (chloroéthylène)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.22.00.00 -- Trichloroéthylène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.23.00.00 -- Tétrachloroéthylène (perchloroéthylène)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-  Dérivés fluorés saturés des hydrocarbures  acycliques :
+2903.41.00.00 --       Trifluorométhane (HFC-23)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2903.42.00.00 --       Difluorométhane (HFC-32)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+PC
+CA
+Us
+DD
+ ENTREE
+DFE **
+TVA
+RTL
+AC
+ Cat.

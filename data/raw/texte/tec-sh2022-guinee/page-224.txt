@@ -1,0 +1,180 @@
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+55.01 Câbles de filaments synthétiques.
+- De nylon ou d'autres polyamides
+5501.11.00.00 --       D’aramides
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5501.19.00.00 --       Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5501.20.00.00 - De polyesters
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5501.30.00.00 - Acryliques ou modacryliques
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5501.40.00.00 - De polypropylène
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5501.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+55.02 Câbles de filaments artificiels.
+5502.10.00.00 - D‟acétate de cellulose
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5502.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+55.03 Fibres
+synthétiques
+discontinues,
+non
+cardées
+ni
+peignées
+ni
+autrement
+transformées pour la filature.
+- De nylon ou d'autres polyamides :
+5503.11.00.00 -- D'aramides
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5503.19.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5503.20.00.00 - De polyesters
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5503.30.00.00 - Acryliques ou modacryliques
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5503.40.00.00 - De polypropylène
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5503.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+55.04 Fibres
+artificielles
+discontinues,
+non
+cardées
+ni
+peignées
+ni
+autrement
+transformées pour la filature.
+5504.10.00.00 - De rayonne viscose
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5504.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+RTL
+b) torsion du câble inférieure à 5 tours par mètre;
+DD
+DROITS ET TAXES
+DFE **
+AC
+Au sens des n°s 55.01 et 55.02, on entend par câbles de filaments synthétiques ou artificiels , les câbles constitués par un ensemble de filaments parallèles, de 
+longueur uniforme et égale à celle des câbles et satisfaisant aux conditions suivantes :
+a) longueur du câble excédant 2 m;
+d) câbles de filaments synthétiques seulement : les câbles doivent avoir été étirés et, de ce fait, ne pas pouvoir être allongés de plus de 100 % de leur longueur;
+ ENTREE
+TVA
+e) titre total du câble excédant 20.000 décitex .
+ Les câbles d'une longueur n'excédant pas 2 m relèvent des n°s 55.03 ou 55.04.
+PC
+_________________
+ Cat.
+Us
+CA
+Note.
+Fibres synthétiques ou artificielles discontinues
+Chapitre 55
+c) titre unitaire des filaments inférieur à 67 décitex ;

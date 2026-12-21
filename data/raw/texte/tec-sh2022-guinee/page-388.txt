@@ -1,0 +1,191 @@
+7.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+90.01 Fibres optiques et faisceaux de fibres optiques; câbles de fibres optiques autres
+que ceux du n° 85.44; matières polarisantes en feuilles ou en plaques; lentilles (y
+compris les verres de contact), prismes, miroirs et autres éléments d'optique en
+toutes matières, non montés, autres que ceux en verre non travaillé optiquement.
+9001.10.00.00 - Fibres optiques, faisceaux et câbles de fibres optiques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9001.20.00.00 - Matières polarisantes en feuilles ou en plaques
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9001.30.00.00 - Verres de contact
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Verres de lunetterie en verre :
+9001.40.10.00 -- Médicaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9001.40.90.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Verres de lunetterie en autres matières :
+9001.50.10.00 -- Médicaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9001.50.90.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9001.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.02 Lentilles, prismes, miroirs et autres éléments d'optique en toutes matières,
+montés, pour instruments ou appareils, autres que ceux en verre non travaillé
+optiquement
+- Objectifs :
+9002.11.00.00 -- Pour appareils de prise de vues, pour projecteurs ou pour appareils
+photographiques ou cinématographiques d'agrandissement ou de réduction
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9002.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9002.20.00.00 - Filtres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9002.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.03 Montures de lunettes ou d'articles similaires, et leurs parties.
+- Montures :
+9003.11.00.00 -- En matières plastiques
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9003.19.00.00 -- En autres matières
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9003.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+DD
+PC
+CA
+RTL
+AC
+DFE **
+b)les régulateurs automatiques de grandeurs électriques, ainsi que les régulateurs automatiques d'autres grandeurs dont l'opération a son principe dans un 
+phénomène électrique variable avec le facteur à régler, et qui ont pour fonction d'amener ce facteur à une valeur prescrite et de l'y maintenir sans être influencés par 
+d'éventuelles perturbations, grâce à une mesure continue ou périodique de sa valeur réelle.
+_________________
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+TVA
+a)les instruments et appareils pour la régulation du débit, du niveau, de la pression ou d'autres caractéristiques des fluides gazeux ou liquides, ou pour le contrôle 
+automatique des températures, même si leur fonctionnement a son principe dans un phénomène électrique variable avec le facteur recherché, et qui ont pour fonction 
+d'amener ce facteur à une valeur prescrite et de l'y maintenir sans être influencés par d'éventuelles perturbations, grâce à une mesure continue ou périodique de sa 
+valeur réelle;
+les articles et appareils orthopédiques comprennent les chaussures orthopédiques ainsi que les semelles intérieures spéciales, conçues en vue de corriger les 
+affections orthopédiques du pied, pour autant qu‟elles soient 1°) fabriquées sur mesure ou 2°) fabriquées en série, présentées par unités et non par paires et conçues 
+pour s‟adapter indifféremment à chaque pied.
+Le n° 90.32 comprend uniquement :

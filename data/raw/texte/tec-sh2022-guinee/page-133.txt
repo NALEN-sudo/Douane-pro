@@ -1,0 +1,113 @@
+- Autres engrais minéraux ou chimiques contenant les deux éléments fertilisants :
+azote et phosphore :
+3105.51.00.00 -- Contenant des nitrates et des phosphates
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3105.59.00.00 -- Autres
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3105.60.00.00 - Engrais minéraux ou chimiques contenant les deux éléments fertilisants : 1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3105.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+1.-
+2.-
+3.-
+4.-
+5.-
+6.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+32.01 Extraits tannants d'origine végétale; tanins et leurs sels, éthers, esters et autres
+dérivés.
+3201.10.00.00 - Extrait de quebracho
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3201.20.00.00 - Extrait de mimosa
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3201.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+c) les mastics d'asphalte et autres mastics bitumineux (n° 27.15).
+Au sens du n° 32.12, ne sont considérées comme feuilles pour le marquage au fer que les feuilles minces des types utilisés, par exemple, pour le marquage des 
+reliures, des cuirs ou coiffes de chapeaux, et constituées par :
+Entrent également dans les n°s 32.03, 32.04, 32.05 et 32.06, les préparations à base de matières colorantes (y compris, en ce qui concerne le n° 32.06, les pigments 
+du n° 25.30 ou du Chapitre 28, les paillettes et poudres métalliques), des types utilisés pour colorer toute matière ou bien destinées à entrer comme ingrédients dans la 
+fabrication de préparations colorantes. Ces positions ne comprennent pas toutefois les pigments en dispersion dans les milieux non aqueux, à l'état liquide ou pâteux, 
+des types utilisés à la fabrication de peintures (n° 32.12), ni les autres préparations visées aux n°s 32.07, 32.08, 32.09, 32.10, 32.12, 32.13 ou 32.15.
+Au sens du présent Chapitre, les termes matières colorantes ne couvrent pas les produits des types utilisés comme matières de charge dans les peintures à l'huile, 
+même s'ils peuvent également être utilisés en tant que pigments colorants dans les peintures à l'eau.
+Les solutions (autres que les collodions), dans des solvants organiques volatils, de produits visés dans le libellé des n°s 39.01 à 39.13 sont comprises dans le n° 32.08 
+lorsque la proportion du solvant excède 50 % du poids de la solution.
+b) les tannates et autres dérivés tanniques des produits des n°s 29.36 à 29.39, 29.41 ou 35.01 à 35.04;
+a) les produits de constitution chimique définie présentés isolément, à l'exclusion de ceux répondant aux spécifications des n°s 32.03 ou 32.04, des produits 
+inorganiques des types utilisés comme luminophores (n° 32.06), des verres dérivés du quartz ou autre silice fondus sous des formes visées au n° 32.07 et des 
+teintures et autres matières colorantes présentées dans des formes ou emballages pour la vente au détail du n° 32.12;
+a) des poudres métalliques impalpables (même de métaux précieux) ou bien des pigments agglomérés au moyen de colle, de gélatine ou d'autres liants;
+Les mélanges de sels de diazonium stabilisés et de copulants utilisés pour ces sels, pour la production de colorants azoïques, sont compris dans le n° 32.04.
+Notes.
+Le présent Chapitre ne comprend pas :
+_________________
+b) des métaux (même précieux) ou bien des pigments déposés sur une feuille de matière quelconque, servant de support.
+DROITS ET TAXES
+ ENTREE
+DD
+RTL
+AC
+DFE **
+TVA
+PC
+CA
+ Cat.
+Us
+Chapitre 32
+Extraits tannants ou tinctoriaux; tanins et leurs dérivés;
+pigments et autres matières colorantes; peintures et vernis;
+mastics; encres
+_________________

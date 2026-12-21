@@ -1,0 +1,235 @@
+- Autres fils, simples, sans torsion ou d'une torsion n'excédant pas 50 tours par
+mètre :
+5402.44.00.00 -- D'élastomères
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.45.00.00 -- Autres, de nylon ou d'autres polyamides
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.46.00.00 -- Autres, de polyesters, partiellement orientés
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.47.00.00 -- Autres, de polyesters
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.48.00.00 -- Autres, de polypropylène
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.49.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres fils, simples, d'une torsion excédant 50 tours par mètre :
+5402.51.00.00 -- De nylon ou d'autres polyamides
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.52.00.00 -- De polyesters
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.53.00.00 -- De polypropylène
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.59.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres fils, retors ou câblés :
+5402.61.00.00 -- De nylon ou d'autres polyamides
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.62.00.00 -- De polyesters
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.63.00.00 -- De polypropylène
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5402.69.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+54.03 Fils de filaments artificiels (autres que les fils à coudre), non conditionnés pour la
+vente au détail, y compris les monofilaments artificiels de moins de 67 décitex.
+5403.10.00.00 - Fils à haute ténacité en rayonne viscose
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres fils, simples :
+5403.31.00.00 -- De rayonne viscose, sans torsion ou d'une torsion n'excédant pas 120 tours par 
+mètre
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5403.32.00.00 -- De rayonne viscose, d'une torsion excédant 120 tours par mètre
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5403.33.00.00 -- D'acétate de cellulose
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5403.39.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres fils, retors ou câblés :
+5403.41.00.00 -- De rayonne viscose
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5403.42.00.00 -- D'acétate de cellulose
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5403.49.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+54.04 Monofilaments synthétiques de 67 décitex
+ou plus et dont la plus grande
+dimension de la coupe transversale n'excède pas 1 mm; lames et formes
+similaires (paille artificielle, par exemple) en matières textiles synthétiques, dont
+la largeur apparente n'excède pas 5 mm.
+- Monofilaments :
+5404.11.00.00 -- D'élastomères
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5404.12.00.00 -- Autres, de polypropylène
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5404.19.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5404.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+54.05
+5405.00.00.00 Monofilaments artificiels de 67 décitex ou plus et dont la plus grande dimension
+de la coupe transversale n'excède pas 1 mm; lames et formes similaires (paille
+artificielle, par exemple) en matières textiles artificielles, dont la largeur apparente
+n'excède pas 5 mm.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%

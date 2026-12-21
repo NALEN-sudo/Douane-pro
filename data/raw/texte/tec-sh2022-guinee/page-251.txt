@@ -1,0 +1,292 @@
+6202.30.00.00 -        De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6202.40.00.00 -        De fibres synthétiques ou artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6202.90.00.00 - D’autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.03 Costumes ou complets, ensembles, vestons, pantalons, salopettes à bretelles,
+culottes et shorts (autres que pour le bain), pour hommes ou garçonnets.
+- Costumes ou complets :
+6203.11.00.00 -- De laine ou de poils fins
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6203.12.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6203.19.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Ensembles :
+6203.22.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6203.23.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6203.29.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Vestons :
+6203.31.00.00 -- De laine ou de poils fins
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6203.32.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6203.33.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6203.39.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Pantalons, salopettes à bretelles, culottes et shorts :
+6203.41.00.00 -- De laine ou de poils fins
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6203.42.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6203.43.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6203.49.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.04 Costumes tailleurs, ensembles, vestes, robes, jupes, jupes-culottes, pantalons,
+salopettes à bretelles, culottes et shorts (autres que pour le bain), pour femmes
+ou fillettes.
+- Costumes tailleurs :
+6204.11.00.00 -- De laine ou de poils fins
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6204.12.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6204.13.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6204.19.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Ensembles :
+6204.21.00.00 -- De laine ou de poils fins
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6204.22.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6204.23.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6204.29.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Vestes :
+6204.31.00.00 -- De laine ou de poils fins
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6204.32.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6204.33.00.00 -- De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6204.39.00.00 -- D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Robes :
+6204.41.00.00 -- De laine ou de poils fins
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6204.42.00.00 -- De coton
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

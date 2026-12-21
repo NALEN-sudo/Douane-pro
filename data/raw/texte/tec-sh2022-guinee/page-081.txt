@@ -1,0 +1,246 @@
+22.04 Vins de raisins frais, y compris les vins enrichis en alcool; moûts de raisin autres
+que ceux du n° 20.09.
+2204.10.00.00 - Vins mousseux
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+- Autres vins; moûts de raisin dont la fermentation a été empêchée ou arrêtée par
+addition d'alcool :
+2204.21.00.00 -- En récipients d'une contenance n'excédant pas 2 l
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2204.22.00.00 -- En récipients d'une contenance excédant 2 l mais n'excédant pas 10 l
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2204.29.10.00 --- Vins de raisins présentés en emballages de 200 litres ou plus, destinés à
+l'industrie
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2204.29.90.00 --- Autres
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2204.30.00.00 - Autres moûts de raisin
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+22.05 Vermouths et autres vins de raisins frais préparés à l'aide de plantes ou de
+substances aromatiques.
+2205.10.00.00 - En récipients d'une contenance n'excédant pas 2 l
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2205.90.00.00 - Autres
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+22.06 Autres
+boissons
+fermentées
+(cidre,
+poiré,
+hydromel,
+saké
+par
+exemple);
+mélanges de boissons fermentées et mélanges de boissons fermentées et de
+boissons non alcooliques, non dénommés ni compris ailleurs.
+2206.00.10.00 - Bières autres que de malt
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+- Autres
+2206.00.91.00 --Vin de palme
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2206.00.99.00 --Autres
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+22.07 Alcool éthylique non dénaturé d'un titre alcoométrique volumique de 80 % vol ou
+plus; alcool éthylique et eaux-de-vie dénaturés de tous titres.
+- Alcool éthylique non dénaturé d'un titre alcoométrique +volumique de 80 % vol
+ou plus :
+2207.10.10.00 -- A usages médicamenteux ou pharmaceutiques
+2 l
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+2207.10.90.00 -- Autres
+3 l
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2207.20.00.00 - Alcool éthylique et eaux-de-vie dénaturés de tous titres
+2 l
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+22.08 Alcool éthylique non dénaturé d'un titre alcoométrique volumique de moins de
+80 % vol; eaux-de-vie, liqueurs et autres boissons spiritueuses.
+- Eaux-de-vie de vin ou de marc de raisin :
+2208.20.10.00 -- Cognac
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2208.20.90.00 -- Autres
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2208.30.00.00 - Whiskies
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2208.40.00.00 - Rhum et autres eaux-de-vie provenant de la distillation, après fermentation, de
+produits de cannes à sucre
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2208.50.00.00 - Gin et genièvre
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2208.60.00.00 - Vodka
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2208.70.00.00 - Liqueurs
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+2208.90.00.00 - Autres
+3 l
+20
+2%
+47%
+18%
+0,50%
+0,25%
+2%
+22.09 Vinaigres comestibles et succédanés de vinaigre comestibles obtenus à partir
+d'acide acétique.
+2209.00.10.00 - Vinaigre d'alcool
+3 l
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2209.00.90.00 - Autres
+3 l
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

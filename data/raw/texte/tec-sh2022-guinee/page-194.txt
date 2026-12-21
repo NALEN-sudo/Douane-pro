@@ -1,0 +1,148 @@
+3.-
+4.-
+5.-
+6. 
+7. -
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+48.01
+4801.00.00.00 Papier journal, en rouleaux ou en feuilles.
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+48.02 Papiers et cartons, non couchés ni enduits, des types utilisés pour l'écriture,
+l'impression ou d'autres fins graphiques et papiers et cartons pour cartes ou
+bandes à perforer, non perforés, en rouleaux ou en feuilles de forme carrée ou
+rectangulaire, de tout format, autres que les papiers des n°s 48.01 ou 48.03;
+papiers et cartons formés feuille à feuille (papiers et cartons à la main).
+4802.10.00.00 - Papiers et cartons formés feuille à feuille (papiers à la main)
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4802.20.00.00 - Papiers et cartons supports pour papiers ou cartons photosensibles, sensibles à
+la chaleur ou électrosensibles
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4802.40.00.00 - Papiers supports pour papiers peints
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+- Autres papiers et cartons, sans fibres obtenues par un procédé mécanique ou
+chimico-mécanique ou dont 10 % au plus en poids de la composition fibreuse
+totale sont constitués par de telles fibres :
+4802.54.00.00 -- D'un poids au m² inférieur à 40 g
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+-- D'un poids au m² de 40 g ou plus mais n'excédant pas 150 g, en rouleaux :
+4802.55.10.00 --- D‟une largeur n'excédant pas 150mm
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4802.55.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+-- D'un poids au m² de 40 g ou plus mais n'excédant pas 150 g, en feuilles dont
+un côté n‟excède pas 435 mm et l‟autre n‟excède pas 297 mm à l‟état non plié :
+4802.56.10.00 --- Papiers supports pour carbone
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4802.56.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4802.57.00.00 -- Autres, d'un poids au m² de 40 g ou plus mais n'excédant pas 150 g
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+4802.58.00.00 -- D'un poids au m² excédant 150 g
+1
+kg
+5
+2%
+ex
+18%
+0,50% 0,25%
+2%
+CA
+Us
+DD
+ ENTREE
+DFE **
+DROITS ET TAXES
+Au sens du n° 4810.22, on entend par papier couché léger, dit «L.W.C.» le papier couché sur les deux faces, d'un poids total au m² n'excédant pas 72 g, comportant 
+un poids de couche n'excédant pas 15 g/m² par face, sur un support dont 50 % au moins en poids de la composition fibreuse sont constitués par des fibres de bois 
+obtenues par un procédé mécanique.
+AC
+TVA
+Au sens du n° 4805.11, on entend par papier mi-chimique pour cannelure le papier présenté en rouleaux, dont 65 % au moins en poids de la composition fibreuse 
+totale sont constitués par des fibres écrues de bois feuillus obtenues par la combinaison d'un traitement mécanique et d'un traitement chimique, et dont la résistance à 
+la compression mesurée selon la méthode CMT 30 (Corrugated Medium Test avec 30 minutes de conditionnement) excède 1,8 newtons/g/m² pour une humidité 
+relative de 50 %, à une température de 23 °C.
+Au sens du n° 4805.30, on entend par papier sulfite d'emballage le papier frictionné dont plus de 40 % en poids de la composition fibreuse totale sont constitués par 
+des fibres de bois obtenues par le procédé chimique au bisulfite, d'une teneur en cendres n'excédant pas 8 % et d'un indice d'éclatement Mullen égal ou supérieur à 
+1,47 kPa·m2/g.
+Les n°s 4805.24 et 4805.25 comprennent le papier et le carton, composés exclusivement ou principalement de pâte de papiers ou de cartons à recycler (déchets et 
+rebuts).  Le Testliner peut également recevoir une couche de papier en surface qui est teinte ou composée de pâte non recyclée blanchie ou écrue.  Ces produits ont 
+un indice d'éclatement Mullen égal ou supérieur à 2 kPa·m2/g.
+PC
+RTL
+ Cat.
+Le n° 4805.12 couvre le papier, en rouleaux, composé principalement de pâte de paille obtenue par la combinaison d'un traitement  mécanique et d'un traitement 
+chimique, d‟un poids au m2 égal ou supérieur à 130 g et dont la résistance à la compression mesurée selon la méthode CMT 30 (Corrugated Medium Test avec 30 
+minutes de conditionnement) est supérieure à 1,4 newtons/g/m² pour une humidité relative de 50 %, à une température de 23 °C.

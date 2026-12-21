@@ -1,0 +1,74 @@
+2009.89.29.00 ---- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Jus de mangues :
+2009.89.31.00 ---- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.89.39.00 ---- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Autres :
+2009.89.91.00 ---- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.89.99.00 ---- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Mélanges de jus :
+2009.90.10.00 --- Concentrés, présentés en emballages de 25 Kg ou plus destinés à l'industrie
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2009.90.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

@@ -1,0 +1,238 @@
+55.05 Déchets de fibres synthétiques ou artificielles (y compris les blousses, les
+déchets de fils et les effilochés).
+5505.10.00.00 - De fibres synthétiques
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+5505.20.00.00 - De fibres artificielles
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+55.06 Fibres synthétiques discontinues, cardées, peignées ou autrement transformées
+pour la filature.
+5506.10.00.00 - De nylon ou d'autres polyamides
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5506.20.00.00 - De polyesters
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5506.30.00.00 - Acryliques ou modacryliques
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5506.40.00.00 - De polypropylène
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5506.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+55.07
+5507.00.00.00 Fibres artificielles discontinues, cardées, peignées ou autrement transformées
+pour la filature.
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+55.08 Fils
+à
+coudre
+de
+fibres
+synthétiques
+ou
+artificielles
+discontinues,
+même
+conditionnés pour la vente au détail.
+5508.10.00.00 - De fibres synthétiques discontinues
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5508.20.00.00 - De fibres artificielles discontinues
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+55.09 Fils de fibres synthétiques discontinues (autres que les fils à coudre), non
+conditionnés pour la vente au détail.
+- Contenant au moins 85 % en poids de fibres discontinues de nylon ou d'autres
+polyamides :
+5509.11.00.00 -- Simples
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.12.00.00 -- Retors ou câblés
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+- Contenant au moins 85 % en poids de fibres discontinues de polyester :
+5509.21.00.00 -- Simples
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.22.00.00 -- Retors ou câblés
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+- Contenant au moins 85 % en poids de fibres discontinues acryliques ou
+modacryliques :
+5509.31.00.00 -- Simples
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.32.00.00 -- Retors ou câblés
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres fils, contenant au moins 85 % en poids de fibres synthétiques
+discontinues :
+5509.41.00.00 -- Simples
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.42.00.00 -- Retors ou câblés
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres fils, de fibres discontinues de polyester :
+5509.51.00.00 --
+Mélangées
+principalement
+ou
+uniquement
+avec
+des
+fibres
+artificielles
+discontinues
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.52.00.00 -- Mélangées principalement ou uniquement avec de la laine ou des poils fins
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.53.00.00 -- Mélangées principalement ou uniquement avec du coton
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.59.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres fils, de fibres discontinues acryliques ou modacryliques :
+5509.61.00.00 -- Mélangées principalement ou uniquement avec de la laine ou des poils fins
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.62.00.00 -- Mélangées principalement ou uniquement avec du coton
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%
+5509.69.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25% 2%

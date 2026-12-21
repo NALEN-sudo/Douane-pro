@@ -1,0 +1,271 @@
+8452.90.00.00 - Meubles, embases et couvercles pour machines à coudre et leurs parties;
+autres parties de machines à coudre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.53 Machines et appareils pour la préparation, le tannage ou le travail des cuirs ou
+peaux ou pour la fabrication ou la réparation des chaussures ou autres ouvrages
+en cuir ou en peau, autres que les machines à coudre.
+8453.10.00.00 - Machines et appareils pour la préparation, le tannage ou le travail des cuirs ou
+peaux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8453.20.00.00 - Machines et appareils pour la fabrication ou la réparation des chaussures
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8453.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8453.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.54 Convertisseurs, poches de coulée, lingotières et machines à couler (mouler) pour
+métallurgie, aciérie ou fonderie.
+8454.10.00.00 - Convertisseurs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8454.20.00.00 - Lingotières et poches de coulée
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8454.30.00.00 - Machines à couler (mouler)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8454.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.55 Laminoirs à métaux et leurs cylindres.
+8455.10.00.00 - Laminoirs à tubes
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres laminoirs :
+8455.21.00.00 -- Laminoirs à chaud et laminoirs combinés à chaud et à froid
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8455.22.00.00 -- Laminoirs à froid
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8455.30.00.00 - Cylindres de laminoirs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8455.90.00.00 - Autres parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.56 Machines-outils travaillant par enlèvement de toute matière et opérant par laser
+ou autre faisceau de lumière ou de photons, par ultra-sons, par électro-érosion,
+par procédés électrochimiques, par faisceaux d'électrons, par faisceaux ioniques
+ou par jet de plasma; machines à découper par jet d'eau.
+- Opérant par laser ou autre faisceau de lumière ou de photons :
+8456.11.00.00 -- Opérant par laser
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8456.12.00.00 -- Opérant par autre faisceau de lumière ou de photons
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8456.20.00.00 - Opérant par ultra-sons
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8456.30.00.00 - Opérant par électro-érosion
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8456.40.00.00 - Opérant par jet de plasma
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8456.50.00.00 - Machines à découper par jet d‟eau
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8456.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.57 Centres d'usinage, machines à poste fixe et machines à stations multiples, pour
+le travail des métaux.
+8457.10.00.00 - Centres d'usinage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8457.20.00.00 - Machines à poste fixe
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8457.30.00.00 - Machines à stations multiples
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+ Cat.
+Us
+TVA
+AC
+RTL
+PC
+DFE **
+DROITS ET TAXES
+ ENTREE
+DD
+CA

@@ -1,0 +1,254 @@
+8207.90.00.00 - Autres outils interchangeables
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.08 Couteaux et lames tranchantes, pour machines ou pour appareils mécaniques.
+8208.10.00.00 - Pour le travail des métaux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8208.20.00.00 - Pour le travail du bois
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8208.30.00.00 - Pour appareils de cuisine ou pour machines pour l'industrie alimentaire
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8208.40.00.00 - Pour machines agricoles, horticoles ou forestières
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8208.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.09
+8209.00.00.00 Plaquettes, baguettes, pointes et objets similaires pour outils, non montés,
+constitués par des cermets.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.10
+8210.00.00.00 Appareils mécaniques actionnés à la main, d'un poids de 10 kg ou moins, utilisés
+pour préparer, conditionner ou servir les aliments ou les boissons.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.11 Couteaux (autres que ceux du n° 82.08) à lame tranchante ou dentelée, y
+8211.10.00.00 - Assortiments
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8211.91.00.00 -- Couteaux de table à lame fixe
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8211.92.00.00 -- Autres couteaux à lame fixe
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8211.93.00.00 -- Couteaux autres qu'à lame fixe, y compris les serpettes fermantes
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8211.94.00.00 -- Lames
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8211.95.00.00 -- Manches en métaux communs
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.12 Rasoirs et leurs lames (y compris les ébauches en bandes).
+8212.10.00.00 - Rasoirs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8212.20.00.00 - Lames de rasoirs de sûreté, y compris les ébauches en bandes
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres parties :
+8212.90.10.00 -- Têtes de rasoirs destinées aux industries
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8212.90.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.13
+8213.00.00.00 Ciseaux à doubles branches et leurs lames.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.14 Autres articles de coutellerie (tondeuses, fendoirs, couperets, hachoirs de
+bouchers ou de cuisine et coupe-papier, par exemple); outils et assortiments
+d'outils de manucures ou de pédicures (y compris les limes à ongles).
+8214.10.00.00 - Coupe-papier, ouvre-lettres, grattoirs, taille-crayons et leurs lames
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8214.20.00.00 - Outils et assortiments d'outils de manucures ou de pédicures (y compris les 2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8214.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.15 Cuillers, fourchettes, louches, écumoires, pelles à tartes, couteaux spéciaux à
+8215.10.00.00 - Assortiments contenant au moins un objet argenté, doré ou platiné
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8215.20.00.00 - Autres assortiments
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :

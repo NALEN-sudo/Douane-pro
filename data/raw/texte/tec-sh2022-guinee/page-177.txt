@@ -1,0 +1,217 @@
+4202.22.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.22.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres
+4202.29.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.29.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Articles de poche ou de sac à main :
+4202.31.00.00 -- A surface extérieure en cuir naturel ou en cuir reconstitué
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.32.00.00 -- A surface extérieure en feuilles de matières plastiques ou en matières textiles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.39.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+-- A surface extérieure en cuir naturel ou en cuir reconstitué
+4202.91.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.91.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- A surface extérieure en feuilles de matières plastiques ou en matières textiles
+4202.92.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.92.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres
+4202.99.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.99.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+42.03 Vêtements et accessoires du vêtement en cuir naturel ou reconstitué.
+4203.10.00.00 - Vêtements
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Gants, mitaines et moufles :
+4203.21.00.00 -- Spécialement conçus pour la pratique de sports
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4203.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4203.30.00.00 - Ceintures, ceinturons et baudriers
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4203.40.00.00 - Autres accessoires du vêtement
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[42.04]
+42.05
+4205.00.00.00 Autres ouvrages en cuir naturel ou reconstitué.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+42.06
+4206.00.00.00 Ouvrages en boyaux, en baudruches, en vessies ou en tendons.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

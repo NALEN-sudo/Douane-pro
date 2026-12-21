@@ -1,0 +1,239 @@
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+81.01 Tungstène (wolfram) et ouvrages en tungstène, y compris les déchets et débris.
+8101.10.00.00 - Poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8101.94.00.00 -- Tungstène sous forme brute, y compris les barres simplement obtenues par
+frittage
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8101.96.00.00 -- Fils
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8101.97.00.00 -- Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8101.99.10.00 --- Barres, autres que celles simplement obtenues par frittage, profilés, tôles,
+bandes et feuilles
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8101.99.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+81.02 Molybdène et ouvrages en molybdène, y compris les déchets et débris.
+8102.10.00.00 - Poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8102.94.00.00 -- Molybdène sous forme brute, y compris les barres simplement obtenues par
+frittage
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8102.95.00.00 -- Barres, autres que celles simplement obtenues par frittage, profilés, tôles,
+bandes et feuilles
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8102.96.00.00 -- Fils
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8102.97.00.00 -- Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8102.99.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+81.03 Tantale et ouvrages en tantale, y compris les déchets et débris.
+8103.20.00.00 - Tantale sous forme brute, y compris les barres simplement obtenues par
+frittage; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8103.30.00.00 - Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8103.91.00.00 --       Creusets
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8103.99.00.00 --       Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+81.04 Magnésium et ouvrages en magnésium, y compris les déchets et débris.
+- Magnésium sous forme brute :
+8104.11.00.00 -- Contenant au moins 99,8 % en poids de magnésium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8104.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8104.20.00.00 - Déchets et débris
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8104.30.00.00 - Copeaux, tournures et granules calibrés; poudres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8104.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Autres métaux communs; cermets; ouvrages en ces matières
+RTL
+AC
+_________________
+ ENTREE
+ Cat.
+DFE **
+TVA
+DD
+DROITS ET TAXES
+PC
+Us
+CA

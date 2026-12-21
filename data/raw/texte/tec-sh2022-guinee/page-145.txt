@@ -1,0 +1,146 @@
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+36.01 Poudres propulsives.
+3601.00.00.00 Poudres propulsives.
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+36.02 Explosifs préparés, autres que les poudres propulsives.
+3602.00.10.00 - Dynamite
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3602.00.90.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+36.03
+Mèches de sûreté; cordeaux détonants; amorces et capsules fulminantes; allumeurs;
+détonateurs électriques. 
+3603.10.00.00 -        Mèches de sûreté
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3603.20.00.00 -        Cordeaux détonants
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3603.30.00.00 -        Amorces fulminantes
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3603.40.00.00 -        Capsules fulminantes
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3603.50.00.00 -        Allumeurs
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3603.60.00.00 -        Détonateurs électriques
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+36.04 Articles pour feux d'artifice, fusées de signalisation ou paragrêles et similaires,
+pétards et autres articles de pyrotechnie.
+3604.10.00.00 - Articles pour feux d'artifice
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3604.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+36.05
+3605.00.00.00 Allumettes, autres que les articles de pyrotechnie du n° 36.04.
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+Chapitre 36
+On entend par articles en matières inflammables , au sens du n° 36.06, exclusivement :
+Le présent Chapitre ne comprend pas les produits de constitution chimique définie présentés isolément, à l'exception, toutefois, de ceux visés par les Note  2 a) ou 2 
+b) ci-dessous
+a) le métaldéhyde, l'hexaméthylènetétramine et les produits similaires, présentés en tablettes, bâtonnets ou sous des formes similaires impliquant leur utilisation 
+comme combustibles, ainsi que les combustibles à base d'alcool et les combustibles préparés similaires, présentés à l'état solide ou pâteux;
+_________________
+CA
+c) les torches et flambeaux de résine, les allume-feu et similaires.
+PC
+b) les combustibles liquides et gaz combustibles liquéfiés en récipients des types utilisés pour alimenter ou recharger les briquets ou les allumeurs et d'une capacité 
+n'excédant pas 300 cm3;
+Notes.
+AC
+ ENTREE
+DD
+Us
+ Cat.
+TVA
+DROITS ET TAXES
+Poudres et explosifs; articles de pyrotechnie; allumettes;
+DFE **
+alliages pyrophoriques; matières inflammables
+RTL

@@ -1,0 +1,137 @@
+1-
+2.-
+3-
+4.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+84.01 Réacteurs nucléaires; éléments combustibles (cartouches) non irradiés pour
+réacteurs nucléaires; machines et appareils pour la séparation isotopique.
+8401.10.00.00 - Réacteurs nucléaires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8401.20.00.00 - Machines et appareils pour la séparation isotopique, et leurs  parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8401.30.00.00 - Eléments combustibles (cartouches) non irradiés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8401.40.00.00 - Parties de réacteurs nucléaires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.02 Chaudières à vapeur (générateurs de vapeur), autres que les chaudières pour le
+chauffage central conçues pour produire à la fois de l'eau chaude et de la vapeur
+à basse pression; chaudières dites «à eau surchauffée».
+- Chaudières à vapeur :
+8402.11.00.00 -- Chaudières aquatubulaires d'une production horaire de vapeur excédant 45
+tonnes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8402.12.00.00 -- Chaudières aquatubulaires d'une production horaire de vapeur n'excédant pas
+45 tonnes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8402.19.00.00 -- Autres chaudières à vapeur, y compris les chaudières mixtes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8402.20.00.00 - Chaudières dites «à eau surchauffée»
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8402.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Au sens du n° 8471.49, on entend par systèmes les machines automatiques de traitement de l'information dont les unités répondent simultanément aux conditions 
+énoncées dans la Note 6 C) du Chapitre 84 et qui comportent au moins une unité centrale de traitement, une unité d'entrée (un clavier ou un scanneur, par exemple) et 
+une unité de sortie (une console de visualisation ou une imprimante, par exemple).
+Le n° 8482.40 s'applique uniquement aux roulements comportant des galets cylindriques d'un diamètre constant n'excédant pas 5 mm et dont la longueur est égale ou 
+supérieure à trois fois le diamètre.  Ces galets peuvent être arrondis à leurs extrémités.
+CA
+D) Sous réserve des dispositions de la Note 1 de la Section XVI et de la Note 1 du Chapitre 84, les machines et appareils répondant aux spécifications du 
+libellé du n° 84.86 devront être classés sous cette position, et non dans une autre position de la Nomenclature.
+RTL
+AC
+ ENTREE
+ Cat.
+Us
+DROITS ET TAXES
+DFE **
+TVA
+PC
+_________________
+C) Le n° 84.86 comprend également les machines et appareils des types utilisés exclusivement ou prin-cipalement pour :
+  1°) la fabrication ou la réparation des masques et réticules,
+  2°) l'assemblage des dispositifs à semi-conducteur ou des circuits intégrés électroniques,
+  3°) le levage, la manutention, le chargement et le déchargement des lingots, des plaquettes ou des dispositifs semi-conducteurs, des circuits électroniques intégrés et 
+des dispositifs d‟affichage à écran plat.
+Notes de sous-positions.
+DD
+Aux fins du n° 8465.20, le terme centres d’usinage s‟applique uniquement aux machines-outils pour le travail du bois, du liège, de l‟os, du caoutchouc durci, des 
+matières plastiques dures ou matières dures similaires, qui peuvent effectuer différents types d‟opérations d‟usinage par changement automatique des outils au départ 
+d‟un magasin conformément à un programme d‟usinage.
+ Au sens du n° 8481.20, on entend par valves pour transmissions oléohydrauliques ou pneumatiques les valves qui sont utilisées spécifiquement pour la transmission 
+d‟un fluide de moteur dans un système hydraulique ou pneumatique où la source d‟énergie est un fluide sous pression (liquide ou gaz). Ces valves peuvent être de 
+tout type (détendeurs, régulateurs de pression, soupapes d‟arrêt, par exemple). Le n° 8481.20 a la priorité sur toutes les autres sous-positions du n° 84.81. 

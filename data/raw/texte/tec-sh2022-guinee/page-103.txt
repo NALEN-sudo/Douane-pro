@@ -1,0 +1,252 @@
+2811.21.00.00 -- Dioxyde de carbone
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2811.22.00.00 -- Dioxyde de silicium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2811.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+III.-
+DERIVES
+HALOGENES,
+OXYHALOGENES
+OU
+SULFURES
+DES
+ELEMENTS NON METALLIQUES
+28.12 Halogénures et oxyhalogénures des éléments non métalliques.
+- Chlorures et oxychlorures :
+2812.11.00.00 -- Dichlorure de carbonyle (phosgène)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2812.12.00.00 -- Oxychlorure de phosphore
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2812.13.00.00 -- Trichlorure de phosphore
+1
+Kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2812.14.00.00 -- Pentachlorure de phosphore
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2812.15.00.00 -- Monochlorure de soufre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2812.16.00.00 -- Dichlorure de soufre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2812.17.00.00 -- Chlorure de thionyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2812.19.00.00 --  Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2812.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.13
+Sulfures des éléments non métalliques; trisulfure de phosphore du commerce.
+2813.10.00.00 - Disulfure de carbone
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2813.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+HYDROXYDES ET PEROXYDES DE METAUX
+28.14 Ammoniac anhydre ou en solution aqueuse (ammoniaque).
+2814.10.00.00 - Ammoniac anhydre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2814.20.00.00 - Ammoniac en solution aqueuse (ammoniaque)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.15 Hydroxyde de sodium (soude caustique); hydroxyde de potassium (potasse
+caustique); peroxydes de sodium ou de potassium.
+- Hydroxyde de sodium (soude caustique) :
+2815.11.00.00 -- Solide
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2815.12.00.00 -- En solution aqueuse (lessive de soude caustique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2815.20.00.00 - Hydroxyde de potassium (potasse caustique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2815.30.00.00 - Peroxydes de sodium ou de potassium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.16 Hydroxyde et peroxyde de magnésium; oxydes, hydroxydes et peroxydes, de
+strontium ou de baryum.
+2816.10.00.00 - Hydroxyde et peroxyde de magnésium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2816.40.00.00 - Oxydes, hydroxydes et peroxydes, de strontium ou de baryum
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.17
+2817.00.00.00 Oxyde de zinc; peroxyde de zinc.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.18 Corindon artificiel, chimiquement défini ou non; oxyde d'aluminium; hydroxyde
+d'aluminium.

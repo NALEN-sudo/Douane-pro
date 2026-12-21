@@ -1,0 +1,134 @@
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+[95.01]
+[95.02]
+95.03
+9503.00.00.00 Tricycles, trottinettes, autos à pédales et jouets à roues similaires; landaus et
+poussettes pour poupées; poupées; autres jouets ; modèles réduits et modèles
+similaires pour le divertissement, animés ou non; puzzles de tout genre.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+95.04
+Consoles et machines de jeux vidéo, jeux de
+`société, y compris les jeux à moteur
+ou à
+mouvement, les billards, les tables spéciales pour jeux de casino, les jeux de
+quilles
+automatiques
+(bowlings,
+par
+exemple),
+les
+jeux
+fonctionnant
+par
+l'introduction d'une pièce de monnaie, d'un billet de banque, d’une carte bancaire,
+d'un jeton ou par tout autre moyen de paiement.
+9504.20.00.00 - Billards de tout genre et leurs accessoires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9504.30.00.00 - Autres jeux fonctionnant par l'introduction d'une pièce de monnaie, d'un billet de
+banque, d'une carte bancaire, d'un jeton ou par tout autre moyen de paiement, à
+l'exclusion des jeux de quilles automatiques (bowlings)
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9504.40.00.00 - Cartes à jouer
+3
+u(jeu)
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9504.50.00.00 - Consoles et machines de jeux vidéo, autres que celles du  n° 9504.30
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9504.90.00.00 - Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+95.05 Articles pour fêtes, carnaval ou autres divertissements, y compris les articles de
+magie et articles-surprises.
+9505.10.00.00 - Articles pour fêtes de Noël
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9505.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+DROITS ET TAXES
+CA
+Note de sous-positions.
+_________________
+Us
+DD
+RTL
+AC
+ ENTREE
+ Cat.
+b)les machines de jeux vidéo à écran incorporé, les machines de jeux vidéo à écran incorporé, portatives ou non
+Le n° 9504.50 couvre :
+PC
+a)les consoles de jeux vidéo qui permettent d‟afficher des images sur l‟écran d‟un récepteur de télévision, d‟un moniteur ou d‟un autre écran ou surface extérieure; ou
+TVA
+Cette sous-position ne couvre pas les consoles ou machines de jeux vidéo fonctionnant par l‟introduction d‟une pièce de monnaie, d‟un billet de banque, d‟une carte 
+bancaire, d‟un jeton ou par tout autre moyen de paiement (n° 9504.30).
+DFE **
+c)l‟expression attractions foraines désigne les jeux de hasard, de force ou d‟adresse qui nécessitent généralement la présence d‟un opérateur ou d‟un 
+surveillant et peuvent être installés dans des bâtiments en dur ou dans des stands indépendants sous concession.  Les attractions foraines ne 
+comprennent pas le matériel du n° 95.04.  
+ 
+Cette position ne couvre pas le matériel classé plus spécifiquement ailleurs dans la Nomenclature.
+ 

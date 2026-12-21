@@ -1,0 +1,70 @@
+3505.10.00.00 - Dextrine et autres amidons et fécules modifiés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3505.20.00.00 - Colles
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+35.06 Colles et autres adhésifs préparés, non dénommés ni compris ailleurs; produits
+de toute espèce à usage de colles ou d'adhésifs, conditionnés pour la vente au
+détail comme colles ou adhésifs, d'un poids net n'excédant pas 1 kg.
+3506.10.00.00 - Produits de toute espèce à usage de colles ou d'adhésifs, conditionnés pour la
+vente au détail comme colles ou adhésifs, d'un poids net n'excédant pas 1 kg
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3506.91.00.00 -- Adhésifs à base de polymères des n°s 39.01 à 39.13 ou de caoutchouc
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3506.99.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+35.07 Enzymes; enzymes préparées non dénommées ni comprises ailleurs.
+3507.10.00.00 - Présure et ses concentrats
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3507.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

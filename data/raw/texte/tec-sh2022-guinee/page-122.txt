@@ -1,0 +1,333 @@
+ACIDES NUCLEIQUES ET LEURS SELS,
+ET SULFONAMIDES
+29.30 Thiocomposés organiques.
+2930.10.00.00 -      2-(N,N-Diméthylamino) éthanethiol
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2930.20.00.00 - Thiocarbamates et dithiocarbamates
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2930.30.00.00 - Mono-, di- ou tétrasulfures de thiourame
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2930.40.00.00 - Méthionine
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2930.60.00.00 - 2-(N,N-Diéthylamino)éthanethiol
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2930.70.00.00 - Sulfure de bis(2-hydroxyéthyle) (thiodiglycol (DCI))
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2930.80.00.00 - Aldicarbe (ISO), captafol (ISO) et méthamidophos (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2930.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931 Autres composés organo-inorganiques.
+2931.10.00.00 - Plomb tétraméthyle et plomb tétraéthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.20.00.00 - Composés du tributylétain
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-         Dérivés organo-phosphoriques non halogénés :
+2931.41.00.00 --        Méthylphosphonate de diméthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.42.00.00 --        Propylphosphonate de diméthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.43.00.00 --        Ethylphosphonate de diéthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.44.00.00 --        Acide méthylphosphonique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.45.00.00 --        Sel d’acide méthylphosphonique et de   l’(aminoiminométhyl)urée (1 : 1)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.46.00.00 --        2,4,6-Trioxide de 2,4,6-tripropyl-1,3,5,2,4, 6-trioxatriphosphinane
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.47.00.00 --
+Méthylphosphonate de (5-éthyl-2-méthyl-2- oxido-1,3,2dioxaphosphinan-5-yl)
+méthyle et de méthyle
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.48.00.00 --        3,9-Dioxyde de 3,9-diméthyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undécane 1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.49.00.00 --       Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-        Dérivés organo-phosphoriques halogénés :
+2931.51.00.00 --       Dichlorure méthylphosphonique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.52.00.00 --       Dichlorure propylphosphonique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.53.00.00 --
+Méthylphosphonothionate de O-(3-chloropropyl) O- [4-nitro-3-(trifluorométhyl)
+phényle]
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.54.00.00 --       Trichlorfon (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.59.00.00 --       Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2931.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.32 Composés hétérocycliques à hétéroatome(s) d'oxygène exclusivement.
+- Composés dont la structure comporte un cycle furanne (hydrogéné ou non) non
+condensé :
+2932.11.00.00 -- Tétrahydrofuranne
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2932.12.00.00 -- 2-Furaldéhyde (furfural)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2932.13.00.00 -- Alcool furfurylique et alcool tétrahydrofurfurylique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2932.14.00.00 -- Sucralose
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2932.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2932.20.00.00 - Lactones
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+2932.91.00.00 -- Isosafrole
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

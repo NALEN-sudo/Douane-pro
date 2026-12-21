@@ -1,0 +1,292 @@
+4418.73.00.00 --  En bambou ou ayant au moins la couche supérieure en bambou
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.74.00.00 -- Autres, pour sols mosaïques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.75.00.00 -- Autres, multicouches
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.79.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-         Bois d’ingénierie structural :
+4418.81.00.00 --        Bois lamellé-collé (BLC)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.82.00.00 --        Bois lamellé croisé  (CLT ou X-lam)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.83.00.00 --        Poutres en I
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.89.00.00 --        Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4418.91.00.00 --  En bambou
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.92.00.00 --        Panneaux cellulaires en bois
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4418.99.00.00 --  Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.19 Articles en bois pour la table ou la cuisine.
+- En bambou :
+4419.11.00.00 --  Planches à pain, planches à hacher et articles similaires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4419.12.00.00 --  Baguettes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4419.19.00.00 --  Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4419.20.00.00 -         En bois tropicaux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4419.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.20 Bois marquetés et bois incrustés; coffrets, écrins et étuis pour bijouterie ou
+orfèvrerie, et ouvrages similaires, en bois; statuettes et autres objets d'ornement,
+en bois; articles d'ameublement en bois ne relevant pas du Chapitre 94.
+- Statuettes et autres objets d'ornement, en bois
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4420.11.00.00 --        En bois tropicaux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4420.19.00.00 --        Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4420.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+44.21 Autres ouvrages en bois.
+4421.10.00.00 - Cintres pour vêtements
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4421.20.00.00 -      Cercueils
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+--  En bambou :
+4421.91.10.00 --- Bois préparés pour allumettes
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4421.91.20.00 ---  Cure dents
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4421.91.90.00 ---  Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+4421.99.10.00 ---  Bois préparés pour allumettes
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4421.99.20.00 --- Cure dents
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4421.99.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

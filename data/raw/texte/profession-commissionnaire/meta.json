@@ -1,0 +1,54 @@
+{
+ "source": "documents/official/procedures/profession-commissionnaire.pdf",
+ "sha256": "7e6ff9c926d493d4d959042e27665b0d58fea3c3ac0a9830c611b9b44577dafc",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 90.8,
+   "caracteres": 1433
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 91.8,
+   "caracteres": 2004
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 90.3,
+   "caracteres": 1852
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 92.7,
+   "caracteres": 2116
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 93.3,
+   "caracteres": 2687
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 93.5,
+   "caracteres": 2182
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 91.7,
+   "caracteres": 1845
+  },
+  {
+   "page": 8,
+   "methode": "ocr",
+   "confiance": 91.4,
+   "caracteres": 1640
+  }
+ ]
+}

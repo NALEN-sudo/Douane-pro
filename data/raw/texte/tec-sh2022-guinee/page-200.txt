@@ -1,0 +1,208 @@
+4819.30.00.00 - Sacs d'une largeur à la base de 40 cm ou plus
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4819.40.00.00 - Autres sacs; sachets, pochettes (autres que celles pour disques) et cornets
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4819.50.00.00 - Autres emballages, y compris les pochettes pour disques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4819.60.00.00 - Cartonnages de bureau, de magasin ou similaires
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+48.20 Registres, livres comptables, carnets (de notes, de commandes, de quittances),
+agendas, blocs-mémorandums, blocs de papier à lettres et ouvrages similaires,
+cahiers, sous-main, classeurs, reliures (à feuillets mobiles ou autres), chemises
+et couvertures à dossiers et autres articles scolaires, de bureau ou de papeterie,
+y compris les liasses et carnets manifold, même comportant des feuilles de
+papier carbone, en papier ou carton; albums pour échantillonnages ou pour
+collections et couvertures pour livres, en papier ou carton.
+4820.10.00.00 - Registres, livres comptables, carnets (de notes, de commandes, de quittances),
+blocs-mémorandums, blocs de papier à lettres, agendas et ouvrages similaires
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4820.20.00.00 - Cahiers
+3
+kg
+20
+2% ex
+ex
+0,50%
+0,25%
+2%
+4820.30.00.00 - Classeurs, reliures (autres que les couvertures pour livres), chemises et
+couvertures à dossiers
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4820.40.00.00 - Liasses et carnets manifold, même comportant des feuilles de papier carbone
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4820.50.00.00 - Albums pour échantillonnages ou pour collections
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4820.90.10.00 -- Autres articles scolaires
+3
+kg
+20
+2% ex
+ex
+0,50%
+0,25%
+2%
+4820.90.90.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+48.21 Etiquettes de tous genres, en papier ou carton, imprimées ou non.
+4821.10.00.00 - Imprimées
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+4821.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+48.22 Tambours, bobines, fusettes, canettes et supports similaires, en pâte à papier,
+papier ou carton, même perforés ou durcis.
+4822.10.00.00 - Des types utilisés pour l'enroulement des fils textiles
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+4822.90.00.00 - Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+48.23 Autres papiers, cartons, ouate de cellulose et nappes de fibres de cellulose
+découpés à format; autres ouvrages en pâte à papier, papier, carton, ouate de
+cellulose ou nappes de fibres de cellulose.
+4823.20.00.00 - Papier et carton-filtre
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+4823.40.00.00 - Papiers à diagrammes pour appareils enregistreurs, en bobines, en feuilles ou
+en disques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Plateaux, plats, assiettes, tasses, gobelets et articles similaires, en papier ou
+carton :
+4823.61.00.00 -- En bambou
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4823.69.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4823.70.00.00 - Articles moulés ou pressés en pâte à papier
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4823.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

@@ -1,0 +1,135 @@
+b)
+c)
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+79.01 Zinc sous forme brute.
+- Zinc non allié :
+7901.11.00.00 -- Contenant en poids 99,99 % ou plus de zinc
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7901.12.00.00 -- Contenant en poids moins de 99,99 % de zinc
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7901.20.00.00 - Alliages de zinc
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+79.02
+7902.00.00.00 Déchets et débris de zinc.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+79.03 Poussières, poudres et paillettes, de zinc.
+7903.10.00.00 - Poussières de zinc
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7903.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+79.04
+7904.00.00.00 Barres, profilés et fils, en zinc.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+79.05
+7905.00.00.00 Tôles, feuilles et bandes, en zinc.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[79.06]
+79.07 Autres ouvrages en zinc.
+7907.00.10.00
+- Ouvrages de zinc de forme autre que carrée ou rectangulaires (pastilles de zinc) 3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7907.00.90.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________
+_________________
+Etain et ouvrages en étain
+ Cat.
+Us
+CA
+DROITS ET TAXES
+ ENTREE
+Chapitre 80
+AC
+TVA
+DD
+PC
+DFE **
+Alliages de zinc
+les matières métalliques dans lesquelles le zinc prédomine en poids sur chacun des autres éléments pour autant que la teneur totale en poids de ces autres éléments 
+excède 2,5 %.
+Poussières de zinc
+les poussières qui sont obtenues par condensation de vapeurs de zinc et qui présentent des particules sphériques plus fines que les poudres.  Au moins 80 % en 
+poids d'entre elles passent au tamis ayant une ouverture de maille de 63 micromètres (microns).  Elles doivent contenir au moins 85 % en poids de zinc métallique.
+RTL

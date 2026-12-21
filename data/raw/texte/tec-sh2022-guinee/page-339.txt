@@ -1,0 +1,263 @@
+8448.33.00.00 -- Broches et leurs ailettes, anneaux et curseurs
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8448.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties et accessoires des métiers à tisser ou de leurs machines ou appareils
+auxiliaires :
+8448.42.00.00 -- Peignes, lisses et cadres de lisses
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8448.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties et accessoires des métiers, machines ou appareils du n° 84.47 ou de
+leurs machines ou appareils auxiliaires :
+8448.51.00.00 -- Platines, aiguilles et autres articles participant à la formation des mailles
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8448.59.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.49
+8449.00.00.00 Machines et appareils pour la fabrication ou le finissage du feutre ou des
+nontissés, en pièce ou en forme, y compris les machines et appareils pour la
+fabrication de chapeaux en feutre; formes de chapellerie.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.50 Machines à laver le linge, même avec dispositif de séchage.
+- Machines d'une capacité unitaire exprimée en poids de linge sec n'excédant pas
+10 kg :
+8450.11.00.00 -- Machines entièrement automatiques
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8450.12.00.00 -- Autres machines, avec essoreuse centrifuge incorporée
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8450.19.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8450.20.00.00 - Machines d'une capacité unitaire exprimée en poids de linge sec excédant
+10 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8450.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.51 Machines et appareils (autres que les machines du n° 84.50) pour le lavage, le
+nettoyage, l'essorage, le séchage, le repassage, le pressage (y compris les
+presses à fixer), le blanchiment, la teinture, l'apprêt, le finissage, l'enduction ou
+l'imprégnation des fils, tissus ou ouvrages en matières textiles et machines pour
+le revêtement des tissus ou autres supports utilisés pour la fabrication de couvre-
+parquets tels que le linoléum; machines à enrouler, dérouler, plier, couper ou
+denteler les tissus.
+8451.10.00.00 - Machines pour le nettoyage à sec
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Machines à sécher :
+8451.21.00.00 -- D'une capacité unitaire exprimée en poids de linge sec n'excédant pas 10 kg
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8451.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8451.30.00.00 - Machines et presses à repasser, y compris les presses à fixer
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8451.40.00.00 - Machines pour le lavage, le blanchiment ou la teinture
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8451.50.00.00 - Machines à enrouler, dérouler, plier, couper ou denteler les tissus
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8451.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8451.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.52 Machines à coudre, autres que les machines à coudre les feuillets du n° 84.40;
+meubles, embases et couvercles spécialement conçus pour machines à coudre;
+aiguilles pour machines à coudre.
+8452.10.00.00 - Machines à coudre de type ménager
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines à coudre :
+8452.21.00.00 -- Unités automatiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8452.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8452.30.00.00 - Aiguilles pour machines à coudre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

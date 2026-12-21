@@ -1,0 +1,162 @@
+3004.60.00.00 - Autres, contenant des principes actifs contre le paludisme décrits dans la Note 2
+de sous-positions du présent Chapitre
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+- Autres :
+3004.90.20.00 -- Sel de réhydratation orale (ORASEL)
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3004.90.90.00 -- Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+30.05 Ouates,
+gazes,
+bandes
+et
+articles
+analogues
+(pansements,
+sparadraps,
+sinapismes,
+par
+exemple),
+imprégnés
+ou
+recouverts
+de
+substances
+pharmaceutiques ou conditionnés pour la vente au détail à des fins médicales,
+chirurgicales, dentaires ou vétérinaires.
+3005.10.00.00 - Pansements adhésifs et autres articles ayant une couche adhésive
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3005.90.00.00 - Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+30.06 Préparations et articles pharmaceutiques visés à la Note 4 du présent Chapitre.
+3006.10.00.00 - Catguts stériles, ligatures stériles similaires pour sutures chirurgicales (y
+compris les fils résorbables stériles pour la chirurgie ou l'art dentaire) et adhésifs
+stériles pour tissus organiques utilisés en chirurgie pour refermer les plaies;
+laminaires stériles; hémostatiques résorbables stériles pour la chirurgie ou l'art
+dentaire; barrières anti-adhérence stériles pour la chirurgie ou l'art dentaire,
+résorbables ou non
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3006.30.00.00 - Préparations opacifiantes pour examens radiographiques; réactifs de diagnostic
+conçus pour être employés sur le patient
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3006.40.00.00 - Ciments et autres produits d'obturation dentaire; ciments pour la réfection
+osseuse
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3006.50.00.00 - Trousses et boîtes de pharmacie garnies, pour soins de première urgence
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3006.60.00.00 - Préparations chimiques contraceptives à base d‟hormones, d‟autres produits du
+n° 29.37 ou de spermicides
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3006.70.00.00 - Préparations présentées sous forme de gel conçues pour être utilisées en
+médecine humaine ou vétérinaire comme lubrifiant pour certaines parties du
+corps lors des opérations chirurgicales ou des examens médicaux ou comme
+agent de couplage entre le corps et les instruments médicaux
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+- Autres :
+3006.91.00.00 -- Appareillages identifiables de stomie
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3006.92.00.00 -- Déchets pharmaceutiques
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3006.93.00.00 --
+Placebos et trousses pour essais cliniques masqués (ou à double insu),
+destinés à un essai clinique reconnu, présentés sous forme de doses
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+_________________

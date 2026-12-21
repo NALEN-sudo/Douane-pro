@@ -1,0 +1,154 @@
+3.-
+4.-
+5.-
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+70.01
+7001.00.00.00 Calcin et autres déchets et débris de verre, à l’exclusion du verre de tubes
+cathodiques et autres verres activés du n° 85.49; verre en masse.
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.02 Verre en billes (autres que les microsphères du n° 70.18), barres, baguettes ou
+tubes, non travaillé.
+7002.10.00.00 - Billes
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7002.20.00.00 - Barres ou baguettes
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Tubes :
+7002.31.00.00 -- En quartz ou en autre silice fondus
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7002.32.00.00 -- En autre verre d'un coefficient de dilatation linéaire n'excédant pas 5 x 10-6 par
+Kelvin entre 0 °C et 300 °C
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7002.39.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.03 Verre dit «coulé», en plaques, feuilles ou profilés, même à couche absorbante,
+réfléchissante ou non réfléchissante, mais non autrement travaillé.
+- Plaques et feuilles, non armées :
+7003.12.00.00 -- Colorées dans la masse, opacifiées, plaquées (doublées) ou à couche
+absorbante, réfléchissante ou non réfléchissante
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7003.19.00.00 -- Autres
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7003.20.00.00 - Plaques et feuilles, armées
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7003.30.00.00 - Profilés
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.04 Verre étiré ou soufflé, en feuilles, même à couche absorbante, réfléchissante ou
+non réfléchissante, mais non autrement travaillé.
+7004.20.00.00 - Verre coloré dans la masse, opacifié, plaqué (doublé) ou à couche absorbante,
+réfléchissante ou non réfléchissante
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7004.90.00.00 - Autre verre
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+Note de sous-positions.
+_________________
+Dans la Nomenclature, les quartz et autre silice fondus sont considérés comme verre .
+AC
+DROITS ET TAXES
+Les laines minérales ne remplissant pas ces conditions relèvent du n° 68.06.
+Au sens du n° 70.19, on considère comme laine de verre :
+c) on entend par couches absorbantes, réfléchissantes ou non réfléchissantes, des couches métalliques ou de composés chimiques (oxydes métalliques, par 
+exemple), d'épaisseur microscopique, qui absorbent notamment les rayons infra-rouges ou améliorent les qualités réfléchissantes du verre sans empêcher sa 
+transparence ou sa translucidité ou qui empêchent la surface du verre de refléter la lumière.
+Les produits visés au n° 70.06 restent classés dans cette position, même s'ils présentent le caractère d'ouvrages.
+TVA
+CA
+Us
+Au sens des n°s 7013.22, 7013.33, 7013.41 et 7013.91, l'expression cristal au plomb ne couvre que le verre ayant une teneur en monoxyde de plomb (PbO) égale ou 
+supérieure à 24 % en poids.
+DFE **
+DD
+b) les laines minérales dont la teneur en silice (SiO2) est inférieure à 60 %, mais dont la teneur en oxydes alcalins (K2O ou Na2O) excède 5 % en poids ou dont la 
+teneur en anhydride borique (B2O3) excède 2 % en poids.
+RTL
+PC
+a) les laines minérales dont la teneur en silice (SiO2) est égale ou supérieure à 60 % en poids;
+ ENTREE
+ Cat.

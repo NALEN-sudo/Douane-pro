@@ -1,0 +1,101 @@
+1.-
+a)le lard et la graisse de porc ou de volailles du n° 02.09;
+b)le beurre, la graisse et l'huile de cacao (n° 18.04);
+d)les cretons (n° 23.01) et les résidus des n°s 23.04 à 23.06;
+f)le factice pour caoutchouc dérivé des huiles (n° 40.02).
+2.-
+3.-
+4.-
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+15.01 Graisses de porc (y compris le saindoux) et graisses de volailles, autres que
+celles du n° 02.09 ou du n° 15.03.
+1501.10.00.00 - Saindoux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1501.20.00.00 - Autres graisses de porc
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1501.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+15.02 Graisses des animaux des espèces bovine, ovine ou caprine, autres que celles
+du n° 15.03.
+1502.10.00.00 - Suif
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1502.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+GRAISSES ET HUILES ANIMALES, VEGETALES OU D’ORIGINE MICROBIENNE ET PRODUITS DE LEUR DISSOCIATION ; 
+e)les acides gras, les cires préparées, les corps gras transformés en produits pharmaceutiques, en peintures, en vernis, en savons, en produits de parfumerie ou de 
+toilette préparés ou en préparations cosmétiques, les huiles sulfonées et autres produits de la Section VI;
+Le n° 15.18 ne comprend pas les graisses et huiles et leurs fractions, simplement dénaturées, qui restent classées dans la position dont relèvent les graisses et huiles 
+et leurs fractions non dénaturées correspondantes.
+graisses alimentaires élaborées; 
+Notes.
+Pour l’application des n°s 1514.11 et 1514.19, l’expression huile de navette ou de colza à faible  teneur en acide érucique s’entend de l’huile fixe dont la teneur en 
+acide érucique est inférieure à 2 % en poids.
+c)les préparations alimentaires contenant en poids plus de 15 % de produits du n° 04.05 (Chapitre 21 généralement);
+GRAISSES ALIMENTAIRES ELABOREES ; 
+AC
+Aux fins de l’application du n° 1509.30, l’huile d’olive vierge possède une acidité libre exprimée en acide oléique ne dépassant pas 2,0 g / 100 g et se distingue des
+autres catégories d’huiles d’olive vierges par les caractéristiques fixées par la norme 33-1981 du Codex Alimentarius
+TVA
+Note de sous-positions.
+ ENTREE
+DD
+CA
+PC
+ CIRES D'ORIGINE ANIMALE OU VEGETALE
+Graisses et huiles animales, végétales ou d’origine microbienne et produits de leur dissociation; 
+Le n° 15.09 ne couvre pas les huiles obtenues à partir d'olives à l'aide de solvants (n° 15.10).
+Le présent Chapitre ne comprend pas :
+DROITS ET TAXES
+DFE **
+Us
+Les pâtes de neutralisation (soap-stocks), les lies ou fèces d'huiles, le brai stéarique, le brai de suint et la poix de glycérol entrent dans le n° 15.22.
+Chapitre 15
+cires d'origine animale ou végétale
+Section III
+RTL
+ Cat.

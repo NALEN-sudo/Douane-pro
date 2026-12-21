@@ -1,0 +1,126 @@
+1.-
+2.-
+3.-
+4.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+33.01 Huiles essentielles (déterpénées ou non), y compris celles dites «concrètes» ou
+«absolues»; résinoïdes; oléorésines d'extraction; solutions concentrées d'huiles
+essentielles dans les graisses, les huiles fixes, les cires ou matières analogues,
+obtenues par enfleurage ou macération; sous-produits terpéniques résiduaires de
+la déterpénation des huiles essentielles; eaux distillées aromatiques et solutions
+aqueuses d'huiles essentielles.
+- Huiles essentielles d'agrumes :
+3301.12.00.00 -- D'orange
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3301.13.00.00 -- De citron
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3301.19.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Huiles essentielles autres que d'agrumes :
+3301.24.00.00 -- De menthe poivrée (Mentha piperita )
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3301.25.00.00 -- D'autres menthes
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+3301.29.10.00 --- De citronnelle
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3301.29.90.00 --- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3301.30.00.00 - Résinoïdes
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3301.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+c) les essences de térébenthine, de bois de pin ou de papeterie au sulfate et les autres produits du n° 38.05.
+b) les savons et autres produits du n° 34.01;
+Le présent Chapitre ne comprend pas :
+a) les oléorésines naturelles ou extraits végétaux des n°s 13.01 ou 13.02;
+Aux fins du n° 33.02, l'expression substances odoriférantes couvre uniquement les substances du n° 33.01, les ingrédients odoriférants extraits de ces substances et 
+les produits aromatiques obtenus par voie de synthèse.
+Les n°s 33.03 à 33.07 s'appliquent notamment aux produits même non mélangés (autres que les eaux distillées aromatiques et solutions aqueuses d'huiles 
+essentielles), propres à être utilisés comme produits de ces positions et conditionnés pour la vente au détail en vue de leur emploi à ces usages.
+PC
+RTL
+CA
+DFE **
+Us
+DROITS ET TAXES
+ ENTREE
+DD
+ On entend par produits de parfumerie ou de toilette préparés et préparations cosmétiques au sens du   n° 33.07, notamment les produits suivants : les petits sachets 
+contenant une partie de plante aromatique; les préparations odoriférantes agissant par combustion; les papiers parfumés et les papiers imprégnés ou enduits de 
+produits cosmétiques; les solutions liquides pour verres de contact ou pour yeux artificiels; les ouates, feutres et nontissés, imprégnés, enduits ou recouverts de 
+parfum    ou de produits cosmétiques; les produits de toilette préparés pour animaux.
+ Cat.
+Notes.
+AC
+_________________
+Huiles essentielles et résinoïdes; produits de parfumerie
+ou de toilette préparés et préparations cosmétiques
+TVA
+Chapitre 33

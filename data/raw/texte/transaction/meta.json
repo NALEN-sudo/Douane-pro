@@ -1,0 +1,24 @@
+{
+ "source": "documents/official/contentieux/transaction.pdf",
+ "sha256": "c691e282ffe40b384f9ceea4d212b315a9280aef60a9fd5781f0706ce465a3f1",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 91.0,
+   "caracteres": 1489
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 87.6,
+   "caracteres": 1113
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 94.9,
+   "caracteres": 753
+  }
+ ]
+}

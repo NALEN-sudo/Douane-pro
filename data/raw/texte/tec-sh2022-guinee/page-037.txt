@@ -1,0 +1,153 @@
+1.-
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+06.01 Bulbes, oignons, tubercules, racines tubéreuses, griffes et rhizomes, en repos végétatif,
+en végétation ou en fleur; plants, plantes et racines de chicorée autres que les racines du
+n° 12.12.
+0601.10.00.00 - Bulbes, oignons, tubercules, racines tubéreuses, griffes et rhizomes, en repos végétatif
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0601.20.00.00 - Bulbes, oignons, tubercules, racines tubéreuses, griffes et rhizomes, en végétation ou
+en fleur; plants, plantes et racines de chicorée
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+06.02 Autres plantes vivantes (y compris leurs racines), boutures et greffons; blanc de
+champignons.
+0602.10.00.00 - Boutures non racinées et greffons
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0602.20.00.00 - Arbres, arbustes, arbrisseaux et buissons, à fruits comestibles, greffés ou non
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0602.30.00.00 - Rhododendrons et azalées, greffés ou non
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0602.40.00.00 - Rosiers, greffés ou non
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0602.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+06.03 Fleurs et boutons de fleurs, coupés, pour bouquets ou pour ornements, frais,
+séchés, blanchis, teints, imprégnés ou autrement préparés.
+- Frais :
+0603.11.00.00 -- Roses
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0603.12.00.00 -- Œillets
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0603.13.00.00 -- Orchidées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0603.14.00.00 -- Chrysanthèmes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________
+CA
+PC
+DROITS ET TAXES
+_________________
+ Cat.
+DD
+Us
+ ENTREE
+Chapitre 6
+Notes.
+Plantes vivantes et produits de la floriculture
+AC
+DFE **
+RTL
+TVA
+Section II
+PRODUITS DU REGNE VEGETAL
+_________________
+Dans la présente Section, l'expression agglomérés sous forme de pellets désigne les produits présentés sous forme de cylindres, boulettes, etc. agglomérés soit par 
+simple pression, soit par adjonction d'un liant dans une proportion n'excédant pas 3 % en poids.
+Sous réserve de la deuxième partie du n° 06.01, le présent Chapitre comprend uniquement les produits fournis habituellement par les horticulteurs, les pépiniéristes ou 
+les fleuristes, en vue de la plantation ou de l'ornementation. Sont, toutefois, exclus de ce Chapitre, les pommes de terre, les oignons potagers, les échalotes, les aulx 
+potagers et les autres produits du Chapitre 7.
+Les bouquets, corbeilles, couronnes et articles similaires sont assimilés aux fleurs ou aux feuillages des n°s 06.03 ou 06.04, et il n'est pas tenu compte des 
+accessoires en autres matières.  Toutefois, ces positions ne couvrent pas les collages et tableautins similaires du n° 97.01.
+Note.

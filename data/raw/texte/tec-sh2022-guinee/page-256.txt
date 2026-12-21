@@ -1,0 +1,273 @@
+6302.31.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6302.32.00.00 -- De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6302.39.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6302.40.00.00 - Linge de table en bonneterie
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autre linge de table :
+6302.51.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6302.53.00.00 -- De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6302.59.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6302.60.00.00 - Linge de toilette ou de cuisine, bouclé du genre éponge, de coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autre :
+6302.91.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6302.93.00.00 -- De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6302.99.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+63.03 Vitrages, rideaux et stores d'intérieur; cantonnières et tours de lits.
+- En bonneterie :
+6303.12.00.00 -- De fibres synthétiques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6303.19.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6303.91.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6303.92.00.00 -- De fibres synthétiques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6303.99.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+63.04 Autres articles d'ameublement, à l'exclusion de ceux du n° 94.04.
+- Couvre-lits :
+6304.11.00.00 -- En bonneterie
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6304.19.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6304.20.00.00 - Moustiquaires pour lits mentionnées dans la Note 1 de sous-positions du
+présent Chapitre
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+- Autres :
+6304.91.00.00 -- En bonneterie 
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6304.92.00.00 -- Autres qu'en bonneterie, de coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6304.93.00.00 -- Autres qu'en bonneterie, de fibres synthétiques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6304.99.00.00 -- Autres qu'en bonneterie, d'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+63.05 Sacs et sachets d'emballage.
+6305.10.00.00 - De jute ou d'autres fibres textiles libériennes du n° 53.03
+3
+kg
+20
+2% ex
+ex
+0,50%
+0,25%
+2%
+6305.20.00.00 - De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- De matières textiles synthétiques ou artificielles :
+6305.32.00.00 -- Contenants souples pour matières en vrac
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6305.33.00.00 -- Autres, obtenues à partir de lames ou formes similaires de polyéthylène ou de
+polypropylène
+3
+kg
+20
+2% ex
+ex
+0,50%
+0,25%
+2%
+6305.39.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6305.90.00.00 - D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

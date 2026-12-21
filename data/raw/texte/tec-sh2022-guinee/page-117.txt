@@ -1,0 +1,284 @@
+-
+Aldéhydes-alcools,
+aldéhydes-éthers,
+aldéhydes-phénols
+et
+aldéhydes
+2912.41.00.00 -- Vanilline (aldéhyde méthylprotocatéchique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2912.42.00.00 -- Ethylvanilline (aldéhyde éthylprotocatéchique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2912.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2912.50.00.00 - Polymères cycliques des aldéhydes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2912.60.00.00 - Paraformaldéhyde
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+29.13
+2913.00.00.00 Dérivés halogénés, sulfonés, nitrés ou nitrosés des produits du n° 29.12.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+VI.- COMPOSES A FONCTION CETONE
+ OU A FONCTION QUINONE
+29.14 Cétones et quinones, même contenant d'autres fonctions oxygénées, et leurs
+dérivés halogénés, sulfonés, nitrés ou nitrosés.
+- Cétones acycliques ne contenant pas d'autres fonctions oxygénées :
+2914.11.00.00 -- Acétone
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.12.00.00 -- Butanone (méthyléthylcétone)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.13.00.00 -- 4-Méthylpentane-2-one (méthylisobutylcétone)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Cétones cyclaniques, cycléniques ou cycloterpéniques ne contenant pas
+2914.22.00.00 -- Cyclohexanone et méthylcyclohexanones
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.23.00.00 -- Ionones et méthylionones
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+2914.29.10.00 --- Camphre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.29.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Cétones aromatiques ne contenant pas d'autres fonctions oxygénées :
+2914.31.00.00 -- Phénylacétone (phénylpropane-2-one)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.40.00.00 - Cétones-alcools et cétones-aldéhydes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.50.00.00 - Cétones-phénols et cétones contenant d'autres fonctions oxygénées
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Quinones :
+2914.61.00.00 -- Anthraquinone
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.62.00.00 -- Coenzyme Q10 (ubidécarénone (DCI))
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.69.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Dérivés halogénés, sulfonés, nitrés ou nitrosés :
+2914.71.00.00 -- Chlordécone (ISO)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2914.79.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+VII.- ACIDES CARBOXYLIQUES, LEURS ANHYDRIDES, HALOGENURES,
+LEURS DERIVES HALOGENES, SULFONES,
+NITRES OU NITROSES
+29.15 Acides monocarboxyliques acycliques saturés et leurs anhydrides, halogénures,
+peroxydes et peroxyacides; leurs dérivés halogénés, sulfonés, nitrés ou nitrosés.
+- Acide formique, ses sels et ses esters :
+2915.11.00.00 -- Acide formique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.12.00.00 -- Sels de l'acide formique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2915.13.00.00 -- Esters de l'acide formique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Acide acétique et ses sels; anhydride acétique :

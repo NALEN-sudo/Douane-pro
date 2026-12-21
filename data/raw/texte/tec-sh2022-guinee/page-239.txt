@@ -1,0 +1,159 @@
+59.03 Tissus imprégnés, enduits ou recouverts de matière plastique ou stratifiés avec
+de la matière plastique, autres que ceux du n° 59.02.
+5903.10.00.00 - Avec du poly(chlorure de vinyle)
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+5903.20.00.00 - Avec du polyuréthanne
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+5903.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+59.04 Linoléums, même découpés; revêtements de sol consistant en un enduit ou un
+recouvrement appliqué sur un support textile, même découpés.
+5904.10.00.00 - Linoléums
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+5904.90.00.00 - Autres
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+59.05
+5905.00.00.00 Revêtements muraux en matières textiles.
+3
+m²
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+59.06 Tissus caoutchoutés, autres que ceux du n° 59.02.
+5906.10.00.00 - Rubans adhésifs d'une largeur n'excédant pas 20 cm
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+5906.91.00.00 -- De bonneterie
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+5906.99.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+59.07
+5907.00.00.00 Autres tissus imprégnés, enduits ou recouverts; toiles peintes pour décors de
+théâtres, fonds d'atelier ou usages analogues.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+59.08
+5908.00.00.00 Mèches tissées, tressées ou tricotées, en matières textiles, pour lampes,
+réchauds, briquets, bougies ou similaires; manchons à incandescence et étoffes
+tubulaires tricotées servant à leur fabrication, même imprégnés.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+59.09
+5909.00.00.00 Tuyaux pour pompes et tuyaux similaires, en matières textiles, même avec
+armatures ou accessoires en autres matières.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+59.10
+5910.00.00.00 Courroies transporteuses ou de transmission en matières textiles, même
+imprégnées, enduites, recouvertes de matière plastique ou stratifiées avec de la
+matière plastique ou renforcées de métal ou d'autres matières.
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+59.11
+Produits et articles textiles pour usages techniques, visés à la Note 8 du présent
+Chapitre.
+5911.10.00.00 - Tissus, feutres et tissus doublés de feutre, combinés avec une ou plusieurs
+couches de caoutchouc, de cuir ou d'autres matières, des types utilisés pour la
+fabrication de garnitures de cardes, et produits analogues pour d'autres usages
+techniques, y compris les rubans de velours, imprégnés de caoutchouc, pour le
+recouvrement des ensouples
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+5911.20.00.00 - Gazes et toiles à bluter, même confectionnées
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%

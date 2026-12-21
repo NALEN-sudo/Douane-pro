@@ -1,0 +1,188 @@
+6 .-     Aux fins du n° 04.10, le terme insectes s‟entend des insectes comestibles 
+non vivants, entiers ou en morceaux, frais, réfrigérés, congelés, séchés, fumés, 
+salés ou en saumure, ainsi que des farines et poudres d'insectes, propres à 
+l'alimentation humaine. Toutefois il ne couvre pas les insectes comestibles non 
+vivants, autrement préparés ou conservés (Section IV généralement).
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+04.01 Lait et crème de lait, non concentrés ni additionnés de sucre ou d‟autres
+édulcorants.
+0401.10.00.00 - D‟une teneur en poids de matières grasses n‟excédant pas 1 %
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0401.20.00.00 - D‟une teneur en poids de matières grasses excédant 1 % mais n‟excédant pas
+6 %
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0401.40.00.00 - D‟une teneur en poids de matières grasses excédant 6 % mais n‟excédant pas
+10 %
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0401.50.00.00 - D‟une teneur en poids de matières grasses excédant 10 %
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+04.02 Lait et crème de lait, concentrés ou additionnés de sucre ou d‟autres édulcorants.
+- En poudre, en granulés ou sous d‟autres formes solides, d‟une teneur en poids
+de matières grasses n‟excédant pas 1,5 % :
+0402.10.10.00 -- Conditionnés en emballages de 25 Kg ou plus
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+-- Conditionnés en emballages de moins de 25 Kg :
+0402.10.21.00 --- Des types dont la vente est réservée exclusivement en Pharmacie
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0402.10.29.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En poudre, en granulés ou sous d‟autres formes solides, d‟une teneur en poids
+de matières grasses excédant 1,5 % :
+-- Sans addition de sucre ou d'autres édulcorants :
+0402.21.10.00 --- Conditionnés en emballages de 25 Kg ou plus
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Conditionnés en emballages de moins de 25 Kg :
+0402.21.21.00 ---- Des types dont la vente est réservée exclusivement en Pharmacie
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0402.21.29.00 ---- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+0402.29.10.00 --- Conditionnés en emballages de 25 kg ou plus
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Conditionnés en emballages de moins de 25 kg :
+0402.29.21.00 ---- Des types dont la vente est réservée exclusivement en Pharmacie
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0402.29.29.00 ---- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+RTL
+Us
+AC
+ Cat.
+DROITS ET TAXES
+DD
+AC
+TVA
+DFE **
+Notes de sous-positions.
+Aux fins du n° 0405.10, le terme beurre ne couvre pas le beurre déshydraté et le ghee (n° 0405.90).
+CA
+PC
+TVA
+_________________
+RTL
+ ENTREE
+ ENTREE
+DD
+DFE **
+Aux fins du n° 0404.10, le lactosérum modifié s'entend des produits consistant en constituants du lactosérum, c'est-à-dire du lactosérum dont on a éliminé totalement 
+ou partiellement le lactose, les protéines ou les sels minéraux, ou auquel on a ajouté des constituants naturels du lactosérum, ainsi que des produits obtenus en 
+mélangeant des constituants naturels du lactosérum.
+ Cat.
+PC
+CA
+Us
+DROITS ET TAXES

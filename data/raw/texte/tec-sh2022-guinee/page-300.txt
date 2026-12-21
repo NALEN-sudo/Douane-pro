@@ -1,0 +1,132 @@
+7324.90.10.00 -- Emaillés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7324.90.20.00 -- Galvanisés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7324.90.90.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.25 Autres ouvrages moulés en fonte, fer ou acier.
+7325.10.00.00 - En fonte non malléable
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+7325.91.00.00 -- Boulets et articles similaires pour broyeurs
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres :
+7325.99.10.00 --- Accessoires pour lignes électriques
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7325.99.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.26 Autres ouvrages en fer ou en acier.
+- Forgés ou estampés mais non autrement travaillés :
+7326.11.00.00 -- Boulets et articles similaires pour broyeurs
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7326.19.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Ouvrages en fils de fer ou d'acier :
+7326.20.10.00 -- Tringles mono filaires pour pneumatiques 
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7326.20.90.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+7326.90.10.00 -- accessoires pour lignes électriques
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7326.90.90.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+1.-
+a) Cuivre affiné
+Elément Teneur limite % en poids
+Ag  Argent 0,25
+As  Arsenic 0,5
+Cd  Cadmium 1,3
+Cr  Chrome 1,4
+Mg  Magnésium 0,8
+Pb  Plomb 1,5
+S   Soufre 0,7
+Sn  Etain 0,8
+Te  Tellure 0,8
+Zn  Zinc 1
+le métal d'une teneur minimale en cuivre de 97,5 % en poids, pour autant que la teneur d'aucun autre élément n'excède les limites indiquées dans le tableau ci-après :
+Note.
+Dans ce Chapitre, on entend par :
+le métal d'une teneur minimale en cuivre de 99,85 % en poids; ou
+_________________
+TABLEAU - Autres éléments
+Chapitre 74
+Cuivre et ouvrages en cuivre

@@ -1,0 +1,112 @@
+1.-
+a)les chaussures et leurs parties, du Chapitre 64;
+b)les coiffures et leurs parties, du Chapitre 65;
+c) les articles du Chapitre 95 (jouets, jeux, engins sportifs, par exemple).
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+45.01 Liège naturel brut ou simplement préparé; déchets de liège; liège concassé,
+granulé ou pulvérisé.
+4501.10.00.00 - Liège naturel brut ou simplement préparé
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4501.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+45.02
+4502.00.00.00 Liège naturel, écroûté ou simplement équarri, ou en cubes, plaques, feuilles ou
+bandes de forme carrée ou rectangulaire (y compris les ébauches à arêtes vives
+pour bouchons).
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+45.03 Ouvrages en liège naturel.
+4503.10.00.00 - Bouchons
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+4503.90.10.00 -- Flotteurs pour filets de pêche
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+4503.90.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+45.04 Liège aggloméré (avec ou sans liant) et ouvrages en liège aggloméré.
+4504.10.00.00 - Cubes, briques, plaques, feuilles et bandes; carreaux de toute forme; cylindres
+pleins, y compris les disques
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4504.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+TVA
+RTL
+PC
+CA
+AC
+Chapitre 45
+Liège et ouvrages en liège
+Note.
+ ENTREE
+DROITS ET TAXES
+Le présent Chapitre ne comprend pas :
+DD
+ Cat.
+DFE **
+Us

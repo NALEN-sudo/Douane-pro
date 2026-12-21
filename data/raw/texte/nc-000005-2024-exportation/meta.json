@@ -1,0 +1,26 @@
+{
+ "source": "documents/official/procedures/nc-000005-2024-exportation.pdf",
+ "sha256": "b7458a19fba8de974ba4e2ff5413fe3fdbbf5ace60f48000f6457e6602a8dac8",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "texte",
+   "caracteres": 688
+  },
+  {
+   "page": 2,
+   "methode": "texte",
+   "caracteres": 1693
+  },
+  {
+   "page": 3,
+   "methode": "texte",
+   "caracteres": 1965
+  },
+  {
+   "page": 4,
+   "methode": "texte",
+   "caracteres": 288
+  }
+ ]
+}

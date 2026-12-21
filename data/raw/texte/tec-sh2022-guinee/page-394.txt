@@ -1,0 +1,267 @@
+90.29 Autres compteurs (compteurs de tours, compteurs de production, taximètres,
+totalisateurs de chemin parcouru, podomètres, par exemple); indicateurs de
+vitesse et tachymètres, autres que ceux des n°s 90.14 ou 90.15; stroboscopes.
+9029.10.00.00 - Compteurs de tours ou de production, taximètres, totalisateurs de chemin
+parcouru, podomètres et compteurs similaires
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9029.20.00.00 - Indicateurs de vitesse et tachymètres; stroboscopes
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9029.90.00.00 - Parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.30 Oscilloscopes, analyseurs de spectre et autres instruments et appareils pour la
+mesure ou le contrôle de grandeurs électriques; instruments et appareils pour la
+mesure ou la détection des radiations alpha, bêta, gamma, X, cosmiques ou
+autres radiations ionisantes.
+9030.10.00.00 - Instruments et appareils pour la mesure ou la détection des radiations
+ionisantes
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9030.20.00.00 - Oscilloscopes et oscillographes
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres instruments et appareils pour la mesure ou le contrôle de la tension, de
+l'intensité, de la résistance ou de la puissance (autres que ceux pour la mesure ou le
+contrôle des disques ou  des dispositifs à semi-conducteur) :
+9030.31.00.00 -- Multimètres, sans dispositif enregistreur
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9030.32.00.00 -- Multimètres, avec dispositif enregistreur
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9030.33.00.00 -- Autres, sans dispositif enregistreur
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9030.39.00.00 -- Autres, avec dispositif enregistreur
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9030.40.00.00 - Autres instruments et appareils, spécialement conçus pour les techniques de la
+télécommunication (hypsomètres, kerdomètres, distorsiomètres, psophomètres,
+par exemple)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres instruments et appareils :
+9030.82.00.00 -- Pour la mesure ou le contrôle des disques ou des dispositifs à semi-conducteur (y
+compris   les circuits intégrés)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9030.84.00.00 -- Autres, avec dispositif enregistreur
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9030.89.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9030.90.00.00 - Parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.31 Instruments, appareils et machines de mesure ou de contrôle, non dénommés ni
+compris ailleurs dans le présent Chapitre; projecteurs de profils.
+9031.10.00.00 - Machines à équilibrer les pièces mécaniques
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9031.20.00.00 - Bancs d'essai
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres instruments et appareils optiques :
+9031.41.00.00 -- Pour le contrôle des disques ou des dispositifs
+à semi-conducteur (y compris les
+circuits intégrés) ou pour le contrôle des masques photographiques ou des réticules
+utilisés dans
+la fabrication de dispositifs à semi-conducteur
+(y compris les circuits
+intégrés)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9031.49.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9031.80.00.00 - Autres instruments, appareils et machines
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9031.90.00.00 - Parties et accessoires
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+90.32 Instruments et appareils pour la régulation ou le contrôle automatiques.
+9032.10.00.00 - Thermostats
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9032.20.00.00 - Manostats (pressostats)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres instruments et appareils :
+9032.81.00.00 -- Hydrauliques ou pneumatiques
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9032.89.00.00 -- Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

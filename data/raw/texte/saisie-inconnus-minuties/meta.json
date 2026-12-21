@@ -1,0 +1,18 @@
+{
+ "source": "documents/official/contentieux/saisie-inconnus-minuties.pdf",
+ "sha256": "2275a02adbfab5247797baafbbc9dc393561c50c0627e89d2f80622bfd3147d1",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 90.2,
+   "caracteres": 1823
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 89.7,
+   "caracteres": 366
+  }
+ ]
+}

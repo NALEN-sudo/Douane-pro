@@ -1,0 +1,18 @@
+{
+ "source": "documents/official/contentieux/bareme-transactionnel.pdf",
+ "sha256": "49ab6d69ea1156f05445fb795f518b3123e905fec6440eecfbd40207fe6adfde",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 65.7,
+   "caracteres": 1344
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 72.6,
+   "caracteres": 1066
+  }
+ ]
+}

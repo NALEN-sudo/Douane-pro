@@ -1,0 +1,61 @@
+2850.00.00.00 Hydrures, nitrures, azotures, siliciures et borures, de constitution chimique définie
+ou non, autres que les composés qui constituent également des carbures du
+n° 28.49.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[28.51]
+28.52 Composés inorganiques ou organiques du mercure, de constitution chimique
+définie ou non, à l'exclusion des amalgames.
+2852.10.00.00 - De constitution chimique définie
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2852.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.53 Phosphures, de constitution chimique définie ou non, à l’exclusion des
+ferrophosphores; autres composés inorganiques (y compris les eaux
+distillées, de conductibilité ou de même degré de pureté); air liquide (y
+compris l’air liquide dont les gaz rares ont été éliminés); air comprimé;
+amalgames autres que de métaux précieux.
+2853.10.00.00 - Chlorure de cyanogène (chlorcyan)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2853.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+________________

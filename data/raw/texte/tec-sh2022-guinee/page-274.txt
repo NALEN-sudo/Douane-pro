@@ -1,0 +1,216 @@
+7010.90.22.00 --- Bocaux, pots et autres récipients similaires y compris les bocaux à conserves
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7010.90.29.00 --- Autres 
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- D'une contenance excédant 0,15 l mais n'excédant pas 0,33 l :
+7010.90.31.00 --- Bouteilles, bonbonnes et flacons 
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7010.90.32.00 --- Bocaux, pots et autres récipients similaires y compris les bocaux à conserves
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7010.90.39.00 --- Autres 
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- D'une contenance n'excédant pas 0,15 l :
+7010.90.41.00 --- Bouteilles, bonbonnes et flacons 
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7010.90.42.00 --- Bocaux, pots et autres récipients similaires y compris les bocaux à conserves
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+7010.90.49.00 --- Autres 
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.11
+Ampoules et enveloppes tubulaires, ouvertes, et leurs parties, en verre, sans
+garnitures, pour lampes et sources lumineuses électriques, tubes cathodiques ou
+similaires.
+7011.10.00.00 - Pour l'éclairage électrique
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7011.20.00.00 - Pour tubes cathodiques
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7011.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+[70.12]
+70.13 Objets en verre pour le service de la table, pour la cuisine, la toilette, le bureau,
+l'ornementation des appartements ou usages similaires (autres que ceux des
+n°s 70.10 ou 70.18).
+7013.10.00.00 - Objets en vitrocérame
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Verres à boire à pied, autres qu'en vitrocérame :
+7013.22.00.00 -- En cristal au plomb
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7013.28.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres verres à boire, autres qu'en vitrocérame :
+7013.33.00.00 -- En cristal au plomb
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7013.37.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Objets pour le service de la table (autres que les verres à boire) ou pour la
+cuisine, autres qu'en vitrocérame :
+7013.41.00.00 -- En cristal au plomb
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7013.42.00.00 -- En verre d'un coefficient de dilatation linéaire n'excédant pas 5 x 10‑6 par
+Kelvin entre 0 °C et 300 °C
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7013.49.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres objets :
+7013.91.00.00 -- En cristal au plomb
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+7013.99.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+70.14
+7014.00.00.00 Verrerie de signalisation et éléments d'optique en verre (autres que ceux du
+n° 70.15), non travaillés optiquement.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

@@ -1,0 +1,229 @@
+7603.20.00.00 - Poudres à structure lamellaire; paillettes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.04 Barres et profilés en aluminium.
+7604.10.00.00 - En aluminium non allié
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En alliages d'aluminium :
+7604.21.00.00 -- Profilés creux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7604.29.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.05 Fils en aluminium.
+- En aluminium non allié :
+7605.11.00.00 -- Dont la plus grande dimension de la section transversale excède 7 mm
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7605.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En alliages d'aluminium :
+7605.21.00.00 -- Dont la plus grande dimension de la section transversale excède 7 mm
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7605.29.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.06 Tôles et bandes en aluminium, d'une épaisseur excédant 0,2 mm.
+- De forme carrée ou rectangulaire :
+-- En aluminium non allié :
+7606.11.10.00 --- Ondulées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7606.11.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- En alliages d'aluminium :
+7606.12.10.00 --- Ondulées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7606.12.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+-- En aluminium non allié :
+7606.91.10.00 --- Ondulées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Autres :
+7606.91.91.00 ---- Peintes, revêtues ou vernies
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7606.91.99.00 ---- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- En alliages d'aluminium :
+7606.92.10.00 --- Ondulées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Autres :
+7606.92.91.00 ---- Peintes, revêtues ou vernies
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7606.92.99.00 ---- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+76.07 Feuilles et bandes minces en aluminium (même imprimées ou fixées sur papier,
+carton, matières plastiques ou supports similaires) d'une épaisseur n'excédant
+pas 0,2 mm (support non compris).
+- Sans support :
+7607.11.00.00 -- Simplement laminées
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+7607.19.10.00 --- Imprimées
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7607.19.90.00 --- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

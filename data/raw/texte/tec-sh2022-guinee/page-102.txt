@@ -1,0 +1,237 @@
+2804.40.00.00 - Oxygène
+1
+m3(*)
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2804.50.00.00 - Bore; tellure
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Silicium :
+2804.61.00.00 -- Contenant en poids au moins 99,99 % de silicium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2804.69.00.00 -- Autre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2804.70.00.00 - Phosphore
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2804.80.00.00 - Arsenic
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2804.90.00.00 - Sélénium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.05 Métaux alcalins ou alcalino-terreux; métaux de terres rares, scandium et yttrium,
+même mélangés ou alliés entre eux; mercure.
+- Métaux alcalins ou alcalino-terreux :
+2805.11.00.00 -- Sodium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2805.12.00.00 -- Calcium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2805.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2805.30.00.00 - Métaux de terres rares, scandium et yttrium, même mélangés ou alliés entre
+eux
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2805.40.00.00 - Mercure
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+II.- ACIDES INORGANIQUES ET COMPOSES OXYGENES INORGANIQUES
+DES ELEMENTS NON METALLIQUES
+28.06 Chlorure d'hydrogène (acide chlorhydrique); acide chlorosulfurique.
+2806.10.00.00 - Chlorure d'hydrogène (acide chlorhydrique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2806.20.00.00 - Acide chlorosulfurique
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.07
+2807.00.00.00 Acide sulfurique; oléum.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.08
+2808.00.00.00 Acide nitrique; acides sulfonitriques.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.09 Pentaoxyde de diphosphore; acide phosphorique; acides polyphosphoriques, de
+constitution chimique définie ou non.
+2809.10.00.00 - Pentaoxyde de diphosphore
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2809.20.00.00 - Acide phosphorique et acides polyphosphoriques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.10
+2810.00.00.00 Oxydes de bore; acides boriques.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.11 Autres acides inorganiques et autres composés oxygénés inorganiques des
+éléments non métalliques.
+- Autres acides inorganiques :
+2811.11.00.00 -- Fluorure d'hydrogène (acide fluorhydrique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2811.12.00.00 -- Cyanure d'hydrogène (acide cyanhydrique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2811.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres composés oxygénés inorganiques des éléments non métalliques :

@@ -1,0 +1,147 @@
+1.-
+2.-
+3.-
+4.-
+5.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+43.01 Pelleteries brutes (y compris les têtes, queues, pattes et autres morceaux
+utilisables en pelleteries), autres que les peaux brutes des n°s 41.01, 41.02 ou
+41.03.
+4301.10.00.00 - De visons, entières, même sans les têtes, queues ou pattes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4301.30.00.00 - D'agneaux dits astrakan, breitschwanz, caracul, persianer ou similaires,
+d'agneaux des Indes, de Chine, de Mongolie ou du Tibet, entières, même sans
+les têtes, queues ou pattes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4301.60.00.00 - De renards, entières, même sans les têtes, queues ou pattes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4301.80.00.00 - Autres pelleteries, entières, même sans les têtes, queues ou pattes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4301.90.00.00 - Têtes, queues, pattes et autres morceaux utilisables en pelleterie
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+43.02 Pelleteries tannées ou apprêtées (y compris les têtes, queues, pattes et autres
+- Pelleteries entières, même sans les têtes, queues ou pattes, non assemblées :
+4302.11.00.00 -- De visons
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4302.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4302.20.00.00 - Têtes, queues, pattes et autres morceaux, déchets et chutes, non assemblés
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4302.30.00.00 - Pelleteries entières et leurs morceaux et chutes, assemblés
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+43.03 Vêtements, accessoires du vêtement et autres articles en pelleteries.
+4303.10.00.00 - Vêtements et accessoires du vêtement
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Us
+PC
+CA
+Chapitre 43
+b)les cuirs et peaux bruts, non épilés, de la nature de ceux que la Note 1 c) du Chapitre 41 classe dans ce dernier Chapitre;
+e)les coiffures et parties de coiffures du Chapitre 65;
+f)les articles du Chapitre 95 (jouets, jeux, engins sportifs, par exemple).
+TVA
+Indépendamment des pelleteries brutes du n° 43.01, le terme pelleteries , dans la Nomenclature, s'entend des peaux tannées ou apprêtées, non épilées, de tous les 
+animaux
+DD
+AC
+Le présent Chapitre ne comprend pas :
+a)les peaux et parties de peaux d'oiseaux revêtues de leurs plumes ou de leur duvet (n°s 05.05 ou 67.01, selon le cas);
+DROITS ET TAXES
+ ENTREE
+RTL
+ Cat.
+Notes.
+DFE **
+Relèvent du n° 43.03 les pelleteries et parties de pelleteries, assemblées avec adjonction d'autres matières, et les pelleteries et parties de pelleteries, cousues en 
+forme de vêtements, de parties ou d'accessoires du vêtement ou en forme d'autres articles.
+Dans la Nomenclature, on considère comme pelleteries factices les imitations de pelleteries obtenues à l'aide de laine, de poils ou d'autres fibres rapportés par collage 
+ou couture sur du cuir, du tissu ou d'autres matières, à l'exclusion des imitations obtenues par tissage ou par tricotage (n°s 58.01 ou 60.01, généralement).
+Entrent dans les n°s 43.03 ou 43.04, selon le cas, les vêtements et accessoires du vêtement de toutes sortes (autres que ceux exclus du présent Chapitre par la 
+Note 2), fourrés intérieurement de pelleteries naturelles ou factices, ainsi que les vêtements et accessoires du vêtement comportant des parties extérieures en 
+pelleteries naturelles ou factices, lorsque ces parties excèdent le rôle de simples garnitures.
+Pelleteries et fourrures; pelleteries factices
+d)les articles du Chapitre 64;
+c)les gants, mitaines et moufles, comportant à la fois des pelleteries naturelles ou factices et du cuir (n° 42.03);

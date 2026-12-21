@@ -1,0 +1,243 @@
+8511.80.00.00 - Autres appareils et dispositifs
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8511.90.00.00 - Parties
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.12 Appareils électriques d‟éclairage ou de signalisation (à l‟exclusion des articles du
+n° 85.39), essuie-glaces, dégivreurs et dispositifs antibuée électriques, des types
+utilisés pour cycles ou automobiles.
+8512.10.00.00 - Appareils d'éclairage ou de signalisation visuelle des types utilisés pour les
+bicyclettes
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8512.20.00.00 - Autres appareils d'éclairage ou de signalisation visuelle
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8512.30.00.00 - Appareils de signalisation acoustique
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8512.40.00.00 - Essuie-glaces, dégivreurs et dispositifs antibuée
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8512.90.00.00 - Parties
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.13 Lampes électriques portatives, conçues pour fonctionner au moyen de leur propre
+source d'énergie (à piles, à accumulateurs,
+électromagnétiques, par exemple),
+autres que les appareils d'éclairage du n° 85.12.
+8513.10.00.00 - Lampes
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8513.90.00.00 - Parties
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+85.14 Fours électriques industriels ou de laboratoires, y compris ceux fonctionnant par
+induction
+ou
+par
+pertes
+diélectriques;
+autres
+appareils
+industriels
+ou
+de
+laboratoires pour le traitement thermique des matières par induction ou par pertes
+diélectriques.
+- Fours à résistance (à chauffage indirect)
+8514.11.00.00 --        Presses isostatiques à chaud
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8514.19.00.00 --       Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8514.20.00.00 - Fours fonctionnant par induction ou par pertes diélectriques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres fours
+8514.31.00.00 --      Fours à faisceau d’électrons 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8514.32.00.00 --      Fours à plasma et fours à arc sous vide
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8514.39.00.00 --      Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8514.40.00.00 - Autres appareils pour le traitement thermique des matières par induction ou par
+pertes diélectriques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8514.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.15 Machines et appareils pour le brasage ou le soudage (même pouvant couper),
+électriques (y compris ceux aux gaz chauffés électriquement) ou opérant par
+laser ou autres faisceaux de lumière ou de photons, par ultra-sons, par faisceaux
+d'électrons, par impulsions magnétiques ou au jet de plasma; machines et
+appareils électriques pour la projection à chaud de métaux ou de cermets.
+- Machines et appareils pour le brasage fort ou tendre :
+8515.11.00.00 -- Fers et pistolets à braser
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8515.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Machines et appareils pour le soudage des métaux par résistance :
+8515.21.00.00 -- Entièrement ou partiellement automatiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8515.29.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Machines et appareils pour le soudage des métaux à l'arc ou au jet de plasma :
+8515.31.00.00 -- Entièrement ou partiellement automatiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

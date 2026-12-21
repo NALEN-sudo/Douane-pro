@@ -1,0 +1,55 @@
+3
+
+En cas de besoin, la demande de correction ou d'annulation du manifeste est
+adressée par la Société de Consignation au Directeur Régional de Conakry concerné.
+Si elle est motivée, la correction serä effectuée par le bureau manifeste suivant les
+conditions définies dans le Protocole d'Accord signé entre les consignataires et la
+Direction Générale des Douanes.
+
+II. DEDOUANEMENT DES MARCHANDISES
+
+1. DECLARANT EN DOUANE : Etablissement et enregistrement de la
+Déclaration en détail
+
+Chaque Déclarant étant préalablement enregistré dans SYDONIA, Il revient à celui-ci
+de saisir et d'enregistrer la déclaration en détail sur la base des documents
+commerciaux et de transport. Au moment de l'enregistrement de la déclaration en
+détail, il lui est attribué automatiquement une référence et elle est affectée en même
+temps à un vérificateur pour examen.
+
+De même, un circuit de contrôle est retenu automatiquement par le système sur là
+base de critères de sélectivité.
+
+Le déclarant imprime aussitôt la déclaration, la signe et la dépose au vérificateur
+retenu.
+
+2. AU NIVEAU DU VERIFICATEUR OU L'INSPECTEUR DE VISITE :
+Vérification et liquidation des Droits et Taxes
+
+Le Vérificateur reçoit du Déclarant la déclaration en détail imprimée et signée par ce
+dernier, A son tour, le vérificateur procède au traitement de la déclaration
+conformément au circuit de contrôle indiqué sur la déclaration par le système. Ce
+circuit peut être vert, jaune ou rouge.
+
+Si le circuit de contrôle est :
+
+Vert : Le vérificateur se rassure par un contrôle formel que tous les documents
+exigés accompagnent la déclaration, puis, la liquide et imprime le bulletin de
+liquidation.
+
+| En effet, le circuit vert n'est accordé par le Directeur Général des Douanes qu'aux
+Opérateurs Economiques et/ou Commissionnaires Agréés en Douane qui en auront
+préalablement fait la demande et qui auront remplit les critères de sélectivités liés
+notamment à l'origine, à la valeur et à l'espèce tarifaire des marchandises et offert
+| des garanties pour le paiement des Droits et Taxes.
+
+Jaune : Le vérificateur fait un contrôle approfondi des documents obligatoires
+joints, notamment en ce qui concerne leur présence, leur authenticité ou
+applicabilité ou conformité aux éléments de la déclaration (Espèces, Valeur, Quantité,
+Poids) avant d'imprimer le bulletin de liquidation.
+
+Rouge : Le vérificateur fait d'abord un contrôle documentaire approfondi puis,
+un contrôle physique si nécessaire et possible, Dans le cas contraire, pour ne pas
+allonger le circuit, le bulletin de liquidation des droits et taxes est imprimé à ce
+niveau et le contrôle physique de la marchandise a lieu par le Vérificateur ou son
+préposé visiteur au moment de l'enlèvement.

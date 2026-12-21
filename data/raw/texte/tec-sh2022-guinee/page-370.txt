@@ -1,0 +1,211 @@
+86.03 Automotrices et autorails, autres que ceux du n° 86.04.
+8603.10.00.00 - A source extérieure d'électricité
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8603.90.00.00 - Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+86.04
+8604.00.00.00 Véhicules pour l'entretien ou le service des voies ferrées ou similaires, même
+autopropulsés (wagons-ateliers, wagons-grues, wagons équipés de bourreuses à
+ballast, aligneuses pour voies, voitures d'essais et draisines, par exemple).
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+86.05
+8605.00.00.00 Voitures à voyageurs, fourgons à bagages, voitures postales et autres voitures
+spéciales, pour voies ferrées ou similaires (à l'exclusion des voitures du
+n° 86 04)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+86.06 Wagons pour le transport sur rail de marchandises.
+8606.10.00.00 - Wagons-citernes et similaires
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8606.30.00.00 - Wagons à déchargement automatique, autres que ceux du n° 8606.10
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8606.91.00.00 -- Couverts et fermés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8606.92.00.00 -- Ouverts, à parois non amovibles d'une hauteur excédant 60 cm (tombereaux)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8606.99.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+86.07 Parties de véhicules pour voies ferrées ou similaires.
+- Bogies, bissels, essieux et roues, et leurs parties :
+8607.11.00.00 -- Bogies et bissels de traction
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8607.12.00.00 -- Autres bogies et bissels
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8607.19.00.00 -- Autres, y compris les parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Freins et leurs parties :
+8607.21.00.00 -- Freins à air comprimé et leurs parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8607.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8607.30.00.00 - Crochets et autres systèmes d'attelage, tampons de chocs, et leurs parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8607.91.00.00 -- De locomotives ou de locotracteurs
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8607.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+86.08
+8608.00.00.00 Matériel fixe de voies ferrées ou similaires; appareils mécaniques (y compris
+électromécaniques) de signalisation, de sécurité, de contrôle ou de commande
+pour voies ferrées ou similaires, routières ou fluviales, aires ou parcs de
+stationnement, installations portuaires ou aérodromes; leurs parties.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+86.09
+8609.00.00.00 Cadres et conteneurs (y compris les conteneurs-citernes et les conteneurs-
+réservoirs) spécialement conçus et équipés pour un ou plusieurs modes de
+transport.
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

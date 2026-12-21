@@ -1,0 +1,253 @@
+- Autres :
+-- De section circulaire d'un diamètre inférieur à 14 mm :
+7213.91.10.00 --- D‟un diamètre n‟excédant pas 5,5 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7213.91.90.00 --- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7213.99.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.14 Barres en fer ou en aciers non alliés, simplement forgées, laminées ou filées à
+chaud ainsi que celles ayant subi une torsion après laminage.
+7214.10.00.00 - Forgées
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7214.20.00.00 - Comportant des indentations, bourrelets, creux ou reliefs obtenus au cours du
+laminage ou ayant subi une torsion après laminage
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7214.30.00.00 - Autres, en aciers de décolletage
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7214.91.00.00 -- De section transversale rectangulaire
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7214.99.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.15 Autres barres en fer ou en aciers non alliés.
+7215.10.00.00 - En aciers de décolletage, simplement obtenues ou parachevées à froid
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7215.50.00.00 - Autres, simplement obtenues ou parachevées à froid
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7215.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.16 Profilés en fer ou en aciers non alliés.
+7216.10.00.00 - Profilés en U, en I ou en H, simplement laminés ou filés à chaud, d'une hauteur
+de moins de 80 mm
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Profilés en L ou en T, simplement laminés ou filés à chaud, d'une hauteur de
+moins de 80 mm :
+7216.21.00.00 -- Profilés en L
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7216.22.00.00 -- Profilés en T
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Profilés en U, en I ou en H, simplement laminés ou filés à chaud, d'une hauteur
+de 80 mm ou plus :
+7216.31.00.00 -- Profilés en U
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7216.32.00.00 -- Profilés en I
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7216.33.00.00 -- Profilés en H
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7216.40.00.00 - Profilés en L ou en T, simplement laminés ou filés à chaud, d'une hauteur de
+80 mm ou plus
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7216.50.00.00 - Autres profilés, simplement laminés ou filés à chaud
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Profilés simplement obtenus ou parachevés à froid :
+7216.61.00.00 -- Obtenus à partir de produits laminés plats
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7216.69.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7216.91.00.00 -- Obtenus ou parachevés à froid à partir de produits laminés plats
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7216.99.00.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.17 Fils en fer ou en aciers non alliés.
+- Non revêtus, même polis :
+7217.10.10.00 -- D‟un diamètre n‟excédant pas 5,5 mm
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7217.10.90.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Zingués :
+7217.20.10.00 -- D‟un diamètre n‟excédant pas 5,5 mm
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%

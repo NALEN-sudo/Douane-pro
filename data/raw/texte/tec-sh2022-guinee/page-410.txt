@@ -1,0 +1,206 @@
+96.01 Ivoire, os, écaille de tortue, corne, bois d'animaux, corail, nacre et autres matières
+animales à tailler, travaillés, et ouvrages en ces matières (y compris les ouvrages
+obtenus par moulage).
+9601.10.00.00 - Ivoire travaillé et ouvrages en ivoire
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9601.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.02
+9602.00.00.00 Matières végétales ou minérales à tailler, travaillées, et ouvrages en ces
+matières; ouvrages moulés ou taillés en cire, en paraffine, en stéarine, en
+gommes ou résines naturelles, en pâtes à modeler, et autres ouvrages moulés ou 
+taillés, non dénommés ni compris ailleurs; gélatine non durcie travaillée, autre
+que celle du n° 35.03, et ouvrages en gélatine non durcie.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.03 Balais et brosses, même constituant des parties de machines, d'appareils ou de
+véhicules, balais mécaniques pour emploi à la main, autres qu'à moteur,
+pinceaux et plumeaux; têtes préparées pour articles de brosserie; tampons et
+rouleaux à peindre; raclettes en caoutchouc ou en matières souples analogues.
+9603.10.00.00 - Balais et balayettes consistant en brindilles ou autres matières végétales en
+bottes liées, emmanchés ou non
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Brosses à dents, brosses et pinceaux à barbe, à cheveux, à cils ou à ongles et
+autres brosses pour la toilette des personnes, y compris ceux constituant des
+parties d'appareils :
+9603.21.00.00 -- Brosses à dents, y compris les brosses à dentiers
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9603.29.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Pinceaux et brosses pour artistes, pinceaux à écrire et pinceaux similaires pour
+l'application des produits cosmétiques :
+9603.30.10.00 -- Pinceaux et brosses pour artitstes et pinceaux à écrire
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9603.30.90.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9603.40.00.00 - Brosses et pinceaux à peindre, à badigeonner, à vernir ou similaires (autres que
+les pinceaux du n° 9603.30); tampons et rouleaux à peindre
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9603.50.00.00 - Autres brosses constituant des parties de machines, d'appareils ou de véhicules
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9603.90.00.00 - Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.04
+9604.00.00.00 Tamis et cribles, à main.
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.05
+9605.00.00.00 Assortiments de voyage pour la toilette des personnes, la couture ou le nettoyage
+des chaussures ou des vêtements.
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.06 Boutons et boutons-pression; formes pour boutons et autres parties de boutons
+ou de boutons-pression; ébauches de boutons.
+9606.10.00.00 - Boutons-pression et leurs parties
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Boutons :
+9606.21.00.00 -- En matières plastiques, non recouverts de matières textiles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9606.22.00.00 -- En métaux communs, non recouverts de matières textiles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9606.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9606.30.00.00 - Formes pour boutons et autres parties de boutons; ébauches de boutons
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.07 Fermetures à glissière et leurs parties.

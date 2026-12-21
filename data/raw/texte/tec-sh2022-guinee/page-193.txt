@@ -1,0 +1,76 @@
+11 -
+12 -
+1.-
+Grammage
+Résistance minimale à l'éclatement Mullen
+g/m² kPa
+_____________ _______________________________
+115 393
+125 417
+200 637
+300 824
+400 961
+2.-
+Grammage
+g/m²
+sens
+sens 
+mach
+ine
+sens
+sens 
+machine
+machine
+plus 
+sens 
+trave
+rs
+travers
+plus 
+sens 
+travers
+60 700
+1.510
+1,9
+600%
+70 830
+1.790
+2,3
+720%
+80 965
+2.070
+2,8
+830%
+100 1.230
+2.635
+3,7
+1060%
+115 1.425
+3.060
+4,4
+1230%
+Au sens des n°s 4804.11 et 4804.19, sont considérés comme papiers et cartons pour couverture, dits «Kraftliner» , les papiers et cartons apprêtés ou frictionnés, 
+présentés en rouleaux, dont 80 % au moins en poids de la composition fibreuse totale sont constitués par des fibres de bois obtenues par le procédé chimique au 
+sulfate ou à la soude, d'un poids au m² supérieur à 115 g et d'une résistance minimale à l'éclatement Mullen égale aux valeurs indiquées dans le tableau ci-dessous 
+ou, pour tout autre poids, à leurs équivalents interpolés ou extrapolés linéairement.
+b) avoir des résistances minimales à la déchirure et à la rupture par traction telles qu'indiquées dans le ta-bleau ci-dessous ou, pour tout autre poids, à leurs 
+équivalents interpolés linéairement :
+A l'exception des articles des n°s 48.14 ou 48.21, le papier, le carton, l'ouate de cellulose et les ouvrages en ces matières revêtus d'impressions ou d'illustrations 
+n'ayant pas un caractère accessoire par rapport à leur utilisation initiale relèvent du Chapitre 49.
+Au sens des n°s 4804.21 et 4804.29, sont considérés comme papiers Kraft pour sacs de grande contenance les papiers apprêtés, présentés en rouleaux, dont 80 % 
+au moins en poids de la composition fibreuse totale sont constitués par des fibres obtenues par le procédé chimique au sulfate ou à la soude, d'un poids au m² compris 
+entre 60 g inclus et 115 g inclus et répondant indifféremment à l'une ou à l'autre des conditions ci-après :
+Notes de sous-positions.
+Résistance minimale à
+kN/m
+la déchirure
+la rupture par 
+t
+ti
+mN
+Entrent notamment dans le n° 48.23 les papiers et cartons perforés pour mécaniques Jacquard ou similaires et le papier-dentelle.
+Résistance 
+i i
+l
+à
+a)avoir un indice d'éclatement Mullen égal ou supérieur à 3,7 kPa·m2/g et un allongement supérieur à 4,5 % dans le sens travers et à 2 % dans le sens machine.

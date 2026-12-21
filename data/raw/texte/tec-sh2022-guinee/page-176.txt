@@ -1,0 +1,160 @@
+4201.00.00.00 Articles de sellerie ou de bourrellerie pour tous animaux (y compris les traits,
+laisses, genouillères, muselières, tapis de selles, fontes, manteaux pour chiens et
+articles similaires), en toutes matières.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+42.02 Malles, valises et mallettes, y compris les mallettes de toilette et les mallettes
+porte-documents, serviettes, cartables, étuis à lunettes, étuis pour jumelles,
+appareils photographiques, caméras, instruments de musique ou armes et
+contenants similaires; sacs de voyage, sacs isolants pour produits alimentaires et
+boissons, trousses de toilette, sacs à dos, sacs à main, sacs à provisions,
+portefeuilles, porte-monnaie, porte-cartes, étuis à cigarettes, blagues à tabac,
+trousses à outils, sacs pour articles de sport, boîtes pour flacons ou bijoux, boîtes
+à poudre, écrins pour orfèvrerie et contenants similaires, en cuir naturel ou
+reconstitué, en feuilles de matières plastiques, en matières textiles, en fibre
+vulcanisée ou en carton, ou recouverts, en totalité ou en majeure partie, de ces
+mêmes matières ou de papier.
+- Malles, valises et mallettes, y compris les mallettes de toilette et mallettes porte-
+documents, serviettes, cartables et contenants similaires :
+-- A surface extérieure en cuir naturel ou en cuir reconstitué
+4202.11.10.00 --- Présentées entièrement à l‟état démonté ou non monté importées pour
+l‟industrie du montage
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.11.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- A surface extérieure en matières plastiques ou en matières textiles
+4202.12.10.00 --- Présentées entièrement à l‟état démonté ou non monté importées pour
+l‟industrie du montage
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.12.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres
+--- En carton :
+4202.19.11.00 ---- Présentées entièrement à l‟état démonté ou non monté importées pour
+l‟industrie du montage
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.19.19.00 ---- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- En métaux communs :
+4202.19.21.00 ---- Présentées entièrement à l‟état démonté ou non monté importées pour
+l‟industrie du montage
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.19.29.00 ---- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--- Autres :
+4202.19.91.00 ---- Présentées entièrement à l‟état démonté ou non monté importées pour
+l‟industrie du montage
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.19.99.00 ---- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Sacs à main, même à bandoulière, y compris ceux sans poignée :
+-- A surface extérieure en cuir naturel ou en cuir reconstitué
+4202.21.10.00 --- Présentés entièrement à l‟état démonté ou non monté importés pour l‟industrie
+du montage
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4202.21.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- A surface extérieure en feuilles de matières plastiques ou en matières textiles

@@ -1,0 +1,109 @@
+6214.10.00.00 - De soie ou de déchets de soie
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6214.20.00.00 - De laine ou de poils fins
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6214.30.00.00 - De fibres synthétiques
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6214.40.00.00 - De fibres artificielles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6214.90.00.00 - D'autres matières textiles
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.15 Cravates, nœuds papillons et foulards cravates.
+6215.10.00.00 - De soie ou de déchets de soie
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6215.20.00.00 - De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6215.90.00.00 - D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.16
+6216.00.00.00 Gants, mitaines et moufles.
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+62.17 Autres
+accessoires
+confectionnés
+du vêtement;
+parties de vêtements
+ou
+d'accessoires du vêtement, autres que celles du n° 62.12.
+6217.10.00.00 - Accessoires
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6217.90.00.00 - Parties
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+_________________

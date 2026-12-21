@@ -1,0 +1,121 @@
+1.-
+a)les coiffures usagées du n° 63.09;
+b)les coiffures en amiante (asbeste) (n° 68.12);
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+65.01
+6501.00.00.00 Cloches non dressées (mises en forme) ni tournurées (mises en tournure),
+plateaux (disques), manchons (cylindres) même fendus dans le sens de la
+hauteur, en feutre, pour chapeaux.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+65.02
+6502.00.00.00 Cloches ou formes pour chapeaux, tressées ou fabriquées par l'assemblage de
+bandes en toutes matières, non dressées (mises en forme) ni tournurées (mises
+en tournure) ni garnies.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[65.03]
+65.04
+6504.00.00.00 Chapeaux et autres coiffures, tressés ou fabriqués par l'assemblage de bandes
+en toutes matières, même garnis.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+65.05 Chapeaux et autres coiffures en bonneterie ou confectionnés à l'aide de
+dentelles, de feutre ou d'autres produits textiles, en pièces (mais non en bandes),
+même garnis; résilles et filets à cheveux en toutes matières, même garnis.
+6505.00.10.00 - Résilles et filets à cheveux
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6505.00.90.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+65.06 Autres chapeaux et coiffures, même garnis.
+6506.10.00.00 - Coiffures de sécurité
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6506.91.00.00 -- En caoutchouc ou en matière plastique
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6506.99.00.00 -- En autres matières
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+65.07
+Us
+TVA
+Le présent Chapitre ne comprend pas :
+Coiffures et parties de coiffures
+Chapitre 65
+c)les articles de chapellerie ayant le caractère de jouets, tels que les chapeaux de poupées et les articles pour carnaval (Chapitre 95).
+Le n° 65.02 ne comprend pas les cloches ou formes confectionnées par couture, autres que celles obtenues par l'assemblage de bandes simplement cousues en 
+spirales.
+DROITS ET TAXES
+DFE **
+RTL
+AC
+CA
+Notes.
+ Cat.
+ ENTREE
+PC
+DD

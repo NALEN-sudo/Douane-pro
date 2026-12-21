@@ -1,0 +1,187 @@
+3702.53.00.00 -- D'une largeur excédant 16 mm mais n'excédant pas 35 mm et d'une longueur
+n'excédant pas 30 m, pour diapositives
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3702.54.00.00 -- D'une largeur excédant 16 mm mais n'excédant pas 35 mm et d'une longueur
+n'excédant pas 30 m, autres que pour diapositives
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3702.55.00.00 -- D'une largeur excédant 16 mm mais n'excédant pas 35 mm et d'une longueur
+excédant 30 m
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3702.56.00.00 -- D'une largeur excédant 35 mm
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3702.96.00.00 -- D‟une largeur n‟excédant pas 35 mm et d‟une longueur n‟excédant pas 30 m
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3702.97.00.00 -- D‟une largeur n‟excédant pas 35 mm et d‟une longueur excédant 30 m
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3702.98.00.00 -- D'une largeur excédant 35 mm
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+37.03 Papiers, cartons et textiles, photographiques, sensibilisés, non impressionnés.
+3703.10.00.00 - En rouleaux, d'une largeur excédant 610 mm
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3703.20.00.00 - Autres, pour la photographie en couleurs (polychrome)
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3703.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+37.04
+3704.00.00.00 Plaques,
+pellicules,
+films,
+papiers,
+cartons
+et
+textiles,
+photographiques,
+impressionnés mais non développés.
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+37.05
+3705.00.00.00 Plaques et pellicules, photographiques, impressionnées et développées, autres
+que les films cinématographiques.
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+37.06 Films cinématographiques, impressionnés et développés, comportant ou non
+l'enregistrement du son ou ne comportant que l'enregistrement du son.
+- D'une largeur de 35 mm ou plus :
+3706.10.10.00 -- Destinés aux salles de spectacles
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3706.10.90.00 -- Autres
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3706.90.10.00 -- Destinés aux salles de spectacles
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3706.90.90.00 -- Autres
+3
+m
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+37.07 Préparations chimiques pour usages photographiques, autres que les vernis,
+colles, adhésifs et préparations similaires; produits non mélangés, soit dosés en
+vue d'usages photographiques, soit conditionnés pour la vente au détail pour ces
+mêmes usages et prêts à l'emploi.
+3707.10.00.00 - Emulsions pour la sensibilisation des surfaces
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3707.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+_________________

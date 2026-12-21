@@ -1,0 +1,217 @@
+7302.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.03 Tubes, tuyaux et profilés creux, en fonte.
+7303.00.10.00 - Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7303.00.90.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.04 Tubes, tuyaux et profilés creux, sans soudure, en fer ou en acier.
+- Tubes et tuyaux des types utilisés pour oléoducs ou gazoducs :
+7304.11.00.00 -- En aciers inoxydables
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.19.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Tubes et tuyaux de cuvelage ou de production et tiges de forage, des types
+utilisés pour l'extraction du pétrole ou du gaz :
+7304.22.00.00 -- Tiges de forage en aciers inoxydables
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.23.00.00 -- Autres tiges de forage
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.24.00.00 -- Autres, en aciers inoxydables
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.29.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres, de section circulaire, en fer ou en aciers non alliés :
+-- Etirés ou laminés à froid :
+7304.31.10.00 --- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.31.20.00 --- Destinés à l'industrie des cycles et motocycles
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.31.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres :
+7304.39.10.00 --- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.39.20.00 --- Des types utilisés pour la fabrication des cadres de cycles et motocycles
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.39.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres, de section circulaire, en aciers inoxydables :
+-- Etirés ou laminés à froid :
+7304.41.10.00 --- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.41.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres :
+7304.49.10.00 --- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.49.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres, de section circulaire, en autres aciers alliés :
+-- Etirés ou laminés à froid :
+7304.51.10.00 --- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.51.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+-- Autres :
+7304.59.10.00 --- Des types utilisés pour canalisation sous pression
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.59.90.00 --- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+7304.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25% 2%
+73.05 Autres tubes et tuyaux (soudés ou rivés, par exemple), de section circulaire, d'un
+diamètre extérieur excédant 406,4 mm, en fer ou en acier.
+- Tubes et tuyaux des types utilisés pour oléoducs ou gazoducs :
+7305.11.00.00 -- Soudés longitudinalement à l'arc immergé
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%

@@ -1,0 +1,30 @@
+{
+ "source": "documents/official/procedures/besc.pdf",
+ "sha256": "0523cf794e278f0c29558a10019673a9a07d359cfcab044dd748e390613e8661",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "ocr",
+   "confiance": 81.2,
+   "caracteres": 1341
+  },
+  {
+   "page": 2,
+   "methode": "ocr",
+   "confiance": 90.3,
+   "caracteres": 1773
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 93.4,
+   "caracteres": 1825
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 90.0,
+   "caracteres": 396
+  }
+ ]
+}

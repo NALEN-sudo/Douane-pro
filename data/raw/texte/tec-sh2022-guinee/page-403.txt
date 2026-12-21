@@ -1,0 +1,238 @@
+4.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+94.01 Sièges (à l'exclusion de ceux du n° 94.02), même transformables en lits, et leurs
+parties.
+9401.10.00.00 - Sièges des types utilisés pour véhicules aériens
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.20.00.00 - Sièges des types utilisés pour véhicules automobiles
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Sièges pivotants, ajustables en hauteur
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.31.00.00 --       En bois
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.39.00.00 --       Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Sièges autres que le matériel de camping ou de jardin, transformables en lits
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.41.00.00 -- En bois
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.49.00.00 --        Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Sièges en rotin, en osier, en bambou ou en matières similaires :
+9401.52.00.00 -- En bambou
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.53.00.00 -- En rotin
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.59.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres sièges, avec bâti en bois :
+9401.61.00.00 -- Rembourrés
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.69.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres sièges, avec bâti en métal :
+9401.71.00.00 -- Rembourrés
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.79.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.80.00.00 - Autres sièges
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+-- En bois : 
+9401.91.10.00 ---     Rembourrés
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.91.90.00 ---     Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+--      Autres :
+9401.99.10.00 ---     Rembourrés
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9401.99.90.00 ---     Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+94.02 Mobilier pour la médecine, la chirurgie, l'art dentaire ou l'art vétérinaire (tables
+d'opération, tables d'examen, lits à mécanisme pour usages cliniques, fauteuils
+de dentistes, par exemple); fauteuils pour salons de coiffure et fauteuils
+similaires, avec dispositif à la fois d'orientation et d'élévation; parties de ces
+articles.
+- Fauteuils de dentistes, fauteuils pour salons de coiffure et fauteuils similaires, et
+leurs parties :
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+RTL
+AC
+_________________
+DD
+On considère comme constructions préfabriquées, au sens du n° 94.06, les constructions soit terminées en usine, soit livrées sous forme d'éléments à assembler sur 
+place, présentés ensemble, telles que locaux d'habitation ou de chantier, bureaux, écoles, magasins, hangars, garages ou constructions similaires.
+Sont considérées comme constructions préfabriquées les unités de construction modulaires en acier, qui sont normalement de la taille et de la forme d‟un conteneur 
+d‟expédition standard, mais qui sont en grande partie ou entièrement pré-équipées.  Ces unités de construction modulaires sont généralement con-çues pour être 
+assemblées ensemble afin de constituer des constructions 
+permanentes.
+DFE **
+TVA
+PC
+CA

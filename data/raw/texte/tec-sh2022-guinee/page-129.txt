@@ -1,0 +1,275 @@
+3002.41.00.00 -- Vaccins pour la médecine humaine
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3002.42.00.00 -- Vaccins pour la médecine vétérinaire
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3002.49.00.00 --       Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+-        Cultures de cellules, même modifiées :
+3002.51.00.00 --       Produits de thérapie cellulaire
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3002.59.00.00 --       Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+- Autres :
+3002.90.10.00 -- Ferments
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3002.90.90.00 -- Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+30.03 Médicaments (à l'exclusion des produits des n°s 30.02, 30.05 ou 30.06)
+constitués
+par
+des
+produits
+mélangés
+entre
+eux,
+préparés
+à
+des
+fins
+thérapeutiques ou prophylactiques, mais ni présentés sous forme de doses, ni
+conditionnés pour la vente au détail.
+3003.10.00.00 - Contenant des pénicillines ou des dérivés de ces produits, à structure d'acide
+pénicillanique, ou des streptomycines ou des dérivés de ces produits
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3003.20.00.00 - Autres, contenant des antibiotiques
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+- Autres, contenant des hormones ou d'autres produits du n° 29.37 :
+3003.31.00.00 -- Contenant de l'insuline
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3003.39.00.00 -- Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+- Autres, contenant des alcaloïdes ou leurs dérivés :
+3003.41.00.00 -- Contenant de l‟éphédrine ou ses sels
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3003.42.00.00 -- Contenant de la pseudoéphédrine (DCI) ou ses sels
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3003.43.00.00 -- Contenant de la noréphédrine ou ses sels
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3003.49.00.00 -- Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3003.60.00.00 - Autres, contenant des principes actifs contre le paludisme décrits dans la Note 2
+de sous-positions du présent Chapitre
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3003.90.00.00 - Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+30.04 Médicaments (à l‟exclusion des produits des n°s 30.02, 30.05 ou 30.06)
+constitués par des produits mélangés ou non mélangés, préparés à des fins
+thérapeutiques ou prophylactiques, présentés sous forme de doses (y compris
+ceux destinés à être administrés par voie percutanée) ou conditionnés pour la
+vente au détail.
+3004.10.00.00 - Contenant des pénicillines ou des dérivés de ces produits, à structure d'acide
+pénicillanique, ou des streptomycines ou des dérivés de ces produits
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3004.20.00.00 - Autres, contenant des antibiotiques
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+- Autres, contenant des hormones ou d'autres produits du n° 29.37 :
+3004.31.00.00 -- Contenant de l'insuline
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3004.32.00.00 -- Contenant des
+hormones corticostéroïdes,
+leurs dérivés
+ou analogues
+structurels
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3004.39.00.00 -- Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+- Autres, contenant des alcaloïdes ou leurs dérivés :
+3004.41.00.00 -- Contenant de l‟éphédrine ou ses sels
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3004.42.00.00 -- Contenant de la pseudoéphédrine (DCI) ou ses sels
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3004.43.00.00 -- Contenant de la noréphédrine ou ses sels
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3004.49.00.00 -- Autres
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%
+3004.50.00.00 - Autres, contenant des vitamines ou d'autres produits du n° 29.36
+0
+kg
+0
+2% ex
+ex
+0,50%
+0,25%
+2%

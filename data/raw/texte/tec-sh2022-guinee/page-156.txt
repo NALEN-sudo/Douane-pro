@@ -1,0 +1,298 @@
+3824.99.92.00 ---- Contenant du bromométhane (bromure de méthyle)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.99.93.00 ---- Contenant des hydrobromofluorocarbures du méthane, de l'éthane ou
+du propane (HBFC)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.99.94.00 ---- Contenant des hydrochlorofluorocarbures du méthane, de l'éthane ou du
+propane (HCFC)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3824.99.99.00 ---- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.25 Produits résiduaires des industries chimiques ou des industries connexes, non
+dénommés ni compris ailleurs; déchets municipaux; boues d'épuration; autres
+déchets mentionnés dans la Note 6 du présent Chapitre.
+3825.10.00.00 - Déchets municipaux
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3825.20.00.00 - Boues d‟épuration
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3825.30.00.00 - Déchets cliniques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Déchets de solvants organiques :
+3825.41.00.00 -- Hallogénés
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3825.49.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3825.50.00.00 -
+Déchets
+de
+solutions
+(liqueurs)
+décapantes
+pour
+métaux,
+de
+liquides
+hydrauliques, de liquides pour freins et de liquides antigel
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres déchets des industries chimiques ou des industries connexes :
+3825.61.00.00 -- Contenant principalement des constituants organiques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3825.69.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3825.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.26
+3826.00.00.00 Biodiesel et ses mélanges, ne contenant pas d'huiles de pétrole ni de minéraux
+bitumineux ou en contenant moins de 70 % en poids.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.27 Mélanges contenant des dérivés halogénés du
+méthane, de l’éthane ou du
+propane, non dénommés ni compris ailleurs.
+-
+Contenant
+des
+chlorofluorocarbures
+(CFC),
+même
+contenant
+des
+hydrochlorofluorocar-bures
+(HCFC),
+des
+perfluorocarbures
+(PFC)
+ou
+des
+hydrofluorocarbures (HFC);
+contenant des
+hydrobromofluorocarbures
+(HBFC);
+contenant
+du
+tétrachlorure
+de
+carbone;
+contenant
+du
+1,1,1-trichloroéthane
+(méthylchloroforme) :
+3827.11.00.00
+--
+Contenant
+des
+chlorofluorocarbures
+(CFC),même
+contenant
+des
+hydrochlorofluorocarbures
+(HCFC),
+des
+perfluorocarbures
+(PFC)
+ou
+des
+hydrofluorocarbures (HFC)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.12.00.00 --        Contenant des hydrobromofluorocarbures (HBFC)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.13.00.00 --        Contenant du tétrachlorure de carbone
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.14.00.00 --        Contenant du 1,1,1-trichloroéthane  (méthylchloroforme)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.20.00.00
+-
+Contenant
+du
+bromochlorodifluorométhane
+(halon-1211),
+du
+bromotrifluorométhane
+(halon-1301) ou des dibromotétrafluoroé
+thanes (halon-
+2402)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Contenant des hydrochlorofluorocarbures
+(HCFC), même
+contenant des
+perfluorocarbures (PFC) ou des hydrofluoro-carbures (HFC), mais ne contenant pas de
+chlorofluorocarbures   (CFC) :
+3827.31.00.00 --       Contenant des substances des n°s 2903.41 à 2903.48
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.32.00.00 --        Autres, contenant des substances des n°s    2903.71 à 2903.75
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.39.00.00 --        Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3827.40.00.00 -         Contenant du bromure de méthyle    (bromométhane) ou du bromochlorométhane 2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Contenant du trifluorométhane (HFC-23) ou des perfluorocarbures (PFC) mais ne
+contenant pas de chlorofluorocarbures (CFC) ou d’hydrochlorofluorocarbures (HCFC) :
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%

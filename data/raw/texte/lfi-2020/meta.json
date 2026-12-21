@@ -1,0 +1,36 @@
+{
+ "source": "documents/official/fiscalite/lfi-2020.pdf",
+ "sha256": "f1675c312c1d0c39a5a32d0b3d37920a33884f8fca1e380712f50a0897c37b51",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "texte",
+   "caracteres": 1301
+  },
+  {
+   "page": 2,
+   "methode": "texte",
+   "caracteres": 1798
+  },
+  {
+   "page": 3,
+   "methode": "texte",
+   "caracteres": 2421
+  },
+  {
+   "page": 4,
+   "methode": "texte",
+   "caracteres": 2082
+  },
+  {
+   "page": 5,
+   "methode": "texte",
+   "caracteres": 1899
+  },
+  {
+   "page": 6,
+   "methode": "texte",
+   "caracteres": 1409
+  }
+ ]
+}

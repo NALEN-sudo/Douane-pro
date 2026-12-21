@@ -1,0 +1,243 @@
+7202.30.00.00 - Ferro-silico-manganèse
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Ferrochrome :
+7202.41.00.00 -- Contenant en poids plus de 4 % de carbone
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7202.49.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7202.50.00.00 - Ferro-silico-chrome
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7202.60.00.00 - Ferronickel
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7202.70.00.00 - Ferromolybdène
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7202.80.00.00 - Ferrotungstène et ferro-silico-tungstène
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7202.91.00.00 -- Ferrotitane et ferro-silico-titane
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7202.92.00.00 -- Ferrovanadium
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7202.93.00.00 -- Ferroniobium
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7202.99.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.03 Produits ferreux obtenus par réduction directe des minerais de fer et autres
+produits ferreux spongieux, en morceaux, boulettes ou formes similaires; fer
+d'une pureté minimale en poids de 99,94 %, en morceaux, boulettes ou formes
+similaires.
+7203.10.00.00 - Produits ferreux obtenus par réduction directe des minerais de fer
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7203.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.04 Déchets et débris de fonte, de fer ou d'acier (ferrailles); déchets lingotés en fer ou
+en acier.
+7204.10.00.00 - Déchets et débris de fonte
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Déchets et débris d'aciers alliés :
+7204.21.00.00 -- D'aciers inoxydables
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7204.29.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7204.30.00.00 - Déchets et débris de fer ou d'acier étamés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres déchets et débris :
+7204.41.00.00 -- Tournures, frisons, copeaux, meulures, sciures, limailles et chutes d'estampage 
+ou de découpage, même en paquets
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7204.49.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7204.50.00.00 - Déchets lingotés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.05 Grenailles et poudres de fonte brute, de fonte spiegel, de fer ou d'acier.
+7205.10.00.00 - Grenailles
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Poudres :
+7205.21.00.00 -- D'aciers alliés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7205.29.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+II.- FER ET ACIERS NON ALLIES
+72.06 Fer et aciers non alliés en lingots ou autres formes primaires, à l'exclusion du fer
+du n° 72.03.
+7206.10.00.00 - Lingots
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7206.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.07 Demi-produits en fer ou en aciers non alliés.
+- Contenant en poids moins de 0,25 % de carbone :

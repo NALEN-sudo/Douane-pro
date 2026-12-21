@@ -1,0 +1,257 @@
+- Fermetures à glissière :
+9607.11.00.00 -- Avec agrafes en métaux communs
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9607.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9607.20.00.00 - Parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.08 Stylos et crayons à bille; stylos et marqueurs à mèche feutre ou à autres pointes
+poreuses; stylos à plume et autres stylos; stylets pour duplicateurs; porte-mine;
+porte-plume, porte-crayon et articles similaires; parties (y compris les capuchons
+et les agrafes) de ces articles, à l'exclusion de celles du n° 96.09.
+9608.10.00.00 - Stylos et crayons à bille
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9608.20.00.00 - Stylos et marqueurs à mèche feutre ou à autres pointes poreuses
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9608.30.00.00 - Stylos à plume et autres stylos
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9608.40.00.00 - Porte-mine
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9608.50.00.00 - Assortiments d'articles relevant d'au moins deux des sous-positions précitées
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9608.60.00.00 - Cartouches de rechange pour stylos ou crayons à bille, associées à leur pointe
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+9608.91.00.00 -- Plumes à écrire et becs pour plumes
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+9608.99.10.00 --- Têtes à bille
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9608.99.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.09 Crayons (autres que les crayons du n° 96.08), mines, pastels, fusains, craies à
+écrire ou à dessiner et craies de tailleurs.
+9609.10.00.00 - Crayons à gaine
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9609.20.00.00 - Mines pour crayons ou porte-mine
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9609.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.10
+9610.00.00.00 Ardoises et tableaux pour l'écriture ou le dessin, même encadrés.
+3
+kg
+15
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.11
+9611.00.00.00 Dateurs, cachets, numéroteurs, timbres et articles similaires (y compris les
+appareils pour l'impression d'étiquettes), à main; composteurs et imprimeries
+comportant des composteurs, à main.
+3
+kg
+20
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+96.12 Rubans encreurs pour machines à écrire et rubans encreurs similaires, encrés ou
+autrement préparés en vue de laisser des empreintes, même montés sur bobines
+ou en cartouches; tampons encreurs même imprégnés, avec ou sans boîte.
+9612.10.00.00 - Rubans encreurs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9612.20.00.00 - Tampons encreurs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+96.13 Briquets
+et
+allumeurs
+(à
+l'exclusion
+des
+allumeurs
+du
+n° 36.03),
+même
+mécaniques ou électriques, et leurs parties autres que les pierres et les mèches.
+9613.10.00.00 - Briquets de poche, à gaz, non rechargeables
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9613.20.00.00 - Briquets de poche, à gaz, rechargeables
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9613.80.00.00 - Autres briquets et allumeurs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+9613.90.00.00 - Parties
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

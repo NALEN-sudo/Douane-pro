@@ -1,0 +1,271 @@
+84.80 Châssis de fonderie; plaques de fond pour moules; modèles pour moules; moules
+pour les métaux (autres que les lingotières), les carbures métalliques, le verre,
+les matières minérales, le caoutchouc ou les matières plastiques.
+8480.10.00.00 - Châssis de fonderie
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8480.20.00.00 - Plaques de fond pour moules
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8480.30.00.00 - Modèles pour moules
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Moules pour les métaux ou les carbures métalliques :
+8480.41.00.00 -- Pour le moulage par injection ou par compression
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8480.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8480.50.00.00 - Moules pour le verre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8480.60.00.00 - Moules pour les matières minérales
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Moules pour le caoutchouc ou les matières plastiques :
+8480.71.00.00 -- Pour le moulage par injection ou par compression
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8480.79.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.81 Articles de robinetterie et organes similaires pour tuyauteries, chaudières,
+réservoirs, cuves ou contenants similaires, y compris les détendeurs et les
+vannes thermostatiques.
+8481.10.00.00 - Détendeurs
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8481.20.00.00 - Valves pour transmissions oléohydrauliques ou pneumatiques
+1
+kg
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8481.30.00.00 - Clapets et soupapes de retenue
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8481.40.00.00 - Soupapes de trop-plein ou de sûreté
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8481.80.00.00 - Autres articles de robinetterie et organes similaires
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8481.90.00.00 - Parties
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+84.82 Roulements à billes, à galets, à rouleaux ou à aiguilles.
+8482.10.00.00 - Roulements à billes
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8482.20.00.00 - Roulements à rouleaux coniques, y compris les assemblages de cônes et
+rouleaux coniques
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8482.30.00.00 - Roulements à rouleaux en forme de tonneau
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8482.40.00.00 - Roulements à aiguilles, y compris les assemblages de cages et de rouleaux à aiguilles
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8482.50.00.00 - Roulements à rouleaux cylindriques, y compris les
+assemblages de cages et de
+rouleaux
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8482.80.00.00 - Autres, y compris les roulements combinés
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8482.91.00.00 -- Billes, galets, rouleaux et aiguilles
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8482.99.00.00 -- Autres
+2
+kg
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+84.83 Arbres de transmission (y compris les arbres à cames et les vilebrequins) et
+manivelles; paliers et coussinets; engrenages et roues de friction; broches
+filetées à billes ou à rouleaux; réducteurs, multiplicateurs et variateurs de vitesse,
+y compris les convertisseurs de couple; volants et poulies, y compris les poulies à 
+moufles;
+embrayages
+et
+organes
+d'accouplement,
+y
+compris
+les
+joints
+d'articulation.
+8483.10.00.00 - Arbres de transmission (y compris les arbres à cames et les vilebrequins) et
+manivelles
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8483.20.00.00 - Paliers à roulements incorporés
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8483.30.00.00 - Paliers, autres qu'à roulements incorporés; coussinets
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%

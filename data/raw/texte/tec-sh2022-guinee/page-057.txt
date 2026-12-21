@@ -1,0 +1,294 @@
+1209.24.00.00 -- Du pâturin des prés du Kentucky (Poa pratensis L .)
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1209.25.00.00 -- De ray grass (Lolium multiflorum Lam., Lolium perenne L.)
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1209.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+1209.30.00.00 - Graines de plantes herbacées utilisées principalement pour leurs fleurs
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Autres :
+1209.91.00.00 -- Graines de légumes
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+1209.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+12.10 Cônes de houblon frais ou secs, même broyés, moulus ou sous forme de pellets;
+lupuline.
+1210.10.00.00 - Cônes de houblon, non broyés ni moulus ni sous forme de pellets
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1210.20.00.00 - Cônes de houblon, broyés, moulus ou sous forme de pellets; lupuline
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.11 Plantes, parties de plantes, graines et fruits des espèces utilisées 
+1211.20.00.00 - Racines de ginseng
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1211.30.00.00 - Coca (feuille de)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1211.40.00.00 - Paille de pavot
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1211.50.00.00 - Ephédra
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1211.60.00.00 -         Écorce de cerisier africain (Prunus africana)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+1211.90.10.00 -- Pyrèthre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1211.90.20.00 -- Ecorces et bois médicinaux
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1211.90.90.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.12 Caroubes, algues, betteraves à sucre et cannes à sucre, fraîches, réfrigérées,
+- Algues :
+1212.21.00.00 -- Destinées à l‟alimentation humaine
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1212.29.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+1212.91.00.00 -- Betteraves à sucre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1212.92.00.00 -- Caroubes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1212.93.00.00 -- Cannes à sucre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1212.94.00.00 -- Racines de chicorée
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1212.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.13 Pailles et balles de céréales brutes, même hachées, moulues, pressées ou
+1213.00.10.00 - Balles de maïs
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1213.00.90.00 - utres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+12.14 Rutabagas, betteraves fourragères, racines fourragères, foin, luzerne, trèfle,
+1214.10.00.00 - Farine et agglomérés sous forme de pellets de luzerne
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+1214.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+DROITS ET TAXES
+ Cat.
+PC
+CA
+DFE **
+ ENTREE
+Us
+AC
+RTL
+DD
+TVA

@@ -1,0 +1,269 @@
+8203.30.00.00 - Cisailles à métaux et outils similaires
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8203.40.00.00 - Coupe-tubes, coupe-boulons, emporte-pièce et outils similaires
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.04 Clés de serrage à main (y compris les clés dynamométriques); douilles de
+serrage interchangeables, même avec manches.
+- Clés de serrage à main :
+8204.11.00.00 -- A ouverture fixe
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8204.12.00.00 -- A ouverture variable
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8204.20.00.00 - Douilles de serrage interchangeables, même avec manches
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.05 Outils et outillage à main (y compris les diamants de vitriers) non dénommés ni
+compris ailleurs; lampes à souder et similaires; étaux, serre-joints et similaires,
+autres que ceux constituant des accessoires ou des parties de machines-outils
+ou de machines à découper par jet d‟eau; enclumes; forges portatives; meules
+avec bâtis, à main ou à pédale.
+8205.10.00.00 - Outils de perçage, de filetage ou de taraudage
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8205.20.00.00 - Marteaux et masses
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8205.30.00.00 - Rabots, ciseaux, gouges et outils tranchants similaires pour le travail du bois
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8205.40.00.00 - Tournevis
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres outils et outillage à main (y compris les diamants de vitriers) :
+-- D'économie domestique :
+8205.51.10.00 --- Fers à repasser, non électriques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8205.51.90.00 --- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8205.59.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8205.60.00.00 - Lampes à souder et similaires
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8205.70.00.00 - Etaux, serre-joints et similaires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8205.90.00.00 - Autres, y compris les assortiments d'articles d'au moins deux des sous-
+positions de la présente position
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.06
+8206.00.00.00 Outils d'au moins deux des n°s 82.02 à 82.05, conditionnés en assortiments pour
+la vente au détail.
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+82.07 Outils interchangeables pour outillage à main, mécanique ou non, ou pour
+machines-outils (à emboutir, à estamper, à poinçonner, à tarauder, à fileter, à
+percer, à aléser, à brocher, à fraiser, à tourner, à visser, par exemple), y compris
+les filières pour l'étirage ou le filage (extrusion) des métaux, ainsi que les outils de
+forage ou de sondage.
+- Outils de forage ou de sondage :
+8207.13.00.00 -- Avec partie travaillante en cermets
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8207.19.00.00 -- Autres, y compris les parties
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8207.20.00.00 - Filières pour l'étirage ou le filage (extrusion) des métaux
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8207.30.00.00 - Outils à emboutir, à estamper ou à poinçonner
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8207.40.00.00 - Outils à tarauder ou à fileter
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8207.50.00.00 - Outils à percer
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8207.60.00.00 - Outils à aléser ou à brocher
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8207.70.00.00 - Outils à fraiser
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8207.80.00.00 - Outils à tourner
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%

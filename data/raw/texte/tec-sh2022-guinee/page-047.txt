@@ -1,0 +1,241 @@
+-- Non décaféiné :
+0901.21.10.00 --- Non moulu
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.21.20.00 --- Moulu
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Décaféiné :
+0901.22.10.00 --- Non moulu
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.22.20.00 --- Moulu
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0901.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+09.02 Thé, même aromatisé.
+0902.10.00.00 - Thé vert (non fermenté) présenté en emballages immédiats d'un contenu
+n'excédant pas 3 kg
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0902.20.00.00 - Thé vert (non fermenté) présenté autrement
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0902.30.00.00 - Thé noir (fermenté) et thé partiellement fermenté, présentés en emballages
+immédiats d'un contenu n'excédant pas 3 kg
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0902.40.00.00 - Thé noir (fermenté) et thé partiellement fermenté, présentés autrement
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+09.03
+0903.00.00.00 Maté.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+09.04 Poivre du genre Piper ; piments du genre Capsicum ou du genre Pimenta
+séchés ou broyés ou pulvérisés.
+- Poivre :
+0904.11.00.00 -- Non broyé ni pulvérisé
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0904.12.00.00 -- Broyé ou pulvérisé
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Piments du genre Capsicum ou du genre Pimenta :
+0904.21.00.00 -- Séchés, non broyés ni pulvérisés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0904.22.00.00 -- Broyés ou pulvérisés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+09.05 Vanille.
+0905.10.00.00 - Non broyée ni pulvérisée
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0905.20.00.00 - Broyée ou pulvérisée
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+09.06 Cannelle et fleurs de cannelier.
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+- Non broyées ni pulvérisées :
+0906.11.00.00 -- Cannelle (Cinnamomum zeylanicum Blume)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0906.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0906.20.00.00 - Broyées ou pulvérisées
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+09.07 Girofles (antofles, clous et griffes).
+0907.10.00.00 - Non broyés ni pulvérisés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0907.20.00.00 - Broyés ou pulvérisés
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+09.08 Noix muscades, macis, amomes et cardamomes.
+- Noix muscades :
+DFE **
+RTL
+AC
+DD
+ Cat.
+Us
+TVA
+PC
+DROITS ET TAXES
+ ENTREE
+CA

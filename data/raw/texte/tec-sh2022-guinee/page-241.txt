@@ -1,0 +1,141 @@
+1.-
+a)les dentelles au crochet du n° 58.04;
+b)les étiquettes, écussons et articles similaires de bonneterie du n° 58.07;
+2.-
+1.- 
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+60.01 Velours, peluches (y compris les étoffes dites «à longs poils») et étoffes
+bouclées, en bonneterie.
+6001.10.00.00 - Etoffes dites «à longs poils»
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Etoffes à boucles :
+6001.21.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6001.22.00.00 -- De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6001.29.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+6001.91.00.00 -- De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6001.92.00.00 -- De fibres synthétiques ou artificielles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6001.99.00.00 -- D'autres matières textiles
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+60.02 Etoffes de bonneterie d'une largeur n'excédant pas 30 cm, contenant en poids
+5 % ou plus de fils d'élastomères ou de fils de caoutchouc, autres que celles du
+n° 60.01.
+6002.40.00.00 - Contenant en poids 5 % ou plus de fils d'élastomères mais ne contenant pas de
+fils de caoutchouc
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6002.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+60.03 Etoffes de bonneterie d‟une largeur n‟excédant pas 30 cm, autres que celles des
+n°s 60.01 et 60.02.
+6003.10.00.00 - De laine ou de poils fins
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+6003.20.00.00 - De coton
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+Ce Chapitre comprend également les étoffes faites avec des fils de métal et qui sont des types utilisés pour l'habillement, l'ameublement ou usages similaires.
+PC
+Le présent Chapitre ne comprend pas :
+ Cat.
+Us
+ ENTREE
+Dans la Nomenclature, la dénomination bonneterie s'étend aux produits cousus-tricotés dans lesquels les mailles sont constituées de fils textiles.
+AC
+DROITS ET TAXES
+CA
+Chapitre 60
+Note de sous-positions.
+TVA
+RTL
+DFE **
+DD
+Etoffes de bonneterie
+c)les étoffes de bonneterie, imprégnées, enduites, recouvertes ou stratifiées, du Chapitre 59. Toutefois, les velours, peluches et étoffes bouclées en bonneterie, 
+imprégnés, enduits, recouverts ou stratifiés restent classés au n° 60.01.
+Notes.
+Le n° 6005.35 couvre les étoffes en monofilaments de polyéthylène ou en multifilaments de polyester, d‟un poids égal ou supérieur à 30 g/m² mais n‟excédant pas 55 
+g/m², dont la maille comporte au moins 20 perforations/cm² mais pas plus de 100 perforations/cm², imprégnées ou enduites d‟alpha-cyperméthrine (ISO), de 
+chlorfénapyr (ISO), de deltaméthrine (DCI, ISO), de lambda-cyhalothrine (ISO), de perméthrine (ISO) ou de pirimiphos-méthyle (ISO).

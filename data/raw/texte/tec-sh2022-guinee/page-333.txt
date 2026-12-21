@@ -1,0 +1,294 @@
+84.26 Bigues; grues et blondins; ponts roulants, portiques de déchargement ou de
+manutention, ponts-grues, chariots-cavaliers et chariots-grues.
+- Ponts roulants, poutres roulantes, portiques, ponts-grues et chariots-cavaliers :
+8426.11.00.00 -- Ponts roulants et poutres roulantes, sur supports fixes
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8426.12.00.00 -- Portiques mobiles sur pneumatiques et chariots-cavaliers
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8426.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8426.20.00.00 - Grues à tour
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8426.30.00.00 - Grues sur portiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines et appareils, autopropulsés :
+8426.41.00.00 -- Sur pneumatiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8426.49.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines et appareils :
+8426.91.00.00 -- Conçus pour être montés sur un véhicule routier
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8426.99.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.27 Chariots-gerbeurs; autres chariots de manutention munis d'un dispositif de
+levage.
+8427.10.00.00 - Chariots autopropulsés à moteur électrique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8427.20.00.00 - Autres chariots autopropulsés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8427.90.00.00 - Autres chariots
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.28 Autres machines et appareils de levage, de chargement, de déchargement ou de
+manutention (ascenseurs, escaliers mécaniques, transporteurs, téléphériques,
+par exemple).
+8428.10.00.00 - Ascenseurs et monte-charge
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8428.20.00.00 - Appareils élévateurs ou transporteurs, pneumatiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres appareils élévateurs, transporteurs ou convoyeurs, à action continue,
+pour marchandises :
+8428.31.00.00 -- Spécialement conçus pour mines au fond ou pour autres travaux souterrains
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8428.32.00.00 -- Autres, à benne
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8428.33.00.00 -- Autres, à bande ou à courroie
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8428.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8428.40.00.00 - Escaliers mécaniques et trottoirs roulants
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8428.60.00.00 - Téléphériques (y compris les télésièges et remonte-pentes); mécanismes de
+traction pour funiculaires
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8428.70.00.00 -         Robots industriels
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8428.90.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.29 Bouteurs (bulldozers), bouteurs biais (angledozers), niveleuses, décapeuses
+(scrapers),
+pelles
+mécaniques,
+excavateurs,
+chargeuses
+et
+chargeuses-
+pelleteuses, compacteuses et rouleaux compresseurs, autopropulsés.
+- Bouteurs (bulldozers) et bouteurs biais (angledozers) :
+8429.11.00.00 -- A chenilles
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8429.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8429.20.00.00 - Niveleuses
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8429.30.00.00 - Décapeuses
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8429.40.00.00 - Compacteuses et rouleaux compresseurs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Pelles mécaniques, excavateurs, chargeuses et chargeuses-pelleteuses :

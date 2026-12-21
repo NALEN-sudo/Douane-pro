@@ -1,0 +1,229 @@
+---- A benne-basculante :
+8704.41.11.10 ----- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.41.11.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+---- Autres :
+8704.41.19.10 ----- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.41.19.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.41.20.00 --- Usagés
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- D'un poids en charge maximal excédant 5 tonnes mais n'excédant pas 20 tonnes : 
+--- Neufs :
+---- A benne-basculante :
+8704.42.11.10 ----- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.42.11.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+---- Autres :
+8704.42.19.10 ----- Présentés entièrement à l’état démonté ou
+non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.42.19.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.42.20.00 --- Usagés
+1
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- D'un poids en charge maximal excédant 20 tonnes :
+--- Neufs :
+---- A benne-basculante :
+8704.43.11.10 ----- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.43.11.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+---- Autres :
+8704.43.19.10 ----- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.43.19.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.43.20.00 --- Usagés
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres, équipés à la fois, pour la propulsion, d'un moteur à piston à allumage par
+étincelles et d'un moteur électrique : 
+-- D'un poids en charge maximal n'excédant  pas 5 tonnes :
+--- Neufs :
+---- A benne-basculante :
+8704.51.11.10 ----- Présentés entièrement à l’état démonté ou
+non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.51.11.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+---- Autres :
+8704.51.19.10 ----- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.51.19.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.51.20.00 --- Usagés
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- D'un poids en charge maximal excédant 5 tonnes 
+--- Neufs :
+---- A benne-basculante :
+8704.52.11.10 ----- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.52.11.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+---- Autres :

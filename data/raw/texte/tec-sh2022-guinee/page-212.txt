@@ -1,0 +1,154 @@
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+52.01 Coton, non cardé ni peigné.
+5201.00.10.00 - Non égrené
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5201.00.90.00 - Autre
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+52.02 Déchets de coton (y compris les déchets de fils et les effilochés).
+5202.10.00.00 - Déchets de fils
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+5202.91.00.00 -- Effilochés
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5202.99.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+52.03 Coton, cardé ou peigné.
+5203.00.10.00 - Cardé
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+5203.00.20.00 - Peigné
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25% 2%
+52.04 Fils à coudre de coton, même conditionnés pour la vente au détail.
+- Non conditionnés pour la vente au détail :
+5204.11.00.00 -- Contenant au moins 85 % en poids de coton
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5204.19.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5204.20.00.00 - Conditionnés pour la vente au détail
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+52.05 Fils de coton (autres que les fils à coudre), contenant au moins 85 % en poids de
+coton, non conditionnés pour la vente au détail.
+- Fils simples, en fibres non peignées :
+5205.11.00.00 -- Titrant 714,29 décitex ou plus (n'excédant pas 14 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.12.00.00 -- Titrant moins de 714,29 décitex
+mais pas moins de 232,56 décitex
+(excédant
+14 numéros métriques  mais n'excédant pas 43 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.13.00.00 -- Titrant moins de 232,56 décitex
+mais pas moins de 192,31 décitex
+(excédant
+43 numéros métriques  mais n'excédant pas 52 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25% 2%
+5205.14.00.00 -- Titrant moins de 192,31 décitex
+mais pas moins de 125 décitex
+(excédant
+52 numéros métriques  mais n'excédant pas 80 numéros métriques)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+DFE **
+CA
+PC
+RTL
+AC
+DROITS ET TAXES
+Us
+DD
+Au sens des n°s 5209.42 et 5211.42, on entend par tissus dits «Denim» les tissus en fils de diverses couleurs, à armure sergé, dont le rapport d'armure n'excède pas 
+4, y compris le sergé brisé (parfois appelé satin de 4), à effet de chaîne, dont les fils de chaîne sont d'une seule et même couleur et dont les fils de trame sont écrus, 
+blanchis, teints en gris ou colorés dans une nuance plus claire que celle utilisée pour les fils de chaîne.
+Coton
+TVA
+Chapitre 52
+_________________
+Note de sous-positions.
+ ENTREE
+ Cat.

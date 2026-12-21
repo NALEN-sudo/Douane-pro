@@ -1,0 +1,313 @@
+8429.51.00.00 -- Chargeuses et chargeuses-pelleteuses à chargement frontal
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8429.52.00.00 -- Engins dont la superstructure peut effectuer une rotation de 360°
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8429.59.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.30 Autres
+machines
+et
+appareils
+de
+terrassement,
+nivellement,
+décapage,
+excavation, compactage, extraction ou forage de la terre, des minéraux ou des
+minerais; sonnettes de battage et machines pour l'arrachage des pieux; chasse-
+neige.
+8430.10.00.00 - Sonnettes de battage et machines pour l'arrachage des pieux
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8430.20.00.00 - Chasse-neige
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Haveuses, abatteuses et machines à creuser les tunnels ou les galeries :
+8430.31.00.00 -- Autopropulsées
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8430.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines de sondage ou de forage :
+8430.41.00.00 -- Autopropulsées
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8430.49.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8430.50.00.00 - Autres machines et appareils, autopropulsés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres machines et appareils, non autopropulsés :
+8430.61.00.00 -- Machines et appareils à tasser ou à compacter
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8430.69.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.31 Parties reconnaissables comme étant exclusivement ou principalement destinées
+aux machines ou appareils des n°s 84.25 à 84.30.
+8431.10.00.00 - De machines ou appareils du n° 84.25
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8431.20.00.00 - De machines ou appareils du n° 84.27
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De machines ou appareils du n° 84.28 :
+8431.31.00.00 -- D'ascenseurs, monte-charge ou escaliers mécaniques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8431.39.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- De machines ou appareils des n°s 84.26, 84.29 ou 84.30 :
+8431.41.00.00 -- Godets, bennes, bennes-preneuses, pelles, grappins et pinces
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8431.42.00.00 -- Lames de bouteurs (bulldozers) ou de bouteurs biais (angledozers)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8431.43.00.00 -- Parties de machines de sondage ou de forage des n°s 8430.41 ou 8430.49
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8431.49.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.32 Machines, appareils et engins agricoles, horticoles ou sylvicoles
+pour la
+préparation ou le travail du sol ou pour la culture; rouleaux pour pelouses ou
+terrains de sport.
+8432.10.00.00 - Charrues
+2
+u
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+-
+Herses,
+scarificateurs,
+cultivateurs,
+extirpateurs,
+houes,
+sarcleuses
+et
+bineuses :
+8432.21.00.00 -- Herses à disques (pulvériseurs)
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8432.29.00.00 -- Autres
+2
+u
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Semoirs, plantoirs et repiqueurs :
+8432.31.00.00 -- Semoirs, plantoirs et repiqueurs, sans labour
+2
+u
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8432.39.00.00 -- Autres
+2
+u
+10
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Epandeurs de fumier et distributeurs d'engrais :
+8432.41.00.00 -- Epandeurs de fumier
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8432.42.00.00 -- Distributeurs d‟engrais
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8432.80.00.00 - Autres machines, appareils et engins
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%

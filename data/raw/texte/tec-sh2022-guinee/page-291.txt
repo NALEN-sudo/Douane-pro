@@ -1,0 +1,256 @@
+7217.20.90.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Revêtus d'autres métaux communs :
+7217.30.10.00 -- D‟un diamètre n‟excédant pas 5,5 mm
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7217.30.90.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7217.90.10.00 -- D‟un diamètre n‟excédant pas 5,5 mm
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7217.90.90.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+III.- ACIERS INOXYDABLES
+72.18 Aciers inoxydables en lingots ou autres formes primaires; demi-produits en aciers
+inoxydables.
+7218.10.00.00 - Lingots et autres formes primaires
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+7218.91.00.00 -- De section transversale rectangulaire
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7218.99.00.00 -- Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.19 Produits laminés plats en aciers inoxydables, d'une largeur de 600 mm ou plus.
+- Simplement laminés à chaud, enroulés :
+7219.11.00.00 -- D'une épaisseur excédant 10 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.12.00.00 -- D‟une épaisseur de 4,75 mm ou plus mais n‟excédant pas 10 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.13.00.00 -- D'une épaisseur de 3 mm ou plus mais inférieure à 4,75 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.14.00.00 -- D'une épaisseur inférieure à 3 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Simplement laminés à chaud, non enroulés :
+7219.21.00.00 -- D'une épaisseur excédant 10 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.22.00.00 -- D‟une épaisseur de 4,75 mm ou plus mais n‟excédant pas 10 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.23.00.00 -- D'une épaisseur de 3 mm ou plus mais inférieure à 4,75 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.24.00.00 -- D'une épaisseur inférieure à 3 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Simplement laminés à froid :
+7219.31.00.00 -- D'une épaisseur de 4,75 mm ou plus
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.32.00.00 -- D'une épaisseur de 3 mm ou plus mais inférieure à 4,75 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.33.00.00 -- D'une épaisseur excédant 1 mm mais inférieure à 3 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.34.00.00 -- D'une épaisseur de 0,5 mm ou plus mais n'excédant pas 1 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.35.00.00 -- D'une épaisseur inférieure à 0,5 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7219.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.20 Produits laminés plats en aciers inoxydables, d'une largeur inférieure à 600 mm.
+- Simplement laminés à chaud :
+7220.11.00.00 -- D'une épaisseur de 4,75 mm ou plus
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7220.12.00.00 -- D'une épaisseur inférieure à 4,75 mm
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7220.20.00.00 - Simplement laminés à froid
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+7220.90.00.00 - Autres
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+72.21
+7221.00.00.00 Fil machine en aciers inoxydables.
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%

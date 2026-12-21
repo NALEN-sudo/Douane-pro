@@ -1,0 +1,266 @@
+0805.50.00.00 - Citrons (Citrus limon, Citrus limonum) et limes (Citrus aurantifolia, Citrus
+latifolia)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0805.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+08.06 Raisins, frais ou secs.
+0806.10.00.00 - Frais
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0806.20.00.00 - Secs
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+08.07 Melons (y compris les pastèques) et papayes, frais.
+- Melons (y compris les pastèques) :
+0807.11.00.00 -- Pastèques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0807.19.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0807.20.00.00 - Papayes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+08.08 Pommes, poires et coings, frais.
+0808.10.00.00 - Pommes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0808.30.00.00 - Poires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0808.40.00.00 - Coings
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+08.09 Abricots, cerises, pêches (y compris les brugnons et nectarines), prunes et
+prunelles, frais.
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0809.10.00.00 - Abricots
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Cerises :
+0809.21.00.00 -- Cerises acides (Prunus cerasus )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0809.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0809.30.00.00 - Pêches, y compris les brugnons et nectarines
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0809.40.00.00 - Prunes et prunelles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+08.10 Autres fruits, frais.
+0810.10.00.00 - Fraises
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0810.20.00.00 - Framboises, mûres de ronce ou de mûrier et mûres-framboises
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0810.30.00.00 - Groseilles à grappes ou à maquereau
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0810.40.00.00 - Airelles, myrtilles et autres fruits du genre Vaccinium
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0810.50.00.00 - Kiwis
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0810.60.00.00 - Durians
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0810.70.00.00 - Kakis (Plaquemines)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0810.90.00.00 - Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+08.11 Fruits, non cuits ou cuits à l'eau ou à la vapeur, congelés, même additionnés de
+sucre ou d'autres édulcorants.
+0811.10.00.00 - Fraises
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ ENTREE
+PC
+AC
+Us
+DROITS ET TAXES
+DFE **
+RTL
+CA
+DD
+TVA
+ Cat.

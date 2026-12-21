@@ -1,0 +1,248 @@
+85.22 Parties
+et
+accessoires
+reconnaissables
+comme
+étant
+exclusivement
+ou
+principalement destinés aux appareils des n°s 85.19 ou 85.21.
+8522.10.00.00 - Lecteurs phonographiques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8522.90.00.00 - Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.23 Disques, bandes, dispositifs de stockage rémanent des données à base de semi-
+conducteurs, «cartes intelligentes» et autres supports pour l'enregistrement du
+son ou pour enregistrements analogues, même enregistrés, y compris les
+matrices et moules galvaniques pour la fabrication des disques, à l'exclusion des
+produits du Chapitre 37.
+- Supports magnétiques :
+-- Cartes munies d'une piste magnétique :
+8523.21.10.00 --- Enregistrées
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8523.21.90.00 --- Non enregistrées
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8523.29.10.00 --- D'une largeur n'excédant pas 4 mm
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8523.29.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Supports optiques :
+8523.41.00.00 -- Non enregistrés
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8523.49.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Supports à semi-conducteur :
+8523.51.00.00 -- Dispositifs de stockage rémanent des données à base de semi-conducteurs
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8523.52.00.00 -- «Cartes intelligentes»
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8523.59.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8523.80.00.00 - Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.24 Modules d’affichage à écran plat, même    comprenant des écrans tactiles.
+-         Sans pilotes ni circuits de commande :
+8524.11.00.00 --       A cristaux liquides
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8524.12.00.00 --       A diodes émettrices de lumière organiques (OLED)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8524.19.00.00 --       Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-        Autres :
+8524.91.00.00 --       A cristaux liquides
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8524.92.00.00 --       A diodes émettrices de lumière organiques (OLED)
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8524.99.00.00 --      Autres
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.25 Appareils d'émission pour la radiodiffusion ou la télévision, même incorporant un
+appareil de réception ou un appareil d'enregistrement ou de reproduction du son;
+caméras de télévision, appareils photographiques numériques et caméscopes.
+8525.50.00.00 - Appareils d'émission
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8525.60.00.00 - Appareils d'émission incorporant un appareil de réception
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Caméras de télévision, appareils photographiques numériques et caméscopes
+8525.81.00.00 --       Ultrarapides, mentionnés dans la Note 1 de sous-positions du présent Chapitre
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8525.82.00.00 --
+Autres, résistants aux rayonnements, mentionnés dans la Note 2 de sous-positions
+du présent Chapitre
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

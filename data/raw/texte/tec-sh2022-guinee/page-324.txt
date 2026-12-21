@@ -1,0 +1,64 @@
+6-
+7.-
+8-
+9-
+10-
+11
+Sauf dispositions contraires et sous réserve des prescriptions de la Note 2 ci-dessus, ainsi que de la Note 3 de la Section XVI, les 
+machines à utilisations multiples sont classées à la position visant leur utilisation principale. Si une telle position n'existe pas ou 
+lorsqu'il n'est pas possible de déterminer l'utilisation principale, les machines à utilisations multiples sont classées au n° 84.79.
+R lè
+t é
+l
+t
+t
+t ét t d
+d
+° 84 79 l
+hi
+d
+d
+i
+d
+âbl
+i
+(t
+tt
+Relèvent du n° 84.82 les billes d'acier calibrées, c'est-à-dire les billes polies dont le diamètre maximal ou minimal ne diffère pas de plus de 1 % du diamètre nominal, à 
+condition toutefois que cette différence (tolérance) n'excède pas 0,05 mm.Les billes d'acier ne répondant pas à la définition ci-dessus sont classées au n° 73.26.
+ Pour l'application du n° 84.70, l'expression de poche s'applique uniquement aux machines dont les dimensions n'excèdent pas 170 mm x 100 mm x 45 mm.
+10.- Au sens du n° 84.85, l‟expression fabrication additive (également dénommée impression 3D) désigne la formation, sur la base d‟un modèle numérique, d‟objets 
+physiques par addition et dépôts suc-cessifs de couches de matière (métal, matières plastiques, matières céramiques, par exemple), puis consoli-dation et 
+solidification de la matière. 
+ 
+ Sous réserve des dispositions de la Note 1 de la Section XVI et de la Note 1 du Chapitre 84, les ma-chines répondant aux spécifications du libellé du n° 84.85 devront 
+être classées sous cette position, et non dans une autre position de la Nomenclature.
+ A) On entend par machines automatiques de traitement de l'information au sens du n° 84.71 les machines aptes à : 
+  1°) enregistrer le ou les programmes de traitement et au moins les données immédiatement nécessaires pour l'exécution de ce ou de ces programmes;
+  2°) être librement programmées conformément aux besoins de l'utilisateur;
+  3°) exécuter des traitements arithmétiques définis par l‟utilisateur; et
+  4°) exécuter, sans intervention humaine, un programme de traitement dont elles doivent pouvoir, par décision logique, modifier l'exécution au cours du traitement.
+ B) Les machines automatiques de traitement de l'information peuvent se présenter sous forme de systèmes comprenant un nombre variable d‟unités distinctes.
+ C) Sous réserve des dispositions des paragraphes D) et  E) ci-après, est à considérer comme faisant partie d'un système de traitement automatique de l'information 
+toute unité remplissant simultané-ment les conditions suivantes :
+  1°) être du type utilisé exclusivement ou principalement dans un système automatique de traitement de l'information;
+  2°) être connectable à l'unité centrale de traitement soit directement, soit par l'intermédiaire d'une ou de plusieurs autres unités; et
+  3°) être apte à recevoir ou à fournir des données sous une forme - codes ou signaux - utilisable par le système.
+Les unités d'une machine automatique de traitement de l'information, présentées isolément, relèvent du n° 84.71.
+Toutefois, les claviers, les dispositifs d'entrée à coordonnées x, y et les unités de mémoires à disques, qui remplissent les conditions énoncées aux paragraphes C) 2°) 
+et C) 3°) ci-dessus sont toujours à classer en tant qu'unités dans le n° 84.71.
+D)        Le n° 84.71 ne couvre pas les appareils ci-après lorsqu'ils sont présentés séparément, même s'ils remplissent toutes les conditions énoncées à la Note 6 C) :
+  1°) les imprimantes, les copieurs, les télécopieurs, même combinés entre eux;
+  2°) les appareils pour l'émission, la transmission ou la réception de la voix, d‟images ou 
+d‟autres données, y compris les appareils pour la communication dans un réseau filaire ou sans fil (tel qu'un réseau local ou étendu);
+  3°) les enceintes et microphones;
+  4°) les caméras de télévision, les appareils photographiques numériques et les caméscopes;  ou
+  5°) les moniteurs et projecteurs, n‟incorporant pas d‟appareil de réception de télévision.
+E) Les machines incorporant une machine automatique de traitement de l'information ou travaillant en liaison avec une telle machine et exerçant une fonction propre 
+autre que le traitement de l'information, sont à classer dans la position correspondant à leur fonction ou à défaut, dans une position résiduelle.
+A) Les Notes 12 a) et 12 b) du Chapitre 85 s'appliquent également aux expressions dispositifs à semi-conducteur et circuits intégrés électroniques telles qu'utilisées 
+dans la présente Note et dans le n° 84.86.  Toutefois, aux fins de cette Note et du n° 84.86, l'expression dispositifs à semi-conducteur couvre également les dispositifs 
+photosensibles à semi-conducteur et les diodes émettrices de lumière (LED).
+ B) Pour l‟application de cette Note et du n° 84.86, l'expression fabrication de dispositifs d'affichage à écran plat couvre la fabrication des substrats utilisés dans de tels 
+dispositifs.  Elle ne couvre pas la fabrication de verre ou l‟assemblage de plaquettes de circuits imprimés ou d‟autres composants élec-troniques sur l‟écran plat.  Les 
+dispositifs d‟affichage à écran plat ne couvrent pas la technologie à tube ca-thodique.

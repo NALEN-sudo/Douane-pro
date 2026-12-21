@@ -1,0 +1,276 @@
+3808.52.00.00 -- DDT (ISO) (clofenotane (DCI), conditionné dans des emballages d‟un contenu
+en poids net n‟excédant pas 300 g
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+-- Autres :
+--- Conditionnées pour la vente au détail :
+3808.59.11.00 ---- Destinées à l‟agriculture
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.59.19.00 ---- Autres
+3
+kg
+10 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.59.90.00 --- Autres
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Marchandises mentionnées dans la Note 2 de sous-positions du présent
+Chapitre :
+3808.61.00.00 -- Conditionnées dans des emballages d‟un contenu en poids net n‟excédant pas
+300 g
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.62.00.00 -- Conditionnées dans des emballages d‟un contenu en poids net excédant 300 g
+mais n‟excédant pas 7,5 kg
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.69.00.00 -- Autres
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+- Autres :
+-- Insecticides :
+--- Conditionnés pour la vente au détail
+---- Destinés à l‟agriculture
+3808.91.11.10 -----
+Contenant
+du
+bromométhane
+(bromure
+de
+méthyle)
+ou
+du
+bromochlorométhane
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.91.11.90 ----- Autres
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+---- Autres:
+3808.91.19.10 ----- Serpentin anti moustique de type « mosquito »
+3
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.91.19.20
+-----
+Contenant
+du
+bromométhane
+(bromure
+de
+méthyle)
+ou
+du
+bromochlorométhane
+3
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.91.19.90 ----- Autres
+3
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.91.90.00 --- Autres
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+-- Fongicides :
+3808.92.10.00 ---
+Contenant
+du
+bromométhane
+(bromure
+de
+méthyle)
+ou
+du
+bromochlorométhane
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.92.90.00 --- Autres
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+-- Herbicides, inhibiteurs de germination et régulateurs de croissance pour
+plantes :
+3808.93.10.00 ---
+Contenant
+du
+bromométhane
+(bromure
+de
+méthyle)
+ou
+du
+bromochlorométhane
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.93.90.00 --- Autres
+1
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+-- Désinfectants :
+3808.94.10.00 ---
+Contenant
+du
+bromométhane
+(bromure
+de
+méthyle)
+ou
+du
+bromochlorométhane
+3
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.94.90.00 --- Autres
+3
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+-- Autres :
+3808.99.10.00 ---
+Contenant
+du
+bromométhane
+(bromure
+de
+méthyle)
+ou
+du
+bromochlorométhane
+3
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3808.99.90.00 --- Autres
+3
+kg
+5 2%
+ex
+ex
+0,50%
+0,25%
+2%
+38.09 Agents d'apprêt ou de finissage, accélérateurs de teinture ou de fixation de
+matières colorantes et autres produits et préparations (parements préparés et
+préparations pour le mordançage, par exemple), des types utilisés dans l'industrie
+textile, l'industrie du papier, l'industrie du cuir ou les industries similaires, non
+dénommés ni compris ailleurs.
+3809.10.00.00 - A base de matières amylacées
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :

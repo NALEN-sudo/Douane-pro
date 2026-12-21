@@ -1,0 +1,147 @@
+68.12 Amiante (asbeste) travaillé, en fibres; mélanges à base d'amiante ou à base
+d'amiante et de carbonate de magnésium; ouvrages en ces mélanges ou en
+amiante (fils, tissus, vêtements, coiffures, chaussures, joints, par exemple),
+même armés, autres que ceux des n°s 68.11 ou 68.13.
+6812.80.00.00 - En crocidolite
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres :
+6812.91.00.00 -- Vêtements, accessoires du vêtement, chaussures et coiffures
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+6812.99.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+68.13 Garnitures de friction (plaques, rouleaux, bandes, segments, disques, rondelles,
+plaquettes, par exemple), non montées, pour freins, pour embrayages ou pour
+tous organes de frottement, à base d'amiante (asbeste), d'autres substances
+minérales ou de cellulose, même combinés avec des textiles ou d'autres
+matières.
+6813.20.00.00 - Contenant de l'amiante
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25% 2%
+- Ne contenant pas d'amiante :
+6813.81.00.00 -- Garnitures de freins
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+6813.89.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+68.14 Mica travaillé et ouvrages en mica, y compris le mica aggloméré ou reconstitué,
+même sur support en papier, en carton ou en autres matières.
+6814.10.00.00 - Plaques, feuilles et bandes en mica aggloméré ou reconstitué, même sur 3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+6814.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+68.15 Ouvrages en pierre ou en autres matières minérales (y compris les fibres de
+carbone, les ouvrages en ces matières et en tourbe), non dénommés ni compris
+ailleurs.
+- Fibres de carbone; ouvrages en fibres de carbone pour usages autres qu’électriques;
+autres ouvrages en graphite ou autre carbone pour usages autres qu’électriques :
+6815.11.00.00 --       Fibres de carbone
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+6815.12.00.00 --       Textiles en fibres de carbone
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+6815.13.00.00 --       Autres ouvrages en fibres de carbone
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+6815.19.00.00 --       Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+6815.20.00.00 - Ouvrages en tourbe
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+- Autres ouvrages :
+6815.91.00.00 -- Contenant de la magnésite, de la magnésie sous forme de périclase, de la dolomie y
+compris sous forme de chaux dolomitique, ou de la chromite
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+6815.99.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25% 2%
+Chapitre 69
+_________________
+Produits céramiques

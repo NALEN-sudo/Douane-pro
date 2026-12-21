@@ -1,0 +1,267 @@
+8708.21.00.00 -- Ceintures de sécurité
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.22.00.00 --
+Pare-brises, vitres arrières et autres glaces
+visés à la Note 1 de sous-positions du
+présent Chapitre
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.29.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.30.00.00 - Freins et servo-freins, et leurs parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.40.00.00 - Boîtes de vitesses et leurs parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.50.00.00 - Ponts avec différentiel, même pourvus d'autres organes de transmission, et essieux
+porteurs; leurs parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.70.00.00 - Roues, leurs parties et accessoires
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.80.00.00 - Systèmes de suspension et leurs parties (y compris les amortisseurs de suspension)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres parties et accessoires :
+8708.91.00.00 -- Radiateurs et leurs parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.92.00.00 -- Silencieux et tuyaux d'échappement; leurs  parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.93.00.00 -- Embrayages et leurs parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.94.00.00 -- Volants, colonnes et boîtiers de direction;  leurs parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.95.00.00 -- Coussins gonflables de sécurité avec système   de gonflage (airbags); leurs parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8708.99.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+87.09
+Chariots automobiles non munis d'un dispositif de levage, des types utilisés dans les
+usines, les entrepôts, les ports ou les aéroports pour le transport des marchandises
+sur de courtes
+distances; chariots-tracteurs des types utilisés dans les gares; leurs
+parties.
+- Chariots :
+8709.11.00.00 -- Electriques
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8709.19.00.00 -- Autres
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8709.90.00.00 - Parties
+1
+kg
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+87.10
+8710.00.00.00 Chars et automobiles blindées de combat,     armés ou non; leurs parties.
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+87.11 Motocycles (y compris les cyclomoteurs) et cycles équipés d'un moteur auxiliaire,
+avec ou sans side-cars; side-cars.
+- A moteur à piston , d'une cylindrée n'excédant pas 50 cm³ ; 
+8711.10.10.00 -- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8711.10.90.00 -- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- A moteur à piston, d'une cylindrée excédant  50 cm³ mais n'excédant pas 250 cm³ ;
+8711.20.10.00 -- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+-- Autres :
+8711.20.91.00 --- D’une cylindrée excédant 50 cm3 mais  n’excédant pas 80 cm3
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+8711.20.99.00 --- D’une cylindrée excédant 80 cm3 mais  n’excédant pas 250 cm3
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- A moteur à piston , d'une cylindrée excédant  250 cm³ mais n'excédant pas 500 cm³ ;
+8711.30.10.00 -- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8711.30.90.00 -- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+- A moteur à piston, d'une cylindrée excédant   500 cm³ mais n'excédant pas 800 cm³ ;
+8711.40.10.00 -- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8711.40.90.00 -- Autres
+3
+u
+20
+2% ex
+18%
+0,50%
+0,25%
+2%

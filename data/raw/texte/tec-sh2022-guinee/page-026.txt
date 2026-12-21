@@ -1,0 +1,238 @@
+0304.88.00.00 -- Squales, raies (Rajidae )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.89.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres, congelés :
+0304.91.00.00 -- Espadons (Xiphias gladius )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.92.00.00 -- Légines (Dissostichus spp.)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.93.00.00 -- Tilapias (Oreochromis spp .), siluridés (Pangasius spp., Silurus spp., Clarias
+spp., Ictalurus spp .), carpes (Cyprinus spp., Carassius spp., Ctenopharyngodon
+idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla
+catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama
+spp. ), anguilles (Anguilla spp .), perches du Nil (Lates niloticus ) et poissons tête
+de serpent (Channa spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.94.00.00 -- Lieus d‟Alaska (Theragra chalcogramma )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.95.00.00 --
+Poissons
+des
+familles
+Bregmacerotidae,
+Euclichthyidae,
+Gadidae,
+Macrouridae, Melanonidae, Merlucciidae, Moridae et Muraenolepididae , autres
+que les lieus d‟Alaska (Theragra chalcogramma )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.96.00.00 --  Squales
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.97.00.00 --  Raies (Rajidae )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0304.99.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+03.05
+Poissons séchés, salés ou en saumure; poissons fumés, même cuits avant ou pendant 
+le fumage.
+0305.20.00.00 - Foies, œufs et laitances de poissons, séchés, fumés, salés ou en saumure
+3 kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Filets de poissons, séchés, salés ou en saumure, mais non fumés :
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0305.31.00.00 -- Tilapias (Oreochromis spp .), siluridés (Pangasius spp., Silurus spp., Clarias
+spp., Ictalurus spp .), carpes (Cyprinus spp., Carassius spp., Ctenopharyngodon
+idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla
+catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama
+spp.), anguilles (Anguilla spp .), perches du Nil (Lates niloticus ) et poissons tête
+de serpent (Channa spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.32.00.00 --
+Poissons
+des
+familles
+Bregmacerotidae,
+Euclichthyidae,
+Gadidae,
+Macrouridae, Melanonidae, Merlucciidae, Moridae et Muraenolepididae
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.39.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Poissons fumés, y compris les filets, autres que les abats de poissons
+comestibles :
+0305.41.00.00 -- Saumons du Pacifique (Oncorhynchus nerka, Oncorhynchus gorbuscha,
+Oncorhynchus
+keta,
+Oncorhynchus
+tschawytscha,
+Oncorhynchus
+kisutch,
+Oncorhynchus masou et Oncorhynchus rhodurus ), saumons de l'Atlantique
+(Salmo salar ) et saumons du Danube (Hucho hucho )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.42.00.00 -- Harengs (Clupea harengus, Clupea pallasii )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0305.43.00.00 --
+Truites
+(Salmo
+trutta,
+Oncorhynchus
+mykiss,
+Oncorhynchus
+clarki,
+Oncorhynchus
+aguabonita,
+Oncorhynchus
+gilae,
+Oncorhynchus
+apache et
+Oncorhynchus chrysogaster )
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+TVA
+PC
+CA
+DD
+RTL
+AC
+ Cat.
+Us
+DROITS ET TAXES
+ ENTREE
+DFE **

@@ -1,0 +1,296 @@
+0303.34.00.00 -- Turbots (Psetta maxima )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.39.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Thons (du genre Thunnus), listaos (bonites à
+ventre rayé) (Katsuwonus
+pelamis), à 
+ l‟exclusion des abats de poissons comestibles des n°s 0303.91 à 0303.99 
+0303.41.00.00 -- Thons blancs ou germons (Thunnus alalunga )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.42.00.00 -- Thons à nageoires jaunes (Thunnus albacares )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.43.00.00 -- Listaos (bonites à ventre rayé) (Katsuwonus pelamis)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.44.00.00 -- Thons obèses (Thunnus obesus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.45.00.00 -- Thons rouges de l'Atlantique et du Pacifique (Thunnus thynnus , Thunnus 
+orientalis )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.46.00.00 -- Thons rouges du sud (Thunnus maccoyii )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.49.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Harengs (Clupea harengus, Clupea pallasii), anchois (Engraulis spp. ), sardines
+(Sardina pilchardus, Sardinops spp .), sardinelles (Sardinella spp .), sprats ou
+esprots
+(Sprattus
+sprattus ),
+maquereaux
+(Scomber
+scombrus,
+Scomber
+australasicus, Scomber japonicus ), maquereaux indo-pacifiques (Rastrelliger
+spp.), thazards (Scomberomorus spp .), chinchards (Trachurus spp .), carangues
+(Caranx
+spp .),
+mafous
+(Rachycentron
+canadum ),
+castagnoles
+argentées
+(Pampus spp.), balaous du Pacifique (Cololabis saira ), comètes (Decapterus 
+spp .),
+capelans
+(Mallotus
+villosus ),
+espadons
+(Xiphias
+gladius ),
+thonines
+orientales (Euthynnus affinis ), bonites (Sarda spp .), makaires, marlins, voiliers
+(Istiophoridae ), à l‟exclusion des abats de poissons comestibles des nos 0303.91
+à 0303.99 :
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0303.51.00.00 -- Harengs (Clupea harengus, Clupea pallasii )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.53.00.00 -- Sardines (Sardina pilchardus, Sardinops spp .), sardinelles (Sardinella spp .), 
+sprats ou esprots (Sprattus sprattus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.54.00.00 -- Maquereaux (Scomber scombrus, Scomber australasicus, Scomber japonicus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.55.00.00 -- Chinchards (Trachurus spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.56.00.00 -- Mafous (Rachycentron canadum )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.57.00.00 -- Espadons (Xiphias gladius )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.59.00.00 --  Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Poissons des familles Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae,
+Melanonidae, Merlucciidae, Moridae et Muraenolepididae , à l‟exclusion des abats
+de poissons comestibles des nos 0303.91 à 0303.99 :
+0303.63.00.00 -- Morues (Gadus morhua, Gadus ogac, Gadus macrocephalus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.64.00.00 -- Eglefins (Melanogrammus aeglefinus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.65.00.00 -- Lieus noirs (Pollachius virens )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.66.00.00 -- Merlus (Merluccius spp., Urophycis spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.67.00.00 -- Lieus d‟Alaska (Theragra chalcogramma )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.68.00.00 -- Merlans bleus (Micromesistius poutassou, Micromesistius australis )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.69.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres poissons, à l'exclusion des abats de poissons comestibles des no
+0303.91 à 0303.99 :
+0303.81.00.00 -- Squales
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+Us
+DFE **
+ ENTREE
+DD
+RTL
+TVA
+PC
+AC
+CA
+DROITS ET TAXES
+ Cat.

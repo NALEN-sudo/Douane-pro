@@ -1,0 +1,271 @@
+2818.10.00.00 - Corindon artificiel, chimiquement défini ou non
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2818.20.00.00 - Oxyde d'aluminium autre que le corindon artificiel
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2818.30.00.00 - Hydroxyde d'aluminium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.19 Oxydes et hydroxydes de chrome.
+2819.10.00.00 - Trioxyde de chrome
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2819.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.20 Oxydes de manganèse.
+2820.10.00.00 - Dioxyde de manganèse
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2820.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.21 Oxydes et hydroxydes de fer; terres colorantes contenant en poids 70 % ou plus
+de fer combiné évalué en Fe2O3.
+2821.10.00.00 - Oxydes et hydroxydes de fer
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2821.20.00.00 - Terres colorantes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.22
+2822.00.00.00 Oxydes et hydroxydes de cobalt; oxydes de cobalt du commerce.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.23
+2823.00.00.00 Oxydes de titane.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.24 Oxydes de plomb; minium et mine orange.
+2824.10.00.00 - Monoxyde de plomb (litharge, massicot)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2824.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+28.25 Hydrazine
+et
+hydroxylamine
+et
+leurs
+sels
+inorganiques;
+autres
+bases
+inorganiques; autres oxydes, hydroxydes et peroxydes de métaux.
+2825.10.00.00 - Hydrazine et hydroxylamine et leurs sels inorganiques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2825.20.00.00 - Oxyde et hydroxyde de lithium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2825.30.00.00 - Oxydes et hydroxydes de vanadium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2825.40.00.00 - Oxydes et hydroxydes de nickel
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2825.50.00.00 - Oxydes et hydroxydes de cuivre
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2825.60.00.00 - Oxydes de germanium et dioxyde de zirconium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2825.70.00.00 - Oxydes et hydroxydes de molybdène
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2825.80.00.00 - Oxydes d'antimoine
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2825.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+V.- SELS ET PEROXOSELS METALLIQUES
+ DES ACIDES INORGANIQUES
+28.26 Fluorures; fluorosilicates, fluoroaluminates et autres sels complexes de fluor.
+- Fluorures :
+2826.12.00.00 -- D'aluminium
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2826.19.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2826.30.00.00 - Hexafluoroaluminate de sodium (cryolithe synthétique)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

@@ -1,0 +1,169 @@
+{
+ "source": "documents/official/fiscalite/lfi-2026.pdf",
+ "sha256": "f43f45d73014e65ecd7090f6b6f1cab073deba2ae6aa8e461a4170469693099a",
+ "pages": [
+  {
+   "page": 1,
+   "methode": "texte",
+   "caracteres": 1092
+  },
+  {
+   "page": 2,
+   "methode": "texte",
+   "caracteres": 3797
+  },
+  {
+   "page": 3,
+   "methode": "ocr",
+   "confiance": 93.4,
+   "caracteres": 1583
+  },
+  {
+   "page": 4,
+   "methode": "ocr",
+   "confiance": 92.0,
+   "caracteres": 1936
+  },
+  {
+   "page": 5,
+   "methode": "ocr",
+   "confiance": 91.7,
+   "caracteres": 2538
+  },
+  {
+   "page": 6,
+   "methode": "ocr",
+   "confiance": 88.7,
+   "caracteres": 2830
+  },
+  {
+   "page": 7,
+   "methode": "ocr",
+   "confiance": 88.0,
+   "caracteres": 3260
+  },
+  {
+   "page": 8,
+   "methode": "ocr",
+   "confiance": 89.4,
+   "caracteres": 3239
+  },
+  {
+   "page": 9,
+   "methode": "ocr",
+   "confiance": 89.3,
+   "caracteres": 3323
+  },
+  {
+   "page": 10,
+   "methode": "ocr",
+   "confiance": 89.5,
+   "caracteres": 3082
+  },
+  {
+   "page": 11,
+   "methode": "ocr",
+   "confiance": 88.3,
+   "caracteres": 3302
+  },
+  {
+   "page": 12,
+   "methode": "ocr",
+   "confiance": 88.8,
+   "caracteres": 3043
+  },
+  {
+   "page": 13,
+   "methode": "ocr",
+   "confiance": 89.3,
+   "caracteres": 3039
+  },
+  {
+   "page": 14,
+   "methode": "ocr",
+   "confiance": 88.9,
+   "caracteres": 2398
+  },
+  {
+   "page": 15,
+   "methode": "ocr",
+   "confiance": 92.3,
+   "caracteres": 1732
+  },
+  {
+   "page": 16,
+   "methode": "ocr",
+   "confiance": 92.6,
+   "caracteres": 1863
+  },
+  {
+   "page": 17,
+   "methode": "ocr",
+   "confiance": 92.3,
+   "caracteres": 1734
+  },
+  {
+   "page": 18,
+   "methode": "ocr",
+   "confiance": 92.3,
+   "caracteres": 1783
+  },
+  {
+   "page": 19,
+   "methode": "ocr",
+   "confiance": 93.6,
+   "caracteres": 1686
+  },
+  {
+   "page": 20,
+   "methode": "ocr",
+   "confiance": 93.0,
+   "caracteres": 612
+  },
+  {
+   "page": 21,
+   "methode": "texte",
+   "caracteres": 4922
+  },
+  {
+   "page": 22,
+   "methode": "ocr",
+   "confiance": 88.1,
+   "caracteres": 1061
+  },
+  {
+   "page": 23,
+   "methode": "ocr",
+   "confiance": 92.5,
+   "caracteres": 1197
+  },
+  {
+   "page": 24,
+   "methode": "ocr",
+   "confiance": 90.7,
+   "caracteres": 1313
+  },
+  {
+   "page": 25,
+   "methode": "ocr",
+   "confiance": 91.3,
+   "caracteres": 1379
+  },
+  {
+   "page": 26,
+   "methode": "ocr",
+   "confiance": 78.4,
+   "caracteres": 1027
+  },
+  {
+   "page": 27,
+   "methode": "texte",
+   "caracteres": 2103
+  },
+  {
+   "page": 28,
+   "methode": "texte",
+   "caracteres": 503
+  }
+ ]
+}

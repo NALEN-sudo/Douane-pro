@@ -1,0 +1,111 @@
+1.-
+2.-
+3.-
+1.-
+2.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+26.01 Minerais de fer et leurs concentrés, y compris les pyrites de fer grillées (cendres
+de pyrites).
+- Minerais de fer et leurs concentrés, autres que les pyrites de fer grillées
+(cendres de pyrites) :
+-- Non agglomérés :
+2601.11.10.00 --- Minerais de fer, en morceaux
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2601.11.20.00 --- Minerais de fer fin
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2601.11.30.00 --- Minerais de fer, enrichis
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2601.11.90.00 --- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2601.12.00.00 -- Agglomérés
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+2601.20.00.00 - Pyrites de fer grillées (cendres de pyrites)
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CA
+g)les mattes de cuivre, les mattes de nickel et les mattes de cobalt, obtenues par fusion des minerais (Section XV).
+Au sens des n°s 26.01 à 26.17, on entend par minerais les minerais des espèces minéralogiques effectivement utilisés, en métallurgie, pour l'extraction du mercure, 
+des métaux du n° 28.44 ou des métaux des Sections XIV ou XV, même s'ils sont destinés à des fins non métallurgiques, mais à la condition, toutefois, qu'ils n'aient 
+pas subi d'autres préparations que celles normalement réservées aux minerais de l'industrie métallurgique.
+AC
+b)les scories, cendres et résidus contenant de l'arsenic, même contenant des métaux, des types utilisés pour l'extraction de l'arsenic ou des métaux ou pour la 
+fabrication de leurs composés chimiques.
+DROITS ET TAXES
+ ENTREE
+e)les laines de laitier, de scories, de roche et les laines minérales similaires (n° 68.06);
+f)les déchets et débris de métaux précieux ou de plaqués ou doublés de métaux précieux; les autres déchets et débris contenant des métaux précieux ou des 
+composés de métaux précieux du type de ceux utilisés principalement pour la récupération des métaux précieux (n° 71.12 ou 85.49);
+Notes.
+Us
+DD
+RTL
+c)les boues provenant des réservoirs de stockage des huiles de pétrole, constituées principalement par des huiles de ce type (n° 27.10);
+d)les scories de déphosphoration du Chapitre 31;
+Le n° 26.20 ne couvre que :
+a)les scories, cendres et résidus des types utilisés dans l'industrie pour l'extraction du métal ou la fabrication de composés métalliques, à l'exclusion des cendres et 
+résidus provenant de l'incinération des déchets municipaux (n° 26.21);
+PC
+ Cat.
+Le présent Chapitre ne comprend pas :
+a)les laitiers et déchets industriels similaires préparés sous forme de macadam (n° 25.17);
+b)le carbonate de magnésium naturel (magnésite), même calciné (n° 25.19);
+Aux fins du n° 2620.21, les boues d'essence au plomb et les boues de composés antidétonants contenant du plomb s'entendent des boues provenant des réservoirs 
+de stockage d'essence au plomb et de composés antidétonants contenant du plomb (plomb tétraéthyle, par exemple), qui sont constitués essentiellement de plomb, 
+de composés de plomb et d'oxyde de fer.
+Les scories, cendres et résidus contenant de l'arsenic, du mercure, du thallium ou leurs mélanges, des types utilisés pour l'extraction de l'arsenic ou de ces métaux ou 
+pour la fabrication de leurs composés chimiques, sont à classer dans le n° 2620.60.
+DFE **
+Notes de sous-positions.
+Chapitre 26
+TVA
+Minerais, scories et cendres

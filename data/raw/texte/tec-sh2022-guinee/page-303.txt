@@ -1,0 +1,183 @@
+74.10 Feuilles et bandes minces en cuivre (même imprimées ou fixées sur papier,
+carton, matière plastique ou supports similaires) d'une épaisseur n'excédant pas
+0,15 mm (support non compris).
+- Sans support :
+7410.11.00.00 -- En cuivre affiné
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7410.12.00.00 -- En alliages de cuivre
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Sur support :
+7410.21.00.00 -- En cuivre affiné
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7410.22.00.00 -- En alliages de cuivre
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.11 Tubes et tuyaux en cuivre.
+7411.10.00.00 - En cuivre affiné
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En alliages de cuivre :
+7411.21.00.00 -- A base de cuivre-zinc (laiton)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7411.22.00.00 -- A base de cuivre-nickel (cupronickel) ou de cuivre-nickel-zinc (maillechort)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7411.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.12 Accessoires de tuyauterie (raccords, coudes, manchons, par exemple), en
+cuivre.
+7412.10.00.00 - En cuivre affiné
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7412.20.00.00 - En alliages de cuivre
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+74.13
+7413.00.00.00 Torons, câbles, tresses et articles similaires, en cuivre, non isolés pour
+l'électricité.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[74.14]
+74.15 Pointes, clous, punaises, crampons appointés et articles similaires, en cuivre ou
+avec tige en fer ou en acier et tête en cuivre; vis, boulons, écrous, crochets à pas
+de vis, rivets, goupilles, chevilles, clavettes, rondelles (y compris les rondelles
+destinées à faire ressort) et articles similaires, en cuivre.
+7415.10.00.00 - Pointes et clous, punaises, crampons appointés et articles similaires
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres articles, non filetés :
+7415.21.00.00 -- Rondelles (y compris les rondelles destinées à faire ressort)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7415.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres articles, filetés :
+7415.33.00.00 -- Vis; boulons et écrous
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+7415.39.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[74.16]
+[74.17]
+74.18 Articles de ménage ou d'économie domestique, d'hygiène ou de toilette, et leurs
+parties, en cuivre; éponges, torchons, gants et articles similaires pour le
+récurage, le polissage ou usages analogues, en cuivre.

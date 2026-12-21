@@ -1,0 +1,146 @@
+4602.19.00.00 -- Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+4602.90.00.00 - Autres
+3
+kg
+20
+2% ex
+18%
+0,50%
+0,25%
+2%
+1.-
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+47.01
+4701.00.00.00 Pâtes mécaniques de bois.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+47.02
+4702.00.00.00 Pâtes chimiques de bois, à dissoudre.
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+47.03 Pâtes chimiques de bois, à la soude ou au sulfate, autres que les pâtes à
+dissoudre.
+- Ecrues :
+4703.11.00.00 -- De conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4703.19.00.00 -- Autres que de conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Mi-blanchies ou blanchies :
+4703.21.00.00 -- De conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4703.29.00.00 -- Autres que de conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+47.04 Pâtes chimiques de bois, au bisulfite, autres que les pâtes à dissoudre.
+- Ecrues :
+4704.11.00.00 -- De conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+4704.19.00.00 -- Autres que de conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Mi-blanchies ou blanchies :
+4704.21.00.00 -- De conifères
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+TVA
+DFE **
+RTL
+PC
+CA
+DROITS ET TAXES
+Chapitre 47
+ ENTREE
+Section X
+PATES DE BOIS OU D'AUTRES MATIERES FIBREUSES
+ Cat.
+Us
+Note.
+Pâtes de bois ou d'autres matières fibreuses cellulosiques;
+papier ou carton à recycler (déchets et rebuts)
+CELLULOSIQUES; PAPIER OU CARTON A RECYCLER (DECHETS ET REBUTS);
+Au sens du n° 47.02, on entend par pâtes chimiques de bois, à dissoudre les pâtes chimiques dont la fraction de pâte insoluble est de 92 % en poids ou plus 
+s'agissant des pâtes de bois à la soude ou au sulfate ou de 88 % en poids ou plus s'agissant des pâtes de bois au bisulfite après une heure dans une solution de 
+soude caustique à 18 % d'hydroxyde de sodium (NaOH) à 20 °C et, en ce qui concerne les seules pâtes de bois au bisulfite, dont la teneur en cendres n'excède pas 
+0,15 % en poids.
+AC
+PAPIER ET SES APPLICATIONS
+DD
+_________________

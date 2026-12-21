@@ -1,0 +1,260 @@
+8536.10.00.00 - Fusibles et coupe-circuit à fusibles
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8536.20.00.00 - Disjoncteurs
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8536.30.00.00 - Autres appareils pour la protection des circuits électriques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Relais :
+8536.41.00.00 -- Pour une tension n'excédant pas 60 V
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8536.49.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8536.50.00.00 - Autres interrupteurs, sectionneurs et commutateurs
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Douilles pour lampes, fiches et prises de courant :
+8536.61.00.00 -- Douilles pour lampes
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8536.69.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8536.70.00.00 - Connecteurs pour fibres optiques, faisceaux ou câbles de fibres optiques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8536.90.00.00 - Autres appareils
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.37 Tableaux, panneaux, consoles, pupitres, armoires et autres supports comportant
+plusieurs appareils des n°s 85.35 ou 85.36, pour la commande ou la distribution
+électrique,
+y
+compris
+ceux
+incorporant
+des
+instruments
+ou
+appareils
+du
+Chapitre 90 ainsi que les appareils de commande numérique, autres que les
+appareils de commutation du n° 85.17.
+8537.10.00.00 - Pour une tension n'excédant pas 1.000 V
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8537.20.00.00 - Pour une tension excédant 1.000 V
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.38 Parties reconnaissables comme étant exclusivement ou principalement destinées
+aux appareils des n°s 85.35, 85.36 ou 85.37.
+8538.10.00.00 - Tableaux, panneaux, consoles, pupitres, armoires et autres supports du
+n° 85.37, dépourvus de leurs appareils
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8538.90.00.00 - Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+85.39
+Lampes et tubes électriques à incandescence ou à décharge, y compris les articles
+dits «phares et projecteurs scellés» et les lampes et tubes à rayons ultraviolets ou
+infrarouges; lampes à arc; sources lumineuses à diodes émettrices de lumière (LED).
+8539.10.00.00 - Articles dits «phares et projecteurs scellés»
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres lampes et tubes à incandescence, à l'exclusion de ceux à rayons
+ultraviolets ou infrarouges :
+8539.21.00.00 -- Halogènes, au tungstène
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8539.22.00.00 -- Autres, d‟une puissance n‟excédant pas 200 W et d‟une tension excédant
+100 V
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8539.29.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Lampes et tubes à décharge, autres qu'à rayons ultraviolets :
+-- Fluorescents, à cathode chaude :
+8539.31.10.00 --- Lampes fluorescentes compactes (Lampe à Basse Consommation d‟énergie
+« LBC »)
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8539.31.90.00 --- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8539.32.00.00 -- Lampes à vapeur de mercure ou de sodium; lampes à halogénure métallique
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8539.39.00.00 -- Autres
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Lampes et tubes à rayons ultraviolets ou infrarouges; lampes à arc :
+8539.41.00.00 -- Lampes à arc
+3
+u
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%

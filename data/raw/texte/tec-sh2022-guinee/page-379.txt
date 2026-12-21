@@ -1,0 +1,245 @@
+8704.52.19.10 ----- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.52.19.90 ----- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.52.20.00 --- Usagés
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres, uniquement à moteur électrique pour   la propulsion :
+-- Neufs :
+8704.60.11.00 --- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.60.19.00 --- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.60.20.00 -- Usagés
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+8704.90.10.00 -- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5
+2% ex
+18%
+0,50%
+0,25%
+2%
+8704.90.90.00 -- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+87.05 Véhicules automobiles à usages spéciaux, autres que ceux principalement
+conçus pour le
+transport de personnes ou de marchandises (dépanneuses,
+camions-grues, voitures de lutte contre l'incendie, camions-bétonnières, voitures
+balayeuses, voitures épandeuses, voitures-ateliers, voitures radiologiques, par
+exemple).
+8705.10.00.00 - Camions-grues
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8705.20.00.00 - Derricks automobiles pour le sondage ou le forage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8705.30.00.00 - Voitures de lutte contre l'incendie
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8705.40.00.00 - Camions-bétonnières
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8705.90.00.00 - Autres
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+87.06 Châssis des véhicules automobiles des n°s 87.01 à 87.05, équipés de leur moteur.
+- Destinés à l'industrie du montage :
+8706.00.11.00 -- Des véhicules du n° 8701.20.10.00
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8706.00.12.00 -- Des véhicules du n° 87.02
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8706.00.13.00 -- Des véhicules du n° 87.03
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8706.00.14.00 -- Des véhicules du n° 87.04
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8706.00.90.00 - Autres
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+87.07 Carrosseries des véhicules automobiles des n°s 87.01 à 87.05, y compris les cabines.
+- Des véhicules du n° 87.03 :
+8707.10.10.00 -- Destinés à l'industrie du montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8707.10.90.00 -- Autres
+2
+u
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+-- Destinés à l'industrie du montage :
+8707.90.11.00 --- Des véhicules du n° 8701.20.10.00
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8707.90.12.00 --- Des véhicules du n° 87.02
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8707.90.13.00 --- Des véhicules du n° 87.04
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8707.90.90.00 -- Autres
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+87.08 Parties et accessoires des véhicules automobiles des n°s 87.01 à 87.05.
+8708.10.00.00 - Pare-chocs et leurs parties
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres parties et accessoires de carrosseries  (y compris les cabines) :

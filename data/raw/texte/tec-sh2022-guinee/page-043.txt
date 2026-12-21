@@ -1,0 +1,298 @@
+0802.32.00.00 -- Sans coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Châtaignes et marrons (Castanea spp .) :
+0802.41.00.00 -- En coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0802.42.00.00 -- Sans coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Pistaches :
+0802.51.00.00 -- En coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0802.52.00.00 -- Sans coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Noix macadamia :
+0802.61.00.00 -- En coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0802.62.00.00 -- Sans coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0802.70.00.00 - Noix de cola (Cola spp .)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0802.80.00.00 - Noix d‟arec
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+0802.91.00.00 --       Pignons, en coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0802.92.00.00 --       Pignons, sans coques
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0802.99.00.00 --       Autres.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+08.03 Bananes, y compris les plantains, fraîches ou sèches.
+- Plantains :
+0803.10.10.00 -- Fraîches
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0803.10.20.00 -- Sèches
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+0803.90.10.00 -- Fraîches
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0803.90.20.00 -- Sèches
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+08.04 Dattes, figues, ananas, avocats, goyaves, mangues et mangoustans, frais ou
+secs.
+0804.10.00.00 - Dattes
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0804.20.00.00 - Figues
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0804.30.00.00 - Ananas
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0804.40.00.00 - Avocats
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Goyaves, mangues et mangoustans :
+0804.50.10.00 -- Mangues
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0804.50.90.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+08.05 Agrumes, frais ou secs.
+0805.10.00.00 - Oranges
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Mandarines (y compris les tangerines et satsumas); clémentines, wilkings et
+hybrides similaires d'agrumes :
+0805.21.00.00 -- Mandarines (y compris les tangerines et satsumas)
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0805.22.00.00 -- Clémentines
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0805.29.00.00 -- Autres
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0805.40.00.00 - Pamplemousses et pomelos
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+RTL
+ Cat.
+Us
+PC
+AC
+DFE **
+DD
+TVA
+CA
+ ENTREE
+DROITS ET TAXES

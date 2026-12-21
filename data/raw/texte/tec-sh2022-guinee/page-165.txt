@@ -1,0 +1,275 @@
+3920.79.00.00 -- En autres dérivés de la cellulose
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- En autres matières plastiques :
+3920.91.00.00 -- En poly(butyral de vinyle)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.92.00.00 -- En polyamides
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.93.00.00 -- En résines aminiques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.94.00.00 -- En résines phénoliques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3920.99.00.00 -- En autres matières plastiques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.21 Autres plaques, feuilles, pellicules, bandes et lames, en matières plastiques.
+- Produits alvéolaires :
+3921.11.00.00 -- En polymères du styrène
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3921.12.00.00 -- En polymères du chlorure de vinyle
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3921.13.00.00 -- En polyuréthannes
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3921.14.00.00 -- En cellulose régénérée
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3921.19.00.00 -- En autres matières plastiques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3921.90.10.00 -- non imprimés
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3921.90.20.00 -- imprimés
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.22 Baignoires, douches, éviers, lavabos, bidets, cuvettes d‟aisance et leurs sièges et 
+couvercles, réservoirs de chasse et articles similaires pour usages sanitaires ou
+hygiéniques, en matières plastiques.
+3922.10.00.00 - Baignoires, douches, éviers et lavabos
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3922.20.00.00 - Sièges et couvercles de cuvettes d'aisance
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3922.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.23 Articles
+de
+transport
+ou
+d'emballage,
+en
+matières
+plastiques;
+bouchons,
+couvercles, capsules et autres dispositifs de fermeture, en matières plastiques.
+3923.10.00.00 - Boîtes, caisses, casiers et articles similaires
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Sacs, sachets, pochettes et cornets :
+3923.21.00.00 -- En polymères de l'éthylène
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3923.29.00.00 -- En autres matières plastiques
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Bonbonnes, bouteilles, flacons et articles similaires :
+3923.30.10.00 -- Ebauches ou préformes
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3923.30.90.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Bobines, fusettes, canettes et supports similaires :
+3923.40.10.00 -- Cassettes sans bandes magnétiques
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3923.40.90.00 -- Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3923.50.00.00 - Bouchons, couvercles, capsules et autres dispositifs de fermeture
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3923.90.00.00 - Autres
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+39.24 Vaisselle, autres articles de ménage ou d'économie domestique et articles
+d'hygiène ou de toilette, en matières plastiques.
+3924.10.00.00 - Vaisselle et autres articles pour le service de la table ou de la cuisine
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres :
+3924.90.10.00 -- Cuvettes et seaux
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3924.90.20.00 -- Biberons
+3
+kg
+20 2%
+ex
+18%
+0,50%
+0,25%
+2%

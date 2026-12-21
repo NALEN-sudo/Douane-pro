@@ -1,0 +1,290 @@
+- Autres poissons, à l'exclusion des abats de poissons comestibles des no
+0302.91 à 0302.99 :
+0302.81.00.00 -- Squales
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.82.00.00 -- Raies (Rajidae )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.83.00.00 -- Légines (Dissostichusspp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.84.00.00 -- Bars (Dicentrarchus spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.85.00.00 -- Dorades (Sparidés) (Sparidae )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.89.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Foies, oeufs, laitances, nageoires, têtes, queues, vessies natatoires et autres
+abats de poissons comestibles :
+0302.91.00.00 --  Foies, œufs et laitances
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.92.00.00 --  Ailerons de requins
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0302.99.00.00 --  Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+03.03 Poissons congelés, à l'exception des filets de poissons et autre chair de poissons
+du n° 03.04.
+- Salmonidés, à l‟exclusion des abats de poissons comestibles des nos 0303.91 à
+0303.99 :
+0303.11.00.00 -- Saumons rouges (Oncorhynchusnerka )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.12.00.00 -- Autres saumons du Pacifique (Oncorhynchus gorbuscha, Oncorhynchus keta,
+Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou et
+Oncorhynchus rhodurus )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+0303.13.00.00 -- Saumons de l'Atlantique (Salmo salar ) et saumons du Danube (Hucho hucho )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.14.00.00 --
+Truites
+(Salmo
+trutta,
+Oncorhynchus
+mykiss,
+Oncorhynchus
+clarki,
+Oncorhynchus
+aguabonita,
+Oncorhynchus
+gilae,
+Oncorhynchus
+apache et
+Oncorhynchus chrysogaster )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.19.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Tilapias (Oreochromis spp .), siluridés (Pangasius spp., Silurus spp., Clarias
+spp., Ictalurus spp .), carpes (Cyprinus spp., Carassius spp., Ctenopharyngodon
+idellus, Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla
+catla, Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama
+spp .), anguilles (Anguilla spp .), perches du Nil (Lates niloticus ) et poissons tête
+de serpent (Channa spp .), à l'exclusion des abats de poissons comestibles des
+nos 0303.91 à 0303.99 :
+0303.23.00.00 -- Tilapias (Oreochromis spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.24.00.00 -- Siluridés (Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.25.00.00 --
+Carpes
+(Cyprinus
+spp.,
+Carassius
+spp.,
+Ctenopharyngodon
+idellus,
+Hypophthalmichthys spp., Cirrhinus spp., Mylopharyngodon piceus, Catla catla,
+Labeo spp., Osteochilus hasselti, Leptobarbus hoeveni, Megalobrama spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.26.00.00 -- Anguilles (Anguilla spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.29.00.00 -- Autres
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+-
+Poissons
+plats
+(Pleuronectidae,
+Bothidae,
+Cynoglossidae,
+Soleidae,
+Scophthalmidae et Citharidae ), à l'exclusion des abats de poissons comestibles
+des nos 0303.91 à 0303.99 :
+0303.31.00.00 --
+Flétans
+(Reinhardtius
+hippoglossoides,
+Hippoglossus
+hippoglossus,
+Hippoglossus stenolepis )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.32.00.00 -- Plies ou carrelets (Pleuronectes platessa )
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+0303.33.00.00 -- Soles (Solea spp .)
+2
+kg
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+ ENTREE
+DD
+AC
+RTL
+CA
+TVA
+PC
+DFE **
+ Cat.
+Us
+DROITS ET TAXES

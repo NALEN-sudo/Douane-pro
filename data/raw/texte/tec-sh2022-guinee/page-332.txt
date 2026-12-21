@@ -1,0 +1,288 @@
+8422.20.00.00 - Machines et appareils servant à nettoyer ou à sécher les bouteilles ou autres
+récipients
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8422.30.00.00 - Machines et appareils à remplir, fermer, boucher ou étiqueter les bouteilles,
+boîtes, sacs ou autres contenants; machines et appareils à capsuler les
+bouteilles, pots, tubes et contenants analogues; machines et appareils à gazéifier
+les boissons
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8422.40.00.00 - Autres machines et appareils à empaqueter ou à emballer les marchandises (y
+compris les machines et appareils à emballer sous film thermorétractable)
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8422.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.23 Appareils et instruments de pesage, y compris les bascules et balances à vérifier
+les pièces usinées, mais à l'exclusion des balances sensibles à un poids de 5 cg
+ou moins; poids pour toutes balances.
+8423.10.00.00 - Pèse-personnes, y compris les pèse-bébés; balances de ménage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8423.20.00.00 - Bascules à pesage continu sur transporteurs
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8423.30.00.00 - Bascules à pesées constantes et balances et bascules ensacheuses ou
+doseuses
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres appareils et instruments de pesage :
+8423.81.00.00 -- D'une portée n'excédant pas 30 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8423.82.00.00 -- D'une portée excédant 30 kg mais n'excédant pas 5.000 kg
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8423.89.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8423.90.00.00 - Poids pour toutes balances; parties d'appareils ou instruments de pesage
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.24 Appareils mécaniques (même à main) à projeter, disperser ou pulvériser des
+matières
+liquides
+ou
+en
+poudre;
+extincteurs,
+même
+chargés;
+pistolets
+aérographes et appareils similaires; machines et appareils à jet de sable, à jet de
+vapeur et appareils à jet similaires.
+8424.10.00.00 - Extincteurs, même chargés
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8424.20.00.00 - Pistolets aérographes et appareils similaires
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8424.30.00.00 - Machines et appareils à jet de sable, à jet de vapeur et appareils à jet similaires
+2
+u
+10
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Pulvérisateurs pour l‟agriculture ou l‟horticulture :
+8424.41.00.00 -- Pulvérisateurs portables
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8424.49.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Autres appareils :
+8424.82.00.00 -- Pour l'agriculture ou l'horticulture 
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8424.89.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8424.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.25 Palans; treuils et cabestans; crics et vérins.
+- Palans :
+8425.11.00.00 -- A moteur électrique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8425.19.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Treuils; cabestans :
+8425.31.00.00 -- A moteur électrique
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8425.39.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Crics et vérins :
+8425.41.00.00 -- Elévateurs fixes de voitures pour garages
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8425.42.00.00 -- Autres crics et vérins, hydrauliques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8425.49.00.00 -- Autres
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

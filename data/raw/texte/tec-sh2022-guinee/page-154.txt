@@ -1,0 +1,187 @@
+3814.00.20.00 - Contenant des hydrochlorofluorocarbures du méthane, de l'éthane ou du
+propane (HCFC), mais ne contenant pas de chlorofluorocarbures (CFC)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3814.00.30.00 - Contenant du tétrachlorure de carbone, du bromochlo-rométhane ou du 1,1,1-
+trichloroéthane (méthyle chloroforme)
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3814.00.90.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.15 Initiateurs de réaction, accélérateurs de réaction et préparations catalytiques, non
+dénommés ni compris ailleurs.
+- Catalyseurs supportés :
+3815.11.00.00 -- Ayant comme substance active le nickel ou un composé de nickel
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3815.12.00.00 -- Ayant comme substance active un métal précieux ou un composé de métal
+précieux
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3815.19.00.00 -- Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+3815.90.00.00 - Autres
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.16
+3816.00.00.00 Ciments, mortiers, bétons et compositions similaires réfractaires y compris les pisés
+de dolomie, autres que les produits du n° 38.01 
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.17
+3817.00.00.00 Alkylbenzènes en mélanges et alkylnaphtalènes en mélanges, autres que ceux
+des n°s 27.07 ou 29.02.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.18
+3818.00.00.00 Eléments chimiques dopés en vue de leur utilisation en électronique, sous forme
+de disques, plaquettes ou formes analogues; composés chimiques dopés en vue
+de leur utilisation en électronique.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.19
+3819.00.00.00 Liquides pour freins hydrauliques et autres liquides préparés pour transmissions
+hydrauliques, ne contenant pas d'huiles de pétrole ni de minéraux bitumineux ou
+en contenant moins de 70 % en poids.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.20
+3820.00.00.00 Préparations antigel et liquides préparés pour dégivrage.
+2
+kg
+10 2%
+ex
+18%
+0,50%
+0,25%
+2%
+38.21
+3821.00.00.00 Milieux de culture préparés pour le développement et l'entretien des micro-
+organismes (y compris les virus et les organismes similaires) ou des cellules
+végétales, humaines ou animales.
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+38.22 Réactifs de diagnostic ou de laboratoire sur tout support et réactifs de diagnostic ou
+de laboratoire préparés, même sur un support, même présentés sous forme de
+trousses, autres que ceux du n° 30.06; matériaux de référence certifiés. 
+- Réactifs de diagnostic ou de laboratoire sur tout support et réactifs de diagnostic ou de
+laboratoire préparés, même sur un support, même présentés sous forme de trousses :
+3822.11.00.00 --      Pour le paludisme
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3822.12.00.00 --      Pour le Zika et d’autres maladies transmises par  les moustiques du genre Aedes
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3822.13.00.00 --    Pour la détermination des groupes ou des  facteurs sanguins
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3822.19.00.00 --      Autres
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%
+3822.90.00.00 -       Autres
+0
+kg
+0 2%
+ex
+ex
+0,50%
+0,25%
+2%

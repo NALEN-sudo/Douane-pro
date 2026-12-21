@@ -1,0 +1,283 @@
+8437.10.00.00 - Machines pour le nettoyage, le triage ou le criblage des grains ou des légumes
+secs
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8437.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+8437.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+ex
+0,50%
+0,25%
+2%
+84.38 Machines et appareils, non dénommés ni compris ailleurs dans le présent Chapitre,
+pour la
+préparation ou la fabrication industrielles d’aliments ou de boissons,
+autres que les machines et appareils pour l’extraction ou la préparation des huiles
+ou graisses végétales ou d’origine                microbienne fixes ou animales.
+8438.10.00.00 - Machines et appareils pour la boulangerie, la pâtisserie, la biscuiterie ou pour la
+fabrication des pâtes alimentaires
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8438.20.00.00 - Machines et appareils pour la confiserie ou pour la fabrication du cacao ou du
+chocolat
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8438.30.00.00 - Machines et appareils pour la sucrerie
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8438.40.00.00 - Machines et appareils pour la brasserie
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8438.50.00.00 - Machines et appareils pour le travail des viandes
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8438.60.00.00 - Machines et appareils pour la préparation des fruits ou des légumes
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8438.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8438.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.39 Machines et appareils pour la fabrication de la pâte de matières fibreuses
+cellulosiques ou pour la fabrication ou le finissage du papier ou du carton.
+8439.10.00.00 - Machines et appareils pour la fabrication de la pâte de matières fibreuses
+cellulosiques
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8439.20.00.00 - Machines et appareils pour la fabrication du papier ou du carton
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8439.30.00.00 - Machines et appareils pour le finissage du papier ou du carton
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+- Parties :
+8439.91.00.00 -- De machines ou appareils pour la fabrication de la pâte de matières fibreuses
+cellulosiques
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8439.99.00.00 -- Autres
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.40 Machines et appareils pour le brochage ou la reliure, y compris les machines à
+coudre les feuillets.
+8440.10.00.00 - Machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8440.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.41 Autres machines et appareils pour le travail de la pâte à papier, du papier ou du
+carton, y compris les coupeuses de tous types.
+8441.10.00.00 - Coupeuses
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8441.20.00.00 - Machines pour la fabrication de sacs, sachets ou enveloppes
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8441.30.00.00 - Machines pour la fabrication de boîtes, caisses, tubes, tambours ou contenants
+similaires, autrement que par moulage
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8441.40.00.00 - Machines à mouler les articles en pâte à papier, papier ou carton
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8441.80.00.00 - Autres machines et appareils
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8441.90.00.00 - Parties
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+84.42 Machines, appareils et matériel (autres que les machines des n°s 84.56 à 84.65)
+pour la préparation ou la fabrication des clichés, planches, cylindres ou autres
+organes imprimants; clichés, planches, cylindres et autres organes imprimants;
+pierres lithographiques, planches, plaques et cylindres préparés pour l'impression
+(planés, grenés, polis, par exemple).
+8442.30.00.00 - Machines, appareils et matériel
+1
+u
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8442.40.00.00 - Parties de ces machines, appareils ou matériel
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%

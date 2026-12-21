@@ -1,0 +1,93 @@
+1.-
+a)
+Elément Teneur limite % en poids
+Bi Bismuth 0,1
+Cu Cuivre 0,4
+b)
+1)
+2)
+CODE 
+DESIGNATION DES PRODUITS
+SORTIE
+PRODUITS
+80.01 Etain sous forme brute.
+8001.10.00.00 - Etain non allié
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+8001.20.00.00 - Alliages d'étain
+1
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+80.02
+8002.00.00.00 Déchets et débris d'étain.
+2
+kg
+5
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+80.03
+8003.00.00.00 Barres, profilés et fils, en étain.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+[80.04]
+[80.05]
+[80.06]
+80.07
+8007.00.00.00 Autres ouvrages en étain.
+3
+kg
+20
+2%
+ex
+18%
+0,50%
+0,25%
+2%
+DFE **
+CA
+Dans ce Chapitre, on entend par :
+DD
+ ENTREE
+Note de sous-positions.
+RTL
+AC
+Chapitre 81
+Us
+_________________
+TVA
+_________________
+PC
+ Cat.
+TABLEAU - Autres éléments
+Alliages d'étain
+les matières métalliques dans lesquelles l'étain prédomine en poids sur chacun des autres éléments, pour autant que :
+la teneur totale en poids de ces autres éléments excède 1 %, ou que
+DROITS ET TAXES
+la teneur en poids du bismuth ou du cuivre soit égale ou supérieure aux limites indiquées dans le tableau ci-dessus.
+Etain non allié
+le métal contenant au moins 99 % en poids d'étain, pour autant que la teneur en poids du bismuth ou du cuivre éventuellement présents soit inférieure aux limites 
+indiquées dans le tableau ci-après :

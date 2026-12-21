@@ -1,0 +1,263 @@
+8702.10.11.10 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8702.10.11.90 ---- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+--- Comportant 23 à 30 places assises, chauffeur  inclus :
+8702.10.12.10 ---- Présentés entièrement à l’état démonté ou
+non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8702.10.12.90 ---- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+--- Comportant plus de 30 places assises,    chauffeur inclus :
+8702.10.13.10 ---- Présentés entièrement à l’état démonté ou
+non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8702.10.13.90 ---- Autres 
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- Usagés :
+2% ex
+18%
+0,50%
+0,25%
+2%
+8702.10.21.00 --- Comportant 10 à 22 places assises, chauffeur  inclus 
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8702.10.22.00 --- Comportant 23 à 30 places assises, chauffeur  inclus
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8702.10.23.00 --- Comportant plus de 30 places assises, chauffeur inclus
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Equipés à la fois, pour la propulsion, d’un moteur à piston à allumage par compression
+(diesel ou semi-diesel) et d’un moteur  électrique : 
+-- Neufs : 
+--- Comportant 10 à 22 places assises, chauffeur   inclus :
+8702.20.11.10 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8702.20.11.90 ---- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+--- Comportant 23 à 30 places assises, chauffeur   inclus :
+8702.20.12.10 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8702.20.12.90 ---- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+--- Comportant plus de 30 places assises, chauffeur inclus :
+8702.20.13.10 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8702.20.13.90 ---- Autres 
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- Usagés :
+2% ex
+18%
+0,50%
+0,25%
+2%
+8702.20.21.00 --- Comportant 10 à 22 places assises, chauffeur  inclus 
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8702.20.22.00 --- Comportant 23 à 30 places assises, chauffeur  inclus
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+8702.20.23.00 --- Comportant plus de 30 places assises, chauffeur inclus
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+- Equipés à la fois, pour la propulsion, d’unmoteur à piston à allumage par étincelles et
+d’un moteur électrique :
+-- Neufs :
+--- Comportant 10 à 22 places assises, chauffeur inclus :
+8702.30.11.10 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8702.30.11.90 ---- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+--- Comportant 23 à 30 places assises, chauffeur inclus :
+8702.30.12.10 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8702.30.12.90 ---- Autres
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+--- Comportant plus de 30 places assises,  chauffeur inclus :
+8702.30.13.10 ---- Présentés entièrement à l’état démonté ou non monté importés pour l’industrie du
+montage
+1
+u
+5 2%
+ex
+18%
+0,50%
+0,25%
+2%
+8702.30.13.90 ---- Autres 
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
+-- Usagés :
+8702.30.21.00 --- Comportant 10 à 22 places assises, chauffeur inclus 
+2
+u
+10
+2% ex
+18%
+0,50%
+0,25%
+2%
