@@ -1,0 +1,22 @@
+{
+  "pack": "douane-guinee-pro-donnees-2026.12.2.sqlite",
+  "version": "2026.12.2",
+  "pack_schema": 3,
+  "created_at": "2026-12-21T19:55:05+00:00",
+  "sha256": "cbfd8169ba59765d6f0ddb3ec1a0a394849f0883c268f29841648624674c81b4",
+  "size": 14954496,
+  "documents": {
+    "code-douanes-2015": 467,
+    "statut-personnel-douanes-2019": 63
+  },
+  "tarif": {
+    "tarif": "tec-sh2022-guinee",
+    "codes": 7605,
+    "valeurs": 44653
+  },
+  "dictionnaire": 28,
+  "bibliotheque": {
+    "documents": 41,
+    "pages": 828
+  }
+}

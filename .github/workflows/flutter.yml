@@ -103,18 +103,42 @@ jobs:
           bash tool/ci.sh android "Configuration" python tool/configurer_plateformes.py android
           bash tool/ci.sh android "pub get" flutter pub get
           bash tool/ci.sh android "build_runner" dart run build_runner build --delete-conflicting-outputs
-      - name: Compiler l'APK
-        run: bash tool/ci.sh android "flutter build apk" flutter build apk --release
-      - name: Contrôler l'APK
+      # Un APK par architecture (plus léger à télécharger : un téléphone récent
+      # prend arm64-v8a, un téléphone ancien ou d'entrée de gamme armeabi-v7a),
+      # plus un APK universel pour qui ne connaît pas l'architecture de son téléphone.
+      - name: Compiler les APK
         run: |
-          APK=build/app/outputs/flutter-apk/app-release.apk
-          ls -l "$APK" | tee -a journal/android.log
-          sha256sum "$APK" | tee -a journal/android.log
-          unzip -l "$APK" | grep -E "donnees.sqlite|manifeste.json|libsqlite3|SourceSerif4" | tee -a journal/android.log
+          bash tool/ci.sh android "flutter build apk (universel)" flutter build apk --release
+          mkdir -p build/apk
+          cp build/app/outputs/flutter-apk/app-release.apk build/apk/douane-guinee-pro-universel.apk
+          bash tool/ci.sh android "flutter build apk (par architecture)" flutter build apk --release --split-per-abi
+          for ABI in arm64-v8a armeabi-v7a x86_64; do
+            cp "build/app/outputs/flutter-apk/app-$ABI-release.apk" "build/apk/douane-guinee-pro-$ABI.apk"
+          done
+      - name: Contrôler les APK
+        run: |
+          for APK in build/apk/*.apk; do
+            ls -l "$APK" | tee -a journal/android.log
+            sha256sum "$APK" | tee -a journal/android.log
+            unzip -l "$APK" > "$RUNNER_TEMP/contenu.txt"
+            grep -E "donnees.sqlite|manifeste.json|libsqlite3|SourceSerif4" "$RUNNER_TEMP/contenu.txt" | tee -a journal/android.log
+            grep -q "assets/donnees/donnees.sqlite" "$RUNNER_TEMP/contenu.txt"
+            grep -q "libsqlite3.so" "$RUNNER_TEMP/contenu.txt"
+          done
       - uses: actions/upload-artifact@v7
         with:
-          name: douane-guinee-pro-android-apk
-          path: apps/mobile_desktop_web/build/app/outputs/flutter-apk/app-release.apk
+          name: douane-guinee-pro-android-arm64-v8a
+          path: apps/mobile_desktop_web/build/apk/douane-guinee-pro-arm64-v8a.apk
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          name: douane-guinee-pro-android-armeabi-v7a
+          path: apps/mobile_desktop_web/build/apk/douane-guinee-pro-armeabi-v7a.apk
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          name: douane-guinee-pro-android-universel
+          path: apps/mobile_desktop_web/build/apk/douane-guinee-pro-universel.apk
           if-no-files-found: error
       - uses: actions/upload-artifact@v7
         if: ${{ always() }}
