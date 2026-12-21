@@ -14,6 +14,7 @@ import '../composants/liens_utilisateur.dart';
 import '../donnees/modeles.dart';
 import '../donnees/utilisateur.dart';
 import '../etat/fournisseurs.dart';
+import '../outils/application.dart';
 import '../outils/texte.dart';
 import '../routes.dart';
 import '../theme/couleurs.dart';
@@ -1040,6 +1041,8 @@ String resultatEnCsv(ResultatCalcul r) {
     _csv(['Valeur en douane (GNF)', n(r.valeurTotale)]),
     _csv(['Total des droits et taxes (GNF)', n(r.totalDroitsTaxes)]),
     _csv(['Coût total estimatif (GNF)', n(r.coutTotalEstimatif)]),
+    '',
+    _csv(['$signatureApplication (application non officielle)']),
   ];
   return '${lignes.join('\r\n')}\r\n';
 }
@@ -1069,6 +1072,7 @@ String resultatEnTexte(ResultatCalcul r) {
   b
     ..writeln()
     ..writeln('Total des droits et taxes : ${_gnf(r.totalDroitsTaxes)}${r.statut == 'incomplet' ? ' (incomplet)' : ''}')
-    ..writeln('Règles « À vérifier ». Application non officielle.');
+    ..writeln('Règles « À vérifier ». Application non officielle.')
+    ..writeln(signatureApplication);
   return b.toString();
 }

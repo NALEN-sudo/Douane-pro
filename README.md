@@ -6,7 +6,7 @@ Application professionnelle d'assistance douanière pour la République de Guin�
 
 ## État
 
-Phase 0 (audit) terminée. Phase 1 en cours : backend terminé et testé (37 tests, couverture 96 %), client Flutter en attente du dépôt GitHub. Voir :
+Phases 0 à 3 terminées : audit, backend (93 tests, couverture 96 %), sources officielles et tarif, client Flutter hors connexion (version 0.7.1, Android, iOS, Windows et Web), notes circulaires datées et calculateur des droits et taxes (estimations « non validées » en attente de cas de référence réels). Voir :
 
 - `docs/AUDIT_PHASE0.md` : rapport d'audit ;
 - `ROADMAP.md` : phases et prérequis ;
@@ -33,3 +33,10 @@ python -m pytest --cov=app          # PostgreSQL 16 requis (grappe temporaire cr
 ```
 
 Pile complète (Docker) : copier `.env.example` en `.env`, le remplir, puis `docker compose up -d --build`.
+
+## Auteur et droits
+
+© 2026 NALEN KEITA. Tous droits réservés sur l'application (code, conception, présentation, organisation des données).
+Contact : +224 622 26 02 00.
+
+Les textes officiels reproduits restent régis par leur propre statut ; les polices (licence OFL) et les composants libres restent soumis à leurs licences. L'application reprend les couleurs du drapeau de la Guinée, mais ce n'est pas un service de l'État ni de la Direction générale des douanes.

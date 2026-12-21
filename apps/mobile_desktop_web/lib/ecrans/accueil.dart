@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../composants/coquille.dart';
 import '../composants/etats.dart';
 import '../composants/filet_national.dart';
+import '../composants/marque.dart';
 import '../composants/liens_utilisateur.dart';
 import '../donnees/utilisateur.dart';
 import '../etat/fournisseurs.dart';
@@ -124,6 +125,10 @@ class EcranAccueil extends ConsumerWidget {
                       creeLe: manifeste.creeLe,
                       avertissement: paquet.meta()['notice'],
                     ),
+                    const SizedBox(height: 32),
+                    const FiletNational(hauteur: 2),
+                    const SizedBox(height: 16),
+                    const MentionAuteur(centre: true),
                   ],
                 ),
               ),
@@ -168,6 +173,17 @@ class _EtatEnTete extends State<_EnTete> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+                  Row(
+                    children: [
+                      DrapeauGuinee(largeur: 30, contour: Couleurs.blanc.withValues(alpha: 0.5)),
+                      const SizedBox(width: 10),
+                      Text(
+                        'Guinée',
+                        style: theme.textTheme.titleSmall!.copyWith(color: Couleurs.dore, letterSpacing: 0.4),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 12),
                   Text(
                     'Douane Guinée Pro',
                     style: theme.textTheme.headlineLarge!.copyWith(color: Couleurs.blanc),
@@ -203,7 +219,7 @@ class _EtatEnTete extends State<_EnTete> {
               ),
             ),
           ),
-          const FiletNational(),
+          const FiletNational(hauteur: 5),
         ],
       ),
     );
