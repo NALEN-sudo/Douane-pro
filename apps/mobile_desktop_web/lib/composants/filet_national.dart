@@ -14,7 +14,10 @@ class FiletNational extends StatelessWidget {
     return ExcludeSemantics(
       child: SizedBox(
         height: hauteur,
+        // étirées sur toute la hauteur : une ColoredBox sans enfant n'a sinon
+        // aucune hauteur et le filet restait invisible
         child: const Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Expanded(child: ColoredBox(color: Couleurs.drapeauRouge)),
             Expanded(child: ColoredBox(color: Couleurs.drapeauJaune)),

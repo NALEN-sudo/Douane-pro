@@ -3,6 +3,7 @@
 import 'package:douane_guinee_pro/calcul/decimal.dart';
 import 'package:douane_guinee_pro/calcul/moteur.dart';
 import 'package:douane_guinee_pro/calcul/referentiel.dart';
+import 'package:douane_guinee_pro/composants/filet_national.dart';
 import 'package:douane_guinee_pro/composants/marque.dart';
 import 'package:douane_guinee_pro/ecrans/calculateur.dart';
 import 'package:douane_guinee_pro/outils/application.dart';
@@ -35,6 +36,18 @@ void main() {
       find.descendant(of: find.byType(DrapeauGuinee), matching: find.byType(ColoredBox)),
     );
     expect([for (final b in bandes) b.color], [Couleurs.drapeauRouge, Couleurs.drapeauJaune, Couleurs.drapeauVert]);
+  });
+
+  testWidgets('filet national visible : trois bandes de la hauteur demandée', (tester) async {
+    await tester.pumpWidget(const Directionality(
+      textDirection: TextDirection.ltr,
+      child: Align(alignment: Alignment.topCenter, child: SizedBox(width: 300, child: FiletNational(hauteur: 5))),
+    ));
+    final bandes = find.descendant(of: find.byType(FiletNational), matching: find.byType(ColoredBox));
+    expect(bandes, findsNWidgets(3));
+    for (final b in bandes.evaluate()) {
+      expect(tester.getSize(find.byWidget(b.widget)), const Size(100, 5));
+    }
   });
 
   testWidgets('tableau de bord : drapeau dans l\'en-tête, droits et contact en pied de page', (tester) async {
