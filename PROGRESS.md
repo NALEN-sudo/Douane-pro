@@ -349,10 +349,10 @@ Sommaire hiérarchique complet (Code et Statut), accès par numéro y compris «
 
 ### Anomalies et limites connues
 
-- L'historique des versions d'un article (articles 59 et 75) ne s'affiche pas encore : le paquet 2026.12.1 ne contient que les versions courantes. Le client lit déjà une table `article_versions` (paquet au schéma 3, à produire par le backend).
+- L'historique des versions d'un article (articles 59 et 75) ne s'affiche pas encore : le paquet livré (2026.12.1) est au schéma 2. Le backend produit désormais le schéma 3 (voir « Améliorations après revue ») ; il reste à publier le paquet 2026.12.2.
 - Le lien « document original » mène au PDF publié (site officiel) quand la bibliothèque contient le même fichier, sinon à la copie du dépôt du projet : il demande une connexion.
 - L'APK est signé avec la clé de débogage du modèle Flutter : installable pour essai, pas publiable. L'application iOS n'est pas signée (compte Apple Developer nécessaire).
-- Non mesurés : temps de démarrage et de recherche sur appareil (T-13), contraste AA de toutes les combinaisons (T-05).
+- Non mesurés : temps de démarrage et de recherche sur appareil (T-13). Le contraste AA et la recherche sur la machine de la CI sont mesurés depuis (voir « Améliorations après revue »).
 
 ### Décisions techniques
 
@@ -360,7 +360,52 @@ D-016 à D-019 dans `ARCHITECTURE.md` : Material séparé du framework (`package
 
 ### Prochaines étapes
 
-1. Paquet au schéma 3 (versions des articles) et paquet 2026.12.2, pour l'historique des versions dans le client.
+1. ~~Paquet au schéma 3~~ (fait) ; publier le paquet 2026.12.2 pour afficher l'historique des versions dans le client.
 2. Signature : clé de publication Android (AAB), compte Apple Developer, installateur Windows (MSIX).
 3. Relecture experte des données « À vérifier » (taux du TEC, sigles AC et Us, textes lus par OCR).
 4. Phase 3 : notes circulaires comme règles datées, moteur de calcul sur valeurs validées, écran du calculateur.
+
+## Améliorations après revue (21 décembre 2026)
+
+### Demande
+
+« Je crois que c'est bon, mais il faut vérifier ce que tu peux améliorer encore. »
+
+### Revue
+
+Relecture des captures, du code et de la matrice de traçabilité. Points relevés : historique des recherches absent (M-25), « dernières mises à jour » absentes du tableau de bord (M-01), pas de recherche limitée à un texte (M-02), lignes du sommaire et du tarif sous 48 points de haut, contraste et performances non mesurés (T-05, T-13), couverture des tests à 64,8 %, programme Windows nommé `douane_guinee_pro.exe`, historique des versions des articles absent du paquet.
+
+### Réalisé
+
+- Recherches récentes : enregistrées à chaque recherche validée ou résultat ouvert (30 au plus, sans doublon), affichées quand le champ est vide, effaçables. Base personnelle au schéma 2, avec migration depuis le schéma 1 (favoris, notes et réglages conservés).
+- Recherche limitée à un texte : bouton « Rechercher dans ce texte » sur le sommaire ; une pastille « Dans : … » rappelle la limite et permet de chercher partout.
+- Tableau de bord : « Textes récents », les trois derniers documents datés de la bibliothèque (loi de finances 2026, notes circulaires de 2024).
+- Cibles tactiles : articles du sommaire, lignes de chapitre du tarif et puces de filtre de la recherche portées à 48 points.
+- Erreur corrigée : la boîte de saisie d'une note libérait son contrôleur de texte avant la fin de son animation de fermeture (« TextEditingController used after being disposed ») ; la boîte possède désormais son contrôleur.
+- Windows : le programme s'appelle `DouaneGuineePro.exe`.
+- Backend : paquet de données au schéma 3, avec la table `article_versions` (versions publiques des articles modifiés : articles 59 et 75, texte de 2015 « Importé » puis version LF 2017 « À vérifier »). Le client lit les deux schémas.
+- Tests ajoutés : accessibilité (13 écrans × clair et sombre : cibles tactiles, libellés, contraste du texte), 13 parcours d'utilisation (un toucher qui manque sa cible fait échouer le test), recherche limitée, textes récents, recherches récentes, migration de la base personnelle, historique des versions, temps de recherche.
+
+### Résultats réels
+
+| Exécution | Commit | Analyse | Tests | Android | Web | Windows | iOS |
+|---|---|---|---|---|---|---|---|
+| Flutter n° 7 | `d29e856` | aucun problème | 103 réussis, 6 échecs | réussi | réussi | réussi | réussi |
+| Flutter n° 8 | `afd4938` | aucun problème | **111 réussis** | **réussi** | **réussi** | **réussi** | **réussi** |
+| Backend n° 3, Docker n° 3 | `3fd25ef` | — | réussis | — | — | — | — |
+
+- Couverture des lignes : **71,8 %** (2 795 sur 3 894), contre 64,8 %.
+- Recherche locale sur le paquet réel (machine de la CI) : 48 requêtes (12 recherches × 4 filtres), **8 ms au plus** ; objectif du §15 : moins de 500 ms.
+- APK release de 65,7 Mo (SHA-256 `e4012c70…3b1d`) ; Windows : `DouaneGuineePro.exe`.
+- Paquet au schéma 3 construit localement (2026.12.2, SHA-256 `cbfd8169…81b4`) : les 12 tables communes sont identiques ligne pour ligne à celles du paquet 2026.12.1 ; seules s'ajoutent les 4 versions des articles 59 et 75.
+
+### Erreurs rencontrées et corrections
+
+- Exécution n° 7 : les puces de filtre de la recherche ne faisaient que 36 points de haut (rangée trop basse) : rangée agrandie. La boîte de note : voir ci-dessus. Deux tests visaient une liste sans préciser laquelle (le champ de saisie a aussi sa zone de défilement) : la liste principale est désignée. Le test du dictionnaire et de la bibliothèque, qui montait l'application deux fois, est scindé en deux. Les vérifications du test « article suivant » ont été renforcées (elles étaient vraies avant même le toucher). Aucune assertion n'a été retirée.
+
+### Reste à faire
+
+- Publier le paquet 2026.12.2 (fichier binaire : envoi par le porteur du projet, le connecteur GitHub de Claude n'envoie pas de binaire).
+- APK séparés par architecture (`--split-per-abi`, environ 25 Mo pour un téléphone récent au lieu de 65,7 Mo) : modification du workflow, à envoyer aussi par le porteur du projet.
+- Lecteur d'écran (TalkBack, VoiceOver, Narrateur) et temps de démarrage à essayer sur appareil.
+

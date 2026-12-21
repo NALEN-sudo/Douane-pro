@@ -4,6 +4,18 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
+### Ajouté — Améliorations du client après revue (21 décembre 2026)
+- Recherches récentes (base personnelle au schéma 2, migration depuis le schéma 1).
+- Recherche limitée à un texte (« Rechercher dans ce texte » depuis le sommaire).
+- Tableau de bord : textes récents de la bibliothèque.
+- Paquet de données au schéma 3 : table `article_versions` (historique des versions des articles 59 et 75) ; le client lit les schémas 2 et 3.
+- Tests : accessibilité (cibles tactiles, libellés, contraste) sur 13 écrans en clair et en sombre, parcours d'utilisation, temps de recherche, migration ; 111 tests, couverture 71,8 %.
+
+### Corrigé — Client (21 décembre 2026)
+- Boîte de note : contrôleur de texte libéré avant la fin de l'animation de fermeture.
+- Cibles tactiles de 48 points : sommaire, lignes de chapitre du tarif, filtres de la recherche.
+- Windows : programme renommé `DouaneGuineePro.exe`.
+
 ### Ajouté — Phase 2, client Flutter (21 décembre 2026)
 - Application Flutter (`apps/mobile_desktop_web`, version 0.5.0) pour Android, iOS, Windows et Web, entièrement hors connexion à partir du paquet `douane-guinee-pro-donnees-2026.12.1`.
 - Écrans : démarrage, présentation, tableau de bord, recherche globale, textes, sommaire, article, tarif (sections, chapitres, fiche marchandise), dictionnaire, documents et pages de la bibliothèque, favoris, notes, historique, réglages, à propos.
