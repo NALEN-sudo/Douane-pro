@@ -160,15 +160,46 @@ Future<void> modifierNote(
 }) async {
   final base = ref.read(baseUtilisateurProvider);
   final actuelle = ref.read(noteProvider((nature, reference))).value;
-  final controleur = TextEditingController(text: actuelle?.contenu ?? '');
   final resultat = await showDialog<String>(
     context: context,
-    builder: (context) => AlertDialog(
-      title: Text('Note : $titre', maxLines: 2, overflow: TextOverflow.ellipsis),
+    builder: (context) => _EditeurNote(titre: titre, contenuInitial: actuelle?.contenu ?? ''),
+  );
+  if (resultat == null) return;
+  await base.enregistrerNote(nature: nature, reference: reference, titre: titre, contenu: resultat);
+  if (context.mounted) {
+    afficherMessage(context, resultat.trim().isEmpty ? 'Note supprimée' : 'Note enregistrée');
+  }
+}
+
+/// Boîte de saisie d'une note. Elle possède son contrôleur de texte : il n'est
+/// libéré qu'une fois la boîte retirée, animation de fermeture comprise.
+class _EditeurNote extends StatefulWidget {
+  const _EditeurNote({required this.titre, required this.contenuInitial});
+
+  final String titre;
+  final String contenuInitial;
+
+  @override
+  State<_EditeurNote> createState() => _EditeurNoteState();
+}
+
+class _EditeurNoteState extends State<_EditeurNote> {
+  late final TextEditingController _controleur = TextEditingController(text: widget.contenuInitial);
+
+  @override
+  void dispose() {
+    _controleur.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AlertDialog(
+      title: Text('Note : ${widget.titre}', maxLines: 2, overflow: TextOverflow.ellipsis),
       content: SizedBox(
         width: 520,
         child: TextField(
-          controller: controleur,
+          controller: _controleur,
           autofocus: true,
           minLines: 5,
           maxLines: 12,
@@ -180,15 +211,9 @@ Future<void> modifierNote(
       ),
       actions: [
         TextButton(onPressed: () => Navigator.of(context).pop(), child: const Text('Annuler')),
-        FilledButton(onPressed: () => Navigator.of(context).pop(controleur.text), child: const Text('Enregistrer')),
+        FilledButton(onPressed: () => Navigator.of(context).pop(_controleur.text), child: const Text('Enregistrer')),
       ],
-    ),
-  );
-  controleur.dispose();
-  if (resultat == null) return;
-  await base.enregistrerNote(nature: nature, reference: reference, titre: titre, contenu: resultat);
-  if (context.mounted) {
-    afficherMessage(context, resultat.trim().isEmpty ? 'Note supprimée' : 'Note enregistrée');
+    );
   }
 }
 

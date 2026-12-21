@@ -50,6 +50,21 @@ void main() {
       expect(a.fichierSource, 'code-douanes-consolide-2017.pdf');
     });
 
+    test('historique des versions de l\'article 59 (paquet au schéma 3)', () {
+      final a = paquet.article('code-douanes-2015', '59')!;
+      final versions = paquet.versions(a.resume.id);
+      if (paquet.schema < 3) {
+        // paquet au schéma 2 : pas de table d'historique
+        expect(versions, isEmpty);
+        return;
+      }
+      expect(versions.map((v) => v.statutLibelle), ['Importé', 'À vérifier']);
+      expect(versions.map((v) => v.fichierSource), ['code-des-douanes-guinee-2015.pdf', 'code-douanes-consolide-2017.pdf']);
+      expect(versions.first.courante, isFalse);
+      expect(versions.last.courante, isTrue);
+      expect(versions.first.contenuHtml, isNot(versions.last.contenuHtml));
+    });
+
     test('accès par numéro, y compris « 356 bis » (non-régression V1)', () {
       expect(paquet.articleParSaisie('code-douanes-2015', '356bis')!.numero, '356 bis');
       expect(paquet.articleParSaisie('code-douanes-2015', 'art. 356 BIS')!.libelle, 'Article 356 bis');

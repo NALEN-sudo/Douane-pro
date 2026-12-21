@@ -111,13 +111,15 @@ class _EtatRecherche extends ConsumerState<EcranRecherche> {
                   ),
           ),
         ),
+        // Rangée de filtres : 48 points de haut pour chaque puce (cible tactile
+        // minimale), dont 32 points visibles.
         bas: PreferredSize(
-          preferredSize: const Size.fromHeight(52),
+          preferredSize: const Size.fromHeight(56),
           child: SizedBox(
-            height: 52,
+            height: 56,
             child: ListView(
               scrollDirection: Axis.horizontal,
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
               children: [
                 if (titreTexte != null)
                   InputChip(

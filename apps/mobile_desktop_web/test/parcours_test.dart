@@ -14,6 +14,17 @@ Future<void> toucher(WidgetTester tester, Finder cible) async {
   await tester.pumpAndSettle();
 }
 
+/// Liste verticale principale de l'écran (les champs de saisie ont aussi leur
+/// propre zone de défilement, horizontale).
+Finder listePrincipale() =>
+    find.byWidgetPredicate((w) => w is Scrollable && axisDirectionToAxis(w.axisDirection) == Axis.vertical).first;
+
+/// Laisse disparaître le message éphémère (2 s), qui recouvre le bas de l'écran.
+Future<void> attendreFinDuMessage(WidgetTester tester) async {
+  await tester.pump(const Duration(seconds: 3));
+  await tester.pumpAndSettle();
+}
+
 /// Presse-papiers simulé : renvoie une fonction qui lit le dernier texte copié.
 String? Function() simulerPressePapiers(WidgetTester tester) {
   String? copie;
@@ -28,6 +39,9 @@ String? Function() simulerPressePapiers(WidgetTester tester) {
 }
 
 void main() {
+  // Un toucher qui n'atteint pas sa cible fait échouer le test.
+  WidgetController.hitTestWarningShouldBeFatal = true;
+
   testWidgets('présentation : trois pages, puis le tableau de bord', (tester) async {
     final base = await monterApplication(tester, reglages: const Reglages());
     await toucher(tester, find.text('Suivant'));
@@ -41,7 +55,7 @@ void main() {
 
   testWidgets('tableau de bord : textes récents de la bibliothèque', (tester) async {
     final base = await monterApplication(tester);
-    await tester.scrollUntilVisible(find.text('Textes récents'), 300);
+    await tester.scrollUntilVisible(find.text('Textes récents'), 300, scrollable: listePrincipale());
     expect(find.textContaining('Loi L/2026/010/CNT'), findsOneWidget);
     await toucher(tester, find.textContaining('Loi L/2026/010/CNT'));
     expect(find.text('Lois'), findsWidgets);
@@ -85,10 +99,16 @@ void main() {
     expect(copie(), contains('Source : Loi L/2015/007/1'));
     expect(copie(), contains('Application non officielle'));
 
+    await attendreFinDuMessage(tester);
+
     await toucher(tester, find.widgetWithText(ActionChip, 'Article 30'));
-    expect(find.text('Article 30'), findsWidgets);
+    // sur l'article 30 : boutons vers les articles 29 et 31
+    expect(find.widgetWithText(OutlinedButton, 'Article 31'), findsOneWidget);
+    expect(find.widgetWithText(ActionChip, 'Article 30'), findsNothing);
     await toucher(tester, find.widgetWithText(OutlinedButton, 'Article 31'));
-    expect(find.text('Article 31'), findsWidgets);
+    // sur l'article 31 : boutons vers les articles 30 et 32
+    expect(find.widgetWithText(OutlinedButton, 'Article 32'), findsOneWidget);
+    expect(find.widgetWithText(OutlinedButton, 'Article 30'), findsOneWidget);
     await demonter(tester, base);
   });
 
@@ -130,7 +150,7 @@ void main() {
     await demonter(tester, base);
   });
 
-  testWidgets('dictionnaire et bibliothèque : filtres', (tester) async {
+  testWidgets('dictionnaire : filtre', (tester) async {
     final base = await monterApplication(tester, emplacement: '/textes/dictionnaire');
     await tester.enterText(find.byType(TextField), 'risque');
     await tester.pumpAndSettle();
@@ -138,14 +158,16 @@ void main() {
     expect(find.text('Gestion du risque'), findsOneWidget);
     expect(find.text('Bureau de douane'), findsNothing);
     await demonter(tester, base);
+  });
 
-    final base2 = await monterApplication(tester, emplacement: '/textes');
+  testWidgets('bibliothèque : filtre', (tester) async {
+    final base = await monterApplication(tester, emplacement: '/textes');
     await tester.enterText(find.byType(TextField), 'circulaire');
     await tester.pumpAndSettle();
-    await tester.scrollUntilVisible(find.text('Notes circulaires'), 300);
+    await tester.scrollUntilVisible(find.text('Notes circulaires'), 300, scrollable: listePrincipale());
     expect(find.text('Notes circulaires'), findsOneWidget);
     expect(find.text('Arrêtés'), findsNothing);
-    await demonter(tester, base2);
+    await demonter(tester, base);
   });
 
   testWidgets('bibliothèque : lecture page par page', (tester) async {
