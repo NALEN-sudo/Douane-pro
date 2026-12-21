@@ -230,10 +230,10 @@ Télécharger les documents manquants depuis les sources officielles, les tracer
 
 ### Anomalies
 
-- TEC : 23 lignes où la catégorie et le DD ne concordent pas avec l'arrêté d'application (art. 8), signalées sur la valeur DD ; « Essence d'auto ordinaire » a des valeurs mais pas de code dans le document ; 4 libellés ont un mot introuvable tel quel sur la page (césure).
+- TEC : 23 lignes où la catégorie et le DD ne concordent pas avec l'arrêté d'application (art. 8), signalées sur la valeur DD ; « Essence d'auto ordinaire » a des valeurs mais pas de code dans le document ; 4 libellés ont un mot introuvable tel quel sur la page, car il y est collé à un tiret (« -Concombres ») : le libellé extrait est correct.
 - Sigles : AC (Accises) déduit de l'ordre de l'article 9 ; « Us » et le renvoi « ** » non définis.
 - La consolidation « LF 2017 » est l'œuvre de droit-afrique.com, hébergée sur le site du Journal officiel : ce n'est pas la loi de finances elle-même.
-- Textes OCR (confiance moyenne 65 à 92 % selon les documents) non relus.
+- Textes OCR (confiance moyenne de 58 à 93 % selon les documents) non relus.
 - Docker et GitHub Actions toujours non exécutés ici.
 
 ### Données manquantes
