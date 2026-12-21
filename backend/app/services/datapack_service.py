@@ -20,7 +20,7 @@ from app.models import (GlossaryTerm, HsChapter, HsCode, HsSection, LegalArticle
                         LegalVersion, NationalTariff, SourcePage, TariffVersion, TaxType)
 from app.models.base import PUBLIC_STATUSES, STATUS_LABELS
 
-PACK_SCHEMA = 2
+PACK_SCHEMA = 3  # 3 : table article_versions (historique des versions publiques)
 PACK_PREFIX = "douane-guinee-pro-donnees"
 
 DDL = """
@@ -38,6 +38,11 @@ CREATE TABLE articles (id INTEGER PRIMARY KEY, document_id INTEGER NOT NULL REFE
   UNIQUE(document_id, number));
 CREATE INDEX ix_articles_doc_order ON articles(document_id, sort_order);
 CREATE INDEX ix_nodes_parent ON nodes(document_id, parent_id, sort_order);
+CREATE TABLE article_versions (id INTEGER PRIMARY KEY, article_id INTEGER NOT NULL REFERENCES articles(id),
+  sort_order INTEGER NOT NULL, version_label TEXT NOT NULL, status TEXT NOT NULL, status_label TEXT NOT NULL,
+  is_current INTEGER NOT NULL, content_html TEXT NOT NULL, valid_from TEXT, valid_to TEXT, pdf_start INTEGER,
+  pdf_end INTEGER, editorial_note TEXT, source_filename TEXT);
+CREATE INDEX ix_article_versions_article ON article_versions(article_id, sort_order);
 CREATE TABLE refs (from_id INTEGER NOT NULL, to_id INTEGER NOT NULL, raw TEXT NOT NULL, PRIMARY KEY(from_id, to_id, raw));
 CREATE INDEX ix_refs_to ON refs(to_id);
 CREATE VIRTUAL TABLE articles_fts USING fts5(label, content_text, content='articles', content_rowid='id',
@@ -99,6 +104,17 @@ def _legal(db: Session, con: sqlite3.Connection) -> dict:
                          v.printed_page_start, v.printed_page_end, v.valid_from and v.valid_from.isoformat(),
                          v.valid_to and v.valid_to.isoformat(), v.editorial_note, vsf and vsf.filename, vsf and vsf.sha256,
                          len(a.versions)))
+            # Historique : toutes les versions publiques des articles qui en ont plusieurs, de la plus ancienne
+            # (ordre de création) à la plus récente.
+            if len(a.versions) > 1:
+                publiques = sorted((x for x in a.versions if x.status in PUBLIC_STATUSES), key=lambda x: x.id)
+                for rang, x in enumerate(publiques, start=1):
+                    xsf = x.source_file
+                    con.execute("INSERT INTO article_versions VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                                (x.id, a.id, rang, x.version_label, x.status, STATUS_LABELS[x.status],
+                                 1 if x.is_current else 0, x.content_html, x.valid_from and x.valid_from.isoformat(),
+                                 x.valid_to and x.valid_to.isoformat(), x.pdf_page_start, x.pdf_page_end,
+                                 x.editorial_note, xsf and xsf.filename))
         counts[d.code] = len(rows)
     ids = [r[0] for r in con.execute("SELECT id FROM articles")]
     for r in db.scalars(select(LegalReference).where(LegalReference.from_article_id.in_(ids))):

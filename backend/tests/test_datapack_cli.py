@@ -28,6 +28,18 @@ def test_build_pack(imported, db, tmp_path):
     row = con.execute("SELECT number, pdf_start, printed_start, status_label, source_filename FROM articles WHERE id IN "
                       "(SELECT rowid FROM articles_fts WHERE articles_fts MATCH '\"composantes du risque de fraude\"')").fetchone()
     assert row == ("1", 4, 7, "Importé", "code-des-douanes-guinee-2015.pdf")
+    # historique des versions (schéma 3) : la version 2015 de l'article 59 puis sa version LF 2017, courante
+    rows = con.execute("SELECT v.sort_order, v.version_label, v.status, v.is_current, v.source_filename "
+                       "FROM article_versions v JOIN articles a ON a.id = v.article_id "
+                       "WHERE a.number = '59' AND a.document_id = (SELECT id FROM documents WHERE code = 'code-douanes-2015') "
+                       "ORDER BY v.sort_order").fetchall()
+    assert [(r[0], r[2], r[3], r[4]) for r in rows] == [
+        (1, "importe", 0, "code-des-douanes-guinee-2015.pdf"),
+        (2, "a_verifier", 1, "code-douanes-consolide-2017.pdf"),
+    ]
+    assert con.execute("SELECT count(DISTINCT article_id) FROM article_versions").fetchone()[0] == \
+        con.execute("SELECT count(*) FROM articles WHERE version_count > 1").fetchone()[0]
+    assert con.execute("SELECT value FROM meta WHERE key='pack_schema'").fetchone()[0] == "3"
     assert con.execute("SELECT count(*) FROM refs").fetchone()[0] >= 197
     # tarif, dictionnaire, bibliothèque
     assert m["tarif"] == {"tarif": "tec-sh2022-guinee", "codes": 6379 + 1226, "valeurs": 6379 * 7}

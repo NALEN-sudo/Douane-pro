@@ -68,10 +68,10 @@ Règles communes : codes tarifaires en `text` ; montants et taux en `numeric` ; 
 
 ## 3. Paquet de données hors ligne (client)
 
-Fichier SQLite `douane-guinee-pro-donnees-VERSION.sqlite` (schéma 2) produit par `python -m app.cli build-pack DOSSIER VERSION` :
-- textes : `meta`, `documents`, `nodes`, `articles` (version courante, fichier source et pages de cette version, statut, note éditoriale, nombre de versions), `refs`, index `articles_fts` ;
+Fichier SQLite `douane-guinee-pro-donnees-VERSION.sqlite` (schéma 3) produit par `python -m app.cli build-pack DOSSIER VERSION` :
+- textes : `meta`, `documents`, `nodes`, `articles` (version courante, fichier source et pages de cette version, statut, note éditoriale, nombre de versions), `article_versions` (schéma 3 : toutes les versions publiques des articles qui en ont plusieurs, avec leur statut, leurs dates, leur page et leur fichier source), `refs`, index `articles_fts` ;
 - tarif : `tariff_versions`, `tax_types`, `hs_chapters` (avec section et notes), `hs_codes`, `tariff_values`, index `hs_codes_fts` ;
 - dictionnaire : `glossary`, index `glossary_fts` ;
 - bibliothèque : `library_documents` (droits, lien, empreinte), `library_pages` (jamais pour une publication sous droits réservés), index `library_pages_fts`.
 
-Tous les index FTS5 utilisent `unicode61 remove_diacritics 2`. Manifeste JSON à côté : version, date, empreinte SHA-256, taille, contenu (articles par texte, codes et valeurs du tarif, termes, documents et pages).
+Tous les index FTS5 utilisent `unicode61 remove_diacritics 2`. Le client lit les paquets au schéma 2 (sans historique) comme au schéma 3. Manifeste JSON à côté : version, date, empreinte SHA-256, taille, contenu (articles par texte, codes et valeurs du tarif, termes, documents et pages).
