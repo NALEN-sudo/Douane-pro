@@ -60,3 +60,14 @@ versionnés : ils sont reproduits par les commandes ci-dessus, en local comme da
 iOS non signé (macOS). Chaque étape est journalisée ; le journal de la dernière exécution est
 publié sur la branche `ci-journal` (`RESUME.md` et un fichier par compilation). Les
 compilations sont téléchargeables dans les artefacts de l'exécution.
+
+### Quel APK installer sur Android ?
+
+Chaque exécution produit trois APK (artefacts de l'exécution) :
+
+- `douane-guinee-pro-android-arm64-v8a` : la plupart des téléphones récents (le plus léger) ;
+- `douane-guinee-pro-android-armeabi-v7a` : téléphones anciens, ou d'entrée de gamme dont Android est en 32 bits ;
+- `douane-guinee-pro-android-universel` : fonctionne sur tous les téléphones, mais pèse plus lourd.
+
+En cas de doute, installer l'APK universel ; si l'APK arm64-v8a refuse de s'installer, prendre armeabi-v7a. Ces APK sont signés avec la clé de débogage : ils
+servent aux essais et ne peuvent pas être publiés sur Google Play.
