@@ -94,6 +94,10 @@ final termesProvider = Provider<List<Terme>>((ref) => ref.watch(paquetProvider).
 
 final bibliothequeProvider = Provider<List<DocBiblio>>((ref) => ref.watch(paquetProvider).documentsBibliotheque());
 
-final rechercheProvider = Provider.autoDispose.family<ResultatsRecherche, (String, Categorie)>(
-  (ref, cle) => ref.watch(paquetProvider).rechercher(cle.$1, filtre: cle.$2),
+/// Recherche : (saisie, catégorie, code du texte auquel la limiter ou null).
+final rechercheProvider = Provider.autoDispose.family<ResultatsRecherche, (String, Categorie, String?)>(
+  (ref, cle) => ref.watch(paquetProvider).rechercher(cle.$1, filtre: cle.$2, texte: cle.$3),
 );
+
+final recherchesRecentesProvider =
+    StreamProvider<List<RechercheRecente>>((ref) => ref.watch(baseUtilisateurProvider).surveillerRecherches());

@@ -444,6 +444,16 @@ class PaquetDonnees {
         nombrePagesTexte: _entier(r['nb_pages_texte']),
       );
 
+  /// Documents datés de la bibliothèque, du plus récent au plus ancien.
+  List<DocBiblio> textesRecents({int limite = 3}) => [
+        for (final r in _db.select(
+          'SELECT $_colonnesBiblio FROM library_documents b WHERE b.document_date IS NOT NULL '
+          'ORDER BY b.document_date DESC LIMIT ?',
+          [limite],
+        ))
+          _docBiblio(r),
+      ];
+
   List<DocBiblio> documentsBibliotheque() => [
         for (final r in _db.select('SELECT $_colonnesBiblio FROM library_documents b ORDER BY b.doc_type, b.title'))
           _docBiblio(r),
@@ -501,7 +511,15 @@ class PaquetDonnees {
   // ---------------------------------------------------------------------------
   // Recherche globale
 
-  ResultatsRecherche rechercher(String saisie, {Categorie filtre = Categorie.tout, int limite = 30}) {
+  /// Recherche globale. Avec [texte] (code d'un texte juridique), la recherche
+  /// porte sur les seuls articles de ce texte.
+  ResultatsRecherche rechercher(
+    String saisie, {
+    Categorie filtre = Categorie.tout,
+    int limite = 30,
+    String? texte,
+  }) {
+    if (texte != null) filtre = Categorie.textes;
     final requete = saisie.trim();
     if (requete.isEmpty) return ResultatsRecherche.vide(requete);
     final fts = requeteFts(requete);
@@ -514,7 +532,9 @@ class PaquetDonnees {
       final numero = normaliserNumeroArticle(requete);
       if (numero != null && RegExp(r'^\s*art', caseSensitive: false).hasMatch(requete)) {
         for (final doc in documents()) {
-          articleDirect ??= articleResume(doc.code, numero);
+          if (texte == null || doc.code == texte) {
+            articleDirect ??= articleResume(doc.code, numero);
+          }
         }
       }
     }
@@ -540,7 +560,7 @@ class PaquetDonnees {
 
     final articles = !veut(Categorie.textes) || fts == null
         ? const Rubrique<ResultatArticle>.vide()
-        : essayer(() => _rechercherArticles(fts, n), () => _rechercherArticlesSimple(requete, n));
+        : essayer(() => _rechercherArticles(fts, n, texte), () => _rechercherArticlesSimple(requete, n, texte));
     final tarif = !veut(Categorie.tarif)
         ? const Rubrique<ResultatTarif>.vide()
         : chiffres != null
@@ -570,15 +590,18 @@ class PaquetDonnees {
   int _compter(String table, String fts) =>
       _entier(_db.select('SELECT count(*) AS n FROM $table WHERE $table MATCH ?', [fts]).first['n']);
 
-  Rubrique<ResultatArticle> _rechercherArticles(String fts, int limite) {
+  Rubrique<ResultatArticle> _rechercherArticles(String fts, int limite, String? texte) {
+    final filtreTexte = texte == null ? '' : 'AND d.code = ? ';
+    final parametres = [fts, ?texte];
     final elements = [
       for (final r in _db.select(
         'SELECT $_colonnesResume, d.short_title, '
         "snippet(articles_fts, 1, char(1), char(2), '…', 24) AS extrait "
         'FROM articles_fts JOIN articles a ON a.id = articles_fts.rowid '
         'JOIN documents d ON d.id = a.document_id '
-        'WHERE articles_fts MATCH ? ORDER BY rank LIMIT ?',
-        [fts, limite],
+        'WHERE articles_fts MATCH ? $filtreTexte'
+        'ORDER BY rank LIMIT ?',
+        [...parametres, limite],
       ))
         ResultatArticle(
           article: _resume(r),
@@ -586,17 +609,25 @@ class PaquetDonnees {
           extrait: r['extrait'] as String,
         ),
     ];
-    return Rubrique(elements: elements, total: _compter('articles_fts', fts));
+    final total = texte == null
+        ? _compter('articles_fts', fts)
+        : _entier(_db.select(
+            'SELECT count(*) AS n FROM articles_fts JOIN articles a ON a.id = articles_fts.rowid '
+            'JOIN documents d ON d.id = a.document_id WHERE articles_fts MATCH ? $filtreTexte',
+            parametres,
+          ).first['n']);
+    return Rubrique(elements: elements, total: total);
   }
 
   /// Recherche de secours sans FTS5 (sensible aux accents).
-  Rubrique<ResultatArticle> _rechercherArticlesSimple(String saisie, int limite) {
+  Rubrique<ResultatArticle> _rechercherArticlesSimple(String saisie, int limite, String? texte) {
     final motif = '%${saisie.replaceAll('%', '').replaceAll('_', '')}%';
     final lignes = _db.select(
       'SELECT $_colonnesResume, d.short_title, substr(a.content_text, 1, 200) AS extrait '
       'FROM articles a JOIN documents d ON d.id = a.document_id '
-      'WHERE a.content_text LIKE ? OR a.label LIKE ? ORDER BY a.document_id, a.sort_order',
-      [motif, motif],
+      'WHERE (a.content_text LIKE ? OR a.label LIKE ?) ${texte == null ? '' : 'AND d.code = ? '}'
+      'ORDER BY a.document_id, a.sort_order',
+      [motif, motif, ?texte],
     );
     return Rubrique(
       elements: [

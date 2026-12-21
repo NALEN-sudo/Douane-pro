@@ -110,6 +110,15 @@ class _EtatSommaire extends ConsumerState<EcranSommaire> {
                     ),
                   ],
                 ),
+                const SizedBox(height: 8),
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: OutlinedButton.icon(
+                    onPressed: () => ouvrirRecherche(context, texte: doc.code),
+                    icon: const Icon(Icons.manage_search),
+                    label: const Text('Rechercher dans ce texte'),
+                  ),
+                ),
                 const TitreRubrique('Sommaire'),
                 if (sommaire.articlesHorsNoeud.isNotEmpty)
                   Card(
@@ -189,7 +198,6 @@ class _TuileArticle extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListTile(
-      dense: true,
       contentPadding: EdgeInsets.only(left: 28.0 + retrait.clamp(0, 5) * 12, right: 16),
       title: Text(article.libelle),
       trailing: article.statut == 'a_verifier'

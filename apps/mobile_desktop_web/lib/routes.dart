@@ -38,6 +38,7 @@ GoRouter creerRouteur({required bool presentationVue}) {
             builder: (context, etat) => EcranRecherche(
               requeteInitiale: etat.uri.queryParameters['q'] ?? '',
               categorieInitiale: etat.uri.queryParameters['dans'],
+              texte: etat.uri.queryParameters['texte'],
             ),
           ),
           GoRoute(

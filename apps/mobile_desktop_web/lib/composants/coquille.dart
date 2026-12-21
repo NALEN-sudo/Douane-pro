@@ -31,10 +31,14 @@ int indiceDestination(String chemin) {
   return 0;
 }
 
-/// Ouvre la recherche globale depuis n'importe quel écran.
-void ouvrirRecherche(BuildContext context, {String requete = ''}) {
-  final suffixe = requete.isEmpty ? '' : '?q=${Uri.encodeQueryComponent(requete)}';
-  context.push('/recherche$suffixe');
+/// Ouvre la recherche globale depuis n'importe quel écran ; avec [texte],
+/// la recherche porte sur les seuls articles de ce texte.
+void ouvrirRecherche(BuildContext context, {String requete = '', String? texte}) {
+  final parametres = {
+    if (requete.isNotEmpty) 'q': requete,
+    'texte': ?texte,
+  };
+  context.push(Uri(path: '/recherche', queryParameters: parametres.isEmpty ? null : parametres).toString());
 }
 
 /// Cadre commun : barre de navigation en bas sur téléphone, rail latéral sur

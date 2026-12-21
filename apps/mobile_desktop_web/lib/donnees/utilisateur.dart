@@ -58,17 +58,41 @@ class TableReglages extends Table {
   Set<Column> get primaryKey => {cle};
 }
 
+/// Recherches faites (une ligne par saisie, la plus récente conservée).
+@DataClassName('RechercheRecente')
+class Recherches extends Table {
+  TextColumn get requete => text()();
+  DateTimeColumn get faiteLe => dateTime()();
+
+  @override
+  Set<Column> get primaryKey => {requete};
+}
+
 /// Données personnelles, stockées sur l'appareil uniquement (drift / SQLite) :
-/// favoris, notes, historique de consultation et réglages.
-@DriftDatabase(tables: [Favoris, Notes, Historique, TableReglages])
+/// favoris, notes, historique de consultation, recherches et réglages.
+@DriftDatabase(tables: [Favoris, Notes, Historique, TableReglages, Recherches])
 class BaseUtilisateur extends _$BaseUtilisateur {
   BaseUtilisateur(super.e);
 
   /// Nombre maximal d'entrées conservées dans l'historique.
   static const limiteHistorique = 200;
 
+  /// Nombre maximal de recherches conservées.
+  static const limiteRecherches = 30;
+
+  /// 1 : favoris, notes, historique, réglages. 2 : recherches récentes.
   @override
-  int get schemaVersion => 1;
+  int get schemaVersion => 2;
+
+  @override
+  MigrationStrategy get migration => MigrationStrategy(
+        onCreate: (m) => m.createAll(),
+        onUpgrade: (m, depuis, vers) async {
+          if (depuis < 2) {
+            await m.createTable(recherches);
+          }
+        },
+      );
 
   // --- Favoris -------------------------------------------------------------
 
@@ -174,6 +198,30 @@ class BaseUtilisateur extends _$BaseUtilisateur {
   }
 
   Future<int> effacerHistorique() => delete(historique).go();
+
+  // --- Recherches récentes --------------------------------------------------
+
+  Stream<List<RechercheRecente>> surveillerRecherches({int limite = 8}) => (select(recherches)
+        ..orderBy([(r) => OrderingTerm.desc(r.faiteLe), (r) => OrderingTerm.asc(r.requete)])
+        ..limit(limite))
+      .watch();
+
+  /// Note une recherche (deux caractères au moins), en tête de liste.
+  Future<void> noterRecherche(String requete) async {
+    final texte = requete.trim().replaceAll(RegExp(r'\s+'), ' ');
+    if (texte.length < 2) return;
+    await transaction(() async {
+      await into(recherches).insertOnConflictUpdate(
+        RecherchesCompanion.insert(requete: texte, faiteLe: DateTime.now()),
+      );
+      await customStatement(
+        'DELETE FROM recherches WHERE requete NOT IN '
+        '(SELECT requete FROM recherches ORDER BY faite_le DESC LIMIT $limiteRecherches)',
+      );
+    });
+  }
+
+  Future<int> effacerRecherches() => delete(recherches).go();
 
   // --- Réglages ------------------------------------------------------------
 
