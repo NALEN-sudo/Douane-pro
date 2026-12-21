@@ -1,0 +1,300 @@
+name: Application Flutter
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/mobile_desktop_web/**"
+      - "data/exports/packs/**"
+      - ".github/workflows/flutter.yml"
+  pull_request:
+    paths:
+      - "apps/mobile_desktop_web/**"
+      - "data/exports/packs/**"
+      - ".github/workflows/flutter.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: flutter-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: "3.50.3"
+  ORG: com.douaneguineepro
+  PROJET: douane_guinee_pro
+
+defaults:
+  run:
+    shell: bash
+    working-directory: apps/mobile_desktop_web
+
+jobs:
+  analyse-tests:
+    name: Analyse et tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - name: Préparer les données et les polices
+        run: |
+          python -m pip install --quiet fonttools pillow
+          bash tool/ci.sh analyse "Version de Flutter" flutter --version
+          bash tool/ci.sh analyse "Paquet de données" bash tool/preparer_donnees.sh
+          bash tool/ci.sh analyse "Polices" python tool/preparer_polices.py
+      - name: Dépendances et code généré (drift)
+        run: |
+          bash tool/ci.sh analyse "pub get" flutter pub get
+          bash tool/ci.sh analyse "build_runner" dart run build_runner build --delete-conflicting-outputs
+          cp pubspec.lock journal/pubspec.lock
+      - name: Analyse statique
+        if: ${{ !cancelled() }}
+        run: bash tool/ci.sh analyse "flutter analyze" flutter analyze --no-fatal-infos
+      - name: Tests
+        if: ${{ !cancelled() }}
+        run: bash tool/ci.sh analyse "flutter test" flutter test --coverage --reporter expanded
+      - name: Couverture
+        if: ${{ !cancelled() }}
+        run: |
+          if [ -f coverage/lcov.info ]; then
+            awk -F: '/^LF:/ {t+=$2} /^LH:/ {c+=$2} END {if (t>0) printf "Couverture des lignes : %d/%d (%.1f %%)\n", c, t, 100*c/t}' coverage/lcov.info | tee -a journal/analyse.log
+          fi
+      - uses: actions/upload-artifact@v7
+        if: ${{ always() }}
+        with:
+          name: journal-analyse
+          path: apps/mobile_desktop_web/journal/
+          if-no-files-found: ignore
+
+  android:
+    name: Android (APK)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - name: Préparer le projet Android
+        run: |
+          python -m pip install --quiet fonttools pillow
+          bash tool/ci.sh android "Paquet de données" bash tool/preparer_donnees.sh
+          bash tool/ci.sh android "Polices" python tool/preparer_polices.py
+          bash tool/ci.sh android "flutter create" flutter create --platforms=android --org "$ORG" --project-name "$PROJET" .
+          bash tool/ci.sh android "Configuration" python tool/configurer_plateformes.py android
+          bash tool/ci.sh android "pub get" flutter pub get
+          bash tool/ci.sh android "build_runner" dart run build_runner build --delete-conflicting-outputs
+      - name: Compiler l'APK
+        run: bash tool/ci.sh android "flutter build apk" flutter build apk --release
+      - name: Contrôler l'APK
+        run: |
+          APK=build/app/outputs/flutter-apk/app-release.apk
+          ls -l "$APK" | tee -a journal/android.log
+          sha256sum "$APK" | tee -a journal/android.log
+          unzip -l "$APK" | grep -E "donnees.sqlite|manifeste.json|libsqlite3|SourceSerif4" | tee -a journal/android.log
+      - uses: actions/upload-artifact@v7
+        with:
+          name: douane-guinee-pro-android-apk
+          path: apps/mobile_desktop_web/build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        if: ${{ always() }}
+        with:
+          name: journal-android
+          path: apps/mobile_desktop_web/journal/
+          if-no-files-found: ignore
+
+  web:
+    name: Web
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - name: Préparer le projet Web
+        run: |
+          python -m pip install --quiet fonttools pillow
+          bash tool/ci.sh web "Paquet de données" bash tool/preparer_donnees.sh
+          bash tool/ci.sh web "Polices" python tool/preparer_polices.py
+          bash tool/ci.sh web "flutter create" flutter create --platforms=web --org "$ORG" --project-name "$PROJET" .
+          bash tool/ci.sh web "Configuration" python tool/configurer_plateformes.py web
+          bash tool/ci.sh web "pub get" flutter pub get
+          bash tool/ci.sh web "build_runner" dart run build_runner build --delete-conflicting-outputs
+          bash tool/ci.sh web "sqlite3.wasm" bash tool/telecharger_sqlite_wasm.sh
+      - name: Compiler pour le Web
+        run: bash tool/ci.sh web "flutter build web" flutter build web --release
+      - name: Contrôler la compilation Web
+        run: |
+          ls -l build/web | tee -a journal/web.log
+          test -f build/web/sqlite3.wasm
+          test -f build/web/assets/assets/donnees/donnees.sqlite
+      - uses: actions/upload-artifact@v7
+        with:
+          name: douane-guinee-pro-web
+          path: apps/mobile_desktop_web/build/web/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        if: ${{ always() }}
+        with:
+          name: journal-web
+          path: apps/mobile_desktop_web/journal/
+          if-no-files-found: ignore
+
+  windows:
+    name: Windows
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - name: Préparer le projet Windows
+        run: |
+          python -m pip install --quiet fonttools pillow
+          bash tool/ci.sh windows "Paquet de données" bash tool/preparer_donnees.sh
+          bash tool/ci.sh windows "Polices" python tool/preparer_polices.py
+          bash tool/ci.sh windows "flutter create" flutter create --platforms=windows --org "$ORG" --project-name "$PROJET" .
+          bash tool/ci.sh windows "Configuration" python tool/configurer_plateformes.py windows
+          bash tool/ci.sh windows "pub get" flutter pub get
+          bash tool/ci.sh windows "build_runner" dart run build_runner build --delete-conflicting-outputs
+      - name: Compiler pour Windows
+        run: bash tool/ci.sh windows "flutter build windows" flutter build windows --release
+      - name: Contrôler la compilation Windows
+        run: ls -l build/windows/x64/runner/Release | tee -a journal/windows.log
+      - uses: actions/upload-artifact@v7
+        with:
+          name: douane-guinee-pro-windows
+          path: apps/mobile_desktop_web/build/windows/x64/runner/Release/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        if: ${{ always() }}
+        with:
+          name: journal-windows
+          path: apps/mobile_desktop_web/journal/
+          if-no-files-found: ignore
+
+  ios:
+    name: iOS (non signé)
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - name: Préparer le projet iOS
+        run: |
+          python -m pip install --quiet fonttools pillow
+          bash tool/ci.sh ios "Paquet de données" bash tool/preparer_donnees.sh
+          bash tool/ci.sh ios "Polices" python tool/preparer_polices.py
+          bash tool/ci.sh ios "flutter create" flutter create --platforms=ios --org "$ORG" --project-name "$PROJET" .
+          bash tool/ci.sh ios "Configuration" python tool/configurer_plateformes.py ios
+          bash tool/ci.sh ios "pub get" flutter pub get
+          bash tool/ci.sh ios "build_runner" dart run build_runner build --delete-conflicting-outputs
+      - name: Compiler pour iOS sans signature
+        run: bash tool/ci.sh ios "flutter build ios" flutter build ios --release --no-codesign
+      - name: Archiver l'application
+        run: |
+          cd build/ios/iphoneos
+          zip -qry Runner-non-signe.zip Runner.app
+          ls -l Runner-non-signe.zip | tee -a ../../../journal/ios.log
+      - uses: actions/upload-artifact@v7
+        with:
+          name: douane-guinee-pro-ios-non-signe
+          path: apps/mobile_desktop_web/build/ios/iphoneos/Runner-non-signe.zip
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        if: ${{ always() }}
+        with:
+          name: journal-ios
+          path: apps/mobile_desktop_web/journal/
+          if-no-files-found: ignore
+
+  journal:
+    name: Journal de compilation
+    needs: [analyse-tests, android, web, windows, ios]
+    if: ${{ always() && github.event_name != 'pull_request' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    defaults:
+      run:
+        shell: bash
+        working-directory: .
+    steps:
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          pattern: journal-*
+          path: journal
+          merge-multiple: true
+      - name: Publier le journal sur la branche ci-journal
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULTATS: ${{ toJSON(needs) }}
+        run: |
+          mkdir -p journal
+          cd journal
+          {
+            echo "# Journal de la CI Flutter"
+            echo
+            echo "- Exécution : ${{ github.run_id }} (tentative ${{ github.run_attempt }})"
+            echo "- Commit : ${{ github.sha }}"
+            echo "- Déclencheur : ${{ github.event_name }}"
+            echo "- Flutter : ${{ env.FLUTTER_VERSION }}"
+            echo
+            echo '```json'
+            echo "$RESULTATS"
+            echo '```'
+            for f in *.statut; do
+              [ -f "$f" ] || continue
+              echo
+              echo "## ${f%.statut}"
+              echo
+              sed 's/^/- /' "$f"
+            done
+          } > RESUME.md
+          git init -q -b ci-journal
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Journal de la CI Flutter : exécution ${{ github.run_id }} sur ${{ github.sha }}"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" ci-journal
