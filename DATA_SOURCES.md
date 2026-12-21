@@ -59,6 +59,24 @@ Statuts des données (§10 du cahier des charges) : Brouillon, Importé, À vér
 | Liste des structures douanières (adresses, coordonnées publiques) | 22 | Excel ou CSV |
 | Taux de change de référence et leur source | 09 | Source officielle à désigner |
 
+## 2 bis. Sources officielles repérées en ligne (21 décembre 2026)
+
+Recherche faite sur le site de la Direction générale des Douanes (dgd.gov.gn) et sur celui du Journal officiel (journal-officiel.sgg.gov.gn). Catalogue complet : `documents/sources/sources_officielles.json` (41 documents, environ 101 Mo, plus 2 fichiers du Journal officiel). Téléchargement : `scripts/import/telecharger_sources.py`, en attente de l'ouverture de ces deux domaines dans les réglages réseau de l'environnement.
+
+| Document attendu | Source repérée | État |
+|---|---|---|
+| TEC CEDEAO et nomenclature SH | TEC version SH 2022, version Guinée (DGD, 9,5 Mo) | Repéré |
+| Note circulaire N°000001 du 3 janvier 2024 | DGD, rubrique « Actes du DG » (1,8 Mo) | Repéré |
+| Lois de finances | LFI 2026 (Loi L/2026/010/CNT, JO spécial n°04-2026) ; LFI 2010 à 2020 (DGD) | Repéré ; LFR 2026 non encore publiée en ligne |
+| Code général des impôts | Seul un « projet de CGI » est publié (mbudget.gov.gn) | **Non retenu** : un projet n'est pas un texte en vigueur |
+| Textes d'exonération | Exonérations exceptionnelles, formulaires d'actes, décrets intrants (D/97/205) et ONG (DGD) | Repéré |
+| Décrets, arrêtés, circulaires | Arrêté 517/2020 (régimes), arrêté d'application du TEC, notes circulaires 2023-2024, interdictions, contentieux (DGD) | Repéré |
+| Code des douanes consolidé | Version modifiée par la loi de finances 2017 (JO) | Repéré : servira de version 2 des articles modifiés |
+| SYDONIA World | « Dédouanement dans les bureaux informatisés » (DGD) | Repéré, partiel |
+| GUCEG | Guides DDI/DDE, e-voyage, manifestes (guceg.gov.gn) | Référencés par lien seulement : « reproduction interdite sans accord préalable » |
+| Annuaire | « Attributions et organisation de la DGD » (DGD) | Repéré : structures, sans coordonnées |
+| Arrêté de concordance des grades (art. 3 du Statut) | — | Non trouvé |
+
 ## 3. Règles d'utilisation
 
 1. Ne jamais inventer une donnée absente des documents.

@@ -1,0 +1,518 @@
+{
+ "genere_le": "2026-12-21",
+ "note": "Liste des sources officielles repérées en ligne. Statut initial de toute donnée extraite : « À vérifier ». Les guides du GUCEG (Webb Fontaine) portent la mention « reproduction interdite sans accord préalable » : ils sont référencés par lien seulement.",
+ "documents": [
+  {
+   "id": "tec-sh2022-guinee",
+   "titre": "Tarif extérieur commun CEDEAO, version SH 2022 (version Guinée)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/Copie-de-TEC-version-SH-2022-GP.pdf",
+   "taille_annoncee": 9493340,
+   "categorie": "tarif",
+   "modules": [
+    "05",
+    "06",
+    "07",
+    "09",
+    "10"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "nc-000001-2024-tec",
+   "titre": "Note circulaire N°000001/MB/DGD/SC/DU du 03 janvier 2024 portant nouvelles dispositions sur le Tarif extérieur commun",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/01/NOTE-CIRCULAIRE-N-000001-MB-DGD-SC-DU-03-JAN-2024-PORTANT-NOUVELLES-DISPOSITIONS-SUR-LE-TARIF-EXTERIEUR-COMMUN.pdf",
+   "taille_annoncee": 1846901,
+   "categorie": "tarif",
+   "modules": [
+    "07",
+    "08",
+    "09"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "arrete-application-tec",
+   "titre": "Arrêté portant application du TEC de la CEDEAO en République de Guinée",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/APPLICATION-DU-TEC.pdf",
+   "taille_annoncee": 6233669,
+   "categorie": "tarif",
+   "modules": [
+    "07",
+    "08"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "lfi-2026",
+   "titre": "Loi L/2026/010/CNT du 31 mars 2026 portant loi de finances initiale pour 2026 (JO spécial n°04-2026)",
+   "url": "https://journal-officiel.sgg.gov.gn/JO/2026/guinee-jo-2026-04-sp.pdf",
+   "taille_annoncee": null,
+   "categorie": "fiscalite",
+   "modules": [
+    "08",
+    "09",
+    "10",
+    "18"
+   ],
+   "priorite": 1,
+   "source": "Journal officiel de la République de Guinée (journal-officiel.sgg.gov.gn)"
+  },
+  {
+   "id": "code-douanes-consolide-2017",
+   "titre": "Code des douanes, version modifiée par la loi de finances 2017 (Journal officiel)",
+   "url": "https://journal-officiel.sgg.gov.gn/codes/guinee-code-2015-douanes.pdf",
+   "taille_annoncee": null,
+   "categorie": "juridique",
+   "modules": [
+    "02"
+   ],
+   "priorite": 1,
+   "source": "Journal officiel de la République de Guinée (journal-officiel.sgg.gov.gn)"
+  },
+  {
+   "id": "code-douanes-dgd",
+   "titre": "Code des douanes de Guinée (copie publiée par la DGD)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/CODE-DES-DOUANESDE-GUINEE.pdf",
+   "taille_annoncee": 371961,
+   "categorie": "juridique",
+   "modules": [
+    "02"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "arrete-517-2020-regimes",
+   "titre": "Arrêté A/2020/517/MB/CAB/SGG portant codification des régimes douaniers, statistiques et fiscaux",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/ARRETE-N%C2%B0517-portant-TABLE_DES_REGIMES-DOUANIERSvf.doc",
+   "taille_annoncee": 1068032,
+   "categorie": "regimes",
+   "modules": [
+    "11",
+    "14"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "regime-admission-temporaire",
+   "titre": "Texte relatif au régime de l'admission temporaire",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/REGIME-AT.pdf",
+   "taille_annoncee": 7149609,
+   "categorie": "regimes",
+   "modules": [
+    "11"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "entrepot-industriel",
+   "titre": "Texte relatif à l'entrepôt industriel",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/ENTREPOT-INDUSTRIEL.pdf",
+   "taille_annoncee": 1894699,
+   "categorie": "regimes",
+   "modules": [
+    "11"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "entrepots-stockage",
+   "titre": "Texte relatif aux entrepôts de stockage",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/ENTREPOTS-DE-STOCKAGE.pdf",
+   "taille_annoncee": 12930900,
+   "categorie": "regimes",
+   "modules": [
+    "11"
+   ],
+   "priorite": 3,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "exonerations-exceptionnelles",
+   "titre": "Texte relatif aux exonérations exceptionnelles",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/EXO-EXCEPTIONNELLES.pdf",
+   "taille_annoncee": 2765657,
+   "categorie": "exonerations",
+   "modules": [
+    "18"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "formulaires-actes-exo",
+   "titre": "Formulaires des actes d'exonération",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/FORMULAIRES-ACTES-DEXO.pdf",
+   "taille_annoncee": 2068052,
+   "categorie": "exonerations",
+   "modules": [
+    "18",
+    "19"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "decret-205-intrants",
+   "titre": "Décret D/97/205 portant exonération des intrants et matériels agricoles, de pêche et d'élevage",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/D-205-INTRANTS.pdf",
+   "taille_annoncee": 1505875,
+   "categorie": "exonerations",
+   "modules": [
+    "18"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "decret-039-ong",
+   "titre": "Décret relatif au régime des ONG",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/D-039-ONG.pdf",
+   "taille_annoncee": 1385194,
+   "categorie": "exonerations",
+   "modules": [
+    "18"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "glossaire-douanier",
+   "titre": "Glossaire des termes douaniers",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/GLOSSAIRE-DES-TERMES-DOUANIERS.pdf",
+   "taille_annoncee": 523391,
+   "categorie": "dictionnaire",
+   "modules": [
+    "21"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "procedure-dedouanement",
+   "titre": "Procédure de dédouanement",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/PROCEDURE-DEDOUANEMENT.pdf",
+   "taille_annoncee": 4573014,
+   "categorie": "procedures",
+   "modules": [
+    "13"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "dedouanement-bureaux-informatises",
+   "titre": "Dédouanement dans les bureaux informatisés",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/08/Dedouanement-dans-les-bureaux-informatises.pdf",
+   "taille_annoncee": 631317,
+   "categorie": "procedures",
+   "modules": [
+    "13",
+    "14"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "nc-000005-2024-exportation",
+   "titre": "Note circulaire N°000005/MB/DGD/SC/DU du 22 janvier 2024 portant procédure générale d'exportation des marchandises par le port de Conakry",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/01/NOTE-CIRCULAIRE-N-000005-MB-DGD-SC-DU-22-JAN-2024-PORTANT-PROCEDURE-GENERALE-DEXPORTATION-DES-MARCHANDISES-PAR-LE-PORT-DE-CONAKRY.pdf",
+   "taille_annoncee": 1328817,
+   "categorie": "procedures",
+   "modules": [
+    "13"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "manuel-transit",
+   "titre": "Manuel sur le transit",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/MANUEL-SUR-LE-TRANSIT.pdf",
+   "taille_annoncee": 3738470,
+   "categorie": "procedures",
+   "modules": [
+    "11",
+    "13"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "mainlevee",
+   "titre": "Mainlevée",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/MAINLEVEE.pdf",
+   "taille_annoncee": 267141,
+   "categorie": "procedures",
+   "modules": [
+    "13",
+    "14"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "controle-a-posteriori",
+   "titre": "Le contrôle a posteriori",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/LE-CONTROLE-A-POSTERIORI.pdf",
+   "taille_annoncee": 1272946,
+   "categorie": "procedures",
+   "modules": [
+    "13"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "dde-ddi",
+   "titre": "Texte relatif aux déclarations descriptives d'importation et d'exportation (DDI/DDE)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/DDE-DDI.pdf",
+   "taille_annoncee": 2831925,
+   "categorie": "procedures",
+   "modules": [
+    "13",
+    "15"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "transaction",
+   "titre": "Texte relatif à la transaction en matière douanière",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/TRANSACTION.pdf",
+   "taille_annoncee": 1176653,
+   "categorie": "contentieux",
+   "modules": [
+    "16"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "bareme-transactionnel",
+   "titre": "Barème transactionnel",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/BAREME-TRANSACTIONNEL.pdf",
+   "taille_annoncee": 690730,
+   "categorie": "contentieux",
+   "modules": [
+    "16"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "saisie-inconnus-minuties",
+   "titre": "Saisies sur inconnus et minuties",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/SAISIE-SUR-INCONNUE-ET-MINUTIE.pdf",
+   "taille_annoncee": 446542,
+   "categorie": "contentieux",
+   "modules": [
+    "16"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "repartition-amendes-confiscations",
+   "titre": "Répartition du produit des amendes et confiscations",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/REPARTITION-AMANDE-ET-CONFISCATION.pdf",
+   "taille_annoncee": 2861080,
+   "categorie": "contentieux",
+   "modules": [
+    "16"
+   ],
+   "priorite": 3,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "commission-recours",
+   "titre": "Commission de recours en matière de douane",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/COMMISSION-DE-RECOURS-EN-DOUANE.pdf",
+   "taille_annoncee": 1334890,
+   "categorie": "contentieux",
+   "modules": [
+    "16"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "arrete-interdiction-denrees-2024",
+   "titre": "Arrêté portant interdiction temporaire de certaines denrées alimentaires",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/05/ARRETE-PORTANT-INTERDICTION-TEMPORAIRE-DE-CERTAINES-DENREES-ALIMENTAIRES.pdf",
+   "taille_annoncee": 855881,
+   "categorie": "prohibitions",
+   "modules": [
+    "17"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "marchandises-controle-circulation",
+   "titre": "Marchandises à contrôler à la circulation",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/MARCHANDISES-A-CONTROLER-A-LA-CIRCULATION.pdf",
+   "taille_annoncee": 1079500,
+   "categorie": "prohibitions",
+   "modules": [
+    "17"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "oeuvres-litteraires-artistiques",
+   "titre": "Protection des œuvres littéraires et artistiques",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/OEUVRES-LITTERAIRES-ET-ARTISTIQUES.pdf",
+   "taille_annoncee": 2320851,
+   "categorie": "prohibitions",
+   "modules": [
+    "17"
+   ],
+   "priorite": 3,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "attributions-organisation-dgd",
+   "titre": "Attributions et organisation de la Direction générale des douanes",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/ATTRIBUTION-ET-ORGANISATION-DGD.pdf",
+   "taille_annoncee": 10829026,
+   "categorie": "organisation",
+   "modules": [
+    "22",
+    "04"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "organisation-generale",
+   "titre": "Organisation générale",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/ORGANISATION-GENERALE-DE-LA.P.pdf",
+   "taille_annoncee": 5622919,
+   "categorie": "organisation",
+   "modules": [
+    "22"
+   ],
+   "priorite": 3,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "regles-origine-omc",
+   "titre": "Accord sur les règles d'origine (OMC)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/REGLES-DORIGINES.pdf",
+   "taille_annoncee": 118297,
+   "categorie": "origine-valeur",
+   "modules": [
+    "12"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "accord-evaluation-omc",
+   "titre": "Accord sur l'évaluation en douane (OMC)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/ACCORD-SUR-LEVALUATION-EN-DOUANE.pdf",
+   "taille_annoncee": 204622,
+   "categorie": "origine-valeur",
+   "modules": [
+    "12"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "code-douanes-cedeao",
+   "titre": "Code des douanes de la CEDEAO",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/CODE-DOUANES-CEDEAO.docx",
+   "taille_annoncee": 267408,
+   "categorie": "juridique",
+   "modules": [
+    "02",
+    "12"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "profession-commissionnaire",
+   "titre": "Exercice de la profession de commissionnaire en douane",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/PROFESSION-COMMISSIONNAIRE-EN-DOUANE.pdf",
+   "taille_annoncee": 4028716,
+   "categorie": "procedures",
+   "modules": [
+    "13"
+   ],
+   "priorite": 3,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "besc",
+   "titre": "Bordereau électronique de suivi des cargaisons (BESC)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2023/10/BORDEREAU-ELECTRONIQUE-SUIVI-CARGAISON.pdf",
+   "taille_annoncee": 1411780,
+   "categorie": "procedures",
+   "modules": [
+    "13",
+    "15"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "rpa-institution",
+   "titre": "Institution de la redevance (RPA)",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/RPA-INSTITUTION.pdf",
+   "taille_annoncee": 2513183,
+   "categorie": "fiscalite",
+   "modules": [
+    "08"
+   ],
+   "priorite": 2,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "nc-redevance-informatique-2024",
+   "titre": "Note circulaire portant augmentation du montant de la Redevance informatique (RI) par déclaration",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/05/Note-circulaire-portant-augmentation-du-montant-de-la-Redevance-Informatique-RI-par-declaration.pdf",
+   "taille_annoncee": 495388,
+   "categorie": "fiscalite",
+   "modules": [
+    "08",
+    "09"
+   ],
+   "priorite": 1,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "lfi-2020",
+   "titre": "Loi de finances initiale 2020",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/LFI-2020.pdf",
+   "taille_annoncee": 149147,
+   "categorie": "fiscalite",
+   "modules": [
+    "08"
+   ],
+   "priorite": 3,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  },
+  {
+   "id": "arrete-application-lfi-2020",
+   "titre": "Arrêté d'application de la LFI 2020",
+   "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/APPLICATION-LFI-2020.pdf",
+   "taille_annoncee": 644339,
+   "categorie": "fiscalite",
+   "modules": [
+    "08"
+   ],
+   "priorite": 3,
+   "source": "Direction générale des Douanes de Guinée (dgd.gov.gn)"
+  }
+ ]
+}
