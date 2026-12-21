@@ -1,0 +1,33 @@
+# Outils Dart et Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.iml
+.idea/
+.vscode/
+
+# Code généré par drift (produit par build_runner, en local comme en CI)
+*.g.dart
+
+# Paquet de données copié depuis data/exports/packs/ par tool/preparer_donnees.sh
+/assets/donnees/donnees.sqlite
+/assets/donnees/manifeste.json
+
+# Polices réduites, produites par tool/preparer_polices.py (licences OFL versionnées)
+/assets/polices/*.ttf
+
+# Dossiers de plate-forme générés par `flutter create`, puis configurés par
+# tool/configurer_plateformes.py (voir README.md)
+/android/
+/ios/
+/windows/
+/web/
+/linux/
+/macos/
+/.metadata
+/journal/
