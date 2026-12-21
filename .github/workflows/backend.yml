@@ -3,7 +3,7 @@ name: Backend
 
 on:
   push:
-    paths: ["backend/**", "data/extracted/**", "documents/official/**", "scripts/backup/**", ".github/workflows/backend.yml"]
+    paths: ["backend/**", "data/extracted/**", "data/raw/texte/**", "documents/**", "scripts/backup/**", ".github/workflows/backend.yml"]
   pull_request:
   workflow_dispatch:
 
@@ -22,8 +22,8 @@ jobs:
     env:
       DGP_TEST_DATABASE_URL: postgresql+psycopg://postgres:postgres@localhost:5432/dgp_test
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Dépendances
@@ -32,7 +32,7 @@ jobs:
       - name: Tests et couverture
         working-directory: backend
         run: python -m pytest -p no:warnings --cov=app --cov-report=term --cov-report=xml --cov-fail-under=90
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: couverture-backend
           path: backend/coverage.xml

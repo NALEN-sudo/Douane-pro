@@ -3,14 +3,14 @@ name: Docker
 
 on:
   push:
-    paths: ["backend/**", "infrastructure/**", "docker-compose.yml", ".github/workflows/docker.yml"]
+    paths: ["backend/**", "infrastructure/**", "data/extracted/**", "data/raw/texte/**", "documents/**", "docker-compose.yml", ".github/workflows/docker.yml"]
   workflow_dispatch:
 
 jobs:
   smoke:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Secrets de test (jetables)
         run: |
           echo "POSTGRES_PASSWORD=$(openssl rand -hex 16)" >> .env
@@ -28,6 +28,10 @@ jobs:
         run: |
           docker compose exec -T api python -m app.cli import-legal /srv
           docker compose exec -T api python -c "import json,urllib.request;d=json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/v1/legal/documents'));assert sum(x['article_count'] for x in d)==530, d;print('OK',[x['code'] for x in d])"
+      - name: Importer tarif, dictionnaire et bibliothèque, puis interroger l'API
+        run: |
+          docker compose exec -T api python -m app.cli import-references /srv
+          docker compose exec -T api python -c "import json,urllib.request;g=lambda p:json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/v1'+p));c=g('/tarif/codes/0101.21.00.00');t={x['code']:x['printed_value'] for x in c['taxes']};assert c['label']=='Reproducteurs de race pure' and t['DD']=='5' and t['TVA']=='ex', c;assert len(g('/tarif/chapitres'))==97;assert g('/dictionnaire')['total']==28;b=g('/bibliotheque/documents');assert len(b)==41 and sum(not x['text_available'] for x in b)==4, len(b);print('OK tarif, dictionnaire, bibliotheque')"
       - name: Arrêter
         if: always()
         run: docker compose down -v

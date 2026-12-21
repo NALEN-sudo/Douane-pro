@@ -9,12 +9,15 @@ WORKDIR /srv/backend
 COPY backend/requirements.txt ./
 RUN pip install -r requirements.txt
 
-# Code, migrations, données extraites et documents sources (pour l'import et la vérification d'empreinte)
+# Code, migrations, données extraites, texte des pages et documents sources avec leur registre
+# (pour l'import et la vérification d'empreinte)
 COPY backend/app ./app
 COPY backend/migrations ./migrations
 COPY backend/alembic.ini ./
 COPY data/extracted /srv/data/extracted
+COPY data/raw/texte /srv/data/raw/texte
 COPY documents/official /srv/documents/official
+COPY documents/sources /srv/documents/sources
 
 USER app
 EXPOSE 8000

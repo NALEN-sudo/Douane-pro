@@ -234,7 +234,7 @@ Télécharger les documents manquants depuis les sources officielles, les tracer
 - Sigles : AC (Accises) déduit de l'ordre de l'article 9 ; « Us » et le renvoi « ** » non définis.
 - La consolidation « LF 2017 » est l'œuvre de droit-afrique.com, hébergée sur le site du Journal officiel : ce n'est pas la loi de finances elle-même.
 - Textes OCR (confiance moyenne de 58 à 93 % selon les documents) non relus.
-- Docker et GitHub Actions toujours non exécutés ici.
+- Docker et GitHub Actions non exécutables dans cet environnement ; exécutés depuis sur GitHub (voir la section suivante).
 
 ### Données manquantes
 
@@ -251,7 +251,32 @@ D-013 (bibliothèque et droits), D-014 (tarif : valeur imprimée, taux seulement
 
 ### Prochaines étapes
 
-1. Relier le compte GitHub (le lien n'était toujours pas actif) ; premier envoi et exécution des workflows.
+1. ~~Relier le compte GitHub, premier envoi et exécution des workflows~~ : fait (section suivante).
 2. Client Flutter : écrans tarif, dictionnaire et bibliothèque en plus de ceux de la phase 2.
 3. Relecture experte : taux du TEC, sigles AC et Us, textes OCR prioritaires (circulaire 000001/2024, arrêté 517, barème transactionnel).
 4. Phase 3 : notes circulaires comme règles datées, moteur de calcul sur valeurs validées.
+
+## Intégration continue sur GitHub (21 décembre 2026)
+
+### Envoi du dépôt
+
+Le lien entre le compte GitHub et l'environnement de développement n'étant pas actif, le dépôt a été transmis sous forme de bundle git (113 Mo, empreinte `97e34a48…80cd`), déposé dans les Téléchargements du porteur du projet, puis envoyé par lui-même avec `git push -u origin main` depuis PowerShell (Git for Windows 2.56.1). Vérification : 9 commits sur `NALEN-sudo/Douane-pro`, dernier commit `99c367a`, identique au dépôt local. Le dépôt est **public**.
+
+### Résultats réels
+
+| Workflow | Exécution | Commit | Durée | Résultat | Étapes |
+|---|---|---|---|---|---|
+| Backend | n° 1, lancée à la main | `99c367a` | 55 s (job) | **Réussi** | Dépendances, « Tests et couverture » (`--cov-fail-under=90`), artefact `couverture-backend` |
+| Docker | n° 1, lancée à la main | `99c367a` | 33 s (job) | **Réussi** | Construction de l'image, base et API démarrées (migrations 0001 à 0003), API en bonne santé, import des textes, 530 articles servis |
+
+Les journaux détaillés ne sont lisibles qu'avec une session GitHub du propriétaire : le nombre de tests exécutés n'a pas été relevé sur GitHub ; il est de 57 en local.
+
+Les workflows ne se sont pas lancés seuls au premier envoi : leurs filtres de chemins n'ont, semble-t-il, pas de version de référence dans un dépôt vide. Ils ont été lancés à la main (« Exécuter le flux de travail »).
+
+### Corrections apportées ensuite
+
+- Briques GitHub mises à jour vers leurs versions Node.js 24 : `actions/checkout@v6`, `actions/setup-python@v6`, `actions/upload-artifact@v6` (avertissement de GitHub sur Node.js 20).
+- Image Docker : ajout du registre des sources (`documents/sources`) et du texte des pages (`data/raw/texte`), nécessaires à `import-references` ; sans eux, l'import du tarif et de la bibliothèque échouait dans l'image.
+- Test Docker étendu : import du tarif, du dictionnaire et de la bibliothèque, puis contrôle de la ligne 0101.21.00.00 (DD 5, TVA exonérée), des 97 chapitres, des 28 termes et des 41 documents dont 4 sans texte.
+- Filtres de déclenchement élargis aux données (`data/raw/texte`, `documents`).
+- Vérification préalable : les commandes du nouveau test, extraites du fichier du workflow, ont été exécutées sur un serveur local alimenté par une arborescence identique à celle de l'image (fichiers suivis par git seulement, donc sans les publications de l'OMD) : toutes réussies.

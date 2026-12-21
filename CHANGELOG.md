@@ -4,6 +4,14 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
+### Ajouté — Intégration continue (21 décembre 2026)
+- Dépôt publié sur GitHub (`NALEN-sudo/Douane-pro`) ; workflows Backend et Docker exécutés avec succès sur le commit `99c367a`.
+- Test Docker : contrôle du tarif, du dictionnaire et de la bibliothèque.
+
+### Corrigé
+- Image Docker : registre des sources et texte des pages ajoutés (nécessaires à l'import du tarif et de la bibliothèque).
+- Workflows : `actions/checkout@v6`, `actions/setup-python@v6`, `actions/upload-artifact@v6` (Node.js 24).
+
 ### Ajouté — Phase 1 bis, sources officielles (21 décembre 2026)
 - 41 documents officiels téléchargés (DGD, Journal officiel) avec registre, empreintes et script reproductible ; texte par page (OCR Tesseract pour environ 230 pages scannées, « À vérifier »).
 - Tarif extérieur commun SH 2022 (version Guinée) : 21 sections, 97 chapitres avec notes, 1 226 positions, 6 379 lignes, 7 droits et taxes par ligne ; sigles des colonnes rattachés à leurs textes.

@@ -57,9 +57,9 @@ Dernière mise à jour : phase 1 (backend), 21 décembre 2026.
 
 | ID | Exigence | § | État | Phase | Test prévu | Blocage |
 |---|---|---|---|---|---|---|
-| T-01 | Client Flutter, Riverpod, GoRouter, Drift, SQLite, FTS5 | 6.1 | Bloqué-P | 1 | Compilation sur 4 plateformes | Décision technologique et accès réseau |
+| T-01 | Client Flutter, Riverpod, GoRouter, Drift, SQLite, FTS5 | 6.1 | À faire | 1 | Compilation sur 4 plateformes (CI GitHub) | — (Flutter choisi ; dépôt GitHub connecté le 21 décembre 2026) |
 | T-02 | Backend FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic | 6.2 | Fait (périmètre phases 1 et 1 bis) | `backend/` : API v1, 25 tables, 3 migrations, OpenAPI | 1 | 57 tests, couverture 96 % | — |
-| T-03 | Docker, Compose, Nginx, HTTPS, CI/CD, sauvegardes, supervision | 6.3 | Partiel | Dockerfile, `docker-compose.yml`, Nginx (HTTPS), sauvegardes chiffrées testées, CI GitHub écrite | 1, 8 | `test_backup_and_restore` ; CI Docker à exécuter | Docker indisponible ici ; dépôt GitHub |
+| T-03 | Docker, Compose, Nginx, HTTPS, CI/CD, sauvegardes, supervision | 6.3 | Partiel | Dockerfile, `docker-compose.yml`, Nginx (HTTPS), sauvegardes chiffrées testées ; CI GitHub **exécutée** le 21 décembre 2026 sur le commit `99c367a` : Backend n° 1 et Docker n° 1 réussis | 1, 8 | Workflows `backend.yml` (tests et couverture ≥ 90 %) et `docker.yml` (image, migrations, import, API) | Nginx et supervision non testés en CI |
 | T-04 | Architecture en couches (logique fiscale indépendante de l'interface) | 6.4 | À faire | 1 | Tests du moteur sans interface | — |
 | T-05 | Charte graphique du §7.1 | 7.1 | Partiel | 1 | Contraste AA | V1 utilise d'autres verts |
 | T-06 | Exigences ergonomiques | 7.2 | Partiel | 1, 2 | Clavier, petits écrans, chargement | — |
