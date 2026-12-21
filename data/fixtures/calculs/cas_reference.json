@@ -1,0 +1,1200 @@
+{
+ "description": "Cas de test du calculateur (§17.1). Origine « textes » : à confirmer par des bulletins de liquidation réels.",
+ "cas": [
+  {
+   "nom": "pates_2026_usd",
+   "exigence": [
+    "Marchandise avec plusieurs taxes",
+    "TVA avec assiette composée",
+    "Arrondis"
+   ],
+   "origine": "textes",
+   "description": "Pâtes alimentaires (1902.11.00.00) déclarées en 2026 : droit de douane de 35 % (note circulaire du 3 janvier 2024, annexe 1), valeur en dollars convertie au taux saisi.",
+   "entree": {
+    "date": "2026-03-16",
+    "taux_de_change": {
+     "USD": "8650.25"
+    },
+    "articles": [
+     {
+      "code": "1902.11.00.00",
+      "devise": "USD",
+      "fob": "12500",
+      "fret": "1830.40",
+      "assurance": "95.10"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "complet",
+    "articles": [
+     {
+      "statut": "complet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "DD",
+        "regle": "DD-NC-2024",
+        "assiette_type": "valeur_douane",
+        "assiette": "124784181.375",
+        "taux": "35",
+        "montant_unitaire": null,
+        "montant": "43674463",
+        "exonere": false
+       },
+       {
+        "sigle": "RTL",
+        "regle": "RTL",
+        "assiette_type": "valeur_douane",
+        "assiette": "124784181.375",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "2495683",
+        "exonere": false
+       },
+       {
+        "sigle": "AC",
+        "regle": "AC",
+        "assiette_type": null,
+        "assiette": null,
+        "taux": "0",
+        "montant_unitaire": null,
+        "montant": "0",
+        "exonere": true
+       },
+       {
+        "sigle": "PC",
+        "regle": "PC",
+        "assiette_type": "valeur_douane",
+        "assiette": "124784181.375",
+        "taux": "0.5",
+        "montant_unitaire": null,
+        "montant": "623920",
+        "exonere": false
+       },
+       {
+        "sigle": "CA",
+        "regle": "CA",
+        "assiette_type": "valeur_douane",
+        "assiette": "124784181.375",
+        "taux": "0.25",
+        "montant_unitaire": null,
+        "montant": "311960",
+        "exonere": false
+       },
+       {
+        "sigle": "TVA",
+        "regle": "TVA",
+        "assiette_type": "valeur_douane_plus_droits",
+        "assiette": "171890207.375",
+        "taux": "18",
+        "montant_unitaire": null,
+        "montant": "30940237",
+        "exonere": false
+       }
+      ],
+      "non_calcules": [],
+      "total": "78046263",
+      "valeur_douane": "124784181.375",
+      "valeur_fob": "108128125"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": "78146263",
+    "valeur_totale": "124784181.375",
+    "cout_total_estimatif": "202930444.375"
+   }
+  },
+  {
+   "nom": "pates_2023_simulation_ancienne",
+   "exigence": [
+    "Recalcul d'une simulation ancienne",
+    "Règle expirée"
+   ],
+   "origine": "textes",
+   "description": "La même marchandise déclarée le 1er juin 2023 : avant la note circulaire, droit de douane du tarif (20 %) et redevance informatique de 50 000 GNF (montant antérieur au 1er mai 2024).",
+   "entree": {
+    "date": "2023-06-01",
+    "taux_de_change": {
+     "USD": "8650.25"
+    },
+    "articles": [
+     {
+      "code": "1902.11.00.00",
+      "devise": "USD",
+      "fob": "12500",
+      "fret": "1830.40",
+      "assurance": "95.10"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "complet",
+    "articles": [
+     {
+      "statut": "complet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "DD",
+        "regle": "DD-TEC",
+        "assiette_type": "valeur_douane",
+        "assiette": "124784181.375",
+        "taux": "20",
+        "montant_unitaire": null,
+        "montant": "24956836",
+        "exonere": false
+       },
+       {
+        "sigle": "RTL",
+        "regle": "RTL",
+        "assiette_type": "valeur_douane",
+        "assiette": "124784181.375",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "2495683",
+        "exonere": false
+       },
+       {
+        "sigle": "AC",
+        "regle": "AC",
+        "assiette_type": null,
+        "assiette": null,
+        "taux": "0",
+        "montant_unitaire": null,
+        "montant": "0",
+        "exonere": true
+       },
+       {
+        "sigle": "PC",
+        "regle": "PC",
+        "assiette_type": "valeur_douane",
+        "assiette": "124784181.375",
+        "taux": "0.5",
+        "montant_unitaire": null,
+        "montant": "623920",
+        "exonere": false
+       },
+       {
+        "sigle": "CA",
+        "regle": "CA",
+        "assiette_type": "valeur_douane",
+        "assiette": "124784181.375",
+        "taux": "0.25",
+        "montant_unitaire": null,
+        "montant": "311960",
+        "exonere": false
+       },
+       {
+        "sigle": "TVA",
+        "regle": "TVA",
+        "assiette_type": "valeur_douane_plus_droits",
+        "assiette": "153172580.375",
+        "taux": "18",
+        "montant_unitaire": null,
+        "montant": "27571064",
+        "exonere": false
+       }
+      ],
+      "non_calcules": [],
+      "total": "55959463",
+      "valeur_douane": "124784181.375",
+      "valeur_fob": "108128125"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-AVANT-2024-05",
+      "montant": "50000"
+     }
+    ],
+    "total_droits_taxes": "56009463",
+    "valeur_totale": "124784181.375",
+    "cout_total_estimatif": "180793644.375"
+   }
+  },
+  {
+   "nom": "butane_droit_nul",
+   "exigence": [
+    "Marchandise avec droit de douane nul"
+   ],
+   "origine": "textes",
+   "description": "Butanes (2711.13.00.00), catégorie 0 : droit de douane à 0 %, autres taxes dues.",
+   "entree": {
+    "date": "2026-05-04",
+    "articles": [
+     {
+      "code": "2711.13.00.00",
+      "fob": "250000000",
+      "fret": "12000000",
+      "assurance": "800000"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "complet",
+    "articles": [
+     {
+      "statut": "complet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "DD",
+        "regle": "DD-TEC",
+        "assiette_type": "valeur_douane",
+        "assiette": "262800000",
+        "taux": "0",
+        "montant_unitaire": null,
+        "montant": "0",
+        "exonere": false
+       },
+       {
+        "sigle": "RTL",
+        "regle": "RTL",
+        "assiette_type": "valeur_douane",
+        "assiette": "262800000",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "5256000",
+        "exonere": false
+       },
+       {
+        "sigle": "AC",
+        "regle": "AC",
+        "assiette_type": null,
+        "assiette": null,
+        "taux": "0",
+        "montant_unitaire": null,
+        "montant": "0",
+        "exonere": true
+       },
+       {
+        "sigle": "PC",
+        "regle": "PC",
+        "assiette_type": "valeur_douane",
+        "assiette": "262800000",
+        "taux": "0.5",
+        "montant_unitaire": null,
+        "montant": "1314000",
+        "exonere": false
+       },
+       {
+        "sigle": "CA",
+        "regle": "CA",
+        "assiette_type": "valeur_douane",
+        "assiette": "262800000",
+        "taux": "0.25",
+        "montant_unitaire": null,
+        "montant": "657000",
+        "exonere": false
+       },
+       {
+        "sigle": "TVA",
+        "regle": "TVA",
+        "assiette_type": "valeur_douane_plus_droits",
+        "assiette": "270027000",
+        "taux": "18",
+        "montant_unitaire": null,
+        "montant": "48604860",
+        "exonere": false
+       }
+      ],
+      "non_calcules": [],
+      "total": "55831860",
+      "valeur_douane": "262800000",
+      "valeur_fob": "250000000"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": "55931860",
+    "valeur_totale": "262800000",
+    "cout_total_estimatif": "318731860"
+   }
+  },
+  {
+   "nom": "gasoil_2024_tai",
+   "exigence": [
+    "Marchandise avec plusieurs taxes",
+    "Calcul incomplet signalé"
+   ],
+   "origine": "textes",
+   "description": "Gas-oil (2710.19.21.00) déclaré en juin 2024 : TAI de 10 % (note circulaire, liste B) ; l'accise du tarif (« 224 ») n'a pas d'unité : elle n'est pas calculée et le résultat est incomplet.",
+   "entree": {
+    "date": "2024-06-01",
+    "articles": [
+     {
+      "code": "2710.19.21.00",
+      "fob": "500000000",
+      "fret": "20000000",
+      "assurance": "1000000"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "incomplet",
+    "articles": [
+     {
+      "statut": "incomplet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "DD",
+        "regle": "DD-TEC",
+        "assiette_type": "valeur_douane",
+        "assiette": "521000000",
+        "taux": "10",
+        "montant_unitaire": null,
+        "montant": "52100000",
+        "exonere": false
+       },
+       {
+        "sigle": "TAI",
+        "regle": "TAI-2024",
+        "assiette_type": "valeur_douane",
+        "assiette": "521000000",
+        "taux": "10",
+        "montant_unitaire": null,
+        "montant": "52100000",
+        "exonere": false
+       },
+       {
+        "sigle": "RTL",
+        "regle": "RTL",
+        "assiette_type": "valeur_douane",
+        "assiette": "521000000",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "10420000",
+        "exonere": false
+       },
+       {
+        "sigle": "PC",
+        "regle": "PC",
+        "assiette_type": "valeur_douane",
+        "assiette": "521000000",
+        "taux": "0.5",
+        "montant_unitaire": null,
+        "montant": "2605000",
+        "exonere": false
+       },
+       {
+        "sigle": "CA",
+        "regle": "CA",
+        "assiette_type": "valeur_douane",
+        "assiette": "521000000",
+        "taux": "0.25",
+        "montant_unitaire": null,
+        "montant": "1302500",
+        "exonere": false
+       },
+       {
+        "sigle": "TVA",
+        "regle": "TVA",
+        "assiette_type": "valeur_douane_plus_droits",
+        "assiette": "639527500",
+        "taux": "18",
+        "montant_unitaire": null,
+        "montant": "115114950",
+        "exonere": false
+       }
+      ],
+      "non_calcules": [
+       {
+        "sigle": "AC",
+        "raison": "taux_sans_unite"
+       }
+      ],
+      "total": "233642450",
+      "valeur_douane": "521000000",
+      "valeur_fob": "500000000"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": "233742450",
+    "valeur_totale": "521000000",
+    "cout_total_estimatif": "754742450"
+   }
+  },
+  {
+   "nom": "gasoil_2026_regle_expiree",
+   "exigence": [
+    "Règle expirée"
+   ],
+   "origine": "textes",
+   "description": "Gas-oil déclaré en juin 2026 : la liste B ne donne la TAI que pour 2024 ; aucune règle en vigueur, la TAI n'est pas calculée.",
+   "entree": {
+    "date": "2026-06-01",
+    "articles": [
+     {
+      "code": "2710.19.21.00",
+      "fob": "500000000",
+      "fret": "20000000",
+      "assurance": "1000000"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "incomplet",
+    "articles": [
+     {
+      "statut": "incomplet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "DD",
+        "regle": "DD-TEC",
+        "assiette_type": "valeur_douane",
+        "assiette": "521000000",
+        "taux": "10",
+        "montant_unitaire": null,
+        "montant": "52100000",
+        "exonere": false
+       },
+       {
+        "sigle": "RTL",
+        "regle": "RTL",
+        "assiette_type": "valeur_douane",
+        "assiette": "521000000",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "10420000",
+        "exonere": false
+       },
+       {
+        "sigle": "PC",
+        "regle": "PC",
+        "assiette_type": "valeur_douane",
+        "assiette": "521000000",
+        "taux": "0.5",
+        "montant_unitaire": null,
+        "montant": "2605000",
+        "exonere": false
+       },
+       {
+        "sigle": "CA",
+        "regle": "CA",
+        "assiette_type": "valeur_douane",
+        "assiette": "521000000",
+        "taux": "0.25",
+        "montant_unitaire": null,
+        "montant": "1302500",
+        "exonere": false
+       },
+       {
+        "sigle": "TVA",
+        "regle": "TVA",
+        "assiette_type": "valeur_douane_plus_droits",
+        "assiette": "587427500",
+        "taux": "18",
+        "montant_unitaire": null,
+        "montant": "105736950",
+        "exonere": false
+       }
+      ],
+      "non_calcules": [
+       {
+        "sigle": "TAI",
+        "raison": "regle_expiree"
+       },
+       {
+        "sigle": "AC",
+        "raison": "taux_sans_unite"
+       }
+      ],
+      "total": "172164450",
+      "valeur_douane": "521000000",
+      "valeur_fob": "500000000"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": "172264450",
+    "valeur_totale": "521000000",
+    "cout_total_estimatif": "693264450"
+   }
+  },
+  {
+   "nom": "ferraille_export_poids",
+   "exigence": [
+    "Taxe spécifique par poids"
+   ],
+   "origine": "textes",
+   "description": "Exportation définitive de ferraille composite (régime 1000, code additionnel 020) : DFE de 2 % de la valeur FOB et DFU de 50 000 GNF par tonne (arrêté A/2020/517, annexe C), 25 400 kg nets.",
+   "entree": {
+    "date": "2026-02-02",
+    "articles": [
+     {
+      "code": "7204.49.00.00",
+      "regime": "1000",
+      "code_additionnel": "020",
+      "fob": "300000000",
+      "poids_net": "25400"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "complet",
+    "articles": [
+     {
+      "statut": "complet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "DFE",
+        "regle": "DFE",
+        "assiette_type": "fob",
+        "assiette": "300000000",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "6000000",
+        "exonere": false
+       },
+       {
+        "sigle": "DFU",
+        "regle": "DFU",
+        "assiette_type": "poids_net_tonnes",
+        "assiette": "25.4",
+        "taux": null,
+        "montant_unitaire": "50000",
+        "montant": "1270000",
+        "exonere": false
+       }
+      ],
+      "non_calcules": [],
+      "total": "7270000",
+      "valeur_douane": "300000000",
+      "valeur_fob": "300000000"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": "7370000",
+    "valeur_totale": "300000000",
+    "cout_total_estimatif": "307370000"
+   }
+  },
+  {
+   "nom": "demenagement_exoneration_partielle",
+   "exigence": [
+    "Exonération partielle"
+   ],
+   "origine": "textes",
+   "description": "Effets importés à l'occasion d'un déménagement (code additionnel 200) : seule la RTL est due.",
+   "entree": {
+    "date": "2026-01-10",
+    "articles": [
+     {
+      "code": "9403.89.00.00",
+      "code_additionnel": "200",
+      "fob": "15000000",
+      "fret": "3000000"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "complet",
+    "articles": [
+     {
+      "statut": "complet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "RTL",
+        "regle": "RTL",
+        "assiette_type": "valeur_douane",
+        "assiette": "18000000",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "360000",
+        "exonere": false
+       }
+      ],
+      "non_calcules": [],
+      "total": "360000",
+      "valeur_douane": "18000000",
+      "valeur_fob": "15000000"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": "460000",
+    "valeur_totale": "18000000",
+    "cout_total_estimatif": "18460000"
+   }
+  },
+  {
+   "nom": "humanitaire_exoneration_totale",
+   "exigence": [
+    "Exonération totale"
+   ],
+   "origine": "textes",
+   "description": "Envois de secours humanitaires (code additionnel 918) : franchise totale ; reste la redevance informatique, perçue par déclaration.",
+   "entree": {
+    "date": "2026-01-10",
+    "articles": [
+     {
+      "code": "3004.90.90.00",
+      "code_additionnel": "918",
+      "fob": "80000000"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "complet",
+    "articles": [
+     {
+      "statut": "complet",
+      "erreurs": [],
+      "lignes": [],
+      "non_calcules": [],
+      "total": "0",
+      "valeur_douane": "80000000",
+      "valeur_fob": "80000000"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": "100000",
+    "valeur_totale": "80000000",
+    "cout_total_estimatif": "80100000"
+   }
+  },
+  {
+   "nom": "cedeao_preferentiel",
+   "exigence": [
+    "Régime préférentiel"
+   ],
+   "origine": "textes",
+   "description": "Produits industriels originaires de la CEDEAO (code additionnel 801) : RTL, TVA et CA seulement (schéma de libéralisation des échanges).",
+   "entree": {
+    "date": "2026-01-10",
+    "articles": [
+     {
+      "code": "3923.21.00.00",
+      "code_additionnel": "801",
+      "fob": "40000000",
+      "fret": "1500000",
+      "origine": "SN"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "complet",
+    "articles": [
+     {
+      "statut": "complet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "RTL",
+        "regle": "RTL",
+        "assiette_type": "valeur_douane",
+        "assiette": "41500000",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "830000",
+        "exonere": false
+       },
+       {
+        "sigle": "CA",
+        "regle": "CA",
+        "assiette_type": "valeur_douane",
+        "assiette": "41500000",
+        "taux": "0.25",
+        "montant_unitaire": null,
+        "montant": "103750",
+        "exonere": false
+       },
+       {
+        "sigle": "TVA",
+        "regle": "TVA",
+        "assiette_type": "valeur_douane_plus_droits",
+        "assiette": "42433750",
+        "taux": "18",
+        "montant_unitaire": null,
+        "montant": "7638075",
+        "exonere": false
+       }
+      ],
+      "non_calcules": [],
+      "total": "8571825",
+      "valeur_douane": "41500000",
+      "valeur_fob": "40000000"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": "8671825",
+    "valeur_totale": "41500000",
+    "cout_total_estimatif": "50171825"
+   }
+  },
+  {
+   "nom": "deux_articles_deux_devises",
+   "exigence": [
+    "Plusieurs marchandises",
+    "Plusieurs devises"
+   ],
+   "origine": "textes",
+   "description": "Une voiture payée en euros et du riz payé en dollars sur la même déclaration ; la redevance informatique n'est comptée qu'une fois.",
+   "entree": {
+    "date": "2026-04-01",
+    "taux_de_change": {
+     "USD": "8650",
+     "EUR": "9400.5"
+    },
+    "articles": [
+     {
+      "code": "8703.23.19.00",
+      "devise": "EUR",
+      "fob": "9000",
+      "fret": "1200",
+      "assurance": "80"
+     },
+     {
+      "code": "1006.30.10.00",
+      "devise": "USD",
+      "fob": "20000",
+      "fret": "2500",
+      "assurance": "150"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "complet",
+    "articles": [
+     {
+      "statut": "complet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "DD",
+        "regle": "DD-TEC",
+        "assiette_type": "valeur_douane",
+        "assiette": "96637140",
+        "taux": "20",
+        "montant_unitaire": null,
+        "montant": "19327428",
+        "exonere": false
+       },
+       {
+        "sigle": "RTL",
+        "regle": "RTL",
+        "assiette_type": "valeur_douane",
+        "assiette": "96637140",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "1932742",
+        "exonere": false
+       },
+       {
+        "sigle": "AC",
+        "regle": "AC",
+        "assiette_type": null,
+        "assiette": null,
+        "taux": "0",
+        "montant_unitaire": null,
+        "montant": "0",
+        "exonere": true
+       },
+       {
+        "sigle": "PC",
+        "regle": "PC",
+        "assiette_type": "valeur_douane",
+        "assiette": "96637140",
+        "taux": "0.5",
+        "montant_unitaire": null,
+        "montant": "483185",
+        "exonere": false
+       },
+       {
+        "sigle": "CA",
+        "regle": "CA",
+        "assiette_type": "valeur_douane",
+        "assiette": "96637140",
+        "taux": "0.25",
+        "montant_unitaire": null,
+        "montant": "241592",
+        "exonere": false
+       },
+       {
+        "sigle": "TVA",
+        "regle": "TVA",
+        "assiette_type": "valeur_douane_plus_droits",
+        "assiette": "118622087",
+        "taux": "18",
+        "montant_unitaire": null,
+        "montant": "21351975",
+        "exonere": false
+       }
+      ],
+      "non_calcules": [],
+      "total": "43336922",
+      "valeur_douane": "96637140",
+      "valeur_fob": "84604500"
+     },
+     {
+      "statut": "complet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "DD",
+        "regle": "DD-TEC",
+        "assiette_type": "valeur_douane",
+        "assiette": "195922500",
+        "taux": "10",
+        "montant_unitaire": null,
+        "montant": "19592250",
+        "exonere": false
+       },
+       {
+        "sigle": "RTL",
+        "regle": "RTL",
+        "assiette_type": "valeur_douane",
+        "assiette": "195922500",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "3918450",
+        "exonere": false
+       },
+       {
+        "sigle": "AC",
+        "regle": "AC",
+        "assiette_type": null,
+        "assiette": null,
+        "taux": "0",
+        "montant_unitaire": null,
+        "montant": "0",
+        "exonere": true
+       },
+       {
+        "sigle": "PC",
+        "regle": "PC",
+        "assiette_type": "valeur_douane",
+        "assiette": "195922500",
+        "taux": "0.5",
+        "montant_unitaire": null,
+        "montant": "979612",
+        "exonere": false
+       },
+       {
+        "sigle": "CA",
+        "regle": "CA",
+        "assiette_type": "valeur_douane",
+        "assiette": "195922500",
+        "taux": "0.25",
+        "montant_unitaire": null,
+        "montant": "489806",
+        "exonere": false
+       },
+       {
+        "sigle": "TVA",
+        "regle": "TVA",
+        "assiette_type": null,
+        "assiette": null,
+        "taux": "0",
+        "montant_unitaire": null,
+        "montant": "0",
+        "exonere": true
+       }
+      ],
+      "non_calcules": [],
+      "total": "24980118",
+      "valeur_douane": "195922500",
+      "valeur_fob": "173000000"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": "68417040",
+    "valeur_totale": "292559640",
+    "cout_total_estimatif": "360976680"
+   }
+  },
+  {
+   "nom": "arrondis_franc_inferieur",
+   "exigence": [
+    "Arrondis"
+   ],
+   "origine": "textes",
+   "description": "Valeur de 999 999 GNF : chaque droit est arrondi au franc inférieur (5 % → 49 999, 2 % → 19 999, 0,5 % → 4 999, 0,25 % → 2 499).",
+   "entree": {
+    "date": "2026-02-10",
+    "articles": [
+     {
+      "code": "0101.21.00.00",
+      "fob": "999999"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "complet",
+    "articles": [
+     {
+      "statut": "complet",
+      "erreurs": [],
+      "lignes": [
+       {
+        "sigle": "DD",
+        "regle": "DD-TEC",
+        "assiette_type": "valeur_douane",
+        "assiette": "999999",
+        "taux": "5",
+        "montant_unitaire": null,
+        "montant": "49999",
+        "exonere": false
+       },
+       {
+        "sigle": "RTL",
+        "regle": "RTL",
+        "assiette_type": "valeur_douane",
+        "assiette": "999999",
+        "taux": "2",
+        "montant_unitaire": null,
+        "montant": "19999",
+        "exonere": false
+       },
+       {
+        "sigle": "AC",
+        "regle": "AC",
+        "assiette_type": null,
+        "assiette": null,
+        "taux": "0",
+        "montant_unitaire": null,
+        "montant": "0",
+        "exonere": true
+       },
+       {
+        "sigle": "PC",
+        "regle": "PC",
+        "assiette_type": "valeur_douane",
+        "assiette": "999999",
+        "taux": "0.5",
+        "montant_unitaire": null,
+        "montant": "4999",
+        "exonere": false
+       },
+       {
+        "sigle": "CA",
+        "regle": "CA",
+        "assiette_type": "valeur_douane",
+        "assiette": "999999",
+        "taux": "0.25",
+        "montant_unitaire": null,
+        "montant": "2499",
+        "exonere": false
+       },
+       {
+        "sigle": "TVA",
+        "regle": "TVA",
+        "assiette_type": null,
+        "assiette": null,
+        "taux": "0",
+        "montant_unitaire": null,
+        "montant": "0",
+        "exonere": true
+       }
+      ],
+      "non_calcules": [],
+      "total": "77496",
+      "valeur_douane": "999999",
+      "valeur_fob": "999999"
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": "177496",
+    "valeur_totale": "999999",
+    "cout_total_estimatif": "1177495"
+   }
+  },
+  {
+   "nom": "taux_de_change_manquant",
+   "exigence": [
+    "Taux de change manquant"
+   ],
+   "origine": "textes",
+   "description": "Article en euros sans taux de change pour l'euro : le calcul est bloqué.",
+   "entree": {
+    "date": "2026-04-01",
+    "taux_de_change": {
+     "USD": "8650"
+    },
+    "articles": [
+     {
+      "code": "1006.30.10.00",
+      "devise": "EUR",
+      "fob": "20000"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "bloque",
+    "articles": [
+     {
+      "statut": "bloque",
+      "erreurs": [
+       "taux_de_change_manquant"
+      ],
+      "lignes": [],
+      "non_calcules": [],
+      "total": null,
+      "valeur_douane": null,
+      "valeur_fob": null
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": null,
+    "valeur_totale": null,
+    "cout_total_estimatif": null
+   }
+  },
+  {
+   "nom": "code_sh_inconnu",
+   "exigence": [
+    "Code SH inconnu"
+   ],
+   "origine": "textes",
+   "description": "Code tarifaire absent du tarif : le calcul est bloqué.",
+   "entree": {
+    "date": "2026-04-01",
+    "articles": [
+     {
+      "code": "9999.99.99.99",
+      "fob": "1000"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "bloque",
+    "articles": [
+     {
+      "statut": "bloque",
+      "erreurs": [
+       "code_inconnu"
+      ],
+      "lignes": [],
+      "non_calcules": [],
+      "total": null,
+      "valeur_douane": null,
+      "valeur_fob": null
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": null,
+    "valeur_totale": null,
+    "cout_total_estimatif": null
+   }
+  },
+  {
+   "nom": "regime_particulier",
+   "exigence": [
+    "Calcul incomplet signalé"
+   ],
+   "origine": "textes",
+   "description": "Projet sur financement extérieur (code additionnel 400) : paiement partagé « adj » / CTSS que le calculateur ne traite pas : le calcul est bloqué.",
+   "entree": {
+    "date": "2026-04-01",
+    "articles": [
+     {
+      "code": "8703.23.19.00",
+      "code_additionnel": "400",
+      "fob": "50000000"
+     }
+    ]
+   },
+   "attendu": {
+    "statut": "bloque",
+    "articles": [
+     {
+      "statut": "bloque",
+      "erreurs": [
+       "regime_particulier"
+      ],
+      "lignes": [],
+      "non_calcules": [],
+      "total": null,
+      "valeur_douane": null,
+      "valeur_fob": null
+     }
+    ],
+    "redevances": [
+     {
+      "sigle": "RI",
+      "regle": "RI-2024",
+      "montant": "100000"
+     }
+    ],
+    "total_droits_taxes": null,
+    "valeur_totale": null,
+    "cout_total_estimatif": null
+   }
+  }
+ ]
+}

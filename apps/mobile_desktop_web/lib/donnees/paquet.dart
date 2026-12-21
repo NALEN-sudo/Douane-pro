@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:sqlite3/common.dart';
 
+import '../calcul/decimal.dart';
+import '../calcul/referentiel.dart';
 import '../outils/texte.dart';
 import 'modeles.dart';
 
@@ -10,13 +12,16 @@ import 'modeles.dart';
 class PaquetDonnees {
   PaquetDonnees(this._db) {
     _versionsDisponibles = _tableExiste('article_versions');
+    _fiscaliteDisponible = _tableExiste('fiscal_rules');
   }
 
   /// Versions de schéma du paquet que ce client sait lire.
-  static const schemasPris = {2, 3};
+  static const schemasPris = {2, 3, 4};
 
   final CommonDatabase _db;
   late final bool _versionsDisponibles;
+  late final bool _fiscaliteDisponible;
+  ReferentielPaquet? _referentiel;
 
   final Map<String, DocumentTexte?> _documents = {};
   List<TypeTaxe>? _taxes;
@@ -703,4 +708,179 @@ class PaquetDonnees {
     ];
     return Rubrique(elements: elements, total: _compter('library_pages_fts', fts));
   }
+
+  // ---------------------------------------------------------------------------
+  // Fiscalité (schéma 4) : référentiel du calculateur
+
+  /// Le paquet contient le référentiel fiscal (règles datées, régimes).
+  bool get fiscaliteDisponible => _fiscaliteDisponible;
+
+  /// Référentiel lu par le moteur de calcul (mêmes règles que le serveur).
+  ReferentielPaquet referentielFiscal() => _referentiel ??= ReferentielPaquet._(this);
+
+  CodeRegime _codeRegime(Row r) => CodeRegime(
+        code: r['code'] as String,
+        libelle: r['label'] as String,
+        groupe: _texteOuNul(r['group_label']),
+        baseJuridique: _texteOuNul(r['legal_basis']),
+        statut: r['status'] as String,
+      );
+
+  List<CodeRegime> regimesDouaniers() => !_fiscaliteDisponible
+      ? const []
+      : [for (final r in _db.select('SELECT * FROM customs_regimes ORDER BY code')) _codeRegime(r)];
+
+  List<CodeRegime> codesAdditionnels() => !_fiscaliteDisponible
+      ? const []
+      : [for (final r in _db.select('SELECT * FROM additional_codes ORDER BY code')) _codeRegime(r)];
+
+  /// Régimes fiscaux (droits dus) d'un régime douanier, par code additionnel.
+  List<RegimeFiscal> regimesFiscaux(String regime) => !_fiscaliteDisponible
+      ? const []
+      : [
+          for (final r in _db.select(
+            'SELECT * FROM regime_tax_sets WHERE regime_code = ? ORDER BY additional_code',
+            [regime],
+          ))
+            _regimeFiscal(r),
+        ];
+
+  RegimeFiscal _regimeFiscal(Row r) => RegimeFiscal(
+        regime: r['regime_code'] as String,
+        codeAdditionnel: r['additional_code'] as String,
+        libelle: r['label'] as String,
+        texte: _texteOuNul(r['taxes_text']),
+        nature: r['nature'] as String,
+        composantes: [
+          for (final c in jsonDecode(r['components'] as String) as List)
+            {for (final e in (c as Map).entries) e.key as String: e.value.toString()},
+        ],
+        baseJuridique: _texteOuNul(r['legal_basis']),
+        statut: r['status'] as String,
+      );
+
+  /// Taux d'une ligne tarifaire selon les règles datées, à une date ISO.
+  List<TauxDate> tauxDates(String code, String jour) {
+    if (!_fiscaliteDisponible) return const [];
+    final ref = referentielFiscal();
+    final ligne = ref.ligne(code);
+    if (ligne == null) return const [];
+    final out = <TauxDate>[];
+    for (final r in ref.regles()) {
+      if (r.sens == 'declaration') continue;
+      String? valeur;
+      if (r.tauxSource == 'liste') {
+        final t = ref.tauxListe(r.code, ligne.code);
+        if (t == null) continue;
+        valeur = '$t%';
+      } else if (r.tauxSource == 'tarif') {
+        valeur = ligne.valeurs[r.sigle];
+        if (valeur == null) continue;
+      } else {
+        continue;
+      }
+      out.add(TauxDate(
+        sigle: r.sigle,
+        libelle: r.libelle,
+        regle: r.code,
+        valeur: valeur,
+        debut: r.debut,
+        fin: r.fin,
+        priorite: r.priorite,
+        enVigueur: r.enVigueur(jour),
+        statut: r.statut,
+        source: r.source,
+        interpretation: r.interpretation,
+      ));
+    }
+    return out;
+  }
+}
+
+/// Référentiel fiscal lu dans le paquet hors connexion.
+class ReferentielPaquet implements Referentiel {
+  ReferentielPaquet._(this._p);
+
+  final PaquetDonnees _p;
+  List<RegleFiscale>? _regles;
+  Map<String, Map<String, Decimal>>? _listes;
+  Map<String, String>? _sigles;
+  final Map<String, LigneFiscale?> _lignes = {};
+  final Map<String, RegimeFiscal?> _regimes = {};
+
+  @override
+  String get version => 'paquet ${_p.meta()['version'] ?? '?'}';
+
+  @override
+  LigneFiscale? ligne(String code) => _lignes.putIfAbsent(code, () {
+        final r = _p._db.select("SELECT id, code, label, unit FROM hs_codes WHERE kind = 'ligne' AND code = ?", [code]);
+        if (r.isEmpty) return null;
+        final valeurs = {
+          for (final v in _p._db.select(
+            'SELECT tax_code, printed_value FROM tariff_values WHERE hs_code_id = ?',
+            [r.first['id']],
+          ))
+            v['tax_code'] as String: v['printed_value'] as String,
+        };
+        return LigneFiscale(
+          code: r.first['code'] as String,
+          libelle: r.first['label'] as String,
+          unite: PaquetDonnees._texteOuNul(r.first['unit']),
+          valeurs: valeurs,
+        );
+      });
+
+  static Decimal? _decimal(Object? v) => v == null ? null : Decimal.lire(v.toString());
+
+  @override
+  List<RegleFiscale> regles() => _regles ??= [
+        for (final r in _p._db.select('SELECT * FROM fiscal_rules ORDER BY calc_order, code'))
+          RegleFiscale(
+            code: r['code'] as String,
+            sigle: r['tax_code'] as String,
+            libelle: r['label'] as String,
+            sens: r['flow'] as String,
+            type: r['calc_type'] as String,
+            tauxSource: r['rate_source'] as String,
+            taux: _decimal(r['rate_percent']),
+            montant: _decimal(r['amount']),
+            assiette: r['base'] as String,
+            ordre: PaquetDonnees._entier(r['calc_order']),
+            debut: PaquetDonnees._texteOuNul(r['valid_from']),
+            fin: PaquetDonnees._texteOuNul(r['valid_to']),
+            priorite: PaquetDonnees._entier(r['priority']),
+            statut: r['status'] as String,
+            source: r['source_page'] == null
+                ? r['source_reference'] as String
+                : '${r['source_reference']} (page ${r['source_page']})',
+            assietteReference: PaquetDonnees._texteOuNul(r['base_reference']),
+            interpretation: PaquetDonnees._texteOuNul(r['interpretation']),
+          ),
+      ];
+
+  @override
+  Decimal? tauxListe(String regle, String code) {
+    final listes = _listes ??= () {
+      final m = <String, Map<String, Decimal>>{};
+      for (final r in _p._db.select('SELECT rule_code, hs_code, rate_percent FROM fiscal_rule_rates WHERE in_tariff = 1')) {
+        (m[r['rule_code'] as String] ??= {})[r['hs_code'] as String] = Decimal.lire(r['rate_percent'] as String);
+      }
+      return m;
+    }();
+    return listes[regle]?[code];
+  }
+
+  @override
+  RegimeFiscal? regimeFiscal(String regime, String codeAdditionnel) => _regimes.putIfAbsent('$regime-$codeAdditionnel', () {
+        final r = _p._db.select(
+          'SELECT * FROM regime_tax_sets WHERE regime_code = ? AND additional_code = ?',
+          [regime, codeAdditionnel],
+        );
+        return r.isEmpty ? null : _p._regimeFiscal(r.first);
+      });
+
+  @override
+  String? libelleSigle(String sigle) => (_sigles ??= {
+        for (final r in _p._db.select('SELECT code, label FROM fiscal_taxes')) r['code'] as String: r['label'] as String,
+      })[sigle];
 }

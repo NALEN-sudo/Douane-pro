@@ -127,4 +127,59 @@ void main() {
     await ancienne.noterRecherche('zone frontalière');
     expect((await ancienne.surveillerRecherches().first).single.requete, 'zone frontalière');
   });
+
+  group('Simulations du calculateur', () {
+    test('enregistrement, liste la plus récente en tête, relecture et suppression', () async {
+      final a = await base.enregistrerSimulation(
+        titre: '1902.11.00.00',
+        dateDeclaration: '2026-12-01',
+        entree: '{"date":"2026-12-01"}',
+        resultat: '{"statut":"complet"}',
+        statut: 'complet',
+        total: '65772250',
+        referentiel: 'paquet 2026.12.3',
+      );
+      final b = await base.enregistrerSimulation(
+        titre: '9999.99.99.99',
+        dateDeclaration: '2026-12-02',
+        entree: '{}',
+        resultat: '{"statut":"bloque"}',
+        statut: 'bloque',
+        referentiel: 'paquet 2026.12.3',
+      );
+      expect([for (final s in await base.surveillerSimulations().first) s.id], [b, a]);
+      final lue = await base.simulation(a);
+      expect([lue!.total, lue.statut, lue.dateDeclaration], ['65772250', 'complet', '2026-12-01']);
+      expect((await base.simulation(b))!.total, isNull);
+      expect(await base.supprimerSimulation(a), 1);
+      expect(await base.simulation(a), isNull);
+    });
+  });
+
+  test('mise à niveau d\'une base au schéma 2 : recherches conservées, simulations ajoutées', () async {
+    final ancienne = BaseUtilisateur(NativeDatabase.memory(setup: (db) {
+      db.execute('CREATE TABLE "favoris" ("nature" TEXT NOT NULL, "reference" TEXT NOT NULL, '
+          '"titre" TEXT NOT NULL, "sous_titre" TEXT NULL, "cree_le" INTEGER NOT NULL, PRIMARY KEY ("nature", "reference"))');
+      db.execute('CREATE TABLE "notes" ("nature" TEXT NOT NULL, "reference" TEXT NOT NULL, "titre" TEXT NOT NULL, '
+          '"contenu" TEXT NOT NULL, "modifiee_le" INTEGER NOT NULL, PRIMARY KEY ("nature", "reference"))');
+      db.execute('CREATE TABLE "historique" ("id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT, "nature" TEXT NOT NULL, '
+          '"reference" TEXT NOT NULL, "titre" TEXT NOT NULL, "sous_titre" TEXT NULL, "consulte_le" INTEGER NOT NULL)');
+      db.execute('CREATE TABLE "reglages" ("cle" TEXT NOT NULL, "valeur" TEXT NOT NULL, PRIMARY KEY ("cle"))');
+      db.execute('CREATE TABLE "recherches" ("requete" TEXT NOT NULL, "faite_le" INTEGER NOT NULL, PRIMARY KEY ("requete"))');
+      db.execute("INSERT INTO favoris VALUES ('article', 'code-douanes-2015/1', 'Article 1er', NULL, 1766300000)");
+      db.userVersion = 2;
+    }));
+    addTearDown(ancienne.close);
+    expect((await ancienne.surveillerFavoris().first).single.titre, 'Article 1er');
+    final id = await ancienne.enregistrerSimulation(
+      titre: '0101.21.00.00',
+      dateDeclaration: '2026-12-01',
+      entree: '{}',
+      resultat: '{}',
+      statut: 'complet',
+      total: '177496',
+      referentiel: 'paquet 2026.12.3',
+    );
+    expect((await ancienne.simulation(id))!.titre, '0101.21.00.00');
+  });
 }

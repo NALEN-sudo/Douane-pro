@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../composants/coquille.dart';
@@ -7,13 +8,14 @@ import '../composants/liens_utilisateur.dart';
 import '../donnees/utilisateur.dart';
 import '../etat/fournisseurs.dart';
 import '../outils/texte.dart';
+import '../routes.dart';
 import '../theme/theme.dart';
 
-/// Favoris, notes personnelles et historique de consultation.
+/// Favoris, notes personnelles, historique de consultation et simulations du calculateur.
 class EcranFavoris extends ConsumerWidget {
   const EcranFavoris({super.key, this.onglet});
 
-  /// « notes » ou « historique » pour ouvrir directement cet onglet.
+  /// « notes », « historique » ou « simulations » pour ouvrir directement cet onglet.
   final String? onglet;
 
   @override
@@ -21,10 +23,11 @@ class EcranFavoris extends ConsumerWidget {
     final initial = switch (onglet) {
       'notes' => 1,
       'historique' => 2,
+      'simulations' => 3,
       _ => 0,
     };
     return DefaultTabController(
-      length: 3,
+      length: 4,
       initialIndex: initial,
       child: Scaffold(
         appBar: barreApplication(
@@ -34,10 +37,14 @@ class EcranFavoris extends ConsumerWidget {
             IconButton(tooltip: 'Rechercher', onPressed: () => ouvrirRecherche(context), icon: const Icon(Icons.search)),
           ],
           bas: const TabBar(
-            tabs: [Tab(text: 'Favoris'), Tab(text: 'Notes'), Tab(text: 'Historique')],
+            isScrollable: true,
+            tabAlignment: TabAlignment.start,
+            tabs: [Tab(text: 'Favoris'), Tab(text: 'Notes'), Tab(text: 'Historique'), Tab(text: 'Simulations')],
           ),
         ),
-        body: const TabBarView(children: [_OngletFavoris(), _OngletNotes(), _OngletHistorique()]),
+        body: const TabBarView(
+          children: [_OngletFavoris(), _OngletNotes(), _OngletHistorique(), _OngletSimulations()],
+        ),
       ),
     );
   }
@@ -265,3 +272,63 @@ class _OngletHistorique extends ConsumerWidget {
     );
   }
 }
+
+class _OngletSimulations extends ConsumerWidget {
+  const _OngletSimulations();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final simulations = ref.watch(simulationsProvider);
+    return simulations.when(
+      loading: () => const VueChargement(),
+      error: (e, _) =>
+          VueMessage(icone: Icons.error_outline, titre: 'Simulations illisibles', message: '$e', erreur: true),
+      data: (liste) {
+        if (liste.isEmpty) {
+          return VueMessage(
+            icone: Icons.calculate_outlined,
+            titre: 'Aucune simulation',
+            message: 'Les estimations enregistrées depuis le calculateur apparaîtront ici.',
+            action: FilledButton.icon(
+              onPressed: () => context.push(Chemins.calculateur()),
+              icon: const Icon(Icons.calculate_outlined),
+              label: const Text('Ouvrir le calculateur'),
+            ),
+          );
+        }
+        return ListView(
+          padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+          children: [
+            Colonne(
+              child: Card(
+                child: Column(
+                  children: [
+                    for (final (i, s) in liste.indexed) ...[
+                      if (i > 0) const Divider(),
+                      ListTile(
+                        leading: const Icon(Icons.calculate_outlined),
+                        title: Text(s.titre),
+                        subtitle: Text(
+                          'Déclaration du ${formatDateIso(s.dateDeclaration)} · '
+                          '${s.total == null ? 'calcul impossible' : '${formatMontant(s.total)} GNF'}'
+                          '${s.statut == 'incomplet' ? ' (incomplet)' : ''}',
+                        ),
+                        trailing: IconButton(
+                          tooltip: 'Supprimer la simulation',
+                          icon: const Icon(Icons.delete_outline),
+                          onPressed: () => ref.read(baseUtilisateurProvider).supprimerSimulation(s.id),
+                        ),
+                        onTap: () => context.push(Chemins.simulation(s.id)),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+            ),
+          ],
+        );
+      },
+    );
+  }
+}
+

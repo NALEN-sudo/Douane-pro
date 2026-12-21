@@ -528,10 +528,18 @@ class _EtatFiche extends ConsumerState<EcranFicheTarif> {
                   Text(
                     'Valeurs telles qu\'imprimées dans le tarif publié par la DGD'
                     '${l.pagePdf == null ? '' : ' (page ${l.pagePdf} du PDF)'}, '
-                    'à confirmer contre les textes en vigueur (loi de finances, notes circulaires). '
-                    'Aucun calcul n\'est fait à partir de ces valeurs tant qu\'elles ne sont pas validées.',
+                    'à confirmer contre les textes en vigueur (loi de finances, notes circulaires).',
                     style: theme.textTheme.bodySmall,
                   ),
+                  _TauxDates(code: l.code),
+                  if (ref.watch(paquetProvider).fiscaliteDisponible && !l.estPosition) ...[
+                    const SizedBox(height: 16),
+                    OutlinedButton.icon(
+                      onPressed: () => context.push(Chemins.calculateur(code: l.code)),
+                      icon: const Icon(Icons.calculate_outlined),
+                      label: const Text('Estimer les droits et taxes'),
+                    ),
+                  ],
                   const SizedBox(height: 16),
                   BlocNote(nature: Nature.tarif, reference: l.code, titre: '${l.code} — ${l.libelle}'),
                 ],
@@ -543,3 +551,91 @@ class _EtatFiche extends ConsumerState<EcranFicheTarif> {
     );
   }
 }
+
+/// Taux de la ligne selon les règles datées (notes circulaires) : quand une
+/// note modifie un taux du tarif, la valeur en vigueur à la date du jour est
+/// signalée, avec sa source.
+class _TauxDates extends ConsumerWidget {
+  const _TauxDates({required this.code});
+
+  final String code;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final paquet = ref.watch(paquetProvider);
+    final d = DateTime.now();
+    final jour = '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+    final taux = paquet.tauxDates(code, jour);
+    // seulement les droits touchés par une liste datée (DD 2024, TAI, TCP)
+    final sigles = {for (final t in taux) if (t.debut != null || t.fin != null) t.sigle};
+    final affiches = [for (final t in taux) if (sigles.contains(t.sigle)) t];
+    if (affiches.isEmpty) return const SizedBox.shrink();
+    final theme = Theme.of(context);
+    String periode(TauxDate t) {
+      if (t.debut == null && t.fin == null) return 'Tarif imprimé, sans date';
+      if (t.debut != null && t.fin != null) return 'Du ${formatDateIso(t.debut)} au ${formatDateIso(t.fin)}';
+      if (t.debut != null) return 'À partir du ${formatDateIso(t.debut)}';
+      return 'Jusqu\'au ${formatDateIso(t.fin)}';
+    }
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const TitreRubrique('Taux selon les textes datés'),
+        Card(
+          child: Column(
+            children: [
+              for (final (i, t) in affiches.indexed) ...[
+                if (i > 0) const Divider(),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      SizedBox(width: 48, child: Text(t.sigle, style: theme.textTheme.titleSmall)),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(periode(t), style: theme.textTheme.bodyMedium),
+                            Text(t.source, style: theme.textTheme.bodySmall),
+                            const SizedBox(height: 4),
+                            Wrap(
+                              spacing: 8,
+                              runSpacing: 4,
+                              children: [
+                                BadgeStatut(statut: t.statut, libelle: BadgeStatut.libelleDe(t.statut)),
+                                Text(
+                                  t.enVigueur ? 'Applicable aujourd\'hui' : 'Non applicable aujourd\'hui',
+                                  style: theme.textTheme.labelMedium,
+                                ),
+                              ],
+                            ),
+                          ],
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      Text(
+                        t.valeur,
+                        style: theme.textTheme.titleMedium!.copyWith(fontFeatures: Polices.chiffresTabulaires),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
+        Padding(
+          padding: const EdgeInsets.only(top: 8),
+          child: Text(
+            'À dates égales, la note circulaire prime sur le tarif imprimé. Le calculateur applique la règle en vigueur '
+            'à la date de la déclaration.',
+            style: theme.textTheme.bodySmall,
+          ),
+        ),
+      ],
+    );
+  }
+}
+

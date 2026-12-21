@@ -13,7 +13,8 @@ from app.schemas.legal import ArticleDetail, ArticleSummary, DocumentOut, NodeOu
 from app.schemas.reference import (ChapterDetail, ChapterOut, GlossaryOut, HsCodeDetail, LibraryDocumentOut, LibraryHit,
                                    LibraryPageOut, TariffHit, TariffVersionOut, TaxTypeOut)
 from app.security.deps import client_ip, current_user, require_permission
-from app.services import auth_service, legal_service, reference_service
+from app.schemas.fiscal import CalculationIn
+from app.services import auth_service, fiscal_service, legal_service, reference_service
 
 router = APIRouter(prefix="/api/v1")
 read_legal = Depends(require_permission("legal.read"))
@@ -165,6 +166,76 @@ def library_search(q: str = Query(..., max_length=200), document: str | None = N
 
 
 # ------------------------------------------------------------------ administration
+# ---------------------------------------------------------------------------------------------- fiscalité
+@router.get("/fiscalite/regles", tags=["fiscalité"], dependencies=[read_legal],
+            summary="Règles fiscales datées (toutes, ou celles en vigueur à une date)")
+def fiscal_rules(date_: date | None = Query(None, alias="date", description="AAAA-MM-JJ"),
+                 db: Session = Depends(get_session)):
+    return fiscal_service.list_rules(db, date_)
+
+
+@router.get("/fiscalite/regles/{code}", tags=["fiscalité"], dependencies=[read_legal],
+            summary="Règle fiscale, avec ses taux par ligne tarifaire et sa source")
+def fiscal_rule(code: str, db: Session = Depends(get_session)):
+    return fiscal_service.get_rule(db, code)
+
+
+@router.get("/fiscalite/regimes", tags=["fiscalité"], dependencies=[read_legal],
+            summary="Régimes douaniers (arrêté A/2020/517, annexe A)")
+def customs_regimes(db: Session = Depends(get_session)):
+    return fiscal_service.list_regimes(db)
+
+
+@router.get("/fiscalite/codes-additionnels", tags=["fiscalité"], dependencies=[read_legal],
+            summary="Codes additionnels (arrêté A/2020/517, annexe B)")
+def additional_codes(db: Session = Depends(get_session)):
+    return fiscal_service.list_additional_codes(db)
+
+
+@router.get("/fiscalite/regimes-fiscaux", tags=["fiscalité"], dependencies=[read_legal],
+            summary="Droits et taxes dus par régime et code additionnel (arrêté A/2020/517, annexe C)")
+def regime_tax_sets(regime: str | None = Query(None, pattern=r"^\d{4}$"), db: Session = Depends(get_session)):
+    return fiscal_service.list_regime_tax_sets(db, regime)
+
+
+@router.get("/tarif/codes/{code}/regles", tags=["tarif"], dependencies=[read_legal],
+            summary="Taux d'une ligne tarifaire selon les règles datées (tarif et notes circulaires)")
+def tariff_code_rules(code: str, date_: date | None = Query(None, alias="date", description="AAAA-MM-JJ, aujourd'hui par défaut"),
+                      db: Session = Depends(get_session)):
+    from datetime import date as d
+    return fiscal_service.dated_rates(db, code, date_ or d.today())
+
+
+@router.post("/calculations", tags=["calculateur"], dependencies=[read_legal],
+             summary="Estimer les droits et taxes (estimation, pas une liquidation officielle)")
+def calculation(body: CalculationIn, user: User | None = Depends(require_permission("legal.read")),
+                db: Session = Depends(get_session)):
+    """Calcule l'estimation. Pour un utilisateur connecté, la simulation est enregistrée (identifiant renvoyé)."""
+    entree = body.moteur()
+    if user is not None and "favorites.manage" in user.permission_codes:
+        res = fiscal_service.run_calculation(db, user.id, entree)
+        db.commit()
+        return res
+    from app.fiscal_engine.moteur import calculer
+    return calculer(entree, fiscal_service.ReferentielSQL(db))
+
+
+@router.get("/calculations/{calc_id}", tags=["calculateur"], summary="Simulation enregistrée (propriétaire seulement)")
+def calculation_get(calc_id: int, user: User = Depends(require_permission("favorites.manage")),
+                    db: Session = Depends(get_session)):
+    return fiscal_service.get_calculation(db, user.id, calc_id)
+
+
+@router.post("/calculations/{calc_id}/recalcul", tags=["calculateur"],
+             summary="Recalculer une simulation enregistrée avec les mêmes données (même date de déclaration)")
+def calculation_recompute(calc_id: int, user: User = Depends(require_permission("favorites.manage")),
+                          db: Session = Depends(get_session)):
+    ancienne = fiscal_service.get_calculation(db, user.id, calc_id)
+    res = fiscal_service.run_calculation(db, user.id, ancienne["entree"])
+    db.commit()
+    return dict(res, recalcul_de=calc_id)
+
+
 @router.get("/admin/audit-logs", tags=["administration"], summary="Journal des actions sensibles")
 def audit_logs(pg: PageParams = Depends(), action: str | None = None,
                _: User = Depends(require_permission("audit.read")), db: Session = Depends(get_session)):

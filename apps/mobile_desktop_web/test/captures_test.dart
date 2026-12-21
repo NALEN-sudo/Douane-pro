@@ -85,6 +85,7 @@ void main() {
     ('fiche-0101-21', '/tarif/codes/0101.21.00.00', telephone, 2, const Reglages(presentationVue: true, theme: ThemeMode.dark)),
     ('textes', '/textes', telephone, 2, const Reglages(presentationVue: true)),
     ('dictionnaire', '/textes/dictionnaire', telephone, 2, const Reglages(presentationVue: true)),
+    ('fiche-1902-11', '/tarif/codes/1902.11.00.00', telephone, 2, const Reglages(presentationVue: true)),
   ];
 
   for (final (nom, emplacement, taille, densite, reglages) in ecrans) {
@@ -103,4 +104,27 @@ void main() {
       await demonter(tester, base);
     });
   }
+
+  testWidgets('capture : calculateur (résultat)', (tester) async {
+    if (!polices || !paquetReel().fiscaliteDisponible) return;
+    final cle = GlobalKey();
+    final base = await monterApplication(
+      tester,
+      emplacement: '/calculateur?code=1902.11.00.00',
+      taille: telephone,
+      densite: 2,
+      cleCapture: cle,
+    );
+    final fob = find.widgetWithText(TextField, 'Valeur FOB');
+    await tester.ensureVisible(fob);
+    await tester.enterText(fob, '100000000');
+    await tester.enterText(find.widgetWithText(TextField, 'Fret'), '5000000');
+    final calculer = find.widgetWithText(FilledButton, 'Calculer');
+    await tester.ensureVisible(calculer);
+    await tester.pumpAndSettle();
+    await tester.tap(calculer);
+    await tester.pumpAndSettle();
+    await _capturer(tester, cle, 'calculateur-resultat', 2);
+    await demonter(tester, base);
+  });
 }

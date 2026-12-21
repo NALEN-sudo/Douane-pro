@@ -5,6 +5,7 @@ Produit, à partir de la base, un fichier SQLite autonome lu par le client (Drif
 - tarif : versions, droits et taxes, chapitres, positions et lignes, valeurs par ligne ;
 - dictionnaire : termes définis par les textes ;
 - bibliothèque : documents officiels (droits, lien, empreinte) et texte par page (sauf droits réservés) ;
+- fiscalité : règles fiscales datées et taux par ligne, régimes, codes additionnels, droits dus par régime ;
 - index FTS5 insensibles aux accents, et un manifeste JSON (version, empreinte SHA-256, taille, contenu).
 """
 import hashlib
@@ -18,9 +19,11 @@ from sqlalchemy.orm import Session
 
 from app.models import (GlossaryTerm, HsChapter, HsCode, HsSection, LegalArticle, LegalDocument, LegalNode, LegalReference,
                         LegalVersion, NationalTariff, SourcePage, TariffVersion, TaxType)
+from app.fiscal_engine.moteur import fmt
+from app.models import AdditionalCode, CustomsRegime, FiscalRule, FiscalTax, RegimeTaxSet
 from app.models.base import PUBLIC_STATUSES, STATUS_LABELS
 
-PACK_SCHEMA = 3  # 3 : table article_versions (historique des versions publiques)
+PACK_SCHEMA = 4  # 3 : table article_versions ; 4 : référentiel fiscal (règles datées, régimes, codes additionnels)
 PACK_PREFIX = "douane-guinee-pro-donnees"
 
 DDL = """
@@ -77,6 +80,25 @@ CREATE TABLE library_pages (id INTEGER PRIMARY KEY, document_code TEXT NOT NULL 
   page INTEGER NOT NULL, ocr INTEGER NOT NULL, ocr_confidence REAL, text TEXT NOT NULL, UNIQUE(document_code, page));
 CREATE VIRTUAL TABLE library_pages_fts USING fts5(text, content='library_pages', content_rowid='id',
   tokenize='unicode61 remove_diacritics 2');
+
+CREATE TABLE fiscal_taxes (code TEXT PRIMARY KEY, label TEXT NOT NULL, rate_text TEXT, source_reference TEXT NOT NULL);
+CREATE TABLE fiscal_rules (code TEXT PRIMARY KEY, tax_code TEXT NOT NULL, label TEXT NOT NULL, flow TEXT NOT NULL,
+  calc_type TEXT NOT NULL, rate_source TEXT NOT NULL, rate_percent TEXT, amount TEXT, unit TEXT, base TEXT NOT NULL,
+  calc_order INTEGER NOT NULL, valid_from TEXT, valid_to TEXT, priority INTEGER NOT NULL, status TEXT NOT NULL,
+  status_label TEXT NOT NULL, source_document TEXT NOT NULL, source_reference TEXT NOT NULL, source_page INTEGER,
+  base_reference TEXT, interpretation TEXT, note TEXT);
+CREATE TABLE fiscal_rule_rates (rule_code TEXT NOT NULL REFERENCES fiscal_rules(code), hs_code TEXT NOT NULL,
+  rate_percent TEXT NOT NULL, printed_value TEXT NOT NULL, printed_code TEXT NOT NULL, designation TEXT NOT NULL,
+  list_name TEXT NOT NULL, list_number INTEGER NOT NULL, pdf_page INTEGER, in_tariff INTEGER NOT NULL, note TEXT,
+  status TEXT NOT NULL, PRIMARY KEY(rule_code, hs_code));
+CREATE INDEX ix_fiscal_rule_rates_code ON fiscal_rule_rates(hs_code);
+CREATE TABLE customs_regimes (code TEXT PRIMARY KEY, label TEXT NOT NULL, group_label TEXT, legal_basis TEXT,
+  status TEXT NOT NULL);
+CREATE TABLE additional_codes (code TEXT PRIMARY KEY, label TEXT NOT NULL, group_label TEXT, legal_basis TEXT,
+  status TEXT NOT NULL);
+CREATE TABLE regime_tax_sets (regime_code TEXT NOT NULL, additional_code TEXT NOT NULL, label TEXT NOT NULL,
+  taxes_text TEXT, nature TEXT NOT NULL, components TEXT NOT NULL, legal_basis TEXT, status TEXT NOT NULL,
+  PRIMARY KEY(regime_code, additional_code));
 """
 
 
@@ -188,6 +210,41 @@ def _library(db: Session, con: sqlite3.Connection) -> dict:
     return {"documents": len(docs), "pages": pages}
 
 
+def _dec(v) -> str | None:
+    return None if v is None else fmt(v)
+
+
+def _fiscal(db: Session, con: sqlite3.Connection) -> dict:
+    """Référentiel fiscal : le moteur du client calcule avec exactement les mêmes règles que le serveur."""
+    for t in db.scalars(select(FiscalTax).order_by(FiscalTax.code)):
+        con.execute("INSERT INTO fiscal_taxes VALUES (?,?,?,?)", (t.code, t.label, t.rate_text, t.source_reference))
+    n_rules = n_rates = 0
+    for r in db.scalars(select(FiscalRule).where(FiscalRule.status.in_(PUBLIC_STATUSES)).order_by(FiscalRule.code)):
+        con.execute("INSERT INTO fiscal_rules VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (r.code, r.tax_code, r.label, r.flow, r.calc_type, r.rate_source, _dec(r.rate_percent), _dec(r.amount),
+                     r.unit, r.base, r.calc_order, r.valid_from and r.valid_from.isoformat(),
+                     r.valid_to and r.valid_to.isoformat(), r.priority, r.status, STATUS_LABELS[r.status],
+                     r.source_document, r.source_reference, r.source_page, r.base_reference, r.interpretation, r.note))
+        n_rules += 1
+        for t in r.rates:
+            con.execute("INSERT INTO fiscal_rule_rates VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                        (r.code, t.hs_code, fmt(t.rate_percent), t.printed_value, t.printed_code, t.designation,
+                         t.list_name, t.list_number, t.pdf_page, int(t.in_tariff), t.note, t.status))
+            n_rates += 1
+    for g in db.scalars(select(CustomsRegime).order_by(CustomsRegime.code)):
+        con.execute("INSERT INTO customs_regimes VALUES (?,?,?,?,?)", (g.code, g.label, g.group_label, g.legal_basis, g.status))
+    for c in db.scalars(select(AdditionalCode).order_by(AdditionalCode.code)):
+        con.execute("INSERT INTO additional_codes VALUES (?,?,?,?,?)", (c.code, c.label, c.group_label, c.legal_basis, c.status))
+    n_sets = 0
+    for j in db.scalars(select(RegimeTaxSet).where(RegimeTaxSet.status.in_(PUBLIC_STATUSES))
+                        .order_by(RegimeTaxSet.regime_code, RegimeTaxSet.additional_code)):
+        con.execute("INSERT INTO regime_tax_sets VALUES (?,?,?,?,?,?,?,?)",
+                    (j.regime_code, j.additional_code, j.label, j.taxes_text, j.nature,
+                     json.dumps(j.components, ensure_ascii=False), j.legal_basis, j.status))
+        n_sets += 1
+    return {"regles": n_rules, "taux_par_ligne": n_rates, "regimes_fiscaux": n_sets}
+
+
 def build_pack(db: Session, out_dir: pathlib.Path, version: str) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     path = out_dir / f"{PACK_PREFIX}-{version}.sqlite"
@@ -199,9 +256,10 @@ def build_pack(db: Session, out_dir: pathlib.Path, version: str) -> dict:
     tariff = _tariff(db, con)
     glossary = _glossary(db, con)
     library = _library(db, con)
+    fiscal = _fiscal(db, con)
     created = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     meta = {"pack_schema": str(PACK_SCHEMA), "version": version, "created_at": created,
-            "content": "textes,tarif,dictionnaire,bibliotheque",
+            "content": "textes,tarif,dictionnaire,bibliotheque,fiscalite",
             "notice": "Application non officielle. Seule la version publiée au Journal officiel fait foi."}
     con.executemany("INSERT INTO meta VALUES (?,?)", meta.items())
     con.commit()
@@ -210,6 +268,6 @@ def build_pack(db: Session, out_dir: pathlib.Path, version: str) -> dict:
     data = path.read_bytes()
     manifest = {"pack": path.name, "version": version, "pack_schema": PACK_SCHEMA, "created_at": created,
                 "sha256": hashlib.sha256(data).hexdigest(), "size": len(data), "documents": counts,
-                "tarif": tariff, "dictionnaire": glossary, "bibliotheque": library}
+                "tarif": tariff, "dictionnaire": glossary, "bibliotheque": library, "fiscalite": fiscal}
     (out_dir / f"{path.stem}.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2))
     return manifest

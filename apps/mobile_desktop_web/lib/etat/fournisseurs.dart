@@ -101,3 +101,8 @@ final rechercheProvider = Provider.autoDispose.family<ResultatsRecherche, (Strin
 
 final recherchesRecentesProvider =
     StreamProvider<List<RechercheRecente>>((ref) => ref.watch(baseUtilisateurProvider).surveillerRecherches());
+
+// --- Calculateur ---------------------------------------------------------------
+
+final simulationsProvider =
+    StreamProvider<List<Simulation>>((ref) => ref.watch(baseUtilisateurProvider).surveillerSimulations());

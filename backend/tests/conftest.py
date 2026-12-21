@@ -47,8 +47,10 @@ def migrated(alembic_cfg):
 
 @pytest.fixture(scope="session")
 def import_reports(migrated):
-    """Import complet : textes structurés, puis données de référence (bibliothèque, tarif, dictionnaire, versions)."""
+    """Import complet : textes structurés, données de référence (bibliothèque, tarif, dictionnaire, versions),
+    puis référentiel fiscal (règles datées, régimes)."""
     from app.core.database import session_scope
+    from app.services.fiscal_import import import_fiscal
     from app.services.import_service import import_all
     from app.services.reference_import import import_references
     db = session_scope()
@@ -56,8 +58,10 @@ def import_reports(migrated):
     db.commit()
     refs = import_references(db, REPO)
     db.commit()
+    fiscal = import_fiscal(db, REPO)
+    db.commit()
     db.close()
-    return legal, refs
+    return legal, refs, fiscal
 
 
 @pytest.fixture(scope="session")
@@ -70,6 +74,12 @@ def imported(import_reports):
 def reference_reports(import_reports):
     """Rapports de l'import des données de référence."""
     return import_reports[1]
+
+
+@pytest.fixture(scope="session")
+def fiscal_report(import_reports):
+    """Rapport de l'import du référentiel fiscal."""
+    return import_reports[2]
 
 
 @pytest.fixture(scope="session")

@@ -31,7 +31,7 @@ addopts = "-q"
 
 [tool.coverage.run]
 source = ["app"]
-omit = ["app/fiscal_engine/*", "app/ai/*"]
+omit = ["app/ai/*"]
 
 [tool.coverage.report]
 show_missing = true

@@ -8,3 +8,6 @@ from app.models.system import AuditLog, ImportJob, ValidationRecord, AppSetting 
 from app.models.tariff import (  # noqa: F401
     TariffVersion, HsSection, HsChapter, HsCode, TaxType, NationalTariff, GlossaryTerm,
 )
+from app.models.fiscal import (  # noqa: F401
+    FiscalTax, FiscalRule, FiscalRuleRate, CustomsRegime, AdditionalCode, RegimeTaxSet, Calculation,
+)

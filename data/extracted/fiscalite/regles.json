@@ -1,0 +1,426 @@
+{
+ "description": "Règles fiscales datées utilisées par le calculateur (module 09). Chaque règle cite sa source ; l'assiette retenue est soit écrite dans un texte (assiette_source), soit une interprétation signalée (interpretation). Aucune règle n'est encore validée par un expert : toutes sont « À vérifier ».",
+ "date_de_reference": "Les règles sont choisies à la date de la déclaration saisie (Code des douanes, art. 21 et 38) ; à dates égales, la priorité la plus haute l'emporte.",
+ "arrondi": {
+  "reference": "Code des douanes, art. 154 : « Les droits et taxes exigibles pour chaque article d'une même déclaration sont arrondis au franc inférieur. »",
+  "document": "code-douanes-2015"
+ },
+ "change": {
+  "reference": "Code des douanes, art. 38 : taux de change publié par la BCRG le jour ouvrable précédant l'enregistrement de la déclaration (saisi par l'utilisateur).",
+  "document": "code-douanes-2015"
+ },
+ "regles": [
+  {
+   "code": "DD-TEC",
+   "sigle": "DD",
+   "libelle": "Droit de douane",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "tarif",
+   "assiette": "valeur_douane",
+   "ordre": 10,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-tec-sh2022-guinee",
+    "reference": "Tarif extérieur commun CEDEAO SH 2022 (version Guinée), colonne DD ; arrêté portant application du TEC, art. 8 (taux par catégorie)"
+   },
+   "assiette_source": {
+    "reference": "Code des douanes, art. 30, 31 et 45 (valeur en douane, « en vue de la perception de droits de douane ad valorem »)",
+    "document": "code-douanes-2015"
+   },
+   "interpretation": null,
+   "note": "Date d'entrée en vigueur de cette version du tarif non indiquée dans le document : la règle s'applique sans date de début.",
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "DD-NC-2024",
+   "sigle": "DD",
+   "libelle": "Droit de douane (taux 2024)",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "liste",
+   "assiette": "valeur_douane",
+   "ordre": 10,
+   "debut": "2024-01-01",
+   "fin": null,
+   "priorite": 20,
+   "source": {
+    "document": "src-nc-000001-2024-tec",
+    "reference": "Note circulaire N°000001/MB/DGD/SC du 03 janvier 2024, annexes 1 et 2 (« Nouveau taux DD 2024 »), applicables à compter du 1er janvier 2024",
+    "page": 1
+   },
+   "assiette_source": {
+    "reference": "Code des douanes, art. 30, 31 et 45 (valeur en douane, « en vue de la perception de droits de douane ad valorem »)",
+    "document": "code-douanes-2015"
+   },
+   "interpretation": null,
+   "note": "66 lignes tarifaires : 43 passent de 20 % à 35 %, 23 de 35 % à 20 %.",
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "TAI-2024",
+   "sigle": "TAI",
+   "libelle": "Taxe d'ajustement à l'importation",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "liste",
+   "assiette": "valeur_douane",
+   "ordre": 20,
+   "debut": "2024-01-01",
+   "fin": "2024-12-31",
+   "priorite": 10,
+   "source": {
+    "document": "src-nc-000001-2024-tec",
+    "reference": "Note circulaire N°000001/MB/DGD/SC du 03 janvier 2024, annexe 3 (liste B, colonne « TAI 2024 ») ; arrêté portant application du TEC, art. 14, 15 et 17",
+    "page": 4
+   },
+   "assiette_source": {
+    "reference": "Arrêté portant application du TEC, art. 15 (écart entre deux taux de droit de douane)",
+    "document": "src-arrete-application-tec"
+   },
+   "interpretation": "La TAI est définie comme l'écart entre le taux de droit de douane du TEC et celui du tarif national (art. 15) : l'assiette du droit de douane est retenue. La colonne « TAI 2024 » est lue comme valable pour l'année 2024 ; aucun taux n'a été trouvé pour les années suivantes. À vérifier.",
+   "note": null,
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "TCP-2024",
+   "sigle": "TCP",
+   "libelle": "Taxe complémentaire de protection",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "liste",
+   "assiette": "valeur_douane",
+   "ordre": 30,
+   "debut": "2024-01-01",
+   "fin": "2024-12-31",
+   "priorite": 10,
+   "source": {
+    "document": "src-nc-000001-2024-tec",
+    "reference": "Note circulaire N°000001/MB/DGD/SC du 03 janvier 2024, annexe 4 (liste C, colonne imprimée « TauxTEC 2024 ») ; arrêté portant application du TEC, art. 14, 16 et 17",
+    "page": 4
+   },
+   "assiette_source": {
+    "reference": "Arrêté portant application du TEC, art. 16 (taxe additionnelle au TEC)",
+    "document": "src-arrete-application-tec"
+   },
+   "interpretation": "La TCP est une taxe additionnelle au droit de douane du TEC (art. 16) : l'assiette du droit de douane est retenue. La troisième colonne de la liste C (« TauxTEC 2024 ») est lue comme le taux de la TCP pour l'année 2024. À vérifier.",
+   "note": null,
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "RTL",
+   "sigle": "RTL",
+   "libelle": "Redevance pour le traitement des liquidations",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "tarif",
+   "assiette": "valeur_douane",
+   "ordre": 40,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-arrete-517-2020-regimes",
+    "reference": "Tarif (colonne RTL) ; arrêté A/2020/517, art. 2 : « RTL : Redevance pour Traitement des Liquidations (2%) »"
+   },
+   "assiette_source": {
+    "reference": "Code des douanes, art. 30, 31 et 45 (valeur en douane, « en vue de la perception de droits de douane ad valorem »)",
+    "document": "code-douanes-2015"
+   },
+   "interpretation": "L'arrêté A/2020/517 (art. 2) donne le taux de la RTL sans en préciser l'assiette. Retenu : la valeur en douane, assiette des droits ad valorem (Code des douanes, art. 45), les taxes inscrites au tarif étant liquidées comme en matière de douane (art. 11). À vérifier.",
+   "note": null,
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "AC",
+   "sigle": "AC",
+   "libelle": "Accises",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "tarif",
+   "assiette": "inconnue",
+   "ordre": 50,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-arrete-application-tec",
+    "reference": "Tarif (colonne des accises) ; arrêté portant application du TEC, art. 9 et 20"
+   },
+   "assiette_source": null,
+   "interpretation": null,
+   "note": "Aucune des sources réunies ne précise l'assiette des accises ; certains montants du tarif (« 334 », « 224 »…) n'ont pas d'unité. Les accises ne sont donc pas calculées, sauf exonération (« ex »).",
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "PC",
+   "sigle": "PC",
+   "libelle": "Prélèvement communautaire",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "tarif",
+   "assiette": "valeur_douane",
+   "ordre": 60,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-arrete-517-2020-regimes",
+    "reference": "Tarif (colonne PC) ; arrêté A/2020/517, art. 2 : « PC : Prélèvement Communautaire (0,50%) »"
+   },
+   "assiette_source": {
+    "reference": "Code des douanes, art. 30, 31 et 45 (valeur en douane, « en vue de la perception de droits de douane ad valorem »)",
+    "document": "code-douanes-2015"
+   },
+   "interpretation": "L'arrêté A/2020/517 (art. 2) donne le taux de la PC sans en préciser l'assiette. Retenu : la valeur en douane, assiette des droits ad valorem (Code des douanes, art. 45), les taxes inscrites au tarif étant liquidées comme en matière de douane (art. 11). À vérifier.",
+   "note": null,
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "CA",
+   "sigle": "CA",
+   "libelle": "Centime additionnel",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "tarif",
+   "assiette": "valeur_douane",
+   "ordre": 70,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-arrete-517-2020-regimes",
+    "reference": "Tarif (colonne CA) ; arrêté A/2020/517, art. 2 : « CA : Centime Additionnel (0,25%) »"
+   },
+   "assiette_source": {
+    "reference": "Code des douanes, art. 30, 31 et 45 (valeur en douane, « en vue de la perception de droits de douane ad valorem »)",
+    "document": "code-douanes-2015"
+   },
+   "interpretation": "L'arrêté A/2020/517 (art. 2) donne le taux de la CA sans en préciser l'assiette. Retenu : la valeur en douane, assiette des droits ad valorem (Code des douanes, art. 45), les taxes inscrites au tarif étant liquidées comme en matière de douane (art. 11). À vérifier.",
+   "note": null,
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "TE",
+   "sigle": "TE",
+   "libelle": "Taxe d'enregistrement",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "regle",
+   "taux": "0.50",
+   "assiette": "valeur_douane",
+   "ordre": 80,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-arrete-517-2020-regimes",
+    "reference": "Arrêté A/2020/517, art. 2 : « TE : Taxe d'Enregistrement (0,50%) » ; annexe C (régimes où elle est due)"
+   },
+   "assiette_source": {
+    "reference": "Code des douanes, art. 30, 31 et 45 (valeur en douane, « en vue de la perception de droits de douane ad valorem »)",
+    "document": "code-douanes-2015"
+   },
+   "interpretation": "L'arrêté A/2020/517 (art. 2) donne le taux de la TE sans en préciser l'assiette. Retenu : la valeur en douane, assiette des droits ad valorem (Code des douanes, art. 45), les taxes inscrites au tarif étant liquidées comme en matière de douane (art. 11). À vérifier.",
+   "note": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "TEN",
+   "sigle": "TEN",
+   "libelle": "Taxe d'entreposage",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "regle",
+   "taux": "1",
+   "assiette": "valeur_douane",
+   "ordre": 85,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-arrete-517-2020-regimes",
+    "reference": "Arrêté A/2020/517, art. 2 : « TEN : Taxe d'Entreposage (1%) » ; annexe C : « TEN (1 %CAF) »"
+   },
+   "assiette_source": {
+    "reference": "Arrêté A/2020/517, annexe C : « TEN (1 %CAF) »",
+    "document": "src-arrete-517-2020-regimes"
+   },
+   "interpretation": "Assiette imprimée « CAF » : la valeur en douane calculée (CAF) est retenue. À vérifier.",
+   "note": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "DUE",
+   "sigle": "DUE",
+   "libelle": "Droit unique d'entrée",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "regime_fiscal",
+   "assiette": "valeur_douane",
+   "ordre": 15,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-arrete-517-2020-regimes",
+    "reference": "Arrêté A/2020/517, annexe C (taux imprimé avec le régime fiscal, ex. « DUE (5,6%) »)"
+   },
+   "assiette_source": {
+    "reference": "Code des douanes, art. 30, 31 et 45 (valeur en douane, « en vue de la perception de droits de douane ad valorem »)",
+    "document": "code-douanes-2015"
+   },
+   "interpretation": "Le taux est celui imprimé dans le régime fiscal ; sans taux imprimé, le DUE n'est pas calculé. Assiette retenue : la valeur en douane (droit perçu à l'entrée, art. 45 du Code). À vérifier.",
+   "note": null,
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "TVA",
+   "sigle": "TVA",
+   "libelle": "Taxe sur la valeur ajoutée",
+   "sens": "entree",
+   "type": "ad_valorem",
+   "taux_source": "tarif",
+   "assiette": "valeur_douane_plus_droits",
+   "ordre": 90,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-arrete-517-2020-regimes",
+    "reference": "Tarif (colonne TVA) ; arrêté A/2020/517, art. 2 : « TVA : Taxe sur la Valeur Ajoutée (18%) »"
+   },
+   "assiette_source": {
+    "reference": "Arrêté portant application du TEC, art. 12 : « L'assiette de la TVA intègre le montant des Droits et taxes de Douane effectivement appliqué »",
+    "document": "src-arrete-application-tec"
+   },
+   "interpretation": "Retenu : valeur en douane + tous les droits et taxes liquidés sur l'article (DD, TAI, TCP, DUE, RTL, accises, PC, CA, TE, TEN), arrondis selon l'art. 154 du Code ; la redevance informatique, perçue par déclaration, n'y entre pas. À vérifier.",
+   "note": null,
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "DFE",
+   "sigle": "DFE",
+   "libelle": "Droit fiscal à l'exportation",
+   "sens": "sortie",
+   "type": "ad_valorem",
+   "taux_source": "tarif",
+   "assiette": "fob",
+   "ordre": 10,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-arrete-517-2020-regimes",
+    "reference": "Tarif (colonne « SORTIE ») ; arrêté A/2020/517, annexe C (ex. « DFE (2%FOB) »)"
+   },
+   "assiette_source": {
+    "reference": "Arrêté A/2020/517, annexe C : taux exprimés en « % FOB »",
+    "document": "src-arrete-517-2020-regimes"
+   },
+   "interpretation": null,
+   "note": "Le taux imprimé avec le régime fiscal (annexe C) prime sur la colonne du tarif.",
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "DFU",
+   "sigle": "DFU",
+   "libelle": "Droit fiscal unique de sortie",
+   "sens": "sortie",
+   "type": "specifique_poids",
+   "taux_source": "regime_fiscal",
+   "assiette": "poids_net_tonnes",
+   "ordre": 20,
+   "debut": null,
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-arrete-517-2020-regimes",
+    "reference": "Arrêté A/2020/517, annexe C, régime 1000-020 (ferraille composite) : « DFU (50.000GNF/Tonne) » ; décision N° 738/MB du 3 septembre 2019"
+   },
+   "assiette_source": {
+    "reference": "Arrêté A/2020/517, annexe C : « GNF/Tonne »",
+    "document": "src-arrete-517-2020-regimes"
+   },
+   "interpretation": "Le texte dit « par tonne » sans préciser poids brut ou net : le poids net est retenu. À vérifier.",
+   "note": null,
+   "taux": null,
+   "montant": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "RI-2024",
+   "sigle": "RI",
+   "libelle": "Redevance informatique",
+   "sens": "declaration",
+   "type": "forfait_declaration",
+   "taux_source": "regle",
+   "montant": "100000",
+   "assiette": "declaration",
+   "ordre": 100,
+   "debut": "2024-05-01",
+   "fin": null,
+   "priorite": 10,
+   "source": {
+    "document": "src-nc-redevance-informatique-2024",
+    "reference": "Note circulaire N°000016/MB/DGD/SC du 22 avril 2024 : « le montant de la RI passe de 50.000 GNF à 100.000 GNF par déclaration », en vigueur à compter du 1er mai 2024",
+    "page": 2
+   },
+   "assiette_source": null,
+   "interpretation": "Montant compté une fois par déclaration, quel que soit le régime (la note ne prévoit pas d'exception). À vérifier.",
+   "note": null,
+   "taux": null,
+   "statut": "a_verifier"
+  },
+  {
+   "code": "RI-AVANT-2024-05",
+   "sigle": "RI",
+   "libelle": "Redevance informatique",
+   "sens": "declaration",
+   "type": "forfait_declaration",
+   "taux_source": "regle",
+   "montant": "50000",
+   "assiette": "declaration",
+   "ordre": 100,
+   "debut": null,
+   "fin": "2024-04-30",
+   "priorite": 10,
+   "source": {
+    "document": "src-nc-redevance-informatique-2024",
+    "reference": "Note circulaire N°000016/MB/DGD/SC du 22 avril 2024 : montant antérieur de 50.000 GNF par déclaration",
+    "page": 2
+   },
+   "assiette_source": null,
+   "interpretation": "La date à laquelle ce montant a commencé à s'appliquer n'est pas connue. À vérifier.",
+   "note": null,
+   "taux": null,
+   "statut": "a_verifier"
+  }
+ ]
+}

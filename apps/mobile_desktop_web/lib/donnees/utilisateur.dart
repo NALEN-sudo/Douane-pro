@@ -68,9 +68,24 @@ class Recherches extends Table {
   Set<Column> get primaryKey => {requete};
 }
 
+/// Simulation du calculateur : données saisies et résultat (JSON), date de la
+/// déclaration et version des règles utilisées, pour la relire ou la recalculer.
+@DataClassName('Simulation')
+class Simulations extends Table {
+  IntColumn get id => integer().autoIncrement()();
+  TextColumn get titre => text()();
+  TextColumn get dateDeclaration => text()();
+  TextColumn get entree => text()();
+  TextColumn get resultat => text()();
+  TextColumn get statut => text()();
+  TextColumn get total => text().nullable()();
+  TextColumn get referentiel => text()();
+  DateTimeColumn get creeLe => dateTime()();
+}
+
 /// Données personnelles, stockées sur l'appareil uniquement (drift / SQLite) :
-/// favoris, notes, historique de consultation, recherches et réglages.
-@DriftDatabase(tables: [Favoris, Notes, Historique, TableReglages, Recherches])
+/// favoris, notes, historique de consultation, recherches, simulations et réglages.
+@DriftDatabase(tables: [Favoris, Notes, Historique, TableReglages, Recherches, Simulations])
 class BaseUtilisateur extends _$BaseUtilisateur {
   BaseUtilisateur(super.e);
 
@@ -81,8 +96,9 @@ class BaseUtilisateur extends _$BaseUtilisateur {
   static const limiteRecherches = 30;
 
   /// 1 : favoris, notes, historique, réglages. 2 : recherches récentes.
+  /// 3 : simulations du calculateur.
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -90,6 +106,9 @@ class BaseUtilisateur extends _$BaseUtilisateur {
         onUpgrade: (m, depuis, vers) async {
           if (depuis < 2) {
             await m.createTable(recherches);
+          }
+          if (depuis < 3) {
+            await m.createTable(simulations);
           }
         },
       );
@@ -222,6 +241,35 @@ class BaseUtilisateur extends _$BaseUtilisateur {
   }
 
   Future<int> effacerRecherches() => delete(recherches).go();
+
+  // --- Simulations du calculateur --------------------------------------------
+
+  Stream<List<Simulation>> surveillerSimulations() =>
+      (select(simulations)..orderBy([(s) => OrderingTerm.desc(s.creeLe), (s) => OrderingTerm.desc(s.id)])).watch();
+
+  Future<Simulation?> simulation(int id) => (select(simulations)..where((s) => s.id.equals(id))).getSingleOrNull();
+
+  Future<int> enregistrerSimulation({
+    required String titre,
+    required String dateDeclaration,
+    required String entree,
+    required String resultat,
+    required String statut,
+    String? total,
+    required String referentiel,
+  }) =>
+      into(simulations).insert(SimulationsCompanion.insert(
+        titre: titre,
+        dateDeclaration: dateDeclaration,
+        entree: entree,
+        resultat: resultat,
+        statut: statut,
+        total: Value(total),
+        referentiel: referentiel,
+        creeLe: DateTime.now(),
+      ));
+
+  Future<int> supprimerSimulation(int id) => (delete(simulations)..where((s) => s.id.equals(id))).go();
 
   // --- Réglages ------------------------------------------------------------
 

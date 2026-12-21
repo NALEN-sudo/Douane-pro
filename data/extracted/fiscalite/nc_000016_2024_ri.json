@@ -1,0 +1,21 @@
+{
+ "document": "src-nc-redevance-informatique-2024",
+ "fichier": "documents/official/fiscalite/nc-redevance-informatique-2024.pdf",
+ "reference": "Note circulaire N°000016/MB/DGD/SC du 22 avril 2024 portant augmentation du montant de la redevance informatique (RI) par déclaration",
+ "date_signature": "2024-04-22",
+ "dispositions": [
+  {
+   "texte": "le montant de la RI passe de 50.000 GNF à 100.000 GNF par déclaration",
+   "page_pdf": 2
+  },
+  {
+   "texte": "la présente circulaire qui rentre en vigueur à compter du 1er mai 2024",
+   "page_pdf": 2
+  }
+ ],
+ "montant_avant": "50000",
+ "montant_apres": "100000",
+ "unite": "GNF par déclaration",
+ "application": "2024-05-01",
+ "transcription": "Relevé à la lecture des images des pages ; le numéro (000016) et la date (22 avril 2024) sont tamponnés en tête de la première page."
+}

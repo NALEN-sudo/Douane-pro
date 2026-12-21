@@ -150,6 +150,23 @@ String formatEntier(int n) {
   return '$signe$tampon';
 }
 
+/// Montant décimal écrit en texte (« 124784181.375 ») avec séparateurs
+/// français, sans passer par un nombre à virgule flottante : « 124 784 181,375 ».
+String formatMontant(String? montant) {
+  if (montant == null || montant.isEmpty) return '';
+  final negatif = montant.startsWith('-');
+  final t = negatif ? montant.substring(1) : montant;
+  final parties = t.split('.');
+  final entier = parties[0];
+  final tampon = StringBuffer();
+  for (var i = 0; i < entier.length; i++) {
+    if (i > 0 && (entier.length - i) % 3 == 0) tampon.write('\u202F');
+    tampon.write(entier[i]);
+  }
+  final fraction = parties.length > 1 ? ',${parties[1]}' : '';
+  return '${negatif ? '-' : ''}$tampon$fraction';
+}
+
 const List<String> _mois = [
   'janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août',
   'septembre', 'octobre', 'novembre', 'décembre',

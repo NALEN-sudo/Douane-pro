@@ -1,0 +1,1345 @@
+{
+ "document": "src-nc-000001-2024-tec",
+ "fichier": "documents/official/tarif/nc-000001-2024-tec.pdf",
+ "reference": "Note circulaire N°000001/MB/DGD/SC du 03 janvier 2024 portant nouvelles dispositions sur le Tarif extérieur commun (TEC-CEDEAO)",
+ "date_signature": "2024-01-03",
+ "application": {
+  "date": "2024-01-01",
+  "texte": "Ils concernent les produits repris dans l'annexe N°1 et l'annexe N°2 ci-joints et sont applicables à compter du 1er janvier 2024.",
+  "page_pdf": 1
+ },
+ "transcription": "Relevé à la lecture des images des pages (300 ppp), la reconnaissance de texte contenant des erreurs (codes 0203.12.00.00 et 7303.00.90.00, taux de 2202.99.10.00). Statut : à vérifier.",
+ "annexe_1": {
+  "titre": "Liste des produits dont le taux du droit de douane connaîtra une augmentation en 2024",
+  "colonnes": [
+   "Taux DD 2023",
+   "Nouveau Taux DD 2024"
+  ],
+  "lignes": [
+   {
+    "n": 1,
+    "code": "1902.11.00.00",
+    "designation": "-- Contenant des œufs",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 2,
+    "code": "1902.19.00.00",
+    "designation": "-- Autres",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 3,
+    "code": "1902.20.00.00",
+    "designation": "- Pâtes alimentaires farcies (même cuites ou autrement préparées)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 4,
+    "code": "1902.30.00.00",
+    "designation": "- Autres pâtes alimentaires",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 5,
+    "code": "2009.11.90.00",
+    "designation": "--- Autres (Orange)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 6,
+    "code": "2009.12.90.00",
+    "designation": "--- Autres (Orange)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 7,
+    "code": "2009.19.90.00",
+    "designation": "--- Autres (orange)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 8,
+    "code": "2009.21.90.00",
+    "designation": "--- Autres (pamplemousse ; pomelo)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 9,
+    "code": "2009.29.90.00",
+    "designation": "--- Autres (pamplemousse ; pomelo)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 10,
+    "code": "2009.31.90.00",
+    "designation": "--- Autres (tout autre agrume)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 11,
+    "code": "2009.39.90.00",
+    "designation": "--- Autres (tout autre agrume)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 12,
+    "code": "2009.41.90.00",
+    "designation": "--- Autres (ananas)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 13,
+    "code": "2009.49.90.00",
+    "designation": "--- Autres (ananas)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 14,
+    "code": "2009.50.90.00",
+    "designation": "--- Autres (tomates)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 15,
+    "code": "2009.61.90.00",
+    "designation": "--- Autres (raisin)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 16,
+    "code": "2009.71.90.00",
+    "designation": "--- Autres (pomme)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 17,
+    "code": "2009.79.90.00",
+    "designation": "--- Autres (pomme)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 18,
+    "code": "2009.89.19.00",
+    "designation": "--- Autres (goyave)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 19,
+    "code": "2009.89.29.00",
+    "designation": "--- Autres (tamarin)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 20,
+    "code": "2009.89.39.00",
+    "designation": "--- Autres (mangues)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 21,
+    "code": "2009.89.99.00",
+    "designation": "--- Autres (autres)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 22,
+    "code": "2009.90.90.00",
+    "designation": "--- Autres (mélanges)",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 23,
+    "code": "2103.90.91.00",
+    "designation": "--- Assaisonnements et condiments en poudre en emballage de 25 kg ou plus",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 24,
+    "code": "2103.90.99.00",
+    "designation": "--- Autres",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 25,
+    "code": "2104.10.10.00",
+    "designation": "-- Préparations présentées sous formes de tablettes, de pains ou de cubes",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 26,
+    "code": "2104.10.90.00",
+    "designation": "-- Autres",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 27,
+    "code": "2202.10.00.00",
+    "designation": "- Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre ou d'autres édulcorants ou aromatisées",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 28,
+    "code": "2202.91.00.00",
+    "designation": "-- Bières sans alcool",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 29,
+    "code": "2202.99.10.00",
+    "designation": "-- Boissons contenant une forte dose de caféine de type « boissons énergisantes »",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 30,
+    "code": "2202.99.90.00",
+    "designation": "--- Autres",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 31,
+    "code": "2523.29.00.00",
+    "designation": "-- Autres",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 32,
+    "code": "3208.20.20.00",
+    "designation": "-- Peintures",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 33,
+    "code": "3208.20.90.00",
+    "designation": "-- Solutions définies à la note 4 du présent chapitre",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 34,
+    "code": "3208.90.10.00",
+    "designation": "-- Vernis",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 35,
+    "code": "3208.90.21.00",
+    "designation": "--- Peintures sèches en poudre",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 36,
+    "code": "3208.90.29.00",
+    "designation": "--- Autres",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 2
+   },
+   {
+    "n": 37,
+    "code": "3208.90.90.00",
+    "designation": "-- Solutions définies à la note 4 du présent chapitre",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 3
+   },
+   {
+    "n": 38,
+    "code": "3209.10.10.00",
+    "designation": "-- Vernis",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 3
+   },
+   {
+    "n": 39,
+    "code": "3209.10.20.00",
+    "designation": "-- Peintures",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 3
+   },
+   {
+    "n": 40,
+    "code": "3209.90.10.00",
+    "designation": "-- Vernis",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 3
+   },
+   {
+    "n": 41,
+    "code": "3209.90.20.00",
+    "designation": "-- Peintures",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 3
+   },
+   {
+    "n": 42,
+    "code": "3210.00.10.00",
+    "designation": "- Vernis",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 3
+   },
+   {
+    "n": 43,
+    "code": "3210.00.20.00",
+    "designation": "- Peintures",
+    "taux_2023": "20%",
+    "taux_2024": "35%",
+    "page_pdf": 3
+   }
+  ]
+ },
+ "annexe_2": {
+  "titre": "Liste des produits dont le taux du droit de douane connaîtra une diminution en 2024",
+  "colonnes": [
+   "Taux DD 2023",
+   "Nouveau Taux DD 2024"
+  ],
+  "lignes": [
+   {
+    "n": 1,
+    "code": "0201.10.00.00",
+    "designation": "- En carcasses ou demi-carcasses",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 2,
+    "code": "0201.20.00.00",
+    "designation": "- Autres morceaux non désossés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 3,
+    "code": "0201.30.00.00",
+    "designation": "- Désossées",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 4,
+    "code": "0203.11.00.00",
+    "designation": "-- En carcasses ou demi-carcasses",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 5,
+    "code": "0203.12.00.00",
+    "designation": "-- Jambons, épaules et leurs morceaux, non désossés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 6,
+    "code": "0203.19.00.00",
+    "designation": "-- Autres",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 7,
+    "code": "0204.10.00.00",
+    "designation": "- Carcasses et demi-carcasses d'agneau, fraîches ou réfrigérées",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 8,
+    "code": "0204.21.00.00",
+    "designation": "-- En carcasses ou demi-carcasses",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 9,
+    "code": "0204.22.00.00",
+    "designation": "-- En autres morceaux non désossés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 10,
+    "code": "0204.23.00.00",
+    "designation": "-- Désossées",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 11,
+    "code": "0206.10.00.00",
+    "designation": "- De l'espèce bovine, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 12,
+    "code": "0206.30.00.00",
+    "designation": "- De l'espèce porcine, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 13,
+    "code": "0206.80.00.00",
+    "designation": "- Autres, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 14,
+    "code": "0207.11.00.00",
+    "designation": "-- Non découpés en morceaux, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 15,
+    "code": "0207.13.00.00",
+    "designation": "-- Morceaux et abats, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 16,
+    "code": "0207.24.00.00",
+    "designation": "-- Non découpés en morceaux, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 17,
+    "code": "0207.26.00.00",
+    "designation": "-- Morceaux et abats, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 18,
+    "code": "0207.41.00.00",
+    "designation": "-- Non découpés en morceaux, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 19,
+    "code": "0207.43.00.00",
+    "designation": "-- Foies gras, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 20,
+    "code": "0207.44.00.00",
+    "designation": "-- Autres, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 21,
+    "code": "0207.51.00.00",
+    "designation": "-- Non découpés en morceaux, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 22,
+    "code": "0207.53.00.00",
+    "designation": "-- Foies gras, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   },
+   {
+    "n": 23,
+    "code": "0207.54.00.00",
+    "designation": "-- Autres, frais ou réfrigérés",
+    "taux_2023": "35%",
+    "taux_2024": "20%",
+    "page_pdf": 3
+   }
+  ]
+ },
+ "annexe_3": {
+  "titre": "Liste B — Liste des produits passibles de TAI",
+  "colonnes": [
+   "DD TEC",
+   "DD TN",
+   "TAI 2024"
+  ],
+  "note": "La lettre de la note ne cite que les annexes 1 et 2 ; la date d'application des annexes 3 et 4 n'est pas écrite : l'en-tête « TAI 2024 » est lu comme le taux de l'année 2024. Le code 2710.19.39.00 figure deux fois (huile de moteur à deux temps ; autres huiles lubrifiantes) ; le tarif le subdivise en 2710.19.39.10 et 2710.19.39.90.",
+  "lignes": [
+   {
+    "n": 1,
+    "code": "2710.12.50.00",
+    "designation": "Essence d'auto ordinaire",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "tai_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 2,
+    "code": "2710.19.12.00",
+    "designation": "Pétrole lampant",
+    "dd_tec": "5",
+    "dd_tn": "20",
+    "tai_2024": "15",
+    "page_pdf": 4
+   },
+   {
+    "n": 3,
+    "code": "2710.19.19.00",
+    "designation": "Autres (huiles moyennes)",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "tai_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 4,
+    "code": "2710.19.21.00",
+    "designation": "Gas-oil",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "tai_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 5,
+    "code": "2710.19.32.00",
+    "designation": "Huiles lubrifiantes pour frein hydraulique",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "tai_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 6,
+    "code": "2710.19.33.00",
+    "designation": "Graisse",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "tai_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 7,
+    "code": "2710.19.39.00",
+    "designation": "Huile de moteur à deux temps",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "tai_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 8,
+    "code": "2710.19.39.00",
+    "designation": "Autres huiles lubrifiantes",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "tai_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 9,
+    "code": "2710.20.00.00",
+    "designation": "Huiles de pétrole ou de minéraux bitumeux et préparations non dénommées ni comprises ailleurs…",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "tai_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 10,
+    "code": "2710.91.00.00",
+    "designation": "Déchets d'huiles",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "tai_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 11,
+    "code": "2710.99.00.00",
+    "designation": "Autres déchets d'huiles",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "tai_2024": "10",
+    "page_pdf": 4
+   }
+  ]
+ },
+ "annexe_4": {
+  "titre": "Liste C — Liste des produits passibles de TCP",
+  "colonnes": [
+   "DD TEC",
+   "DD T.N",
+   "TauxTEC 2024"
+  ],
+  "note": "La troisième colonne est intitulée « TauxTEC 2024 » dans le document ; le titre de l'annexe (« produits passibles de TCP ») la fait lire comme le taux de la TCP pour 2024. À vérifier.",
+  "lignes": [
+   {
+    "n": 1,
+    "code": "1101.00.00.00",
+    "designation": "Farine de froment (blé) ou de méteil",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 2,
+    "code": "2009.69.90.00",
+    "designation": "Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 3,
+    "code": "3204.90.00.00",
+    "designation": "Autres (colorants)",
+    "dd_tec": "5",
+    "dd_tn": "5",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 4,
+    "code": "3208.20.10.00",
+    "designation": "-- Vernis (à base de polymères acryliques ou vinyliques)",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 5,
+    "code": "3210.00.90.00",
+    "designation": "- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 6,
+    "code": "3214.10.10.00",
+    "designation": "-- Mastic de vitrier, ciment de résine et autres",
+    "dd_tec": "10",
+    "dd_tn": "10",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 7,
+    "code": "3214.10.20.00",
+    "designation": "-- Enduits utilisés en peinture",
+    "dd_tec": "10",
+    "dd_tn": "10",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 8,
+    "code": "3214.90.00.00",
+    "designation": "- Autres mastics",
+    "dd_tec": "10",
+    "dd_tn": "10",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 9,
+    "code": "3814.00.90.00",
+    "designation": "- Autres (diluants)",
+    "dd_tec": "10",
+    "dd_tn": "10",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 10,
+    "code": "3917.21.10.00",
+    "designation": "--- Pour canalisation d'eau",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 11,
+    "code": "3917.21.90.00",
+    "designation": "--- Autres (tubes et tuyaux rigides en polymères de l'éthylène)",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 12,
+    "code": "3917.22.10.00",
+    "designation": "--- Pour canalisation d'eau",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 13,
+    "code": "3917.22.90.00",
+    "designation": "--- Autres (tubes et tuyaux en polymères de propylène)",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 14,
+    "code": "3917.23.10.00",
+    "designation": "--- Pour canalisation d'eau",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 15,
+    "code": "3917.23.90.00",
+    "designation": "--- Autres (tubes et tuyaux en polychlorovinyl PVC)",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 16,
+    "code": "3917.29.10.00",
+    "designation": "--- Pour canalisation d'eau",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 17,
+    "code": "3917.29.90.00",
+    "designation": "--- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 18,
+    "code": "3917.31.00.00",
+    "designation": "-- Autres tubes et tuyaux en polypropylène résine (PPR)",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 19,
+    "code": "3917.32.00.00",
+    "designation": "-- Autres, non renforcés d'autres matières ni autrement associés à d'autres matières, sans accessoires",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 4
+   },
+   {
+    "n": 20,
+    "code": "3917.33.00.00",
+    "designation": "-- Autres, non renforcés d'autres matières ni autrement associés à d'autres matières, avec accessoires",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 21,
+    "code": "3917.39.90.00",
+    "designation": "--- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 22,
+    "code": "3917.40.10.00",
+    "designation": "-- Pour canalisation d'eau",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 23,
+    "code": "3917.40.90.00",
+    "designation": "-- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 24,
+    "code": "3920.10.10.00",
+    "designation": "-- Non imprimées",
+    "dd_tec": "10",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 25,
+    "code": "3920.10.20.00",
+    "designation": "-- Imprimées",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 26,
+    "code": "3920.20.10.00",
+    "designation": "-- Non imprimées (grillages avertisseurs en polypropylène homopolymères)",
+    "dd_tec": "10",
+    "dd_tn": "10",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 27,
+    "code": "3920.20.20.00",
+    "designation": "-- Imprimées",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 28,
+    "code": "3920.30.20.00",
+    "designation": "-- Imprimées",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 29,
+    "code": "3923.10.00.00",
+    "designation": "- Boîtes, caisses, casiers et articles similaires",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 30,
+    "code": "3923.21.00.00",
+    "designation": "-- En polymères de l'éthylène",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 31,
+    "code": "3923.29.00.00",
+    "designation": "-- En autres matières plastiques",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 32,
+    "code": "3923.30.10.00",
+    "designation": "-- Ébauches ou préformes (bonbonnes, bouteilles, flacons et articles similaires)",
+    "dd_tec": "20",
+    "dd_tn": "10",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 33,
+    "code": "3923.30.90.00",
+    "designation": "-- Autres (bonbonnes, bouteilles, flacons et articles similaires)",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 34,
+    "code": "3923.40.90.00",
+    "designation": "-- Autre",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 35,
+    "code": "3923.90.00.00",
+    "designation": "- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 36,
+    "code": "3924.10.00.00",
+    "designation": "Vaisselles et autres articles pour le service de la table ou de la cuisine",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 37,
+    "code": "3924.90.10.00",
+    "designation": "Cuvettes et seaux",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 38,
+    "code": "3924.90.90.00",
+    "designation": "-- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 39,
+    "code": "3926.90.99.00",
+    "designation": "--- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 40,
+    "code": "4016.95.90.00",
+    "designation": "--- Autres (matelas)",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 41,
+    "code": "4412.10.00.00",
+    "designation": "Contreplaqué en bambou",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 42,
+    "code": "6306.40.00.00",
+    "designation": "- Matelas pneumatiques",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 43,
+    "code": "7210.41.00.00",
+    "designation": "-- Ondulés",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 44,
+    "code": "7210.49.90.00",
+    "designation": "--- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 45,
+    "code": "7210.61.90.00",
+    "designation": "--- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 46,
+    "code": "7210.69.90.00",
+    "designation": "--- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 47,
+    "code": "7210.70.90.00",
+    "designation": "-- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 48,
+    "code": "7210.90.10.00",
+    "designation": "-- Tôles ondulées revêtues d'autres matières",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 49,
+    "code": "7210.90.90.00",
+    "designation": "-- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 50,
+    "code": "7215.10.00.00",
+    "designation": "- En aciers de décolletage, simplement obtenues ou parachevées à froid",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 51,
+    "code": "7215.50.00.00",
+    "designation": "- Autres, simplement obtenues ou parachevées à froid",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 52,
+    "code": "7215.90.00.00",
+    "designation": "- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 53,
+    "code": "7303.00.90.00",
+    "designation": "- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 54,
+    "code": "7304.90.00.00",
+    "designation": "- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 55,
+    "code": "7306.61.00.00",
+    "designation": "-- De section carrée ou rectangulaire",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 56,
+    "code": "7314.50.00.00",
+    "designation": "- Tôles et bandes déployées",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 57,
+    "code": "7317.00.10.00",
+    "designation": "Clous et agrafes ondulés",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 58,
+    "code": "7317.00.90.00",
+    "designation": "Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 59,
+    "code": "7606.11.10.00",
+    "designation": "--- Ondulées",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 5
+   },
+   {
+    "n": 60,
+    "code": "7606.12.10.00",
+    "designation": "Tôles en aluminium ondulées",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 61,
+    "code": "7606.91.10.00",
+    "designation": "--- Ondulées",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 62,
+    "code": "7606.92.10.00",
+    "designation": "Tôles ondulées en alliages d'aluminium",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 63,
+    "code": "8716.80.21.00",
+    "designation": "Brouettes",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 64,
+    "code": "8716.80.29.00",
+    "designation": "--- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 65,
+    "code": "9401.80.00.00",
+    "designation": "Autres sièges",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 66,
+    "code": "9403.70.90.00",
+    "designation": "Autres meubles en matières plastiques",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 67,
+    "code": "9403.82.00.00",
+    "designation": "-- Meubles en bambou",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 68,
+    "code": "9403.83.00.00",
+    "designation": "-- Meubles en rotin",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 69,
+    "code": "9403.89.00.00",
+    "designation": "Autres meubles",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 70,
+    "code": "9404.21.00.00",
+    "designation": "-- Matelas en caoutchouc alvéolaire ou en matières plastiques alvéolaires, recouverts ou non",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 71,
+    "code": "9404.29.00.00",
+    "designation": "-- Matelas en autres matières",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 72,
+    "code": "9619.00.21.00",
+    "designation": "-- Couches et langes",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 73,
+    "code": "9619.00.22.00",
+    "designation": "-- Couches pour adultes",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   },
+   {
+    "n": 74,
+    "code": "9619.00.29.00",
+    "designation": "-- Autres",
+    "dd_tec": "20",
+    "dd_tn": "20",
+    "taux_2024": "10",
+    "page_pdf": 6
+   }
+  ]
+ }
+}

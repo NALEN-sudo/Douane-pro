@@ -6,6 +6,7 @@ import 'composants/etats.dart';
 import 'ecrans/accueil.dart';
 import 'ecrans/article.dart';
 import 'ecrans/bibliotheque.dart';
+import 'ecrans/calculateur.dart';
 import 'ecrans/dictionnaire.dart';
 import 'ecrans/favoris.dart';
 import 'ecrans/presentation.dart';
@@ -91,6 +92,13 @@ GoRouter creerRouteur({required bool presentationVue}) {
             ],
           ),
           GoRoute(
+            path: '/calculateur',
+            builder: (context, etat) => EcranCalculateur(
+              codeInitial: etat.uri.queryParameters['code'],
+              simulationId: int.tryParse(etat.uri.queryParameters['simulation'] ?? ''),
+            ),
+          ),
+          GoRoute(
             path: '/favoris',
             builder: (context, etat) => EcranFavoris(onglet: etat.uri.queryParameters['onglet']),
           ),
@@ -126,4 +134,9 @@ abstract final class Chemins {
   static String chapitre(int numero) => '/tarif/chapitres/$numero';
 
   static String ficheTarif(String code) => '/tarif/codes/$code';
+
+  static String calculateur({String? code}) =>
+      code == null ? '/calculateur' : '/calculateur?code=${Uri.encodeQueryComponent(code)}';
+
+  static String simulation(int id) => '/calculateur?simulation=$id';
 }

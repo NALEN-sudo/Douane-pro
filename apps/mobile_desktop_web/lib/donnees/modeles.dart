@@ -565,3 +565,48 @@ class ResultatsRecherche {
 
   int get total => articles.total + tarif.total + termes.total + pages.total;
 }
+
+// -----------------------------------------------------------------------------
+// Fiscalité (paquets au schéma 4)
+
+/// Régime douanier (arrêté A/2020/517, annexe A) ou code additionnel (annexe B).
+class CodeRegime {
+  const CodeRegime({required this.code, required this.libelle, this.groupe, this.baseJuridique, required this.statut});
+
+  final String code;
+  final String libelle;
+  final String? groupe;
+  final String? baseJuridique;
+  final String statut;
+}
+
+/// Taux d'une ligne tarifaire selon une règle datée (tarif ou note circulaire).
+class TauxDate {
+  const TauxDate({
+    required this.sigle,
+    required this.libelle,
+    required this.regle,
+    required this.valeur,
+    this.debut,
+    this.fin,
+    required this.priorite,
+    required this.enVigueur,
+    required this.statut,
+    required this.source,
+    this.interpretation,
+  });
+
+  final String sigle;
+  final String libelle;
+  final String regle;
+
+  /// Valeur telle qu'imprimée (« 20 », « 35% », « ex »).
+  final String valeur;
+  final String? debut;
+  final String? fin;
+  final int priorite;
+  final bool enVigueur;
+  final String statut;
+  final String source;
+  final String? interpretation;
+}

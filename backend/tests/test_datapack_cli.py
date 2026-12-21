@@ -39,7 +39,18 @@ def test_build_pack(imported, db, tmp_path):
     ]
     assert con.execute("SELECT count(DISTINCT article_id) FROM article_versions").fetchone()[0] == \
         con.execute("SELECT count(*) FROM articles WHERE version_count > 1").fetchone()[0]
-    assert con.execute("SELECT value FROM meta WHERE key='pack_schema'").fetchone()[0] == "3"
+    assert con.execute("SELECT value FROM meta WHERE key='pack_schema'").fetchone()[0] == "4"
+    # référentiel fiscal (schéma 4) : mêmes règles que le serveur, décimaux écrits en texte
+    assert m["fiscalite"] == {"regles": 16, "taux_par_ligne": 151, "regimes_fiscaux": 475}
+    assert con.execute("SELECT rate_percent, valid_from, priority FROM fiscal_rules WHERE code='PC'").fetchone() == \
+        (None, None, 10)
+    assert con.execute("SELECT rate_percent FROM fiscal_rule_rates WHERE rule_code='DD-NC-2024' "
+                       "AND hs_code='1902.11.00.00'").fetchone()[0] == "35"
+    assert con.execute("SELECT amount FROM fiscal_rules WHERE code='RI-2024'").fetchone()[0] == "100000"
+    assert con.execute("SELECT count(*) FROM customs_regimes").fetchone()[0] == 81
+    assert json.loads(con.execute("SELECT components FROM regime_tax_sets WHERE regime_code='1000' "
+                                  "AND additional_code='020'").fetchone()[0])[1] == \
+        {"sigle": "DFU", "montant": "50000", "unite": "GNF par tonne"}
     assert con.execute("SELECT count(*) FROM refs").fetchone()[0] >= 197
     # tarif, dictionnaire, bibliothèque
     assert m["tarif"] == {"tarif": "tec-sh2022-guinee", "codes": 6379 + 1226, "valeurs": 6379 * 7}
@@ -67,7 +78,7 @@ def test_cli(imported, capsys, tmp_path):
     assert [o["statut_import"] for o in out] == ["ignore", "ignore"]
     assert cli.main(["import-references", str(REPO)]) == 0
     out = [json.loads(line) for line in capsys.readouterr().out.strip().splitlines()]
-    assert [o["statut_import"] for o in out] == ["ignore"] * 4
+    assert [o["statut_import"] for o in out] == ["ignore"] * 5  # bibliothèque, tarif, dictionnaire, versions, fiscalité
     assert cli.main(["build-pack", str(tmp_path), "test"]) == 0
     # paquet renommé en phase 1 bis : il contient désormais tarif, dictionnaire et bibliothèque
     assert (tmp_path / "douane-guinee-pro-donnees-test.sqlite").is_file()

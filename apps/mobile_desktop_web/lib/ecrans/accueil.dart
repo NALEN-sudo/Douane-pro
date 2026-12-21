@@ -44,6 +44,13 @@ class EcranAccueil extends ConsumerWidget {
           detail: '${formatEntier(paquet.nombreLignesTarifaires())} lignes tarifaires',
           chemin: '/tarif',
         ),
+      if (paquet.fiscaliteDisponible)
+        _Acces(
+          icone: Icons.calculate_outlined,
+          titre: 'Calculateur',
+          detail: 'Estimer les droits et taxes',
+          chemin: Chemins.calculateur(),
+        ),
       _Acces(
         icone: Icons.translate_outlined,
         titre: 'Dictionnaire',
