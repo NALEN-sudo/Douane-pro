@@ -7,8 +7,8 @@ Chaque phase se termine par un rapport dans `PROGRESS.md`, une mise à jour de `
 | Phase | Contenu | Prérequis | État |
 |---|---|---|---|
 | 0 | Audit | — | **Terminée** |
-| 1 | Fondations : dépôt, backend, base, design system, client, CI | — | **En cours** : backend terminé, testé localement et en CI GitHub ; sources officielles intégrées (1 bis) ; client Flutter à faire |
-| 2 | Bibliothèque juridique (Code, Statut) avec traçabilité complète | Phase 1 | Données disponibles |
+| 1 | Fondations : dépôt, backend, base, design system, client, CI | — | **Terminée** : backend, client Flutter et CI sur GitHub (4 plates-formes compilées) ; sources officielles intégrées (1 bis) |
+| 2 | Bibliothèque juridique (Code, Statut) avec traçabilité complète | Phase 1 | **Client réalisé** (consultation, recherche, renvois, favoris, notes, historique) ; reste l'historique des versions dans le paquet |
 | 3 | Nomenclature, tarifs, référentiel fiscal, moteur de calcul | Phase 1 ; validation experte du TEC | TEC importé (« À vérifier ») et consultable ; moteur à faire |
 | 4 | Modules professionnels | Phase 2 ; textes d'application | Partiellement réalisable (voir ci-dessous) |
 | 5 | Formation et assistant IA | Phase 2 ; choix du fournisseur IA | — |

@@ -284,3 +284,83 @@ Les workflows ne se sont pas lancés seuls au premier envoi : leurs filtres de c
 - Test Docker étendu : import du tarif, du dictionnaire et de la bibliothèque, puis contrôle de la ligne 0101.21.00.00 (DD 5, TVA exonérée), des 97 chapitres, des 28 termes et des 41 documents dont 4 sans texte.
 - Filtres de déclenchement élargis aux données (`data/raw/texte`, `documents`).
 - Vérification préalable : les commandes du nouveau test, extraites du fichier du workflow, ont été exécutées sur un serveur local alimenté par une arborescence identique à celle de l'image (fichiers suivis par git seulement, donc sans les publications de l'OMD) : toutes réussies.
+
+## Phase 2 — Client Flutter (21 décembre 2026)
+
+### Demande
+
+« Oui, continue » : réaliser le client Flutter annoncé (charte du §7.1, base locale alimentée par le paquet hors ligne, écrans de consultation, portage des fonctions de la V1 avec tests de non-régression, compilations Android, iOS, Windows et Web).
+
+### Objectifs
+
+Une application qui fonctionne entièrement hors connexion à partir du paquet `douane-guinee-pro-donnees-2026.12.1`, sans bouton inactif, sans donnée inventée, chaque article et chaque taux affichant sa source, sa page et son statut ; compilée et testée sur GitHub, pas seulement écrite.
+
+### Fichiers créés
+
+- `apps/mobile_desktop_web/` : `pubspec.yaml`, `analysis_options.yaml`, `.gitignore`, `README.md`.
+- `lib/` : `main.dart`, `app.dart`, `routes.dart` ; `donnees/` (`paquet.dart`, `modeles.dart`, `utilisateur.dart`, `stockage.dart`, `ouverture*.dart`) ; `etat/fournisseurs.dart` ; `theme/` (`couleurs.dart`, `theme.dart`) ; `composants/` (coquille de navigation, badge de statut, texte juridique, surlignage, favori et note, filet national, états) ; `ecrans/` (13 fichiers) ; `outils/` (`texte.dart`, `sources.dart`, `application.dart`).
+- `test/` : `outils_texte_test.dart`, `paquet_test.dart`, `utilisateur_test.dart`, `texte_juridique_test.dart`, `widget_test.dart`, `captures_test.dart`, `aide.dart`.
+- `tool/` : `preparer_donnees.sh`, `preparer_polices.py`, `configurer_plateformes.py`, `telecharger_sqlite_wasm.sh`, `ci.sh`.
+- `assets/polices/OFL-SourceSans.md`, `OFL-SourceSerif.md` (licences des polices).
+- `.github/workflows/flutter.yml`.
+
+### Écrans réalisés (§7.3)
+
+Écrans 1, 2, 5 à 10, 20, 21 et 23 de la liste du §7.3 : démarrage, présentation, tableau de bord, recherche globale, bibliothèque juridique, consultation des articles, nomenclature tarifaire, fiche marchandise, favoris, historique, paramètres (11 sur 24). S'y ajoutent le sommaire d'un texte, le dictionnaire, la fiche et les pages d'un document de la bibliothèque, les notes et la page « À propos ». Les écrans liés au compte, au calcul, aux procédures, à l'assistant et à l'administration attendent les phases correspondantes ; ils ne sont pas affichés.
+
+### Fonctionnalités réalisées
+
+- Paquet hors connexion copié une fois par version dans le dossier de l'application et ouvert en lecture seule (Android, iOS, Windows) ; dans le navigateur, SQLite en WebAssembly avec le paquet en mémoire et la base personnelle dans IndexedDB.
+- Recherche globale sur les textes, le tarif (code ou désignation), le dictionnaire et les pages de la bibliothèque : FTS5 insensible aux accents, extraits surlignés, article demandé directement (« art. 59 »), ligne tarifaire demandée par son code complet ; recherche simplifiée signalée si l'index plein texte échoue.
+- Article : texte en caractères à empattement, puces et retraits du texte source, renvois cliquables (seulement ceux relevés à l'import), « Cet article renvoie à » et « Cité par », provenance (texte, version, statut expliqué, date d'application ou « non précisée dans la source », fichier et pages PDF, page imprimée, empreinte), lien vers le document original, note de vérification en évidence, historique des versions si le paquet le contient, note personnelle, article précédent et suivant (Alt+← et Alt+→), copie et partage avec la source et la mention « non officielle ».
+- Tarif : sections et chapitres, notes de section et de chapitre, légende des 7 colonnes avec leurs sources, positions et lignes avec le droit de douane imprimé, fiche marchandise (taux décimaux affichés sans nombre à virgule flottante, exonérations, valeur imprimée quand elle diffère, notes, page du PDF, statut « À vérifier », aucun calcul).
+- Favoris, notes (modification, suppression par note vide, copie et export de toutes les notes) et historique (une entrée par élément, 200 au plus, effaçable après confirmation), dans une base drift sur l'appareil.
+- Réglages : thème système, clair ou sombre ; taille du texte de 85 % à 160 % ; version et empreinte des données ; présentation ; licences.
+- Mise en page adaptée : barre de navigation en bas sur téléphone, rail latéral à partir de 840 points, rail étendu avec monogramme à partir de 1 240 points ; Ctrl+K ou Ctrl+F ouvre la recherche.
+- Icônes de l'application, nom affiché et identifiant `com.douaneguineepro.app` (D-010) appliqués aux quatre plates-formes par `tool/configurer_plateformes.py`.
+
+### Commandes exécutées
+
+Sur GitHub Actions (Flutter 3.50.3), à chaque envoi : préparation du paquet et des polices, `flutter pub get`, `dart run build_runner build`, `flutter analyze --no-fatal-infos`, `flutter test --coverage`, puis dans des tâches séparées `flutter create --platforms=<plate-forme>`, `python tool/configurer_plateformes.py <plate-forme>`, `flutter build apk --release`, `flutter build web --release`, `flutter build windows --release`, `flutter build ios --release --no-codesign`. Le SDK Flutter ne peut pas être installé dans l'environnement de développement (réseau) : rien n'a été compilé localement. Les requêtes SQL du client ont été exécutées à part sur le vrai paquet (Python, SQLite avec FTS5) avant le premier envoi.
+
+### Résultats réels de la CI
+
+| Exécution | Commit | Analyse | Tests | Android | Web | Windows | iOS |
+|---|---|---|---|---|---|---|---|
+| n° 1 | `145c640` | 15 erreurs | compilation des tests impossible | échec | échec | échec | échec |
+| n° 2 | `65aed6c` | aucun problème | 51 réussis, 1 échec | APK 65,5 Mo | réussi | réussi | réussi |
+| n° 3 | `4a03d8e` | aucun problème | **65 réussis** | **réussi** | **réussi** | **réussi** | **réussi** |
+| n° 4 | `409432f` | aucun problème | **65 réussis** | **réussi** | **réussi** | **réussi** | abandonnée par GitHub (pas de machine macOS attribuée) |
+
+Exécution n° 3 : 5 min 57 s ; APK release de 65,5 Mo (SHA-256 `21d4c9ad…6a60` ; `ef5e426b…b0b4` à l'exécution n° 4) contenant le paquet de données (14,9 Mo), `libsqlite3.so` pour arm64-v8a, armeabi-v7a et x86_64 et les polices ; Web : `main.dart.js` (3,7 Mo), `sqlite3.wasm`, paquet en ressource ; Windows : `douane_guinee_pro.exe` avec `sqlite3.dll` ; iOS : `Runner.app` (36,3 Mo, non signé). Couverture des lignes par les tests : 64,7 % (2 358 sur 3 644), 64,8 % à l'exécution n° 4. L'exécution n° 4 ne change que du code Dart déjà compilé pour les trois autres plates-formes ; la compilation iOS sera refaite au prochain envoi. Les 65 tests comprennent 52 tests fonctionnels (outils de texte 12, paquet 18, base personnelle 7, texte juridique 5, interface 10) et 13 captures d'écran.
+
+Les compilations sont dans les artefacts de chaque exécution (téléchargeables par le propriétaire du dépôt connecté à GitHub) ; le journal complet, `RESUME.md` et les captures sont sur la branche `ci-journal`.
+
+### Tests de non-régression de la V1
+
+Sommaire hiérarchique complet (Code et Statut), accès par numéro y compris « 356 bis », recherche insensible aux accents avec surlignage, renvois entre articles, favoris, notes, historique, mode sombre et taille du texte : chacun a son test, marqué « non-régression V1 ».
+
+### Erreurs rencontrées et corrections
+
+- Exécution n° 1 : la table drift des réglages s'appelait `Reglages`, comme la classe de lecture des réglages (conflit de noms, 13 erreurs) ; renommée `TableReglages` (table SQL `reglages` inchangée). `Match.start` est une propriété en Dart, pas une fonction : la position d'un renvoi est déduite de la fin de la correspondance.
+- Exécution n° 2 : le test de recherche touchait la pastille « Dictionnaire », hors de l'écran sur un téléphone de 420 points ; le test fait d'abord défiler la liste. Aucune assertion n'a été retirée.
+- Relecture des captures : les titres de section du tarif, imprimés en capitales sans accents (« REGNE VEGETAL »), devenaient « regne vegetal » ; ils restent désormais en capitales, faute de pouvoir rétablir les accents sans les inventer. Sur téléphone, le nom du texte, tronqué dans la barre de l'article, passe au-dessus du titre de l'article.
+- Le connecteur GitHub de Claude ne peut ni créer ni modifier un workflow (`.github/workflows`, autorisation « workflows ») ni envoyer de fichier binaire : `flutter.yml` a été déposé dans les Téléchargements et envoyé par le porteur du projet ; les polices, icônes et dossiers de plate-forme sont produits par des scripts (D-017, D-018).
+
+### Anomalies et limites connues
+
+- L'historique des versions d'un article (articles 59 et 75) ne s'affiche pas encore : le paquet 2026.12.1 ne contient que les versions courantes. Le client lit déjà une table `article_versions` (paquet au schéma 3, à produire par le backend).
+- Le lien « document original » mène au PDF publié (site officiel) quand la bibliothèque contient le même fichier, sinon à la copie du dépôt du projet : il demande une connexion.
+- L'APK est signé avec la clé de débogage du modèle Flutter : installable pour essai, pas publiable. L'application iOS n'est pas signée (compte Apple Developer nécessaire).
+- Non mesurés : temps de démarrage et de recherche sur appareil (T-13), contraste AA de toutes les combinaisons (T-05).
+
+### Décisions techniques
+
+D-016 à D-019 dans `ARCHITECTURE.md` : Material séparé du framework (`package:material_ui`), dossiers de plate-forme générés et configurés par script, polices produites depuis des sources figées, journal de CI publié sur la branche `ci-journal`.
+
+### Prochaines étapes
+
+1. Paquet au schéma 3 (versions des articles) et paquet 2026.12.2, pour l'historique des versions dans le client.
+2. Signature : clé de publication Android (AAB), compte Apple Developer, installateur Windows (MSIX).
+3. Relecture experte des données « À vérifier » (taux du TEC, sigles AC et Us, textes lus par OCR).
+4. Phase 3 : notes circulaires comme règles datées, moteur de calcul sur valeurs validées, écran du calculateur.

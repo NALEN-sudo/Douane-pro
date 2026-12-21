@@ -4,6 +4,15 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
+### Ajouté — Phase 2, client Flutter (21 décembre 2026)
+- Application Flutter (`apps/mobile_desktop_web`, version 0.5.0) pour Android, iOS, Windows et Web, entièrement hors connexion à partir du paquet `douane-guinee-pro-donnees-2026.12.1`.
+- Écrans : démarrage, présentation, tableau de bord, recherche globale, textes, sommaire, article, tarif (sections, chapitres, fiche marchandise), dictionnaire, documents et pages de la bibliothèque, favoris, notes, historique, réglages, à propos.
+- Provenance affichée pour chaque article et chaque taux (source, version, statut, pages, empreinte) ; lien vers le document original.
+- Favoris, notes et historique dans une base drift sur l'appareil ; export des notes.
+- Thème clair et sombre, taille du texte, navigation adaptée au téléphone et à l'ordinateur, raccourcis clavier.
+- Workflow `flutter.yml` : analyse, 65 tests (dont 13 captures d'écran), APK Android, Web, Windows, iOS non signé ; journal sur la branche `ci-journal`.
+- Scripts : préparation du paquet et des polices, configuration des plates-formes et icônes, SQLite WebAssembly.
+
 ### Ajouté — Intégration continue (21 décembre 2026)
 - Dépôt publié sur GitHub (`NALEN-sudo/Douane-pro`) ; workflows Backend et Docker exécutés avec succès sur le commit `99c367a`.
 - Test Docker : contrôle du tarif, du dictionnaire et de la bibliothèque.
