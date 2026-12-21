@@ -4,6 +4,21 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
+### Ajouté — Phase 3 : notes circulaires datées et calculateur des droits et taxes, client 0.7.0 (21 décembre 2026)
+- Transcriptions vérifiées : note circulaire N°000001/MB/DGD/SC du 3 janvier 2024 (annexe 1 : 43 lignes de 20 % à 35 % ; annexe 2 : 23 lignes de viandes de 35 % à 20 % ; annexe 3 : TAI, 11 lignes ; annexe 4 : TCP, 74 lignes) et note N°000016/MB/DGD/SC du 22 avril 2024 (redevance informatique : 100 000 GNF par déclaration à partir du 1er mai 2024).
+- Arrêté A/2020/517 lu par `scripts/import/parse_arrete_517.py` : 17 sigles, 81 régimes douaniers, 125 codes additionnels, 475 régimes fiscaux (droits dus par régime et code additionnel).
+- Référentiel fiscal daté (migration 0004) : 16 règles avec source, page, période, priorité, interprétation et statut « À vérifier » ; commande `import-fiscal` (incluse dans `import-all`).
+- Moteur de calcul (décisions D-020 et D-021), en Python et en Dart : règles choisies à la date de la déclaration, arithmétique décimale exacte, arrondi au franc inférieur par article (art. 154), TVA sur la valeur en douane augmentée des droits (arrêté d'application du TEC, art. 12), taxe sans assiette connue non calculée et résultat « incomplet », règle expirée, règles contradictoires, articles bloqués sur donnée invalide ; résultat toujours marqué « estimation ».
+- 14 cas de calcul (`data/fixtures/calculs/cas_reference.json`), résultats attendus calculés indépendamment à partir des textes, communs au serveur et au client ; ils seront remplacés ou complétés par des bulletins de liquidation réels validés.
+- API : `GET /fiscalite/regles`, `/fiscalite/regles/{code}`, `/fiscalite/regimes`, `/fiscalite/codes-additionnels`, `/fiscalite/regimes-fiscaux`, `/tarif/codes/{code}/regles`, `POST /calculations`, `GET /calculations/{id}`, `POST /calculations/{id}/recalcul`.
+- Paquet de données `douane-guinee-pro-donnees-2026.12.3` (schéma 4) : référentiel fiscal hors connexion.
+- Application : écran Calculateur (date de la déclaration, devises et taux de change, articles, régime et code additionnel ; résultat avec la source et le statut de chaque montant ; réserves ; export CSV ; copie), carte sur l'accueil, onglet « Simulations » dans Favoris (base personnelle au schéma 3), rubrique « Taux selon les textes datés » et bouton « Estimer les droits et taxes » sur la fiche marchandise.
+- Client 0.7.0 : 148 tests réussis, compilations Android (4 APK), Web, Windows et iOS réussies (CI Flutter n° 16, `4091101`).
+
+### Corrigé — Phase 3 (21 décembre 2026)
+- Classe drift `Simulation` renommée `SimulationEnregistree` (conflit avec la classe `Simulation` de Flutter).
+- Pastille de statut qui débordait des lignes du résultat sur un écran étroit.
+
 ### Ajouté — Client 0.6.0 et paquet 2026.12.2 (21 décembre 2026)
 - Paquet de données `douane-guinee-pro-donnees-2026.12.2` (schéma 3) : historique des versions des articles 59 et 75 affiché dans l'application.
 - Trois APK Android : arm64-v8a (25,1 Mo), armeabi-v7a (22,9 Mo), universel (65,7 Mo) ; guide du choix dans le README du client.

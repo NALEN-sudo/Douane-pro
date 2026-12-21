@@ -423,3 +423,66 @@ Couverture des lignes : 72,7 % (2 832 sur 3 894). Le test de l'historique des ve
 - Lecteur d'écran (TalkBack, VoiceOver, Narrateur) et temps de démarrage à essayer sur appareil.
 - Signature de publication (Android, iOS, Windows).
 
+## Phase 3 — Notes circulaires datées et calculateur des droits et taxes (21 décembre 2026)
+
+### Demande
+
+« Tu peux continuer sur la phase 3 du cahier des charges : les notes circulaires datées et le calculateur des droits et taxes. »
+
+Décisions du porteur du projet (questions posées avant de commencer) : calculer avec avertissement (chaque taxe montre sa source et son statut « À vérifier », le résultat est une estimation non validée, une taxe sans fondement d'assiette n'est pas calculée et le total est signalé incomplet) ; des bulletins de liquidation SYDONIA réels, noms masqués, seront fournis plus tard comme cas de référence validés ; assiette de la TVA : « je ne sais pas », donc le texte de l'arrêté d'application du TEC (art. 12) est suivi et marqué « À vérifier ».
+
+### Sources exploitées
+
+- Note circulaire N°000001/MB/DGD/SC du 3 janvier 2024 (applicable au 1er janvier 2024), relue sur les images des pages à 300 ppp. Annexe 1 : 43 lignes de 20 % à 35 %. Annexe 2 : 23 lignes de viandes de 35 % à 20 %. Annexe 3 (TAI, liste B) : 11 lignes. Annexe 4 (TCP, liste C) : 74 lignes. Contrôle contre le tarif : les annexes 1, 2 et 4 concordent exactement (codes existants, anciens taux identiques) ; dans l'annexe 3, deux lignes portent le code imprimé 2710.19.39.00 (rattachées à .10 et .90 avec une note) et 2710.12.50.00 n'existe pas dans le tarif (taux conservé, jamais appliqué).
+- Note circulaire N°000016/MB/DGD/SC du 22 avril 2024 : redevance informatique de 50 000 à 100 000 GNF par déclaration, à partir du 1er mai 2024 (page 2). La date de début du montant de 50 000 GNF n'est pas connue.
+- Arrêté A/2020/517 (version .doc convertie) : sigles de l'article 2, 81 régimes (annexe A), 125 codes additionnels (annexe B), 475 régimes fiscaux (annexe C : droit commun 48, liste explicite 325, franchise 61, particulier 40, inconnu 1).
+- La note N°000005/2024 décrit la procédure d'exportation, sans taux : elle relève de la phase 4.
+
+### Réalisé
+
+- Données : `data/extracted/fiscalite/` (`nc_000001_2024.json`, `nc_000016_2024_ri.json`, `arrete_517_2020.json` produit par `scripts/import/parse_arrete_517.py`, `regles.json` : 16 règles).
+- Backend : migration 0004 (7 tables, voir `DATABASE_SCHEMA.md`), commande `import-fiscal` (idempotente, journal d'import et d'audit), moteur `app/fiscal_engine/`, service et API (`/fiscalite/*`, `/tarif/codes/{code}/regles`, `/calculations`), paquet au schéma 4.
+- Moteur (décisions D-020 et D-021) : règles choisies à la date de la déclaration, priorité (note circulaire avant tarif), règles expirées et contradictoires, arithmétique décimale exacte, arrondi au franc inférieur par article (art. 154), valeur en douane simplifiée avec avertissement, TVA sur la valeur en douane augmentée des droits liquidés (art. 12), droits de sortie sur le FOB et par tonne, franchises, régimes particuliers bloqués, accises jamais calculées faute d'assiette.
+- Cas de calcul : 14 cas (`data/fixtures/calculs/cas_reference.json`), résultats attendus calculés indépendamment avec des fractions exactes (`scripts/validation/cas_calcul.py`). **Ils viennent des textes, pas de liquidations réelles** : ils contrôlent que le moteur applique les règles réunies, pas que ces règles sont celles de la douane. Ils couvrent les points du §17.1, sauf la taxe par quantité et les règles contradictoires, que les sources ne contiennent pas : ces deux points sont testés sur des règles de démonstration étiquetées.
+- Paquet `douane-guinee-pro-donnees-2026.12.3` (schéma 4, SHA-256 `b1d5f2c7…2f9f`, 15 208 448 octets) : les 13 tables communes sont identiques à celles du paquet 2026.12.2 ; s'ajoutent les 6 tables du référentiel fiscal.
+- Application 0.7.0 : écran Calculateur (date, devises et taux de change, articles avec régime et code additionnel ; résultat avec statut, totaux, détail de chaque droit, source et interprétation, réserves ; export CSV, copie ; simulation enregistrée, rouverte et recalculée), carte sur l'accueil, onglet « Simulations » dans Favoris (base personnelle au schéma 3), rubrique « Taux selon les textes datés » et bouton « Estimer les droits et taxes » sur la fiche marchandise.
+
+### Résultats réels
+
+| Exécution | Commit | Analyse | Tests | Android | Web | Windows | iOS |
+|---|---|---|---|---|---|---|---|
+| Backend n° 4, Docker n° 4 | `abfc4cb` | — | réussis (en local : 93 tests, couverture 96 %, moteur 93 %) | — | — | — | — |
+| Flutter n° 13 | `abfc4cb` | 6 erreurs | non compilés | échec | échec | échec | échec |
+| Flutter n° 14 | `2450cd6` | aucun problème | 145 réussis, 3 échecs | réussi | réussi | réussi | réussi |
+| Flutter n° 15 | `da403f9` | aucun problème | **148 réussis** | **réussi (4 APK)** | **réussi** | **réussi** | abandonné par GitHub (aucun journal) |
+| Flutter n° 16 | `4091101` (version 0.7.0) | aucun problème | **148 réussis** | **réussi (4 APK)** | **réussi** | **réussi** | **réussi** |
+
+- Les 14 cas de calcul passent à l'identique côté serveur (PostgreSQL) et côté client (paquet hors connexion) : les deux moteurs donnent les mêmes montants, ligne par ligne.
+- Exemple contrôlé à la main : pâtes alimentaires 1902.11.00.00, 12 500 USD FOB, fret 1 830,40, assurance 95,10, 1 USD = 8 650,25 GNF, déclaration du 16 mars 2026 : valeur en douane 124 784 181,375 GNF ; DD 35 % 43 674 463 ; RTL 2 495 683 ; accises exonérées ; PC 623 920 ; CA 311 960 ; TVA 30 940 237 (assiette 171 890 207,375) ; redevance informatique 100 000 ; total 78 146 263 GNF.
+- Couverture des lignes du client : 72,8 % (3 988 sur 5 477). Backend : 96 % (moteur fiscal 93 %, référentiel 98 %).
+- APK : arm64-v8a 25,9 Mo, armeabi-v7a 23,9 Mo, universel 68,4 Mo, x86_64 27,3 Mo ; iOS (sans signature) 37,7 Mo ; Windows `DouaneGuineePro.exe`.
+- Captures de contrôle : `calculateur-resultat.png` et `fiche-1902-11.png` (branche `ci-journal`).
+
+### Erreurs rencontrées et corrections
+
+- Backend : le libellé du taux dépassait 32 caractères (sigles non fiscaux de l'arrêté exclus, taux écrit « 2 % ») ; champ Pydantic `date` en conflit avec le type (`import datetime as dt`) ; identifiant d'utilisateur des calculs en UUID ; l'analyse de l'annexe C prenait « TEC » pour un en-tête et coupait « 0,25% » sur la virgule décimale ; le droit commun cherchait des taxes absentes de la ligne ; avertissements d'interprétation émis pour des lignes exonérées. Tous corrigés avant l'envoi.
+- Flutter n° 13 : la classe drift `Simulation` entrait en conflit avec la classe `Simulation` de Flutter (physique des animations) : renommée `SimulationEnregistree`. Paramètre `skip` des tests d'écran : booléen attendu.
+- Flutter n° 14 : sur un écran étroit, la pastille « À vérifier » débordait de 13 à 48 points dans les lignes du résultat (le montant prenait la largeur) : le montant est passé sur la ligne du libellé. Aucune assertion n'a été retirée.
+- Flutter n° 15 : la tâche iOS a été abandonnée par GitHub avant de démarrer (aucun journal) ; elle a réussi à l'exécution suivante (n° 16).
+- Envoi : le fichier `arrete_517_2020.json` (232 Ko) et le paquet binaire dépassent ce que le connecteur GitHub peut envoyer ; l'ensemble de la phase 3 a été déposé dans la copie locale du porteur du projet, qui l'a envoyé (commit `abfc4cb`). Les corrections suivantes sont passées par le connecteur.
+
+### Anomalies et limites connues
+
+- **Aucune règle n'est validée** : tous les résultats sont des estimations non validées. Les cas de calcul viennent des textes ; ils seront remplacés ou complétés par des bulletins de liquidation SYDONIA réels.
+- Accises : aucune assiette dans les sources réunies ; jamais calculées, résultat incomplet pour les lignes concernées (valeur imprimée sans unité, par exemple « 334 »).
+- TAI et TCP : prévues pour 2024 seulement ; après 2024, « règle expirée » et résultat incomplet pour les lignes listées, tant qu'un texte plus récent n'est pas fourni.
+- Assiette de la RTL, de la PC, de la CA, de la TE et du DUE : valeur en douane retenue par interprétation (l'arrêté A/2020/517 donne le taux sans l'assiette) ; DFU : poids net retenu (« par tonne » sans précision).
+- Valeur en douane simplifiée (FOB + fret + assurance + autres frais) ; règles complètes des articles 30 à 37 à venir. Taux de change saisi à la main (pas de source BCRG en ligne).
+- Exports PDF et Excel du calcul à faire (CSV et copie disponibles).
+- 40 régimes fiscaux « particuliers » (conventions, paiement « adj ») ne sont pas calculés.
+
+### Reste à faire
+
+- Recevoir les bulletins de liquidation réels et en faire des cas de référence validés (§17.1) ; comparer ligne par ligne.
+- Validation experte des 16 règles, puis passage au statut « Validé » (rôle de validation, phase 6).
+- Exports PDF et Excel ; valeur en douane complète ; liste des taux de change.

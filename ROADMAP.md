@@ -37,7 +37,8 @@ Chaque phase se termine par un rapport dans `PROGRESS.md`, une mise à jour de `
 
 - Réalisable sans document : modèle de données tarifaire et fiscal, moteur de calcul en arithmétique décimale, gestion des dépendances, des arrondis, des règles expirées et contradictoires, blocage des calculs incomplets, tests du §17.1 sur des règles de démonstration étiquetées.
 - Fait en phase 1 bis : import du TEC SH 2022 (6 379 lignes, 9 valeurs par ligne, notes de chapitres), API de consultation et de recherche, paquet hors ligne.
-- Reste : relecture et validation experte des taux (dont 23 discordances catégorie/DD), confirmation des sigles AC et Us, intégration des notes circulaires 2023-2024 comme règles datées, CGI en vigueur (manquant), cas de référence validés, moteur de calcul.
+- Fait le 21 décembre 2026 : notes circulaires N°000001/2024 (4 annexes, 151 taux) et N°000016/2024 (redevance informatique) en règles datées ; arrêté A/2020/517 (81 régimes, 125 codes additionnels, 475 régimes fiscaux) ; 16 règles sourcées « À vérifier » ; moteur de calcul identique en Python et en Dart (décisions D-020 et D-021) ; API (`/fiscalite/*`, `/calculations`) ; paquet 2026.12.3 au schéma 4 ; calculateur hors connexion dans l'application (simulations enregistrées, export CSV). La note N°000005/2024 décrit une procédure d'exportation, sans taux : elle relève de la phase 4.
+- Reste : cas de référence validés (bulletins de liquidation SYDONIA réels, annoncés par le propriétaire du projet) ; relecture et validation experte des règles et des taux (dont 23 discordances catégorie/DD) ; assiette des accises et sigles AC et Us ; règles en vigueur après 2024 pour la TAI et la TCP ; CGI en vigueur (manquant) ; valeur en douane complète (art. 30 à 37) ; taux de change BCRG (saisi à la main) ; exports PDF et Excel du calcul.
 
 ## Phase 4 — Modules professionnels
 
