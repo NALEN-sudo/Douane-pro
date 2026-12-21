@@ -939,6 +939,8 @@ class _LigneDroit extends StatelessWidget {
         constraints: const BoxConstraints(minHeight: 48),
         child: Padding(
           padding: const EdgeInsets.symmetric(vertical: 8),
+          // le montant partage la ligne du libellé : la pastille de statut garde
+          // toute la largeur, même sur un petit écran ou avec un grand texte
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -947,7 +949,17 @@ class _LigneDroit extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(ligne.libelle, style: theme.textTheme.bodyMedium),
+                    Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Expanded(child: Text(ligne.libelle, style: theme.textTheme.bodyMedium)),
+                        const SizedBox(width: 12),
+                        Text(
+                          _gnf(ligne.montant),
+                          style: theme.textTheme.titleSmall!.copyWith(fontFeatures: Polices.chiffresTabulaires),
+                        ),
+                      ],
+                    ),
                     Text(
                       detail ?? _detailLigne(ligne),
                       style: theme.textTheme.bodySmall!.copyWith(fontFeatures: Polices.chiffresTabulaires),
@@ -956,11 +968,6 @@ class _LigneDroit extends StatelessWidget {
                     BadgeStatut(statut: ligne.statutRegle, libelle: BadgeStatut.libelleDe(ligne.statutRegle)),
                   ],
                 ),
-              ),
-              const SizedBox(width: 12),
-              Text(
-                _gnf(ligne.montant),
-                style: theme.textTheme.titleSmall!.copyWith(fontFeatures: Polices.chiffresTabulaires),
               ),
             ],
           ),
