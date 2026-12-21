@@ -4,6 +4,22 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
+### Ajouté — Phase 1 bis, sources officielles (21 décembre 2026)
+- 41 documents officiels téléchargés (DGD, Journal officiel) avec registre, empreintes et script reproductible ; texte par page (OCR Tesseract pour environ 230 pages scannées, « À vérifier »).
+- Tarif extérieur commun SH 2022 (version Guinée) : 21 sections, 97 chapitres avec notes, 1 226 positions, 6 379 lignes, 7 droits et taxes par ligne ; sigles des colonnes rattachés à leurs textes.
+- Dictionnaire : 28 définitions de l'article 1er du Code des douanes.
+- Bibliothèque documentaire : 41 fiches, 828 pages recherchables ; publications de l'OMD référencées sans reproduction.
+- Versions « modifiées par la loi de finances 2017 » des articles 59 et 75 ; notes de vérification sur 19 autres articles.
+- API : 6 routes `tarif`, `dictionnaire`, 3 routes `bibliotheque` ; paramètre `version` sur `GET /legal/articles/{id}` ; source de chaque version.
+- Migration 0003 (7 tables, colonnes de texte et de droits).
+- Paquet hors ligne v2 `douane-guinee-pro-donnees-2026.12.1` (textes, tarif, dictionnaire, bibliothèque).
+- 57 tests (couverture 96 %).
+
+### Modifié
+- Paquet hors ligne renommé (`douane-guinee-pro-donnees-…`) : il ne contient plus seulement des textes juridiques.
+- L'article 59 a pour version courante sa version LF 2017 (« À vérifier ») ; la version 2015 reste dans l'historique.
+- Nombre de tables de la phase 1 corrigé : 18 (et non 19).
+
 ### Ajouté — Phase 1, backend (21 décembre 2026)
 - API FastAPI v1 : authentification (Argon2id, JWT, rotation des jetons, limitation des tentatives), rôles et permissions du §14, documents, sommaire, articles, versions à une date, renvois, recherche française insensible aux accents, journal d'audit, OpenAPI.
 - Base PostgreSQL : 19 tables, migrations Alembic 0001 et 0002, configuration de recherche `fr_unaccent`.

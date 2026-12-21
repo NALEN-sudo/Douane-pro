@@ -27,26 +27,26 @@ Dernière mise à jour : phase 1 (backend), 21 décembre 2026.
 | ID | Module | État | Implémentation actuelle | Phase | Test prévu | Blocage |
 |---|---|---|---|---|---|---|
 | M-01 | Tableau de bord | Partiel | Accueil V1 : accès direct, récents | 2 | Test d'interface | — |
-| M-02 | Code des douanes | Partiel | V1 : navigation, numéro, recherche, surlignage, renvois, copie, partage, favoris, notes, hors ligne. API V5 : source, référence, pages, version, statut, date d'effet, renvois entrants et sortants. Manquent : client V5, document original, historique des modifications | 2 | Non-régression V1 et tests documentaires | — |
+| M-02 | Code des douanes | Partiel | V1 : navigation, numéro, recherche, surlignage, renvois, copie, partage, favoris, notes, hors ligne. API V5 : source, référence, pages, version, statut, date d'effet, renvois, historique avec lecture d'une version précise ; versions LF 2017 des art. 59 et 75 ; notes de vérification sur 19 articles. Manque : client V5 | 2 | `test_lf2017_version_of_article_59`, `test_article_traceability` | Loi de finances 2017 |
 | M-03 | Statut particulier par thèmes | Partiel | V1 : texte intégral par chapitres | 2, 4 | Chaque thème renvoie à des articles existants | Relecture humaine |
 | M-04 | Grades et carrières | À faire | — | 4 | Grades = art. 2 ; aucune donnée sans référence | Arrêté de concordance (art. 3) |
-| M-05 | Nomenclature tarifaire | À faire | — | 3 | Zéros initiaux, codes uniques | Bloqué-D |
+| M-05 | Nomenclature tarifaire | Partiel (API) | 21 sections, 97 chapitres avec notes, 1 226 positions, 6 379 lignes ; recherche par code (préfixe) et par désignation ; client à venir | 3 | `test_tariff_extraction_matches_json`, `test_tariff_search_by_code_prefix`, `test_chapters` | Validation experte |
 | M-06 | Encyclopédie des marchandises | À faire | — | 3, 4 | Chaque fiche cite un code et une source | Bloqué-D |
-| M-07 | Tarif extérieur commun | À faire | — | 3 | Taux contre la source | Bloqué-D |
-| M-08 | Fiscalité douanière (référentiel) | À faire | — | 3 | Règle sans fondement jamais appliquée | Bloqué-D |
+| M-07 | Tarif extérieur commun | Partiel (API, « À vérifier ») | 7 droits et taxes par ligne avec valeur imprimée, taux décimal, exonération, note ; sigles sourcés | 3 | `test_tariff_code_detail`, `test_specific_amount_is_not_a_rate`, `test_category_mismatch_is_flagged` | Validation experte des taux |
+| M-08 | Fiscalité douanière (référentiel) | Partiel | Types de taxes avec leurs textes (arrêté d'application du TEC, arrêté 517) ; LFI 2026 en bibliothèque | 3 | `test_tax_types_have_sources` | CGI en vigueur manquant |
 | M-09 | Calculateur douanier | À faire | — | 3 | Cas du §17.1, arithmétique décimale | Bloqué-D (taux) |
 | M-10 | Simulateur automobile | À faire | — | 4 | Cas de référence validés | Bloqué-D |
-| M-11 | Régimes douaniers | À faire | — | 4 | Chaque fiche renvoie au Titre VI du Code | — |
+| M-11 | Régimes douaniers | Partiel (sources) | Arrêté 517/2020 (codification des régimes), textes AT, entrepôts : texte intégral recherchable | 4 | `test_library_search` | Fiches à rédiger et valider |
 | M-12 | Origine et valeur en douane | À faire | — | 4 | Renvois aux art. 30 et suivants | Partiellement Bloqué-D |
 | M-13 | Procédures douanières | À faire | — | 4 | Étapes sourcées | Bloqué-D (textes d'application) |
 | M-14 | SYDONIA World (guide pédagogique) | À faire | — | 4 | Aucune donnée réelle confidentielle | Bloqué-D |
 | M-15 | GUCEG | À faire | — | 4 | Liens vérifiés | Bloqué-D |
-| M-16 | Contentieux | À faire | — | 4 | Sanctions = texte du Titre XI | — |
+| M-16 | Contentieux | Partiel (sources) | Transaction, barème transactionnel, saisies, répartition, commission de recours : texte OCR recherchable | 4 | `test_library_page_and_reserved_rights` | Relecture de l'OCR |
 | M-17 | Marchandises prohibées et réglementées | À faire | — | 4 | Distinction interdiction, restriction, autorisation | Partiellement Bloqué-D |
-| M-18 | Exonérations | À faire | — | 4 | Fondement juridique obligatoire | Bloqué-D |
+| M-18 | Exonérations | Partiel (sources) | Exonérations exceptionnelles, formulaires, décrets intrants et ONG : texte recherchable | 4 | Recherche bibliothèque | Fiches à rédiger et valider |
 | M-19 | Documents administratifs (modèles) | À faire | — | 4 | Export PDF et Word, mention « non officiel » | — |
 | M-20 | Formation | À faire | — | 5 | Chaque question liée à un article | — |
-| M-21 | Dictionnaire douanier | À faire | — | 4 | 28 définitions de l'art. 1er | — |
+| M-21 | Dictionnaire douanier | Partiel (API) | 28 définitions de l'article 1er du Code, référence « article 1, n° » ; glossaire OMD exclu (droits réservés) | 4 | `test_glossary` | Client |
 | M-22 | Annuaire | À faire | — | 4 | Aucune coordonnée inventée | Bloqué-D |
 | M-23 | Assistant IA (RAG) | À faire | — | 5 | Citations obligatoires, refus d'inventer un taux, résistance aux injections | Choix du fournisseur et clés |
 | M-24 | Veille réglementaire | À faire | — | 6 | Rien publié sans validation | — |
@@ -58,15 +58,15 @@ Dernière mise à jour : phase 1 (backend), 21 décembre 2026.
 | ID | Exigence | § | État | Phase | Test prévu | Blocage |
 |---|---|---|---|---|---|---|
 | T-01 | Client Flutter, Riverpod, GoRouter, Drift, SQLite, FTS5 | 6.1 | Bloqué-P | 1 | Compilation sur 4 plateformes | Décision technologique et accès réseau |
-| T-02 | Backend FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic | 6.2 | Fait (périmètre phase 1) | `backend/` : API v1, 19 tables, 2 migrations, OpenAPI | 1 | 37 tests, couverture 96 % | — |
+| T-02 | Backend FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic | 6.2 | Fait (périmètre phases 1 et 1 bis) | `backend/` : API v1, 25 tables, 3 migrations, OpenAPI | 1 | 57 tests, couverture 96 % | — |
 | T-03 | Docker, Compose, Nginx, HTTPS, CI/CD, sauvegardes, supervision | 6.3 | Partiel | Dockerfile, `docker-compose.yml`, Nginx (HTTPS), sauvegardes chiffrées testées, CI GitHub écrite | 1, 8 | `test_backup_and_restore` ; CI Docker à exécuter | Docker indisponible ici ; dépôt GitHub |
 | T-04 | Architecture en couches (logique fiscale indépendante de l'interface) | 6.4 | À faire | 1 | Tests du moteur sans interface | — |
 | T-05 | Charte graphique du §7.1 | 7.1 | Partiel | 1 | Contraste AA | V1 utilise d'autres verts |
 | T-06 | Exigences ergonomiques | 7.2 | Partiel | 1, 2 | Clavier, petits écrans, chargement | — |
 | T-07 | 24 écrans principaux | 7.3 | Partiel (7 sur 24 en V1 : tableau de bord, recherche, bibliothèque, consultation, favoris, historique, paramètres) | 1 à 6 | Test d'interface par écran | — |
-| T-08 | Base relationnelle du §9 (60 tables) | 9 | Partiel (15 tables du §9 et 4 tables ajoutées) | Voir `DATABASE_SCHEMA.md` | 1 à 6 | `test_models_match_migrations`, `test_downgrade_then_upgrade_on_fresh_database` | — |
-| T-09 | API REST versionnée du §11 | 11 | Partiel (7 points d'entrée du §11 sur 26, plus 5 complémentaires) | Du §11 : auth/register, auth/login, auth/refresh, legal/documents, legal/articles, legal/articles/{id}, search. Ajoutés : auth/logout, auth/me, legal/documents/{code}/structure, health, admin/audit-logs | 1 à 6 | Tests API | — |
-| T-10 | Hors connexion : SQLite local, paquets versionnés, synchronisation différentielle, reprise, intégrité | 12 | Partiel | Paquet SQLite FTS5 versionné avec manifeste et empreinte ; reprise par requêtes Range (Nginx) ; client à venir | 1, 2, 6 | `test_build_pack` | Client Flutter |
+| T-08 | Base relationnelle du §9 (60 tables) | 9 | Partiel (21 tables du §9 et 4 tables ajoutées) | Voir `DATABASE_SCHEMA.md` | 1 à 6 | `test_models_match_migrations`, `test_downgrade_then_upgrade_on_fresh_database` | — |
+| T-09 | API REST versionnée du §11 | 11 | Partiel (7 points d'entrée du §11 sur 26, plus 15 complémentaires dont 6 pour le tarif, 1 pour le dictionnaire, 3 pour la bibliothèque) | Du §11 : auth/register, auth/login, auth/refresh, legal/documents, legal/articles, legal/articles/{id}, search. Ajoutés : auth/logout, auth/me, legal/documents/{code}/structure, health, admin/audit-logs | 1 à 6 | Tests API | — |
+| T-10 | Hors connexion : SQLite local, paquets versionnés, synchronisation différentielle, reprise, intégrité | 12 | Partiel | Paquet SQLite FTS5 v2 (textes, tarif, dictionnaire, bibliothèque) avec manifeste et empreinte ; reprise par requêtes Range (Nginx) ; client à venir | 1, 2, 6 | `test_build_pack` | Client Flutter |
 | T-11 | Sécurité OWASP ASVS et MASVS, Argon2id, MFA administrateurs | 13 | Partiel | Voir `SECURITY.md` §1 ; MFA en phase 6 | 1, 6, 7 | Tests de sécurité | — |
 | T-12 | Rôles et autorisations | 14 | Partiel | 8 rôles, 11 permissions, contrôles serveur ; écrans d'administration en phase 6 | 1, 6 | `test_role_matrix_matches_specification`, `test_rbac_audit_logs` | — |
 | T-13 | Performances (démarrage < 3 s, recherche < 500 ms, calcul < 1 s) | 15 | Non mesuré | 7 | Mesures sur appareil de référence | Appareils de test |

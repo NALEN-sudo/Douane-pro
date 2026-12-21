@@ -22,7 +22,7 @@ Statuts des données (§10 du cahier des charges) : Brouillon, Importé, À vér
 | Contrôle | Concordance mot à mot avec le PDF : 45 548 mots, 0 écart (`scripts/validation/controle_donnees_juridiques.py`). |
 | Statut des données | **Importé**. Passera à « Validé » après relecture par un expert réglementaire. |
 | Interprétations faites à l'import | « Article 347 1 : » lu comme « Article 347 : 1. » ; « Article 434 ; » lu comme « Article 434 : » ; « SOUS-CHAPITRE 2. ENTREPÔTS INDUSTRIELS » traité comme un intitulé de même niveau qu'une section. |
-| Lacunes | Pages d'origine non conservées dans les données actuelles (correction en phase 2). |
+| Lacunes | Aucune pour les pages : pages PDF et imprimées conservées par article depuis la phase 1. |
 
 ### 1.2 Statut particulier du personnel de l'Administration des Douanes
 
@@ -59,23 +59,46 @@ Statuts des données (§10 du cahier des charges) : Brouillon, Importé, À vér
 | Liste des structures douanières (adresses, coordonnées publiques) | 22 | Excel ou CSV |
 | Taux de change de référence et leur source | 09 | Source officielle à désigner |
 
-## 2 bis. Sources officielles repérées en ligne (21 décembre 2026)
+## 2 bis. Sources officielles téléchargées (21 décembre 2026)
 
-Recherche faite sur le site de la Direction générale des Douanes (dgd.gov.gn) et sur celui du Journal officiel (journal-officiel.sgg.gov.gn). Catalogue complet : `documents/sources/sources_officielles.json` (41 documents, environ 101 Mo, plus 2 fichiers du Journal officiel). Téléchargement : `scripts/import/telecharger_sources.py`, en attente de l'ouverture de ces deux domaines dans les réglages réseau de l'environnement.
+Téléchargées depuis le site de la Direction générale des Douanes (dgd.gov.gn) et celui du Journal officiel (journal-officiel.sgg.gov.gn), après autorisation de ces deux domaines par le porteur du projet.
 
-| Document attendu | Source repérée | État |
+- Catalogue : `documents/sources/sources_officielles.json` (41 documents, catégorie, modules, priorité).
+- Registre : `documents/sources/registre.json` (URL, date de téléchargement, taille, SHA-256, en-têtes). Les 41 tailles correspondent exactement aux tailles annoncées par les serveurs.
+- Empreintes : `documents/official/SHA256SUMS`. Fichiers rangés par catégorie dans `documents/official/<catégorie>/`.
+- Téléchargement reproductible : `python3 -I scripts/import/telecharger_sources.py` (reprise, contrôle de taille, déjà-présents ignorés).
+- Texte par page : `python3 -I scripts/import/extraire_texte_sources.py` → `data/raw/texte/<id>/page-NNN.txt` et `meta.json`. Couche texte native quand elle existe ; sinon Tesseract `fra` à 300 dpi (environ 230 pages, confiance moyenne par page enregistrée). **Tout texte issu de l'OCR est « À vérifier ».**
+- Fiches de bibliothèque : `scripts/import/preparer_bibliotheque.py` → `data/extracted/bibliotheque.json`. Les dates ne sont renseignées que lorsque l'intitulé officiel les donne.
+
+### Droits de reproduction
+
+| Nature | Documents | Traitement |
 |---|---|---|
-| TEC CEDEAO et nomenclature SH | TEC version SH 2022, version Guinée (DGD, 9,5 Mo) | Repéré |
-| Note circulaire N°000001 du 3 janvier 2024 | DGD, rubrique « Actes du DG » (1,8 Mo) | Repéré |
-| Lois de finances | LFI 2026 (Loi L/2026/010/CNT, JO spécial n°04-2026) ; LFI 2010 à 2020 (DGD) | Repéré ; LFR 2026 non encore publiée en ligne |
-| Code général des impôts | Seul un « projet de CGI » est publié (mbudget.gov.gn) | **Non retenu** : un projet n'est pas un texte en vigueur |
-| Textes d'exonération | Exonérations exceptionnelles, formulaires d'actes, décrets intrants (D/97/205) et ONG (DGD) | Repéré |
-| Décrets, arrêtés, circulaires | Arrêté 517/2020 (régimes), arrêté d'application du TEC, notes circulaires 2023-2024, interdictions, contentieux (DGD) | Repéré |
-| Code des douanes consolidé | Version modifiée par la loi de finances 2017 (JO) | Repéré : servira de version 2 des articles modifiés |
-| SYDONIA World | « Dédouanement dans les bureaux informatisés » (DGD) | Repéré, partiel |
-| GUCEG | Guides DDI/DDE, e-voyage, manifestes (guceg.gov.gn) | Référencés par lien seulement : « reproduction interdite sans accord préalable » |
-| Annuaire | « Attributions et organisation de la DGD » (DGD) | Repéré : structures, sans coordonnées |
-| Arrêté de concordance des grades (art. 3 du Statut) | — | Non trouvé |
+| Textes officiels (lois, décrets, arrêtés, notes circulaires, tarif, codes) | 35 | Texte intégral dans la bibliothèque et le paquet hors ligne |
+| Accords de l'OMC (règles d'origine, évaluation en douane) | 2 | Texte intégral ; conditions de reproduction à vérifier |
+| Publications de l'Organisation mondiale des douanes : glossaire, manuel sur le transit, mainlevée, contrôle a posteriori | 4 | Mention « tous droits de reproduction réservés » : **fiche et lien seulement**. Fichiers et textes exclus du dépôt (`.gitignore`) et du paquet ; retéléchargeables par le script |
+| Guides du GUCEG | — | « Reproduction interdite sans accord préalable » : non téléchargés, lien seulement |
+
+### Données extraites
+
+| Source | Extraction | Résultat | Contrôles | Statut |
+|---|---|---|---|---|
+| TEC CEDEAO, version SH 2022 (Guinée), DGD, 414 p., SHA-256 `305caa525d340046dd206c34525798f8800bb04f1daa9fe764cd4eb8eba659c9` | `scripts/import/parse_tec.py` : reconstitution des rangées du tableau à partir de la position des mots | `data/extracted/tec_sh2022.json` : 21 sections, 97 chapitres avec leurs notes, 1 226 positions, 6 379 lignes tarifaires, 9 valeurs par ligne (Cat., Us, DD, RTL, AC, TVA, PC, CA, DFE) | 0 doublon ; codes en ordre croissant ; 6 375 libellés sur 6 379 dont chaque mot figure sur la page source ; 0 ligne ou position sans libellé ; catégorie et DD cohérents avec l'arrêté d'application (art. 8) pour 6 356 lignes — **23 discordances signalées**, valeurs gardées telles qu'imprimées ; 10 rangées avec valeurs mais sans code (dont « Essence d'auto ordinaire ») signalées et non importées. Rapport : `data/exports/rapport_tec_sh2022.md` | À vérifier |
+| Sigles des colonnes du TEC | Lecture de l'arrêté d'application du TEC (art. 6 à 9) et des abréviations de l'arrêté 517/2020 | DD, RTL, TVA, PC, CA, DFE définis par les textes ; AC = Accises déduit de l'ordre de l'article 9 ; « Us » et le renvoi « ** » non définis | — | À vérifier (AC, Us) |
+| Article 1er du Code des douanes | `scripts/import/preparer_bibliotheque.py` | `data/extracted/glossaire_code_douanes.json` : 28 définitions avec leur numéro | Texte déjà contrôlé mot à mot (phase 0) | Importé |
+| Code « modifié par la loi de finances 2017 » (consolidation droit-afrique.com publiée sur le site du Journal officiel, 117 p.) | `scripts/validation/comparer_code_consolide.py` : comparaison mot à mot, article par article | Articles 59 et 75 portant la mention « (L.F.2017) » → nouvelles versions ; 18 autres articles différents de plus de 3 mots sans mention → note de vérification ; article 330 absent de la consolidation → note | Rapport : `data/exports/rapport_comparaison_code_2017.md` | À vérifier |
+| Loi de finances initiale 2026 (Loi L/2026/010/CNT du 31 mars 2026, JO spécial n° 04-2026), 28 p. OCR | Texte par page | Bibliothèque | Constat : ses dispositions fiscales (art. 11 à 15) modifient le CGI ; l'article 16 crée une prime de rendement de la DGD ; **aucune modification des taux du tarif douanier** n'y figure | À vérifier |
+
+### Toujours manquant
+
+| Document | Situation |
+|---|---|
+| Code général des impôts en vigueur | Seul un « projet de CGI » est publié (mbudget.gov.gn) : non retenu |
+| Loi de finances rectificative 2026 | Non trouvée en ligne |
+| Loi de finances 2017 elle-même | Non trouvée ; ses effets ne sont connus que par la consolidation |
+| Arrêté de concordance des grades (art. 3 du Statut) | Non trouvé |
+| Guides SYDONIA World | Seul « Dédouanement dans les bureaux informatisés » est disponible |
+| Annuaire (coordonnées des bureaux) | « Attributions et organisation de la DGD » donne les structures, sans coordonnées |
 
 ## 3. Règles d'utilisation
 

@@ -168,3 +168,90 @@ D-001 à D-012 dans `ARCHITECTURE.md`. Notamment : tables ajoutées au §9 (`rol
 1. Connexion du dépôt GitHub, premier envoi, exécution des workflows backend et Docker.
 2. Client Flutter : squelette, design system (charte du §7.1), base Drift alimentée par le paquet, écrans bibliothèque, article, recherche, favoris, notes ; workflow de compilation Android, iOS, Windows et Web.
 3. Import des documents fournis (phase 3).
+
+## Phase 1 bis — Intégration des sources officielles (21 décembre 2026)
+
+### Demande
+
+« Il faut chercher ces fichiers sur le net et tu les intègres. » Le porteur du projet a autorisé le téléchargement depuis dgd.gov.gn et journal-officiel.sgg.gov.gn.
+
+### Objectifs
+
+Télécharger les documents manquants depuis les sources officielles, les tracer (empreintes, registre), en extraire les données sans rien inventer, les intégrer au backend et au paquet hors ligne avec leur statut.
+
+### Fichiers créés
+
+- `documents/sources/sources_officielles.json`, `documents/sources/registre.json`, `documents/official/<catégorie>/…` (37 fichiers versionnés), `documents/official/SHA256SUMS`.
+- `scripts/import/telecharger_sources.py`, `scripts/import/extraire_texte_sources.py`, `scripts/import/parse_tec.py`, `scripts/import/preparer_bibliotheque.py`, `scripts/validation/comparer_code_consolide.py`.
+- `data/raw/texte/<id>/` (texte par page et `meta.json`), `data/raw/inventaire_sources.json`.
+- `data/extracted/tec_sh2022.json`, `bibliotheque.json`, `glossaire_code_douanes.json`, `code_douanes_consolide_2017.json`.
+- `data/exports/rapport_tec_sh2022.md`, `data/exports/rapport_comparaison_code_2017.md`, `data/exports/packs/douane-guinee-pro-donnees-2026.12.1.sqlite` et son manifeste.
+- `backend/app/models/tariff.py`, `backend/app/schemas/reference.py`, `backend/app/services/reference_import.py`, `backend/app/services/reference_service.py`, `backend/migrations/versions/0003_tarif_bibliotheque_glossaire.py`, `backend/tests/test_reference.py`.
+
+### Fichiers modifiés
+
+`backend/app/models/legal.py` (texte des pages, droits, catégorie, source des versions), `legal_service.py` (version précise, source de la version, textes seuls dans la liste des documents), `routes.py` (10 routes), `cli.py` (`import-references`, `import-all`), `datapack_service.py` (paquet v2), `tests/conftest.py`, `tests/test_legal.py`, `tests/test_datapack_cli.py`, `.gitignore`, `DATA_SOURCES.md`, `ARCHITECTURE.md` (D-013 à D-015), `DATABASE_SCHEMA.md`, `ROADMAP.md`, `docs/TRACEABILITY.md`, `CHANGELOG.md`, `CLAUDE.md`.
+
+### Fonctionnalités réalisées
+
+- Tarif : consultation par chapitre (notes de section et de chapitre), fiche de ligne (libellé, intitulés parents, unité, catégorie, 7 droits et taxes avec valeur imprimée, taux décimal, exonération, note, page source), recherche par code (préfixe, points facultatifs) et par désignation (insensible aux accents).
+- Dictionnaire : 28 définitions de l'article 1er du Code, avec leur référence (« article 1, 26° »).
+- Bibliothèque : 41 fiches (nature, référence, date si connue, droits, lien, empreinte, statut, part d'OCR) ; lecture page par page ; recherche plein texte avec extraits surlignés ; publications de l'OMD en lien seulement (403 sur leurs pages).
+- Code : versions LF 2017 des articles 59 et 75 (« À vérifier », fichier source et page propres, date d'effet inconnue laissée vide) ; notes de vérification sur 18 articles divergents et sur l'article 330 absent de la consolidation ; lecture de toute version de l'historique.
+
+### Commandes exécutées
+
+| Commande | Résultat |
+|---|---|
+| `scripts/import/telecharger_sources.py` | 41/41 téléchargés ; tailles identiques à celles annoncées par les serveurs |
+| `scripts/import/extraire_texte_sources.py --jobs 2` | Texte de toutes les pages ; environ 230 pages en OCR |
+| `scripts/import/parse_tec.py` | 6 379 lignes, 0 sans libellé, 0 position sans intitulé, 10 anomalies documentées |
+| `scripts/validation/comparer_code_consolide.py` | 2 articles marqués LF 2017, 18 divergents, 1 absent |
+| Migration 0003 générée par `alembic revision --autogenerate` sur base temporaire, contraintes de contrôle ajoutées à la main | Réussi |
+| `python -m pytest --cov=app` | **57 réussis, 0 échec, couverture 96 %** |
+| `python -m app.cli migrate`, `import-all`, `build-pack data/exports/packs 2026.12.1` sur base neuve | Réussi ; paquet de 14,9 Mo, SHA-256 `0a81ee7d…` |
+| `uvicorn app.main:create_app --factory` puis appels HTTP réels | `health` 200 ; `tarif/codes/8703.23.11.00` 200 ; code inexistant 404 ; recherche « riz décortiqué » trouve 1006.20.00.00 ; dictionnaire « zone frontalière » 2 termes ; bibliothèque « admission temporaire » trouve l'arrêté 517 |
+
+### Tests réussis
+
+57 tests : authentification et rôles (10), bibliothèque juridique (17), migrations et sécurité (7), paquet hors ligne et commandes (2), sauvegarde (1), tarif, dictionnaire, bibliothèque et versions (20).
+
+### Tests modifiés (aucune assertion retirée)
+
+- `test_text_in_database_matches_extracted_data` : la requête est limitée aux versions tirées du PDF de 2015, ce que le test contrôle ; une assertion est ajoutée sur les deux versions LF 2017.
+- `test_article_traceability` : la version 2015 de l'article 59 n'est plus la version courante ; le test la demande dans l'historique (`?version=`) et garde toutes ses assertions.
+- `test_build_pack` : l'article 59 du paquet porte désormais sa version LF 2017 ; l'attente est mise à jour, une assertion vérifie qu'un article non modifié (article 1er) garde ses pages d'origine, et des assertions couvrent le tarif, le dictionnaire et la bibliothèque.
+- `test_cli` : nom de paquet `douane-guinee-pro-donnees-…` ; ajout de `import-references`.
+
+### Erreurs rencontrées et corrections
+
+- Extraction du TEC : valeurs d'une même rangée réparties sur deux hauteurs, mots de libellé débordant dans les colonnes de droits, code placé en haut, au milieu ou en bas de sa cellule, rangées coupées entre deux pages, numéro de position centré dans son intitulé. Corrigé par une lecture par cellules (seuils mesurés : interligne 7,8 à 8 points, rangées espacées d'au moins 9,3 points, libellé terminé avant x = 314). 258 intitulés de position étaient vides ou coupés lors d'un premier essai réel de l'API ; ramenés à 0.
+- Le premier commit des sources contenait les publications de l'OMD ; il a été amendé avant tout envoi pour les retirer.
+
+### Anomalies
+
+- TEC : 23 lignes où la catégorie et le DD ne concordent pas avec l'arrêté d'application (art. 8), signalées sur la valeur DD ; « Essence d'auto ordinaire » a des valeurs mais pas de code dans le document ; 4 libellés ont un mot introuvable tel quel sur la page (césure).
+- Sigles : AC (Accises) déduit de l'ordre de l'article 9 ; « Us » et le renvoi « ** » non définis.
+- La consolidation « LF 2017 » est l'œuvre de droit-afrique.com, hébergée sur le site du Journal officiel : ce n'est pas la loi de finances elle-même.
+- Textes OCR (confiance moyenne 65 à 92 % selon les documents) non relus.
+- Docker et GitHub Actions toujours non exécutés ici.
+
+### Données manquantes
+
+CGI en vigueur, LFR 2026, loi de finances 2017, arrêté de concordance des grades, guides SYDONIA complets, coordonnées des bureaux (voir `DATA_SOURCES.md`).
+
+### Risques
+
+- Les taux du TEC sont « À vérifier » : aucun calcul de droits ne doit s'appuyer dessus avant validation experte.
+- Le dépôt pèse désormais environ 120 Mo (PDF officiels) ; à surveiller si d'autres sources s'ajoutent (Git LFS envisageable).
+
+### Décisions techniques
+
+D-013 (bibliothèque et droits), D-014 (tarif : valeur imprimée, taux seulement si la source l'exprime), D-015 (versions issues d'une consolidation) dans `ARCHITECTURE.md`.
+
+### Prochaines étapes
+
+1. Relier le compte GitHub (le lien n'était toujours pas actif) ; premier envoi et exécution des workflows.
+2. Client Flutter : écrans tarif, dictionnaire et bibliothèque en plus de ceux de la phase 2.
+3. Relecture experte : taux du TEC, sigles AC et Us, textes OCR prioritaires (circulaire 000001/2024, arrêté 517, barème transactionnel).
+4. Phase 3 : notes circulaires comme règles datées, moteur de calcul sur valeurs validées.

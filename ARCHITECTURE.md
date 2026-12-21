@@ -92,3 +92,15 @@ Adaptateur indépendant du fournisseur (Claude, OpenAI, Gemini, Ollama), **désa
 ### D-012 — Montants
 
 `decimal.Decimal` côté serveur, type décimal équivalent côté client ; arrondis explicites et documentés par règle. Aucun flottant binaire pour un montant.
+
+### D-013 — Bibliothèque documentaire et droits de reproduction
+
+Chaque source téléchargée devient une fiche de `legal_documents` (catégorie `bibliotheque`) avec son fichier (`source_files`, empreinte) et, si sa reproduction est permise, le texte de chaque page (`source_pages.text`, index plein texte `fr_unaccent`). La colonne `rights` distingue `texte_officiel`, `texte_juridique_international` et `reference_seulement`. Une publication sous droits réservés (OMD) n'a ni texte en base, ni texte dans le paquet, ni fichier dans le dépôt : seulement sa fiche et son lien. L'API refuse la lecture d'une telle page (403 `reproduction_reserved`). Les fiches de bibliothèque ne se mêlent pas aux textes structurés (`category = 'texte'`).
+
+### D-014 — Tarif
+
+Tables `tariff_versions`, `hs_sections`, `hs_chapters`, `hs_codes` (positions et lignes, code en texte), `tax_types`, `national_tariffs`. Chaque valeur garde le texte imprimé (`printed_value`). Le taux numérique (`rate_percent`, numeric) n'est rempli que si la source l'exprime en pourcentage (« 2% ») ou si un texte le définit comme tel (colonne DD : arrêté d'application du TEC, art. 8). Une valeur sans unité (accise « 334 ») reste en texte, avec une note. « ex » devient `exempt = true`. Le moteur de calcul (phase 3) ne s'appuiera que sur des valeurs « Validé ».
+
+### D-015 — Versions issues d'une consolidation
+
+Une nouvelle version n'est créée que lorsque la source signale explicitement la modification (mention « (L.F.2017) »). Elle porte son propre fichier source et sa page ; sa date d'effet reste vide si la source ne la donne pas ; elle devient la version courante avec le statut « À vérifier ». Les autres divergences entre éditions donnent une note de vérification sur la version existante, sans choisir entre les textes. L'historique reste consultable (`GET /legal/articles/{id}?version=`).

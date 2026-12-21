@@ -7,9 +7,9 @@ Chaque phase se termine par un rapport dans `PROGRESS.md`, une mise à jour de `
 | Phase | Contenu | Prérequis | État |
 |---|---|---|---|
 | 0 | Audit | — | **Terminée** |
-| 1 | Fondations : dépôt, backend, base, design system, client, CI | Dépôt GitHub connecté (client Flutter) | **En cours** : backend terminé et testé ; client en attente du dépôt |
+| 1 | Fondations : dépôt, backend, base, design system, client, CI | Dépôt GitHub connecté (client Flutter) | **En cours** : backend terminé et testé ; sources officielles intégrées (1 bis) ; client en attente du dépôt |
 | 2 | Bibliothèque juridique (Code, Statut) avec traçabilité complète | Phase 1 | Données disponibles |
-| 3 | Nomenclature, tarifs, référentiel fiscal, moteur de calcul | Phase 1 ; TEC, SH, circulaire 2024, lois de finances | Moteur réalisable, données bloquées |
+| 3 | Nomenclature, tarifs, référentiel fiscal, moteur de calcul | Phase 1 ; validation experte du TEC | TEC importé (« À vérifier ») et consultable ; moteur à faire |
 | 4 | Modules professionnels | Phase 2 ; textes d'application | Partiellement réalisable (voir ci-dessous) |
 | 5 | Formation et assistant IA | Phase 2 ; choix du fournisseur IA | — |
 | 6 | Administration, validation, publication, synchronisation | Phases 1 et 2 | — |
@@ -36,7 +36,8 @@ Chaque phase se termine par un rapport dans `PROGRESS.md`, une mise à jour de `
 ## Phase 3 — Nomenclature et fiscalité
 
 - Réalisable sans document : modèle de données tarifaire et fiscal, moteur de calcul en arithmétique décimale, gestion des dépendances, des arrondis, des règles expirées et contradictoires, blocage des calculs incomplets, tests du §17.1 sur des règles de démonstration étiquetées.
-- Bloqué jusqu'à réception des documents : import du TEC, de la nomenclature, de la circulaire de 2024, des lois de finances et du CGI ; cas de référence validés.
+- Fait en phase 1 bis : import du TEC SH 2022 (6 379 lignes, 9 valeurs par ligne, notes de chapitres), API de consultation et de recherche, paquet hors ligne.
+- Reste : relecture et validation experte des taux (dont 23 discordances catégorie/DD), confirmation des sigles AC et Us, intégration des notes circulaires 2023-2024 comme règles datées, CGI en vigueur (manquant), cas de référence validés, moteur de calcul.
 
 ## Phase 4 — Modules professionnels
 
