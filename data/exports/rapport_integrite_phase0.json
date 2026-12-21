@@ -34,10 +34,12 @@
     "ratio_concordance": 1.0,
     "metadonnees_par_article": [
       "id",
+      "imp",
       "k",
       "lab",
       "n",
-      "p"
+      "p",
+      "pdf"
     ]
   },
   "statut": {
@@ -48,12 +50,6 @@
     "methode": "OCR Tesseract (fra) + relecture visuelle page par page par l'assistant ; relecture humaine non faite"
   },
   "anomalies": [
-    [
-      "Code",
-      "Majeure",
-      "Les références aux pages originales ne sont pas conservées dans les données extraites (exigence §4.1 et §10).",
-      "Phase 2 : réextraire avec le numéro de page PDF et le numéro de page imprimé."
-    ],
     [
       "Code et Statut",
       "Majeure",

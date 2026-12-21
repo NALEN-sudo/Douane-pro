@@ -1,0 +1,33 @@
+# Construit l'image de l'API et démarre la pile Docker Compose (sans Nginx) pour un test de fumée.
+name: Docker
+
+on:
+  push:
+    paths: ["backend/**", "infrastructure/**", "docker-compose.yml", ".github/workflows/docker.yml"]
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Secrets de test (jetables)
+        run: |
+          echo "POSTGRES_PASSWORD=$(openssl rand -hex 16)" >> .env
+          echo "DGP_JWT_SECRET=$(openssl rand -hex 32)" >> .env
+      - name: Démarrer base et API
+        run: docker compose up -d --build db api
+      - name: Attendre l'API
+        run: |
+          for i in $(seq 1 60); do
+            docker compose exec -T api python -c "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health')" && exit 0
+            sleep 2
+          done
+          docker compose logs api; exit 1
+      - name: Importer les textes et interroger l'API
+        run: |
+          docker compose exec -T api python -m app.cli import-legal /srv
+          docker compose exec -T api python -c "import json,urllib.request;d=json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/v1/legal/documents'));assert sum(x['article_count'] for x in d)==530, d;print('OK',[x['code'] for x in d])"
+      - name: Arrêter
+        if: always()
+        run: docker compose down -v

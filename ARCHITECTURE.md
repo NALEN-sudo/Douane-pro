@@ -1,0 +1,94 @@
+# Architecture
+
+## 1. Vue d'ensemble
+
+```
+            ┌──────────────────────────────────────────────┐
+            │ Client Flutter (Android, iOS, Windows, Web)  │
+            │  Presentation : écrans Material 3, GoRouter  │
+            │  Application  : contrôleurs Riverpod         │
+            │  Domain       : entités, règles, moteur      │
+            │  Data         : Drift / SQLite + FTS5 local  │
+            └───────────────┬──────────────────────────────┘
+       paquets de données   │  API REST /api/v1 (HTTPS)
+       versionnés (SQLite)  │
+            ┌───────────────┴──────────────────────────────┐
+            │ Backend FastAPI                              │
+            │  api/          routeurs, validation Pydantic │
+            │  services/     cas d'usage                   │
+            │  repositories/ accès aux données             │
+            │  models/       tables SQLAlchemy             │
+            │  security/     mots de passe, jetons, RBAC   │
+            │  fiscal_engine/ moteur pur, sans dépendance  │
+            │  ai/           connecteurs IA, RAG           │
+            └───────────────┬──────────────────────────────┘
+                            │
+                     PostgreSQL 16 (+ Redis en production)
+```
+
+La logique métier (moteur fiscal, règles de carrière, versions juridiques) ne dépend ni de l'interface ni du framework web : elle s'exécute et se teste seule.
+
+## 2. Décisions
+
+Chaque décision est numérotée ; une décision remplacée reste dans ce fichier avec la mention « remplacée par ».
+
+### D-001 — Client Flutter (20 décembre 2026)
+
+Flutter et Dart, Material 3, Riverpod, GoRouter, Drift sur SQLite. Choix du cahier des charges (§6.1), confirmé par le porteur du projet.
+- Android, iOS, Windows : `sqlite3_flutter_libs` (SQLite natif avec FTS5).
+- Web : Drift en WebAssembly (`sqlite3.wasm`), stockage OPFS ou IndexedDB. La présence de FTS5 dans la build WebAssembly sera vérifiée en CI ; à défaut, la recherche Web passera par un index de repli documenté.
+- La V1 HTML/JavaScript reste gelée dans `legacy/` ; chacune de ses fonctions doit être reprise avec un test.
+
+### D-002 — Compilation sur GitHub Actions (20 décembre 2026)
+
+L'environnement de réalisation ne peut pas télécharger le SDK Flutter ni les outils Android, et n'a pas de macOS. Les compilations passent par GitHub Actions : Ubuntu (tests, Android APK et AAB, Web), Windows (application Windows), macOS (iOS non signé). Les résultats de CI font foi : aucune compilation n'est déclarée réussie sans exécution.
+
+### D-003 — Backend FastAPI, PostgreSQL, SQLAlchemy 2, Alembic
+
+Pilote psycopg 3. Sessions synchrones (charge modeste, code plus simple à auditer). Toute modification de schéma passe par une migration Alembic ; aucune création de tables par le code applicatif.
+
+### D-004 — Versions juridiques
+
+- `legal_articles` porte l'identité stable d'un article (document, numéro, position dans la structure).
+- `legal_versions` porte chaque version du texte, avec dates d'effet, statut, pages d'origine et validation.
+- Une nouvelle rédaction ajoute une version et clôt la précédente : rien n'est supprimé (§10).
+- « À une date » : version dont `valid_from` ≤ date < `valid_to` ; une date d'effet inconnue reste vide, elle n'est jamais devinée.
+- La structure (titres, chapitres, sections…) est dans `legal_nodes`, table ajoutée au schéma du §9 car le cahier n'en prévoit pas.
+
+### D-005 — Consultation pendant la constitution des données
+
+Tant qu'aucun expert n'a validé les textes, ils restent consultables avec leur statut affiché (« Importé » pour le Code, « À vérifier » pour le Statut). Ils ne sont jamais présentés comme validés. Les statuts « Brouillon » et « Archivé » ne sont pas servis par l'API publique.
+
+### D-006 — Recherche
+
+- Serveur : PostgreSQL, configuration `fr_unaccent` (dictionnaire français et suppression des accents), colonne `tsvector` générée et index GIN, extraits surlignés par `ts_headline`.
+- Client : FTS5 dans le paquet de données hors ligne.
+- Un numéro d'article (« 59 », « art. 356 bis ») ouvre directement l'article.
+
+### D-007 — Authentification
+
+- Mots de passe : Argon2id (`argon2-cffi`).
+- Jeton d'accès JWT HS256, durée 15 minutes, secret en variable d'environnement.
+- Jeton de rafraîchissement opaque, aléatoire, stocké haché (SHA-256), **rotation à chaque usage** ; la réutilisation d'un jeton déjà tourné révoque toute la famille et est journalisée.
+- Limitation des tentatives de connexion par compte et par adresse IP.
+- MFA (TOTP) pour les administrateurs : champs prévus en phase 1, activation en phase 6.
+
+### D-008 — Rôles
+
+Les huit profils du §14, chacun avec un ensemble de permissions nommées (`legal.read`, `legal.edit`, `legal.validate`, `legal.publish`, `audit.read`, `users.manage`…). Les contrôles sont faits côté serveur. Édition, validation et publication sont des permissions distinctes.
+
+### D-009 — Données hors ligne
+
+Paquets SQLite versionnés produits par `scripts/export/build_data_pack.py` : tables de lecture et index FTS5, manifeste JSON (version, date, empreinte SHA-256, taille, contenu). Le client garde le paquet précédent pour revenir en arrière en cas d'échec de vérification. Un premier paquet est embarqué dans l'application.
+
+### D-010 — Nom et identifiants
+
+Nom affiché : DOUANE GUINÉE PRO, avec la mention « Application non officielle ». Identifiant d'application : `com.douaneguineepro.app` (à remplacer par un identifiant du domaine de l'éditeur avant publication). L'identifiant `gn.douanes.textes` de la V1 est abandonné car il pouvait suggérer un service de l'État.
+
+### D-011 — Assistant IA
+
+Adaptateur indépendant du fournisseur (Claude, OpenAI, Gemini, Ollama), **désactivé par défaut**. Aucun document n'est envoyé à un service externe sans activation par un administrateur. Le modèle cite ses sources et ne calcule jamais de droits : il appelle le moteur fiscal.
+
+### D-012 — Montants
+
+`decimal.Decimal` côté serveur, type décimal équivalent côté client ; arrondis explicites et documentés par règle. Aucun flottant binaire pour un montant.

@@ -1,0 +1,38 @@
+# Tests du backend sur PostgreSQL 16 réel, avec couverture minimale de 90 %.
+name: Backend
+
+on:
+  push:
+    paths: ["backend/**", "data/extracted/**", "documents/official/**", "scripts/backup/**", ".github/workflows/backend.yml"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: dgp_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      DGP_TEST_DATABASE_URL: postgresql+psycopg://postgres:postgres@localhost:5432/dgp_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dépendances
+        working-directory: backend
+        run: pip install -r requirements.txt pytest pytest-cov httpx
+      - name: Tests et couverture
+        working-directory: backend
+        run: python -m pytest -p no:warnings --cov=app --cov-report=term --cov-report=xml --cov-fail-under=90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: couverture-backend
+          path: backend/coverage.xml

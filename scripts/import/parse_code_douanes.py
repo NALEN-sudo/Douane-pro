@@ -1,4 +1,9 @@
-"""Parse the Guinean Customs Code PDF into a structured JSON tree.
+"""Extraction du Code des douanes de Guinée (PDF numérique) en arbre JSON.
+
+Chaque article porte ses pages d'origine : pdf = [première, dernière] page du fichier,
+imp = mêmes pages selon la numérotation imprimée (page PDF + 3).
+
+Parse the Guinean Customs Code PDF into a structured JSON tree.
 
 Usage: python3 -I parse_code.py <code.pdf> <out.json>
 """
@@ -188,7 +193,8 @@ while i < len(lines):
         finish_para()
         num = m.group(1)
         label = "Article " + num + ("er" if m.group(2) else "") + ((" " + m.group(3)) if m.group(3) else "")
-        cur_article = dict(k="a", n=num + ((" " + m.group(3)) if m.group(3) else ""), lab=label, p=[], pg=ln["page"] + 1 + 3)
+        cur_article = dict(k="a", n=num + ((" " + m.group(3)) if m.group(3) else ""), lab=label, p=[],
+                           pdf=[ln["page"] + 1, ln["page"] + 1], imp=[ln["page"] + 4, ln["page"] + 4])
         nodes.append(cur_article)
         # strip the label from spans
         consumed = len(m.group(0))
@@ -244,6 +250,8 @@ while i < len(lines):
         finish_para()
         para_meta = indent
     add_text(ln["spans"], prev["text"] if prev else None)
+    cur_article["pdf"][1] = ln["page"] + 1          # dernière page PDF couverte par l'article
+    cur_article["imp"][1] = ln["page"] + 4          # page imprimée = page PDF + 3
     prev = ln
     i += 1
 finish_para()
@@ -261,7 +269,8 @@ for nd in nodes:
         stack[-1][1]["children"].append(node)
         stack.append((nd["l"], node))
     else:
-        stack[-1][1]["children"].append(dict(id="a" + nd["n"].replace(" ", ""), k="a", n=nd["n"], lab=nd["lab"], p=nd["p"]))
+        stack[-1][1]["children"].append(dict(id="a" + nd["n"].replace(" ", ""), k="a", n=nd["n"], lab=nd["lab"], p=nd["p"],
+                                                 pdf=nd["pdf"], imp=nd["imp"]))
 
 arts = [n for n in nodes if n["k"] == "a"]
 nums = [int(re.match(r"\d+", a["n"]).group()) for a in arts]

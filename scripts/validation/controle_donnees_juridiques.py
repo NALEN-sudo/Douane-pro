@@ -92,7 +92,7 @@ report["statut"] = {"articles": len(sa), "chapitres": len(sh),
 
 # ------------------------------------------------------------------ anomalies
 A_ = report["anomalies"]
-if "pg" not in report["code"]["metadonnees_par_article"]:
+if "pdf" not in report["code"]["metadonnees_par_article"]:
     A_.append(("Code", "Majeure", "Les références aux pages originales ne sont pas conservées dans les données extraites (exigence §4.1 et §10).", "Phase 2 : réextraire avec le numéro de page PDF et le numéro de page imprimé."))
 A_.append(("Code et Statut", "Majeure", "Aucune métadonnée réglementaire par article : statut, version, date d'entrée en vigueur, auteur et date de validation (§10).", "Phase 2 : modèle legal_articles + legal_versions ; statut initial « Importé » (Code) et « À vérifier » (Statut)."))
 A_.append(("Statut", "Majeure", "Texte issu d'un scan : la transcription n'a pas été relue par une personne habilitée.", "Statut « À vérifier » jusqu'à validation par un expert réglementaire."))

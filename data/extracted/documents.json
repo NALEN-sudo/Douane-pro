@@ -1,0 +1,46 @@
+[
+  {
+    "code": "code-douanes-2015",
+    "json": "data/extracted/code_douanes.json",
+    "source": "documents/official/code-des-douanes-guinee-2015.pdf",
+    "kind": "pdf_texte",
+    "printed_page_offset": 3,
+    "title": "Code des Douanes de la République de Guinée",
+    "short_title": "Code des douanes",
+    "reference": "Loi L/2015/007/1 du 25 mai 2015",
+    "doc_type": "loi",
+    "document_date": "2015-05-25",
+    "publication_date": null,
+    "entry_into_force": null,
+    "status": "importe",
+    "version_label": "Texte d'origine (Loi L/2015/007/1)",
+    "notes": "Entre en vigueur à sa promulgation (art. 466) ; la date de promulgation n'est pas indiquée dans le document fourni.",
+    "editorial_notes": {},
+    "page_count": 200,
+    "sha256": "35d3ace9b73ea2e56ab32054795e500be03a308e5f7b1bada45ab456f8c4da50"
+  },
+  {
+    "code": "statut-personnel-douanes-2019",
+    "json": "data/extracted/statut_particulier.json",
+    "source": "documents/official/statut-particulier-personnel-douanes-2019.pdf",
+    "kind": "pdf_scan",
+    "printed_page_offset": 0,
+    "title": "Statut particulier du personnel de l'Administration des Douanes",
+    "short_title": "Statut du personnel",
+    "reference": "Loi ordinaire N° L/2019/0057/AN",
+    "doc_type": "loi",
+    "document_date": "2019-12-30",
+    "publication_date": null,
+    "entry_into_force": null,
+    "status": "a_verifier",
+    "version_label": "Texte adopté le 30 décembre 2019 (transcription d'un scan)",
+    "notes": "Date d'adoption et numéro lus sur des tampons. Entre en vigueur à sa promulgation (art. 63) ; dates de promulgation et de publication au Journal officiel inconnues. Transcription par OCR relue par l'assistant, non relue par une personne habilitée.",
+    "editorial_notes": {
+      "3": "À vérifier : l'arrêté conjoint de concordance des grades civils et militaires n'a pas été fourni.",
+      "8": "À vérifier : cet article annonce six grades et un grade exceptionnel, alors que l'article 2 énumère quatorze grades répartis en quatre corps.",
+      "41": "À vérifier : le texte renvoie aux sanctions « prévues à l'Article 37 » ; la liste des sanctions figure à l'article 38."
+    },
+    "page_count": 16,
+    "sha256": "412c5c227292b849d4a9d6e215c05ca66a93e644c90386629551bb3646b00852"
+  }
+]

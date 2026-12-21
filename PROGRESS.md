@@ -82,3 +82,89 @@ Données fiscales absentes ; compilation mobile impossible dans l'environnement 
 1. Recevoir les documents manquants.
 2. Arrêter la technologie cliente et la voie de compilation.
 3. Démarrer la phase 1 (fondations).
+
+---
+
+## Phase 1 — Fondations (en cours ; backend terminé le 21 décembre 2026)
+
+### Décisions reçues
+
+- Technologie cliente : **Flutter** (décision D-001).
+- Compilation : **GitHub Actions** sur un dépôt du porteur du projet (décision D-002). Dépôt pas encore connecté.
+- Documents manquants : le porteur du projet va les fournir (TEC, SH, circulaire 2024, lois de finances, CGI, textes d'application, SYDONIA, GUCEG, annuaire).
+
+### Objectifs de la phase
+
+Backend, base de données, migrations, authentification, rôles, API juridique, traçabilité des sources, paquet de données hors ligne, infrastructure, CI ; client Flutter dès que le dépôt GitHub est connecté.
+
+### Fichiers créés
+
+- `ARCHITECTURE.md` (décisions D-001 à D-012), `DATABASE_SCHEMA.md`, `SECURITY.md`, `TEST_PLAN.md`
+- `backend/` : `app/` (core, models, schemas, security, services, api), `migrations/` (0001 schéma, 0002 rôles), `tests/` (6 fichiers), `pyproject.toml`, `requirements.txt`, `alembic.ini`, `.env.example`
+- `data/extracted/documents.json` (manifeste des textes : métadonnées, empreintes, statuts, notes éditoriales)
+- `data/exports/packs/douane-guinee-pro-juridique-2026.12.0.sqlite` et son manifeste
+- `scripts/backup/sauvegarder.sh`, `scripts/backup/restaurer.sh`
+- `infrastructure/docker/backend.Dockerfile`, `infrastructure/nginx/default.conf`, `docker-compose.yml`, `.env.example`
+- `.github/workflows/backend.yml`, `.github/workflows/docker.yml`
+
+### Fichiers modifiés
+
+- `scripts/import/parse_code_douanes.py` : pages PDF et imprimées de chaque article.
+- `scripts/import/statut_particulier_transcription.py` : page de chaque article (repérée dans l'OCR, débordements vérifiés sur les images).
+- `data/extracted/code_douanes.json`, `data/extracted/statut_particulier.json` : régénérés avec les pages.
+- `scripts/validation/controle_donnees_juridiques.py` : contrôle de la présence des pages.
+- `.gitignore`, `docs/TRACEABILITY.md`, `ROADMAP.md`, `CHANGELOG.md`, `CLAUDE.md`.
+
+### Fonctionnalités réalisées
+
+- API v1 : inscription, connexion, rotation des jetons, déconnexion, profil ; documents ; sommaire ; articles filtrables et paginés ; article avec source, référence, pages, version, statut, note éditoriale, renvois entrants et sortants, articles voisins ; version applicable à une date ; recherche plein texte française insensible aux accents avec extraits surlignés et accès direct par numéro ; journal d'audit réservé aux administrateurs ; santé ; documentation OpenAPI (`/api/docs`).
+- Import traçable des deux textes : 467 + 63 articles, 211 éléments de structure, 197 renvois résolus, empreintes vérifiées, ré-import sans effet.
+- Paquet hors ligne SQLite (1,2 Mo) avec FTS5 et manifeste.
+- Sauvegarde chiffrée et restauration vérifiée.
+
+### Commandes exécutées
+
+| Commande | Résultat |
+|---|---|
+| `python3 -I scripts/import/parse_code_douanes.py …` | 467 articles, structure inchangée, pages ajoutées |
+| `python3 -I scripts/validation/controle_donnees_juridiques.py .` | 45 548 mots, 0 écart ; anomalie « pages » levée |
+| `pip install psycopg[binary] pydantic-settings pydantic[email] coverage pytest-cov` | Réussi |
+| Génération de la migration 0001 par `alembic revision --autogenerate` sur une base temporaire, puis ajout de la configuration `fr_unaccent` | Réussi |
+| `python -m pytest --cov=app` (dans `backend/`) | **37 réussis, 0 échec, couverture 96 %** |
+| `uvicorn app.main:create_app --factory` sur une base migrée et importée | `/api/v1/health` OK, `/api/docs` 200, recherche « contrebande » : 12 articles |
+| `python -m app.cli build-pack …` sur une base neuve | Paquet 2026.12.0, SHA-256 `b95eb2b0…`, 530 articles |
+| `docker ps` | Échec : démon Docker absent dans cet environnement |
+
+### Tests réussis
+
+37 tests : authentification (9), bibliothèque juridique et recherche (17), migrations et sécurité (8), paquet hors ligne et commandes (2), sauvegarde et restauration (1).
+
+### Tests échoués
+
+Aucun à la dernière exécution. Pendant le développement, deux attentes de test étaient erronées et ont été corrigées, sans retirer d'assertion :
+- nombre de renvois : l'attente arbitraire « plus de 200 » a été remplacée par la valeur mesurée indépendamment (197 couples distincts, 0 non résolu) ;
+- test des commandes : la sortie d'aide était lue comme du JSON ; le test vide désormais la sortie avant l'import.
+
+### Anomalies
+
+- Docker non exécutable ici : `Dockerfile`, Compose et Nginx sont écrits mais **non exécutés** ; ils le seront par la CI GitHub (`docker.yml`).
+- Les workflows GitHub Actions sont écrits mais **pas encore exécutés** (dépôt non connecté).
+
+### Données manquantes
+
+Inchangé depuis la phase 0 (`DATA_SOURCES.md`, section 2) ; documents annoncés par le porteur du projet.
+
+### Risques
+
+- Développement Flutter sans SDK local : chaque vérification passe par la CI, ce qui ralentit les itérations.
+- Le paquet hors ligne Web dépend de la présence de FTS5 dans la build WebAssembly de SQLite (à vérifier en CI).
+
+### Décisions techniques
+
+D-001 à D-012 dans `ARCHITECTURE.md`. Notamment : tables ajoutées au §9 (`role_permissions`, `refresh_tokens`, `login_attempts`, `legal_nodes`), textes consultables avec leur statut tant qu'aucun expert ne les a validés (D-005), dates d'effet inconnues laissées vides.
+
+### Prochaines étapes
+
+1. Connexion du dépôt GitHub, premier envoi, exécution des workflows backend et Docker.
+2. Client Flutter : squelette, design system (charte du §7.1), base Drift alimentée par le paquet, écrans bibliothèque, article, recherche, favoris, notes ; workflow de compilation Android, iOS, Windows et Web.
+3. Import des documents fournis (phase 3).

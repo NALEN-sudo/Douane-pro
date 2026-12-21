@@ -4,7 +4,7 @@ Relie chaque exigence du cahier des charges à son implémentation et à ses tes
 
 **État :** Fait (implémenté et testé), Partiel (V1 ou implémentation incomplète), À faire, Bloqué-D (document manquant), Bloqué-P (prérequis technique ou décision manquant).
 
-Dernière mise à jour : phase 0, 20 décembre 2026.
+Dernière mise à jour : phase 1 (backend), 21 décembre 2026.
 
 ## Données et documents
 
@@ -15,19 +15,19 @@ Dernière mise à jour : phase 0, 20 décembre 2026.
 | D-03 | Détecter titres, livres, chapitres, sections, articles | 4.1 | Fait (Code) | `scripts/import/parse_code_douanes.py` | 2 | Comptes contre la table des matières | — |
 | D-04 | Reconstituer les tableaux tarifaires | 4.1 | À faire | — | 3 | Lignes et colonnes contre l'original | Bloqué-D |
 | D-05 | Détecter les doublons et données incomplètes | 4.1 | Partiel | Contrôle des numéros d'articles | 2 | Rapport d'import | — |
-| D-06 | Conserver les pages originales | 4.1, 10 | À faire | Non conservées en V1 | 2 | Chaque article a une page PDF et imprimée | — |
-| D-07 | Rapport d'importation et soumission à validation | 4.1 | Partiel | `data/exports/rapport_integrite_phase0.md` | 2 | Rapport généré à chaque import | — |
-| D-08 | Statut « À vérifier » pour les données incertaines | 4.1, 10 | Partiel | Documenté, pas encore stocké | 2 | Statut présent sur chaque enregistrement | — |
-| D-09 | Métadonnées réglementaires complètes par donnée | 10 | À faire | — | 2 | Validation de schéma | — |
-| D-10 | Consulter les règles applicables à une date passée | 10 | À faire | — | 2, 3 | Requête « à la date du » | — |
-| D-11 | Historique conservé à chaque remplacement | 10 | À faire | — | 2 | Aucune suppression physique | — |
+| D-06 | Conserver les pages originales | 4.1, 10 | Fait | Pages PDF et imprimées par article (Code et Statut), table `source_pages` | 1 | `test_article_traceability`, `test_statut_article_marked_to_verify_with_editorial_note` | — |
+| D-07 | Rapport d'importation et soumission à validation | 4.1 | Partiel | Rapport JSON par import (`import_jobs`), rapport d'intégrité ; circuit de validation en phase 6 | 1, 6 | `test_import_reports` | — |
+| D-08 | Statut « À vérifier » pour les données incertaines | 4.1, 10 | Fait | Statut stocké par document et par version ; notes éditoriales sur les articles 3, 8 et 41 du Statut | 1 | `test_documents_endpoint_exposes_status_and_source` | — |
+| D-09 | Métadonnées réglementaires complètes par donnée | 10 | Partiel | Source, référence, pages, version, statut, dates (vides si inconnues), champs de validation ; auteur de validation renseigné en phase 6 | 1, 6 | `test_article_traceability` | Dates de promulgation inconnues |
+| D-10 | Consulter les règles applicables à une date passée | 10 | Fait (textes) | Paramètre `at` de l'API ; sélection de version par période | 1 | `test_version_at_date` | — |
+| D-11 | Historique conservé à chaque remplacement | 10 | Partiel | Modèle `legal_versions` sans suppression ; procédure de nouvelle version en phase 6 | 1, 6 | `test_reimport_same_source_is_noop` | — |
 
 ## Modules fonctionnels
 
 | ID | Module | État | Implémentation actuelle | Phase | Test prévu | Blocage |
 |---|---|---|---|---|---|---|
 | M-01 | Tableau de bord | Partiel | Accueil V1 : accès direct, récents | 2 | Test d'interface | — |
-| M-02 | Code des douanes | Partiel | V1 : navigation, numéro, recherche, surlignage, renvois, copie, partage, favoris, notes, hors ligne. Manquent : source, version et date par article, document original, historique | 2 | Non-régression V1 et tests documentaires | — |
+| M-02 | Code des douanes | Partiel | V1 : navigation, numéro, recherche, surlignage, renvois, copie, partage, favoris, notes, hors ligne. API V5 : source, référence, pages, version, statut, date d'effet, renvois entrants et sortants. Manquent : client V5, document original, historique des modifications | 2 | Non-régression V1 et tests documentaires | — |
 | M-03 | Statut particulier par thèmes | Partiel | V1 : texte intégral par chapitres | 2, 4 | Chaque thème renvoie à des articles existants | Relecture humaine |
 | M-04 | Grades et carrières | À faire | — | 4 | Grades = art. 2 ; aucune donnée sans référence | Arrêté de concordance (art. 3) |
 | M-05 | Nomenclature tarifaire | À faire | — | 3 | Zéros initiaux, codes uniques | Bloqué-D |
@@ -58,19 +58,19 @@ Dernière mise à jour : phase 0, 20 décembre 2026.
 | ID | Exigence | § | État | Phase | Test prévu | Blocage |
 |---|---|---|---|---|---|---|
 | T-01 | Client Flutter, Riverpod, GoRouter, Drift, SQLite, FTS5 | 6.1 | Bloqué-P | 1 | Compilation sur 4 plateformes | Décision technologique et accès réseau |
-| T-02 | Backend FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic | 6.2 | À faire (outils vérifiés) | 1 | Tests API | — |
-| T-03 | Docker, Compose, Nginx, HTTPS, CI/CD, sauvegardes, supervision | 6.3 | À faire | 1, 8 | Démarrage de la pile complète | Docker non vérifié |
+| T-02 | Backend FastAPI, PostgreSQL, SQLAlchemy, Alembic, Pydantic | 6.2 | Fait (périmètre phase 1) | `backend/` : API v1, 19 tables, 2 migrations, OpenAPI | 1 | 37 tests, couverture 96 % | — |
+| T-03 | Docker, Compose, Nginx, HTTPS, CI/CD, sauvegardes, supervision | 6.3 | Partiel | Dockerfile, `docker-compose.yml`, Nginx (HTTPS), sauvegardes chiffrées testées, CI GitHub écrite | 1, 8 | `test_backup_and_restore` ; CI Docker à exécuter | Docker indisponible ici ; dépôt GitHub |
 | T-04 | Architecture en couches (logique fiscale indépendante de l'interface) | 6.4 | À faire | 1 | Tests du moteur sans interface | — |
 | T-05 | Charte graphique du §7.1 | 7.1 | Partiel | 1 | Contraste AA | V1 utilise d'autres verts |
 | T-06 | Exigences ergonomiques | 7.2 | Partiel | 1, 2 | Clavier, petits écrans, chargement | — |
 | T-07 | 24 écrans principaux | 7.3 | Partiel (7 sur 24 en V1 : tableau de bord, recherche, bibliothèque, consultation, favoris, historique, paramètres) | 1 à 6 | Test d'interface par écran | — |
-| T-08 | Base relationnelle du §9 (60 tables) | 9 | À faire | 1 à 6 | Migrations et restauration | — |
-| T-09 | API REST versionnée du §11 | 11 | À faire | 1 à 6 | Tests API par point d'entrée | — |
-| T-10 | Hors connexion : SQLite local, paquets versionnés, synchronisation différentielle, reprise, intégrité | 12 | Partiel | 2, 6 | Tests hors connexion et synchronisation | — |
-| T-11 | Sécurité OWASP ASVS et MASVS, Argon2id, MFA administrateurs | 13 | À faire | 1, 6, 7 | Tests de sécurité | — |
-| T-12 | Rôles et autorisations | 14 | À faire | 1, 6 | Matrice des permissions | — |
+| T-08 | Base relationnelle du §9 (60 tables) | 9 | Partiel (15 tables du §9 et 4 tables ajoutées) | Voir `DATABASE_SCHEMA.md` | 1 à 6 | `test_models_match_migrations`, `test_downgrade_then_upgrade_on_fresh_database` | — |
+| T-09 | API REST versionnée du §11 | 11 | Partiel (7 points d'entrée du §11 sur 26, plus 5 complémentaires) | Du §11 : auth/register, auth/login, auth/refresh, legal/documents, legal/articles, legal/articles/{id}, search. Ajoutés : auth/logout, auth/me, legal/documents/{code}/structure, health, admin/audit-logs | 1 à 6 | Tests API | — |
+| T-10 | Hors connexion : SQLite local, paquets versionnés, synchronisation différentielle, reprise, intégrité | 12 | Partiel | Paquet SQLite FTS5 versionné avec manifeste et empreinte ; reprise par requêtes Range (Nginx) ; client à venir | 1, 2, 6 | `test_build_pack` | Client Flutter |
+| T-11 | Sécurité OWASP ASVS et MASVS, Argon2id, MFA administrateurs | 13 | Partiel | Voir `SECURITY.md` §1 ; MFA en phase 6 | 1, 6, 7 | Tests de sécurité | — |
+| T-12 | Rôles et autorisations | 14 | Partiel | 8 rôles, 11 permissions, contrôles serveur ; écrans d'administration en phase 6 | 1, 6 | `test_role_matrix_matches_specification`, `test_rbac_audit_logs` | — |
 | T-13 | Performances (démarrage < 3 s, recherche < 500 ms, calcul < 1 s) | 15 | Non mesuré | 7 | Mesures sur appareil de référence | Appareils de test |
-| T-14 | Couverture : 90 % moteur fiscal, 80 % logique métier | 17 | À faire | 1 à 7 | Rapport de couverture | — |
+| T-14 | Couverture : 90 % moteur fiscal, 80 % logique métier | 17 | Partiel | Backend : 96 % (seuil CI 90 %) | 1 à 7 | Rapport de couverture | — |
 
 ## Livrables (§19)
 
@@ -83,5 +83,5 @@ Dernière mise à jour : phase 0, 20 décembre 2026.
 | L-05 | Version iOS signée | À faire | Compte Apple Developer |
 | L-06 | Installateur Windows | Partiel (V1 : exécutable portable, pas d'installeur) | Wine ou CI Windows |
 | L-07 | Application Web installable | Fait (V1) | — |
-| L-08 à L-12 | Backend, base de données, scripts SQL, d'import et de migration | À faire | — |
+| L-08 à L-12 | Backend, base de données, scripts SQL, d'import et de migration | Partiel (backend phase 1, migrations, import juridique, sauvegarde) | — |
 | L-13 à L-22 | Documentations, manuels, rapports, guides | Partiel (audit, intégrité) | — |

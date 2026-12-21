@@ -11,6 +11,7 @@ L'application n'est **pas** un service officiel de l'État. Elle ne doit jamais 
 ## État actuel
 
 - Phase en cours : voir `PROGRESS.md` (dernière section).
+- Décisions : Flutter (D-001) ; compilation sur GitHub Actions (D-002) ; voir `ARCHITECTURE.md`.
 - Version existante gelée : `legacy/v1-douanes-gn/` (HTML/JS, Capacitor, Electron). Ne pas la modifier ; elle sert de référence de non-régression.
 - Données juridiques : `data/extracted/` (Code « Importé », Statut « À vérifier »).
 
@@ -56,6 +57,15 @@ L'application n'est **pas** un service officiel de l'État. Elle ne doit jamais 
 ```bash
 # Contrôle d'intégrité des données juridiques (pip install pymupdf)
 python3 -I scripts/validation/controle_donnees_juridiques.py .
+
+# Backend : tests sur PostgreSQL réel (grappe temporaire créée automatiquement, ou DGP_TEST_DATABASE_URL)
+cd backend && pip install -r requirements.txt pytest pytest-cov httpx && python -m pytest --cov=app
+
+# Backend : exploitation (DGP_DATABASE_URL et DGP_JWT_SECRET requis)
+python -m app.cli migrate
+python -m app.cli import-legal            # textes décrits dans data/extracted/documents.json
+python -m app.cli build-pack data/exports/packs 2026.12.0
+uvicorn app.main:create_app --factory     # documentation : /api/docs
 ```
 
 ## Environnement de réalisation (cloud)

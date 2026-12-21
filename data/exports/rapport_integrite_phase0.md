@@ -15,7 +15,7 @@ Date : 2026-12-20. Script : `scripts/validation/controle_donnees_juridiques.py`.
 - Numéros manquants : aucun. Doublons : aucun. Articles vides : aucun.
 - Structure : 13 titres, 57 chapitres, 90 sections ou sous-chapitres, 4 sous-sections, 67 paragraphes, 24 subdivisions lettrées. Ces nombres correspondent à la table des matières du PDF.
 - Concordance du texte : 45548 mots dans le PDF, 45548 mots extraits, **0 écart** (ratio 1.0).
-- Champs présents par article : id, k, lab, n, p.
+- Champs présents par article : id, imp, k, lab, n, p, pdf.
 
 ## Statut particulier
 
@@ -26,7 +26,6 @@ Date : 2026-12-20. Script : `scripts/validation/controle_donnees_juridiques.py`.
 
 | Document | Gravité | Constat | Traitement prévu |
 |---|---|---|---|
-| Code | Majeure | Les références aux pages originales ne sont pas conservées dans les données extraites (exigence §4.1 et §10). | Phase 2 : réextraire avec le numéro de page PDF et le numéro de page imprimé. |
 | Code et Statut | Majeure | Aucune métadonnée réglementaire par article : statut, version, date d'entrée en vigueur, auteur et date de validation (§10). | Phase 2 : modèle legal_articles + legal_versions ; statut initial « Importé » (Code) et « À vérifier » (Statut). |
 | Statut | Majeure | Texte issu d'un scan : la transcription n'a pas été relue par une personne habilitée. | Statut « À vérifier » jusqu'à validation par un expert réglementaire. |
 | Statut | À vérifier | Article 8 : « six (06) grades et un (01), à titre exceptionnel », alors que l'article 2 énumère 14 grades répartis en 4 corps. | Ne pas trancher : afficher les deux dispositions et signaler la contradiction dans le module Grades. |

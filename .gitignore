@@ -29,3 +29,6 @@ backups/
 
 # Sauvegarde V1 : icônes Windows nécessaires à la compilation
 !legacy/v1-douanes-gn/windows/build/
+
+# Paquet de données hors ligne versionné (embarqué par le client)
+!data/exports/packs/*.sqlite

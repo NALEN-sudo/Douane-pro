@@ -208,14 +208,22 @@ CHAPTERS = [
  ]),
 ]
 
+# Page de début de chaque article (repérée dans data/raw/statut_ocr) et articles qui débordent sur la page suivante
+START = {1: 1, 2: 2, **{n: 3 for n in range(3, 11)}, **{n: 4 for n in range(11, 15)}, **{n: 5 for n in range(15, 21)},
+         **{n: 6 for n in range(21, 24)}, **{n: 7 for n in range(24, 28)}, **{n: 8 for n in range(28, 32)}, 32: 9,
+         **{n: 10 for n in range(33, 37)}, **{n: 11 for n in range(37, 41)}, **{n: 12 for n in range(41, 47)},
+         **{n: 13 for n in range(47, 51)}, **{n: 14 for n in range(51, 56)}, **{n: 15 for n in range(56, 62)}, 62: 16, 63: 16}
+SPILL = {14, 20, 31, 32, 46, 50, 55}   # le texte se poursuit sur la page suivante (vérifié sur les images)
+
 out = []
 hid = 0
 for num, title, arts in CHAPTERS:
     hid += 1
     ch = dict(id="h%d" % hid, k="h", l=2, n=num, t=title, children=[])
     for n, paras in arts:
+        pg = [START[int(n)], START[int(n)] + (1 if int(n) in SPILL else 0)]
         ch["children"].append(dict(id="a" + n, k="a", n=n, lab="Article " + n,
-                                   p=[[ind, html.escape(t, quote=False)] for ind, t in paras]))
+                                   p=[[ind, html.escape(t, quote=False)] for ind, t in paras], pdf=pg, imp=pg))
     out.append(ch)
 json.dump(dict(preamble=PREAMBULE, tree=out), open(sys.argv[1], "w"), ensure_ascii=False, indent=0)
 print("chapitres", len(out), "articles", sum(len(c["children"]) for c in out))
