@@ -24,7 +24,8 @@ Future<void> saisir(WidgetTester tester, String libelle, String valeur) async {
 void main() {
   WidgetController.hitTestWarningShouldBeFatal = true;
   final disponible = paquetReel().fiscaliteDisponible;
-  final sauter = disponible ? false : 'paquet sans référentiel fiscal';
+  // paquet sans référentiel fiscal (schéma < 4) : tests ignorés
+  final sauter = !disponible;
 
   testWidgets('calcul d\'un article au droit commun', (tester) async {
     final base = await monterApplication(tester, emplacement: '/calculateur');

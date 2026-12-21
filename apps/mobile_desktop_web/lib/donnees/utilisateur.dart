@@ -70,7 +70,7 @@ class Recherches extends Table {
 
 /// Simulation du calculateur : données saisies et résultat (JSON), date de la
 /// déclaration et version des règles utilisées, pour la relire ou la recalculer.
-@DataClassName('Simulation')
+@DataClassName('SimulationEnregistree')
 class Simulations extends Table {
   IntColumn get id => integer().autoIncrement()();
   TextColumn get titre => text()();
@@ -244,10 +244,10 @@ class BaseUtilisateur extends _$BaseUtilisateur {
 
   // --- Simulations du calculateur --------------------------------------------
 
-  Stream<List<Simulation>> surveillerSimulations() =>
+  Stream<List<SimulationEnregistree>> surveillerSimulations() =>
       (select(simulations)..orderBy([(s) => OrderingTerm.desc(s.creeLe), (s) => OrderingTerm.desc(s.id)])).watch();
 
-  Future<Simulation?> simulation(int id) => (select(simulations)..where((s) => s.id.equals(id))).getSingleOrNull();
+  Future<SimulationEnregistree?> simulation(int id) => (select(simulations)..where((s) => s.id.equals(id))).getSingleOrNull();
 
   Future<int> enregistrerSimulation({
     required String titre,

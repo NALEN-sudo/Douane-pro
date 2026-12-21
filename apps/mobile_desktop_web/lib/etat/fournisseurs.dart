@@ -105,4 +105,4 @@ final recherchesRecentesProvider =
 // --- Calculateur ---------------------------------------------------------------
 
 final simulationsProvider =
-    StreamProvider<List<Simulation>>((ref) => ref.watch(baseUtilisateurProvider).surveillerSimulations());
+    StreamProvider<List<SimulationEnregistree>>((ref) => ref.watch(baseUtilisateurProvider).surveillerSimulations());

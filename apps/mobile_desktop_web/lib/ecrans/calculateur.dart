@@ -108,7 +108,7 @@ class _EtatCalculateur extends ConsumerState<EcranCalculateur> {
   final List<_SaisieArticle> _articles = [];
   ResultatCalcul? _resultat;
   Map<String, dynamic>? _entree;
-  Simulation? _simulation;
+  SimulationEnregistree? _simulation;
   bool _enregistree = false;
   final _cleResultat = GlobalKey();
 
@@ -445,7 +445,7 @@ class _Avertissement extends StatelessWidget {
 class _BandeauSimulation extends StatelessWidget {
   const _BandeauSimulation({required this.simulation});
 
-  final Simulation simulation;
+  final SimulationEnregistree simulation;
 
   @override
   Widget build(BuildContext context) {
