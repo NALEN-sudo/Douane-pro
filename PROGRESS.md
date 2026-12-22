@@ -486,3 +486,37 @@ Décisions du porteur du projet (questions posées avant de commencer) : calcule
 - Recevoir les bulletins de liquidation réels et en faire des cas de référence validés (§17.1) ; comparer ligne par ligne.
 - Validation experte des 16 règles, puis passage au statut « Validé » (rôle de validation, phase 6).
 - Exports PDF et Excel ; valeur en douane complète ; liste des taux de change.
+
+## Auteur, droits et identité guinéenne — client 0.7.1 (21 et 22 décembre 2026)
+
+### Demande
+
+« Il faut ajouter le copyright : NALEN KEITA, +224 622 26 02 00, il faut ajouter le branding de Guinée. »
+
+### Réalisé
+
+- Mention « © 2026 NALEN KEITA. Tous droits réservés. », auteur et contact (+224 622 26 02 00, appel en un toucher par un lien `tel:`) : pied de page du tableau de bord, écran de démarrage, réglages, « À propos » (rubrique « Auteur et droits »), page des licences ; signature « Douane Guinée Pro — © 2026 NALEN KEITA » des textes copiés, partagés ou exportés (article, fiche marchandise, notes, calcul en CSV et en texte) ; propriétés du programme Windows (`CompanyName`, `LegalCopyright`) ; métadonnées de la version Web (`author`, `copyright`) ; description et contact de l'API ; README.
+- Drapeau de la Guinée (`DrapeauGuinee`, trois bandes verticales, proportions 3:2) dans l'en-tête du tableau de bord, sur l'écran de démarrage, dans « À propos » et la page des licences ; bande tricolore de l'icône agrandie (9 % de la hauteur au lieu de 5,5 %).
+- Choix : ni armoiries de la République ni logo de la Direction générale des douanes, l'application ne devant pas se présenter comme un service officiel sans autorisation (§22). Ils pourront être ajoutés sur autorisation.
+
+### Défauts trouvés et corrigés
+
+- Le filet aux couleurs nationales (`FiletNational`), prévu depuis la phase 2 sous les en-têtes, n'avait jamais été visible : ses bandes, des `ColoredBox` sans enfant, n'avaient aucune hauteur. Elles sont maintenant étirées ; un test vérifie leurs dimensions et la capture du tableau de bord montre le filet.
+- Page « À propos » : la légende des statuts, en colonne de largeur fixe (120 points), débordait avec un grand texte. Révélé par le nouveau test (Flutter n° 19, `6345358`) ; la pastille passe au-dessus de son explication. La page est désormais contrôlée par les tests d'accessibilité.
+- Compilation Android de l'exécution n° 20 (`19f79f2`) arrêtée par un NDK téléchargé tronqué (« Error reading Zip content »), sans rapport avec le code : la CI relance désormais la compilation dans ce cas aussi (commit `0bfca98`, envoyé par le porteur du projet, le fichier de la CI étant protégé contre l'écriture à distance).
+
+### Résultats réels
+
+| Exécution | Commit | Analyse | Tests | Android | Web | Windows | iOS |
+|---|---|---|---|---|---|---|---|
+| Backend n° 5 | `6345358` | — | réussis (en local : 93 tests) | — | — | — | — |
+| Flutter n° 17 et 18 | `9058b04`, `7b62f64` | annulées par l'envoi suivant | | | | | |
+| Flutter n° 19 | `6345358` | aucun problème | 152 réussis, 1 échec (débordement « À propos ») | réussi | réussi | réussi | réussi |
+| Flutter n° 20 | `19f79f2` | aucun problème | 155 réussis | échec (NDK tronqué) | réussi | réussi | réussi |
+| Flutter n° 21 | `55c6f13` | aucun problème | réussis | réussi | réussi | réussi | réussi |
+| Flutter n° 22 | `0bfca98` | aucun problème | **156 réussis** | **réussi (4 APK)** | **réussi** | **réussi** | **réussi** |
+
+- Couverture des lignes du client : 74,7 % (4 128 sur 5 527).
+- APK de l'exécution n° 22 : arm64-v8a 25,9 Mo, armeabi-v7a 23,9 Mo, universel 68,4 Mo, x86_64 27,3 Mo ; iOS 37,7 Mo ; Windows `DouaneGuineePro.exe`.
+- Capture du tableau de bord : drapeau dans l'en-tête, filet tricolore de 5 points sous l'en-tête (contrôlé sur l'image).
+

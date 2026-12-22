@@ -8,6 +8,12 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 - Mention « © 2026 NALEN KEITA. Tous droits réservés. » et contact (+224 622 26 02 00, appel en un toucher) : pied de page du tableau de bord, écran de démarrage, réglages, « À propos », page des licences, textes copiés, partagés et exportés (article, fiche marchandise, notes, calcul CSV et texte), propriétés du programme Windows, métadonnées Web, description et contact de l'API.
 - Drapeau de la Guinée (rouge, jaune, vert, 3:2) dans l'en-tête du tableau de bord, sur l'écran de démarrage, dans « À propos » et la page des licences ; filet national renforcé ; bande tricolore de l'icône agrandie. Ni armoiries ni logo de l'administration : l'application reste non officielle.
 
+### Corrigé — client 0.7.1
+- Filet aux couleurs nationales invisible depuis la phase 2 (bandes sans hauteur) : désormais affiché.
+- Légende des statuts de la page « À propos » qui débordait avec un grand texte.
+- CI Android : nouvel essai aussi quand le NDK arrive tronqué (« Error reading Zip content »).
+- Résultat : 156 tests réussis, compilations Android (4 APK), Web, Windows et iOS réussies (CI Flutter n° 22, `0bfca98`) ; Backend n° 5 réussi.
+
 ### Ajouté — Phase 3 : notes circulaires datées et calculateur des droits et taxes, client 0.7.0 (21 décembre 2026)
 - Transcriptions vérifiées : note circulaire N°000001/MB/DGD/SC du 3 janvier 2024 (annexe 1 : 43 lignes de 20 % à 35 % ; annexe 2 : 23 lignes de viandes de 35 % à 20 % ; annexe 3 : TAI, 11 lignes ; annexe 4 : TCP, 74 lignes) et note N°000016/MB/DGD/SC du 22 avril 2024 (redevance informatique : 100 000 GNF par déclaration à partir du 1er mai 2024).
 - Arrêté A/2020/517 lu par `scripts/import/parse_arrete_517.py` : 17 sigles, 81 régimes douaniers, 125 codes additionnels, 475 régimes fiscaux (droits dus par régime et code additionnel).
