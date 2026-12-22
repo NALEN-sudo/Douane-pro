@@ -520,3 +520,25 @@ Décisions du porteur du projet (questions posées avant de commencer) : calcule
 - APK de l'exécution n° 22 : arm64-v8a 25,9 Mo, armeabi-v7a 23,9 Mo, universel 68,4 Mo, x86_64 27,3 Mo ; iOS 37,7 Mo ; Windows `DouaneGuineePro.exe`.
 - Capture du tableau de bord : drapeau dans l'en-tête, filet tricolore de 5 points sous l'en-tête (contrôlé sur l'image).
 
+
+## Signature Android permanente : mises à jour sans désinstaller (22 décembre 2026)
+
+### Demande
+
+« C'est possible que la mise à jour se fasse sur la version que j'ai déjà installée sur mon téléphone ? » Réponse : pas de façon sûre jusque-là. Android n'accepte une mise à jour que si elle est signée par la même clé, et les APK étaient signés par la clé de test de la machine de construction de GitHub, qui n'est pas garantie d'une exécution à l'autre. Le porteur du projet a accepté la mise en place d'une clé permanente.
+
+### Réalisé
+
+- Clé RSA 4096 bits (PKCS12, alias `douaneguineepro`, certificat « NALEN KEITA, Douane Guinee Pro, Conakry, GN », valable jusqu'au 9 mai 2054) créée sur le poste du porteur du projet (dossier `Douane-Guinee-Pro-signature` de ses Téléchargements), mot de passe aléatoire de 48 caractères jamais affiché dans la conversation ni écrit dans le dépôt. Empreinte SHA-256 du certificat : `2C:81:EE:A4:9B:CE:B5:F3:23:45:7E:6E:FA:44:14:59:85:15:9A:43:F4:A7:7A:C5:49:82:8B:1B:2A:1B:0F:6E`.
+- Secrets du dépôt enregistrés par le porteur du projet : `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`.
+- CI : la clé est écrite dans le dossier temporaire du job ; `tool/configurer_plateformes.py` ajoute la configuration de signature `release` au projet Android quand `ANDROID_KEYSTORE_PATH` est fourni (clé de test sinon) ; le mot de passe n'est transmis qu'aux étapes de compilation et de contrôle ; l'étape « Contrôler les APK » affiche l'empreinte du certificat de chaque APK et échoue si elle diffère de celle de la clé.
+
+### Résultats réels (Flutter n° 23, `e758e09`)
+
+- Analyse et tests : réussis. Web et Windows : réussis.
+- Android : « Signature : clé permanente » ; les 4 APK (arm64-v8a, armeabi-v7a, universel, x86_64) portent le certificat `2c81eea4…1b0f6e`, identique à l'empreinte attendue. Aucun mot de passe ni contenu de la clé dans le journal.
+- iOS : tâche abandonnée par GitHub avant de démarrer (aucun journal), comme à l'exécution n° 15 ; le code iOS est le même qu'à l'exécution n° 22, réussie.
+
+### Passage à la clé permanente sur un téléphone
+
+Une dernière désinstallation est nécessaire, l'application installée étant signée par l'ancienne clé de test : exporter les notes (Favoris, onglet Notes), désinstaller, installer l'APK de l'exécution n° 23 ou d'une exécution suivante. Ensuite, chaque version s'installe par-dessus la précédente en gardant les données.

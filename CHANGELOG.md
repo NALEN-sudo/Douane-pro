@@ -4,6 +4,9 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
+### Ajouté — Signature Android permanente (22 décembre 2026)
+- APK signés par la clé permanente du projet (empreinte SHA-256 `2C:81:EE:A4:…:1B:0F:6E`), lue dans les secrets du dépôt : les versions suivantes s'installent par-dessus la précédente sans perdre les données. Empreinte de chaque APK contrôlée par la CI (Flutter n° 23, `e758e09` : 4 APK conformes).
+
 ### Ajouté — Auteur, droits et identité guinéenne, client 0.7.1 (21 décembre 2026)
 - Mention « © 2026 NALEN KEITA. Tous droits réservés. » et contact (+224 622 26 02 00, appel en un toucher) : pied de page du tableau de bord, écran de démarrage, réglages, « À propos », page des licences, textes copiés, partagés et exportés (article, fiche marchandise, notes, calcul CSV et texte), propriétés du programme Windows, métadonnées Web, description et contact de l'API.
 - Drapeau de la Guinée (rouge, jaune, vert, 3:2) dans l'en-tête du tableau de bord, sur l'écran de démarrage, dans « À propos » et la page des licences ; filet national renforcé ; bande tricolore de l'icône agrandie. Ni armoiries ni logo de l'administration : l'application reste non officielle.
