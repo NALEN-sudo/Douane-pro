@@ -568,3 +568,39 @@ Une dernière désinstallation est nécessaire, l'application installée étant 
 - L'adresse du formulaire est publique (dépôt) : des réponses fantaisistes peuvent y être envoyées. L'identifiant d'installation permet d'écarter les doublons ; le nombre de réponses est un ordre de grandeur, pas une statistique certifiée.
 - Version Web : la réponse de Google ne peut pas être lue par le navigateur ; l'envoi est tenté une fois et considéré comme fait.
 - Données personnelles : l'adresse e-mail est une donnée personnelle ; le texte d'information de l'écran indique son usage et le moyen d'en demander la suppression. Une mention plus complète (durée de conservation, droits d'accès) pourra être ajoutée.
+
+## Mise à jour depuis l'application — client 0.9.0 (22 décembre 2026)
+
+### Demande
+
+« La version que je viens d'installer devrait faire la mise à jour directement. »
+
+### Réalisé
+
+- `lib/donnees/mise_a_jour.dart` : lecture de `https://github.com/NALEN-sudo/Douane-pro/releases/latest/download/version.json` (délai de 20 s), comparaison avec la version installée, choix de l'APK selon l'architecture du téléphone (déduite de `Platform.version`, sinon APK universel), téléchargement en flux avec progression, contrôle de la taille et de l'empreinte SHA-256 annoncées (fichier supprimé en cas d'écart). Parties dépendantes de la plate-forme dans `mise_a_jour_io.dart` et `mise_a_jour_web.dart` (rien dans le navigateur : la version Web est toujours la dernière).
+- `lib/composants/mise_a_jour.dart` : bandeau « Nouvelle version X disponible » sur le tableau de bord (vérification au lancement, silencieuse en cas d'échec), feuille « Télécharger et installer (N Mo) » avec barre de progression puis installateur d'Android (`open_filex`) ; ailleurs ou en cas d'échec, « Ouvrir la page de téléchargement ». Réglages : « Rechercher une mise à jour » (version installée, message si aucune version plus récente ou si la vérification échoue).
+- Android : permission `REQUEST_INSTALL_PACKAGES` ajoutée par `tool/configurer_plateformes.py` (avec `INTERNET`).
+- CI (`.github/workflows/flutter.yml`, envoyé par le porteur du projet, commit `9b961ff`) : tâche « Publication de la version Android », après « Analyse et tests » et « Android », sur poussée vers `main` seulement ; elle ne fait rien si la clé permanente n'est pas disponible ou si l'étiquette `v<version>` existe déjà ; sinon elle écrit `version.json` (version, build, date, notes, et pour chaque APK fichier, taille et SHA-256) et crée la publication avec `gh release create`.
+- Tests : `mise_a_jour_test.dart` (comparaison de versions, architecture, description et adresses, recherche : version plus récente, même version, 404, 500, description illisible, hors connexion ; téléchargement : réussite avec progression, fichier altéré refusé et supprimé, 404 ; bandeau et feuille ; ligne des réglages).
+
+### Résultats réels
+
+- Flutter n° 29 (`9b961ff`) : 179 tests réussis, 2 en échec (`mise_a_jour_test.dart`, recherche) : la réponse simulée par `http.Response(String, …)` était encodée en Latin-1 et le service décode en UTF-8, comme il le faut pour le fichier de GitHub. Compilations Android, Web, Windows et iOS réussies ; publication non faite (tests en échec).
+- Flutter n° 30 (`ab0c20f`, réponses simulées en UTF-8, contrôle des accents des notes) : **181 tests réussis**, couverture 74,9 % ; Android, Web et Windows réussis ; iOS annulé par GitHub (aucun Mac disponible), le code de l'application étant celui de l'exécution n° 29 où iOS a réussi ; **publication [v0.9.0](https://github.com/NALEN-sudo/Douane-pro/releases/tag/v0.9.0) créée** : `douane-guinee-pro-arm64-v8a.apk` (26 631 357 octets), `douane-guinee-pro-armeabi-v7a.apk` (24 655 617 octets), `douane-guinee-pro-universel.apk` (70 021 017 octets), `version.json`.
+- Contrôle après publication : `version.json` téléchargé par l'adresse utilisée par l'application ; tailles et empreintes SHA-256 des 3 APK conformes ; certificat de signature v2 des 3 APK : `2c81eea4…1b0f6e` (clé permanente) ; permissions `INTERNET` et `REQUEST_INSTALL_PACKAGES` et fournisseur de fichiers présents dans le manifeste.
+
+### Mise en service sur un téléphone
+
+La version 0.8.0 ne contient pas la vérification : installer une fois la 0.9.0 depuis la publication, par-dessus la 0.8.0 (même clé, aucune désinstallation). Les versions suivantes sont proposées dans l'application.
+
+### Publier une nouvelle version
+
+Augmenter `version` dans `pubspec.yaml` (et le numéro de build) et `versionApplication` dans `lib/outils/application.dart`, réécrire `nouveautes.txt`, pousser sur `main` : la CI publie la version si les tests et la compilation Android réussissent.
+
+### Limites
+
+- Android demande toujours de confirmer l'installation, et une fois d'autoriser l'application à installer des applications : sans Play Store, aucune installation silencieuse n'est possible.
+- Les APK et `version.json` sont publics (publication GitHub du dépôt public).
+- Sécurité : la description et les APK viennent de la même publication, en HTTPS ; l'empreinte contrôle l'intégrité du téléchargement ; Android refuse d'installer par-dessus l'application un APK signé par une autre clé.
+- iOS et Windows : la vérification affiche le bandeau, mais l'installation se fait par la page de téléchargement (aucun programme Windows ni iOS n'est encore publié).
+
