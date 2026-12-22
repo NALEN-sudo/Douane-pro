@@ -4,6 +4,7 @@ import 'package:flutter/services.dart' show AutofillHints;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../composants/etats.dart';
 import '../composants/filet_national.dart';
@@ -167,6 +168,18 @@ class _EtatInscription extends ConsumerState<EcranInscription> {
                             'décompte. Hors connexion, l\'envoi est fait plus tard, automatiquement. Pour faire '
                             'supprimer votre adresse : $telephoneAuteur.',
                             style: discret,
+                          ),
+                          const SizedBox(height: 4),
+                          Align(
+                            alignment: AlignmentDirectional.centerStart,
+                            child: TextButton.icon(
+                              onPressed: () => launchUrl(
+                                Uri.parse(lienPolitiqueConfidentialite),
+                                mode: LaunchMode.externalApplication,
+                              ),
+                              icon: const Icon(Icons.privacy_tip_outlined),
+                              label: const Text('Politique de confidentialité'),
+                            ),
                           ),
                         ],
                       ),

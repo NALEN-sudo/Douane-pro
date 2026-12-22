@@ -79,6 +79,13 @@ final serviceInscriptionProvider = Provider<ServiceInscription>(
 
 final serviceMiseAJourProvider = Provider<ServiceMiseAJour>((ref) => ServiceMiseAJour());
 
+/// Canal de distribution de cette compilation (`github` ou `play`).
+final canalDistributionProvider = Provider<String>((ref) => canalCompilation);
+
+/// Version Google Play : les mises à jour passent par Google Play (règle du
+/// magasin) ; ni bandeau, ni téléchargement d'APK.
+final versionGooglePlayProvider = Provider<bool>((ref) => ref.watch(canalDistributionProvider) == 'play');
+
 /// Vérification automatique au lancement : jamais dans le navigateur (toujours
 /// à jour) ni pendant les tests.
 final verificationAutomatiqueProvider = Provider<bool>((ref) => verificationAutorisee);
@@ -87,6 +94,7 @@ final verificationAutomatiqueProvider = Provider<bool>((ref) => verificationAuto
 /// ou si la vérification est impossible (hors connexion).
 final miseAJourDisponibleProvider = FutureProvider<VersionPubliee?>(
   (ref) async {
+    if (ref.watch(versionGooglePlayProvider)) return null;
     if (!ref.watch(verificationAutomatiqueProvider)) return null;
     try {
       return await ref.watch(serviceMiseAJourProvider).chercher();

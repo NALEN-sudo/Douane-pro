@@ -132,12 +132,21 @@ class EcranReglages extends ConsumerWidget {
                         ),
                       ],
                       const Divider(),
-                      ListTile(
-                        leading: const Icon(Icons.system_update_outlined),
-                        title: const Text('Rechercher une mise à jour'),
-                        subtitle: Text('Version installée : $versionApplication'),
-                        onTap: () => rechercherMiseAJour(context, ref),
-                      ),
+                      if (ref.watch(versionGooglePlayProvider))
+                        ListTile(
+                          leading: const Icon(Icons.system_update_outlined),
+                          title: const Text('Mises à jour'),
+                          subtitle: Text('Version installée : $versionApplication · par Google Play'),
+                          trailing: const Icon(Icons.open_in_new),
+                          onTap: () => launchUrl(Uri.parse(lienGooglePlay), mode: LaunchMode.externalApplication),
+                        )
+                      else
+                        ListTile(
+                          leading: const Icon(Icons.system_update_outlined),
+                          title: const Text('Rechercher une mise à jour'),
+                          subtitle: Text('Version installée : $versionApplication'),
+                          onTap: () => rechercherMiseAJour(context, ref),
+                        ),
                       const Divider(),
                       ListTile(
                         leading: const Icon(Icons.info_outline),
@@ -158,6 +167,14 @@ class EcranReglages extends ConsumerWidget {
                         title: const Text('Contacter l\'auteur'),
                         subtitle: const Text(telephoneAuteur),
                         onTap: () => launchUrl(lienTelephoneAuteur),
+                      ),
+                      const Divider(),
+                      ListTile(
+                        leading: const Icon(Icons.privacy_tip_outlined),
+                        title: const Text('Politique de confidentialité'),
+                        subtitle: const Text('Données collectées, usage, suppression'),
+                        trailing: const Icon(Icons.open_in_new),
+                        onTap: () => launchUrl(Uri.parse(lienPolitiqueConfidentialite), mode: LaunchMode.externalApplication),
                       ),
                       const Divider(),
                       ListTile(
