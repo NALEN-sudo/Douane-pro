@@ -542,3 +542,29 @@ Décisions du porteur du projet (questions posées avant de commencer) : calcule
 ### Passage à la clé permanente sur un téléphone
 
 Une dernière désinstallation est nécessaire, l'application installée étant signée par l'ancienne clé de test : exporter les notes (Favoris, onglet Notes), désinstaller, installer l'APK de l'exécution n° 23 ou d'une exécution suivante. Ensuite, chaque version s'installe par-dessus la précédente en gardant les données.
+
+## Inscription facultative et décompte des utilisateurs — client 0.8.0 (22 décembre 2026)
+
+### Demande
+
+« Première utilisation : que l'application présente un champ de saisie pour l'e-mail et un bouton Valider, pour que je puisse connaître le nombre d'utilisateurs de l'application. » Choix du porteur du projet : réception par Google Forms ; e-mail facultatif avec « Plus tard ».
+
+### Réalisé
+
+- Écran « Bienvenue sur Douane Guinée Pro » (`lib/ecrans/inscription.dart`), proposé une fois après la présentation : champ e-mail (adresse contrôlée), « Valider », « Plus tard », texte d'information (destinataire, usage, absence de partage, signalement anonyme de l'installation, contact pour la suppression).
+- `lib/donnees/inscription.dart` : identifiant d'installation tiré au hasard (32 chiffres hexadécimaux), choix mémorisé dans la base personnelle, envoi au formulaire Google (adresse, identifiant, version, système) sans faire attendre l'utilisateur ; hors connexion, nouvel essai à chaque lancement jusqu'à réussite ; un seul envoi par choix.
+- « Plus tard » compte l'installation sans adresse. Réglages : « Mon inscription » (état, inscription ou changement d'adresse ; « Annuler » ne change rien).
+- Formulaire « Douane Guinée Pro – inscriptions » créé par le porteur du projet (sans collecte d'adresse par Google, sans connexion obligatoire) ; champs relevés sur la page publique du formulaire ; une réponse d'essai (`essai@exemple.gn`, installation `essai-verification-claude`) envoyée le 22 décembre 2026, acceptée par Google (code 200), à supprimer dans l'onglet Réponses.
+- Android : permission Internet ajoutée par `tool/configurer_plateformes.py`.
+- Tests : `inscription_test.dart` (adresses, service, envoi unique, reprise hors connexion, écran, présentation, réglages, formulaire configuré), écran ajouté aux tests d'accessibilité et aux captures.
+
+### Résultats réels
+
+- Flutter n° 26 (`b90162f`, formulaire pas encore relié) : 169 tests réussis, couverture 75,2 % ; Android signé par la clé permanente ; Web et Windows réussis ; iOS abandonné par GitHub (aucun Mac disponible).
+- Exécution 51023200423 (`e59f21b`, formulaire relié) : **170 tests réussis**, couverture 75,2 % ; **Android (4 APK, certificat `2c81eea4…1b0f6e`), Web, Windows et iOS réussis**.
+
+### Limites
+
+- L'adresse du formulaire est publique (dépôt) : des réponses fantaisistes peuvent y être envoyées. L'identifiant d'installation permet d'écarter les doublons ; le nombre de réponses est un ordre de grandeur, pas une statistique certifiée.
+- Version Web : la réponse de Google ne peut pas être lue par le navigateur ; l'envoi est tenté une fois et considéré comme fait.
+- Données personnelles : l'adresse e-mail est une donnée personnelle ; le texte d'information de l'écran indique son usage et le moyen d'en demander la suppression. Une mention plus complète (durée de conservation, droits d'accès) pourra être ajoutée.
