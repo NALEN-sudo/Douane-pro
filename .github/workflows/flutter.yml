@@ -330,6 +330,73 @@ jobs:
           path: apps/mobile_desktop_web/journal/
           if-no-files-found: ignore
 
+  # Publication de chaque nouvelle version Android (numéro de pubspec.yaml) dans
+  # les « Releases » du dépôt, avec version.json : l'application y cherche ses
+  # mises à jour. Seulement sur main, après les tests, avec des APK signés par
+  # la clé permanente, et une seule fois par numéro de version.
+  publication:
+    name: Publication de la version Android
+    needs: [analyse-tests, android]
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    defaults:
+      run:
+        shell: bash
+        working-directory: .
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: douane-guinee-pro-android-*
+          path: apk
+          merge-multiple: true
+      - name: Publier la version si elle est nouvelle
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLE_PERMANENTE: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+        run: |
+          LIGNE="$(grep -m 1 '^version:' apps/mobile_desktop_web/pubspec.yaml)"
+          VERSION="$(printf '%s' "$LIGNE" | sed 's/^version: *//; s/+.*//')"
+          BUILD="$(printf '%s' "$LIGNE" | sed -n 's/.*+//p')"
+          TAG="v$VERSION"
+          echo "Version : $VERSION (build ${BUILD:-?})"
+          if [ "$CLE_PERMANENTE" != "true" ]; then
+            echo "APK signés par la clé de test : pas de publication."
+            exit 0
+          fi
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            echo "La version $VERSION est déjà publiée."
+            exit 0
+          fi
+          ls -l apk
+          python3 - "$VERSION" "${BUILD:-0}" <<'PY'
+          import datetime, hashlib, json, pathlib, sys
+          version, build = sys.argv[1], int(sys.argv[2])
+          apk = {}
+          for archi in ["arm64-v8a", "armeabi-v7a", "universel"]:
+              nom = f"douane-guinee-pro-{archi}.apk"
+              donnees = pathlib.Path("apk", nom).read_bytes()
+              apk[archi] = {"fichier": nom, "taille": len(donnees), "sha256": hashlib.sha256(donnees).hexdigest()}
+          notes = pathlib.Path("apps/mobile_desktop_web/nouveautes.txt").read_text(encoding="utf-8").strip()
+          description = {
+              "version": version,
+              "build": build,
+              "date": datetime.date.today().isoformat(),
+              "notes": notes,
+              "apk": apk,
+          }
+          pathlib.Path("version.json").write_text(json.dumps(description, ensure_ascii=False, indent=2), encoding="utf-8")
+          print(json.dumps(description, ensure_ascii=False, indent=2))
+          PY
+          gh release create "$TAG" apk/*.apk version.json \
+            --target "$GITHUB_SHA" \
+            --title "Douane Guinée Pro $VERSION" \
+            --notes-file apps/mobile_desktop_web/nouveautes.txt \
+            --latest
+
   journal:
     name: Journal de compilation
     needs: [analyse-tests, android, web, windows, ios]

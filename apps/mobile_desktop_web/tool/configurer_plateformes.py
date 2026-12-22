@@ -8,8 +8,8 @@ ce script y applique l'identité de l'application :
   (décision D-010) ;
 - icônes dessinées ici (monogramme sur vert institutionnel, filet doré), aux
   tailles demandées par chaque plate-forme ;
-- couleurs de lancement, métadonnées Web, ouverture des liens https et accès à
-  Internet pour l'inscription facultative (Android) ;
+- couleurs de lancement, métadonnées Web, ouverture des liens https, accès à
+  Internet (inscription, mises à jour) et installation des mises à jour (Android) ;
 - signature Android par la clé permanente quand la CI fournit ANDROID_KEYSTORE_PATH
   et ANDROID_KEYSTORE_PASSWORD (secrets GitHub) : les versions successives
   s'installent alors l'une par-dessus l'autre. Sans ces variables, la clé de test
@@ -96,14 +96,16 @@ def android() -> None:
     racine = APP / "android" / "app"
     manifeste = racine / "src" / "main" / "AndroidManifest.xml"
     remplacer(manifeste, r'android:label="[^"]*"', f'android:label="{NOM}"', compte=1)
-    # Internet : envoi de l'inscription facultative (formulaire Google)
-    if "android.permission.INTERNET" not in manifeste.read_text(encoding="utf-8"):
-        remplacer(
-            manifeste,
-            r"(\n\s*)<application",
-            r'\1<uses-permission android:name="android.permission.INTERNET" />\1<application',
-            compte=1,
-        )
+    # Internet : inscription facultative et recherche des mises à jour ;
+    # installation de paquets : ouverture de l'installateur sur l'APK téléchargé
+    for permission in ["android.permission.INTERNET", "android.permission.REQUEST_INSTALL_PACKAGES"]:
+        if permission not in manifeste.read_text(encoding="utf-8"):
+            remplacer(
+                manifeste,
+                r"(\n\s*)<application",
+                rf'\1<uses-permission android:name="{permission}" />\1<application',
+                compte=1,
+            )
     if "android.intent.action.VIEW" not in manifeste.read_text(encoding="utf-8"):
         remplacer(
             manifeste,
