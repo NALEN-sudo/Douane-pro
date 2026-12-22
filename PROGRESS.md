@@ -604,3 +604,26 @@ Augmenter `version` dans `pubspec.yaml` (et le numéro de build) et `versionAppl
 - Sécurité : la description et les APK viennent de la même publication, en HTTPS ; l'empreinte contrôle l'intégrité du téléchargement ; Android refuse d'installer par-dessus l'application un APK signé par une autre clé.
 - iOS et Windows : la vérification affiche le bandeau, mais l'installation se fait par la page de téléchargement (aucun programme Windows ni iOS n'est encore publié).
 
+## Préparation de Google Play — en pause (22 décembre 2026)
+
+### Demande puis décision
+
+« Nous allons la publier maintenant sur Google Play », puis : « pour le moment on n'a qu'à arrêter le déploiement sur Play Store ». Choix du porteur du projet avant la pause : compte personnel à créer, même clé de signature que la version GitHub, version GitHub conservée.
+
+### Sur `main`
+
+- Canal de distribution (`canalCompilation`, `canalDistributionProvider`, `versionGooglePlayProvider`) : en `play`, aucune recherche ni installation de mise à jour, ligne « Mises à jour » vers Google Play ; défaut `github`, sans changement de comportement.
+- `POLITIQUE_CONFIDENTIALITE.md` et lien « Politique de confidentialité » (réglages, écran d'inscription). Version toujours 0.9.0 : ces changements seront livrés avec la prochaine version publiée.
+- CI Flutter n° 32 (`64e6907`) : échec de compilation (import manquant dans `fournisseurs.dart`) ; n° 33 (`ee67958`) : **186 tests réussis**, couverture 74,9 %, Android, Web, Windows et iOS réussis ; publication non refaite (version inchangée).
+
+### Prêt mais non envoyé
+
+- Tâche CI « Google Play (AAB) » : paquet `.aab` signé par la clé permanente, contrôles par bundletool (nom de paquet, autorisations refusées par Google Play absentes, version d'Android ciblée 36 au moins), paquet joint à la publication GitHub. Option `CANAL_DISTRIBUTION=play` de `tool/configurer_plateformes.py` (retrait des autorisations d'installation de paquets, de lecture des photos, vidéos, sons et du stockage partagé). Fichiers chez le porteur du projet : `Téléchargements\flutter-google-play.yml` et `Téléchargements\configurer_plateformes-play.py` (le workflow ne peut pas être écrit par le connecteur).
+- Fiche Google Play : textes (titre, description courte de 78 caractères, description complète de 2 154 caractères avec la mention « non officielle » et les sources dgd.gov.gn et journal-officiel.sgg.gov.gn), icône 512 × 512, image de présentation 1024 × 500, 6 captures légendées 1080 × 1920, dans `Téléchargements\Douane-Guinee-Pro-Google-Play`.
+- Guide pas à pas (document Claude « Publier Douane Guinée Pro sur Google Play ») : compte, clé (PEPK), fiche, questionnaires, test fermé de 12 testeurs pendant 14 jours, production.
+
+### Constats à garder pour la reprise
+
+- L'APK GitHub déclare, par le module `open_filex`, des autorisations de lecture des photos, vidéos et sons (jamais demandées à l'utilisateur) ; Google Play les refuserait, d'où leur retrait dans la version Play.
+- Version d'Android ciblée 36 et nom de paquet `com.douaneguineepro.app` : conformes.
+
