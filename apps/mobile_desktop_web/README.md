@@ -79,9 +79,23 @@ s'installe par-dessus la précédente et garde les favoris, les notes, l'histori
 étaient signés avec la clé de test de la machine de construction : pour passer à un APK signé par la clé permanente, il faut
 désinstaller une fois l'ancienne version (exporter les notes avant, depuis Favoris).
 
+Depuis la version 0.9.0, l'application se met à jour elle-même (voir ci-dessous) ; la 0.9.0 doit être installée une fois à la main.
+
 La clé et son mot de passe ne sont jamais dans le dépôt : la CI les lit dans les secrets `ANDROID_KEYSTORE_BASE64` et
 `ANDROID_KEYSTORE_PASSWORD` (voir `SECURITY.md`). Sans ces secrets (copie du dépôt), les APK sont signés avec la clé de test.
 Le journal Android de la CI donne l'empreinte de chaque APK et l'étape échoue si elle ne correspond pas à la clé.
+
+### Mise à jour depuis l'application (version 0.9.0 et suivantes)
+
+Chaque version poussée sur `main` dont les tests et la compilation Android réussissent est publiée par la CI dans les
+[publications du dépôt](https://github.com/NALEN-sudo/Douane-pro/releases) : trois APK et `version.json` (version, notes,
+taille et empreinte SHA-256 de chaque APK). Au lancement, l'application lit ce fichier ; si la version est plus récente,
+un bandeau s'affiche sur le tableau de bord. « Mettre à jour » télécharge l'APK adapté au téléphone, contrôle sa taille et
+son empreinte, puis ouvre l'installateur d'Android (toucher « Installer »). Réglages : « Rechercher une mise à jour ».
+
+Pour publier une nouvelle version : augmenter `version` dans `pubspec.yaml` et `versionApplication` dans
+`lib/outils/application.dart`, réécrire `nouveautes.txt` (notes affichées sur la publication), pousser sur `main`.
+Une version déjà publiée (étiquette `v<version>` existante) n'est pas republiée.
 
 ## Auteur et droits
 

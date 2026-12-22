@@ -4,6 +4,15 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
+### Ajouté — Mise à jour depuis l'application, client 0.9.0 (22 décembre 2026)
+- Au lancement (Android, Windows, iOS), l'application lit la description de la dernière version publiée (`releases/latest/download/version.json`) ; si elle est plus récente, un bandeau « Nouvelle version disponible » s'affiche sur le tableau de bord. Réglages : « Rechercher une mise à jour ».
+- Android : « Télécharger et installer » choisit l'APK de l'architecture du téléphone (sinon l'universel), contrôle sa taille et son empreinte SHA-256, puis ouvre l'installateur d'Android (confirmation « Installer » toujours demandée par Android). Ailleurs, ou en cas d'échec : page de téléchargement. Permission `REQUEST_INSTALL_PACKAGES`.
+- CI : tâche « Publication de la version Android » ; à chaque nouvelle version poussée sur `main`, si les tests et la compilation Android réussissent et que les APK sont signés par la clé permanente, création de la publication GitHub `v<version>` (3 APK et `version.json`, notes tirées de `apps/mobile_desktop_web/nouveautes.txt`).
+- Première publication : [v0.9.0](https://github.com/NALEN-sudo/Douane-pro/releases/tag/v0.9.0) (CI Flutter n° 30, `ab0c20f` : 181 tests réussis, Android, Web et Windows réussis) ; tailles, empreintes et certificat des 3 APK vérifiés après téléchargement.
+
+### Corrigé — client 0.9.0
+- Tests de recherche de mise à jour : la réponse simulée était encodée en Latin-1 par le constructeur `http.Response` ; elle est désormais en UTF-8, comme celle de GitHub (CI n° 29 en échec, n° 30 réussie).
+
 ### Ajouté — Inscription facultative, client 0.8.0 (22 décembre 2026)
 - Écran d'inscription au premier lancement (e-mail ou « Plus tard »), envoi au formulaire Google du projet avec un identifiant d'installation anonyme, la version et le système ; reprise automatique hors connexion ; « Mon inscription » dans les réglages ; permission Internet sur Android.
 
