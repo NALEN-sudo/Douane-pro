@@ -32,6 +32,14 @@ Map<String, dynamic> description(String version) => {
       },
     };
 
+/// Réponse JSON en UTF-8, comme la sert GitHub (le constructeur
+/// `http.Response(String, …)` encoderait en Latin-1 par défaut).
+http.Response reponseJson(Map<String, dynamic> contenu) => http.Response.bytes(
+      utf8.encode(jsonEncode(contenu)),
+      200,
+      headers: {'content-type': 'application/json; charset=utf-8'},
+    );
+
 void main() {
   WidgetController.hitTestWarningShouldBeFatal = true;
 
@@ -72,14 +80,15 @@ void main() {
     test('version plus récente proposée', () async {
       final v = await service((r) {
         expect(r.url, adresseDerniereVersion);
-        return http.Response(jsonEncode(description('0.9.1')), 200);
+        return reponseJson(description('0.9.1'));
       }).chercher();
       expect(v!.version, '0.9.1');
+      expect(v.notes, 'Nouveautés de démonstration.');
     });
 
     test('même version ou plus ancienne : rien à proposer ; aucune publication : rien', () async {
-      expect(await service((_) => http.Response(jsonEncode(description('0.9.0')), 200)).chercher(), isNull);
-      expect(await service((_) => http.Response(jsonEncode(description('0.8.0')), 200)).chercher(), isNull);
+      expect(await service((_) => reponseJson(description('0.9.0'))).chercher(), isNull);
+      expect(await service((_) => reponseJson(description('0.8.0'))).chercher(), isNull);
       expect(await service((_) => http.Response('Not Found', 404)).chercher(), isNull);
     });
 
