@@ -63,14 +63,25 @@ compilations sont téléchargeables dans les artefacts de l'exécution.
 
 ### Quel APK installer sur Android ?
 
-Chaque exécution produit trois APK (artefacts de l'exécution) :
+Chaque exécution produit trois APK à télécharger (artefacts de l'exécution) ; un quatrième, x86_64, sert aux émulateurs :
 
 - `douane-guinee-pro-android-arm64-v8a` : la plupart des téléphones récents (le plus léger) ;
 - `douane-guinee-pro-android-armeabi-v7a` : téléphones anciens, ou d'entrée de gamme dont Android est en 32 bits ;
 - `douane-guinee-pro-android-universel` : fonctionne sur tous les téléphones, mais pèse plus lourd.
 
-En cas de doute, installer l'APK universel ; si l'APK arm64-v8a refuse de s'installer, prendre armeabi-v7a. Ces APK sont signés avec la clé de débogage : ils
-servent aux essais et ne peuvent pas être publiés sur Google Play.
+En cas de doute, installer l'APK universel ; si l'APK arm64-v8a refuse de s'installer, prendre armeabi-v7a.
+
+### Mise à jour sur le téléphone
+
+Depuis le 22 décembre 2026, les APK sont signés avec la clé permanente du projet (empreinte SHA-256 du certificat
+`2C:81:EE:A4:9B:CE:B5:F3:23:45:7E:6E:FA:44:14:59:85:15:9A:43:F4:A7:7A:C5:49:82:8B:1B:2A:1B:0F:6E`) : une nouvelle version
+s'installe par-dessus la précédente et garde les favoris, les notes, l'historique et les simulations. Les APK plus anciens
+étaient signés avec la clé de test de la machine de construction : pour passer à un APK signé par la clé permanente, il faut
+désinstaller une fois l'ancienne version (exporter les notes avant, depuis Favoris).
+
+La clé et son mot de passe ne sont jamais dans le dépôt : la CI les lit dans les secrets `ANDROID_KEYSTORE_BASE64` et
+`ANDROID_KEYSTORE_PASSWORD` (voir `SECURITY.md`). Sans ces secrets (copie du dépôt), les APK sont signés avec la clé de test.
+Le journal Android de la CI donne l'empreinte de chaque APK et l'étape échoue si elle ne correspond pas à la clé.
 
 ## Auteur et droits
 

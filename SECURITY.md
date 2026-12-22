@@ -22,6 +22,7 @@ Référentiels : OWASP ASVS 4 (backend) et OWASP MASVS 2 (client), appliqués se
 | Intégrité des sources | Empreinte SHA-256 vérifiée à l'import, contre le manifeste ; fichier absent refusé | `test_import_refuses_altered_or_missing_source` |
 | Sauvegardes chiffrées | `pg_dump` + AES-256 (clé PBKDF2, 200 000 itérations), empreinte vérifiée avant restauration, rétention configurable | `test_backup_and_restore` |
 | Conteneur | Utilisateur non root (uid 10001), image minimale | CI Docker |
+| Signature des APK Android | Clé RSA 4096 bits (PKCS12, alias `douaneguineepro`, valable jusqu'en 2054) créée sur le poste du porteur du projet, sauvegardée hors ligne par lui ; dans la CI, lue dans les secrets du dépôt (`ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`), écrite dans le dossier temporaire du job, jamais dans le dépôt ni dans le journal ; mot de passe transmis aux seules étapes de compilation et de contrôle ; empreinte de chaque APK vérifiée contre celle de la clé | Étape « Contrôler les APK » de la CI Flutter |
 
 ## 2. Prévu
 
