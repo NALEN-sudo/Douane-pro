@@ -8,7 +8,11 @@ ce script y applique l'identité de l'application :
   (décision D-010) ;
 - icônes dessinées ici (monogramme sur vert institutionnel, filet doré), aux
   tailles demandées par chaque plate-forme ;
-- couleurs de lancement, métadonnées Web, ouverture des liens https (Android).
+- couleurs de lancement, métadonnées Web, ouverture des liens https (Android) ;
+- signature Android par la clé permanente quand la CI fournit ANDROID_KEYSTORE_PATH
+  et ANDROID_KEYSTORE_PASSWORD (secrets GitHub) : les versions successives
+  s'installent alors l'une par-dessus l'autre. Sans ces variables, la clé de test
+  de la machine reste utilisée. Aucun mot de passe n'est écrit dans le code.
 
 Utilisation (après `flutter create` et tool/preparer_polices.py) :
 
@@ -16,6 +20,7 @@ Utilisation (après `flutter create` et tool/preparer_polices.py) :
     python tool/configurer_plateformes.py android ios windows web
 """
 import json
+import os
 import pathlib
 import re
 import sys
@@ -101,6 +106,7 @@ def android() -> None:
         )
     gradle = racine / "build.gradle.kts"
     remplacer(gradle, r'applicationId = "[^"]*"', f'applicationId = "{IDENTIFIANT}"', compte=1)
+    signature_android(gradle)
     for fond in ["drawable", "drawable-v21"]:
         fichier = racine / "src" / "main" / "res" / fond / "launch_background.xml"
         if fichier.exists():
@@ -112,6 +118,36 @@ def android() -> None:
             )
     for dossier, taille in {"mdpi": 48, "hdpi": 72, "xhdpi": 96, "xxhdpi": 144, "xxxhdpi": 192}.items():
         enregistrer(icone(taille), racine / "src" / "main" / "res" / f"mipmap-{dossier}" / "ic_launcher.png")
+
+
+ALIAS_CLE = "douaneguineepro"
+BLOC_SIGNATURE = f"""
+    signingConfigs {{
+        create("release") {{
+            // Clé permanente fournie par la CI (secrets GitHub) : rien de secret dans le code.
+            storeFile = file(System.getenv("ANDROID_KEYSTORE_PATH")!!)
+            storePassword = System.getenv("ANDROID_KEYSTORE_PASSWORD")
+            keyAlias = "{ALIAS_CLE}"
+            keyPassword = System.getenv("ANDROID_KEYSTORE_PASSWORD")
+        }}
+    }}
+"""
+
+
+def signature_android(gradle: pathlib.Path) -> None:
+    """Signe la version de publication avec la clé permanente si la CI la fournit."""
+    if not os.environ.get("ANDROID_KEYSTORE_PATH"):
+        print("Signature Android : clé de test de la machine (ANDROID_KEYSTORE_PATH absent)")
+        return
+    if 'create("release")' not in gradle.read_text(encoding="utf-8"):
+        remplacer(gradle, r"\n(\s*)buildTypes \{", lambda m: BLOC_SIGNATURE + "\n" + m.group(1) + "buildTypes {", compte=1)
+    remplacer(
+        gradle,
+        r'signingConfig = signingConfigs\.getByName\("debug"\)',
+        'signingConfig = signingConfigs.getByName("release")',
+        compte=1,
+    )
+    print("Signature Android : clé permanente")
 
 
 def ios() -> None:

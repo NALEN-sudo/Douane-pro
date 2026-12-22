@@ -103,6 +103,21 @@ jobs:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
           cache: true
+      # Clé de signature permanente (secrets du dépôt) : les APK successifs
+      # s'installent l'un par-dessus l'autre sans perdre les données. Sans les
+      # secrets, la clé de test de la machine reste utilisée.
+      - name: Clé de signature Android
+        env:
+          CLE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          mkdir -p journal
+          if [ -n "$CLE_BASE64" ]; then
+            printf '%s' "$CLE_BASE64" | base64 -d > "$RUNNER_TEMP/signature.jks"
+            echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/signature.jks" >> "$GITHUB_ENV"
+            echo "Signature : clé permanente" | tee -a journal/android.log
+          else
+            echo "Signature : clé de test de la machine (secret ANDROID_KEYSTORE_BASE64 absent)" | tee -a journal/android.log
+          fi
       - name: Préparer le projet Android
         run: |
           python -m pip install --quiet fonttools pillow
@@ -116,6 +131,8 @@ jobs:
       # prend arm64-v8a, un téléphone ancien ou d'entrée de gamme armeabi-v7a),
       # plus un APK universel pour qui ne connaît pas l'architecture de son téléphone.
       - name: Compiler les APK
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
           # Maven Central refuse parfois les machines de GitHub (« 429 Too Many
           # Requests ») et le NDK téléchargé par sdkmanager arrive parfois
@@ -142,10 +159,26 @@ jobs:
             cp "build/app/outputs/flutter-apk/app-$ABI-release.apk" "build/apk/douane-guinee-pro-$ABI.apk"
           done
       - name: Contrôler les APK
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
+          # Empreinte du certificat de signature : avec la clé permanente, chaque
+          # APK doit porter celle de la clé (sinon l'étape échoue).
+          ATTENDUE=""
+          if [ -n "${ANDROID_KEYSTORE_PATH:-}" ]; then
+            # sorties lues en entier avant d'être filtrées (pas de SIGPIPE avec pipefail)
+            CLE="$(keytool -list -v -keystore "$ANDROID_KEYSTORE_PATH" -storetype PKCS12 -storepass:env ANDROID_KEYSTORE_PASSWORD)"
+            ATTENDUE="$(printf '%s\n' "$CLE" | sed -n 's/.*SHA256: *//p' | sed -n '1p' | tr -d ':' | tr 'A-F' 'a-f')"
+            echo "Empreinte attendue (clé permanente) : $ATTENDUE" | tee -a journal/android.log
+          fi
+          APKSIGNER="$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -n 1)apksigner"
           for APK in build/apk/*.apk; do
             ls -l "$APK" | tee -a journal/android.log
             sha256sum "$APK" | tee -a journal/android.log
+            CERTIFICATS="$("$APKSIGNER" verify --print-certs "$APK")"
+            EMPREINTE="$(printf '%s\n' "$CERTIFICATS" | sed -n 's/.*certificate SHA-256 digest: *//p' | sed -n '1p')"
+            echo "Certificat de signature (SHA-256) : $EMPREINTE" | tee -a journal/android.log
+            [ -z "$ATTENDUE" ] || [ "$EMPREINTE" = "$ATTENDUE" ]
             unzip -l "$APK" > "$RUNNER_TEMP/contenu.txt"
             grep -E "donnees.sqlite|manifeste.json|libsqlite3|SourceSerif4" "$RUNNER_TEMP/contenu.txt" | tee -a journal/android.log
             grep -q "assets/donnees/donnees.sqlite" "$RUNNER_TEMP/contenu.txt"
