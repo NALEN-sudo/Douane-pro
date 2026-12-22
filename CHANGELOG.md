@@ -4,6 +4,9 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
+### Ajouté — Inscription facultative, client 0.8.0 (22 décembre 2026)
+- Écran d'inscription au premier lancement (e-mail ou « Plus tard »), envoi au formulaire Google du projet avec un identifiant d'installation anonyme, la version et le système ; reprise automatique hors connexion ; « Mon inscription » dans les réglages ; permission Internet sur Android.
+
 ### Ajouté — Signature Android permanente (22 décembre 2026)
 - APK signés par la clé permanente du projet (empreinte SHA-256 `2C:81:EE:A4:…:1B:0F:6E`), lue dans les secrets du dépôt : les versions suivantes s'installent par-dessus la précédente sans perdre les données. Empreinte de chaque APK contrôlée par la CI (Flutter n° 23, `e758e09` : 4 APK conformes).
 
