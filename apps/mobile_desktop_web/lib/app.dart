@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart' show LicenseEntryWithLineBreaks, LicenseRegistry;
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -79,7 +81,12 @@ class _EtatApplicationPrete extends ConsumerState<ApplicationPrete> {
   void initState() {
     super.initState();
     final reglages = ref.read(reglagesProvider);
-    _routeur = creerRouteur(presentationVue: reglages.presentationVue);
+    _routeur = creerRouteur(
+      presentationVue: reglages.presentationVue,
+      inscriptionAProposer: reglages.inscriptionAProposer && ref.read(formulaireInscriptionProvider).configure,
+    );
+    // inscription restée en attente faute de connexion : nouvel essai, sans bloquer
+    unawaited(ref.read(serviceInscriptionProvider).envoyerSiNecessaire().catchError((Object _) => false));
     final initial = widget.emplacementInitial;
     if (initial != null) {
       _routeur.go(initial);

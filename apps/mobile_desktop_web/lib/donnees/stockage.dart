@@ -22,11 +22,16 @@ class Reglages {
     this.theme = ThemeMode.system,
     this.echelleTexte = 1.0,
     this.presentationVue = false,
+    this.inscriptionAProposer = false,
   });
 
   final ThemeMode theme;
   final double echelleTexte;
   final bool presentationVue;
+
+  /// Vrai tant que l'écran d'inscription n'a été ni validé ni remis à plus
+  /// tard sur cet appareil (lu dans la base personnelle).
+  final bool inscriptionAProposer;
 
   static const echelleMin = 0.85;
   static const echelleMax = 1.6;
@@ -38,13 +43,16 @@ class Reglages {
       theme: theme,
       echelleTexte: echelle.clamp(echelleMin, echelleMax).toDouble(),
       presentationVue: carte['presentation_vue'] == '1',
+      inscriptionAProposer: carte['inscription_choix'] == null,
     );
   }
 
-  Reglages copie({ThemeMode? theme, double? echelleTexte, bool? presentationVue}) => Reglages(
+  Reglages copie({ThemeMode? theme, double? echelleTexte, bool? presentationVue, bool? inscriptionAProposer}) =>
+      Reglages(
         theme: theme ?? this.theme,
         echelleTexte: echelleTexte ?? this.echelleTexte,
         presentationVue: presentationVue ?? this.presentationVue,
+        inscriptionAProposer: inscriptionAProposer ?? this.inscriptionAProposer,
       );
 }
 

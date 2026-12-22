@@ -7,6 +7,7 @@ import '../composants/badge_statut.dart';
 import '../composants/etats.dart';
 import '../composants/filet_national.dart';
 import '../composants/marque.dart';
+import '../donnees/inscription.dart';
 import '../donnees/stockage.dart';
 import '../etat/fournisseurs.dart';
 import '../outils/application.dart';
@@ -114,6 +115,21 @@ class EcranReglages extends ConsumerWidget {
                         title: const Text('Revoir la présentation'),
                         onTap: () => context.go('/presentation'),
                       ),
+                      if (ref.watch(formulaireInscriptionProvider).configure) ...[
+                        const Divider(),
+                        ListTile(
+                          leading: const Icon(Icons.alternate_email),
+                          title: const Text('Mon inscription'),
+                          subtitle: Text(switch (ref.watch(etatInscriptionProvider).value) {
+                            null => '…',
+                            EtatInscription(email: final email?, envoyee: true) => '$email · envoyée',
+                            EtatInscription(email: final email?) => '$email · envoi à la prochaine connexion',
+                            _ => 'Aucune adresse : appuyez pour vous inscrire',
+                          }),
+                          trailing: const Icon(Icons.chevron_right),
+                          onTap: () => context.push('/inscription?depuis=reglages'),
+                        ),
+                      ],
                       const Divider(),
                       ListTile(
                         leading: const Icon(Icons.info_outline),

@@ -28,7 +28,10 @@ class _EtatPresentation extends ConsumerState<EcranPresentation> {
 
   Future<void> _terminer() async {
     await ref.read(reglagesProvider.notifier).marquerPresentationVue();
-    if (mounted) context.go('/');
+    if (!mounted) return;
+    final inscription =
+        ref.read(reglagesProvider).inscriptionAProposer && ref.read(formulaireInscriptionProvider).configure;
+    context.go(inscription ? '/inscription' : '/');
   }
 
   void _suivant() {

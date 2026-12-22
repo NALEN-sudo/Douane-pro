@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart' show ThemeMode;
 
+import '../donnees/inscription.dart';
 import '../donnees/modeles.dart';
 import '../donnees/ouverture.dart';
 import '../donnees/paquet.dart';
@@ -51,9 +52,30 @@ class ReglagesNotifier extends Notifier<Reglages> {
     state = state.copie(presentationVue: true);
     await _base.ecrireReglage('presentation_vue', '1');
   }
+
+  void marquerInscriptionProposee() => state = state.copie(inscriptionAProposer: false);
 }
 
 final reglagesProvider = NotifierProvider<ReglagesNotifier, Reglages>(ReglagesNotifier.new);
+
+// --- Inscription (e-mail facultatif, décompte des installations) --------------
+
+/// Les tests remplacent le formulaire et l'envoi.
+final formulaireInscriptionProvider = Provider<FormulaireInscription>((ref) => formulaireInscription);
+
+final envoiFormulaireProvider = Provider<EnvoiFormulaire>((ref) => envoyerFormulaireHttp);
+
+final serviceInscriptionProvider = Provider<ServiceInscription>(
+  (ref) => ServiceInscription(
+    base: ref.watch(baseUtilisateurProvider),
+    formulaire: ref.watch(formulaireInscriptionProvider),
+    envoyer: ref.watch(envoiFormulaireProvider),
+  ),
+);
+
+/// État affiché dans les réglages (relu à chaque ouverture de la page).
+final etatInscriptionProvider =
+    FutureProvider.autoDispose<EtatInscription>((ref) => ref.watch(serviceInscriptionProvider).etat());
 
 // --- Données personnelles ------------------------------------------------------
 

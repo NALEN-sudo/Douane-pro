@@ -9,6 +9,7 @@ import 'ecrans/bibliotheque.dart';
 import 'ecrans/calculateur.dart';
 import 'ecrans/dictionnaire.dart';
 import 'ecrans/favoris.dart';
+import 'ecrans/inscription.dart';
 import 'ecrans/presentation.dart';
 import 'ecrans/recherche.dart';
 import 'ecrans/reglages.dart';
@@ -16,11 +17,16 @@ import 'ecrans/sommaire.dart';
 import 'ecrans/tarif.dart';
 import 'ecrans/textes.dart';
 
-/// Plan de navigation. Toutes les pages, sauf la présentation, partagent le
-/// même cadre (navigation et raccourcis) et la même pile de pages.
-GoRouter creerRouteur({required bool presentationVue}) {
+/// Plan de navigation. Toutes les pages, sauf la présentation et
+/// l'inscription, partagent le même cadre (navigation et raccourcis) et la
+/// même pile de pages.
+GoRouter creerRouteur({required bool presentationVue, bool inscriptionAProposer = false}) {
   return GoRouter(
-    initialLocation: presentationVue ? '/' : '/presentation',
+    initialLocation: !presentationVue
+        ? '/presentation'
+        : inscriptionAProposer
+            ? '/inscription'
+            : '/',
     errorBuilder: (context, etat) => const Scaffold(
       body: VueMessage(
         icone: Icons.link_off,
@@ -30,6 +36,10 @@ GoRouter creerRouteur({required bool presentationVue}) {
     ),
     routes: [
       GoRoute(path: '/presentation', builder: (context, etat) => const EcranPresentation()),
+      GoRoute(
+        path: '/inscription',
+        builder: (context, etat) => EcranInscription(depuisReglages: etat.uri.queryParameters['depuis'] == 'reglages'),
+      ),
       ShellRoute(
         builder: (context, etat, enfant) => Coquille(chemin: etat.uri.path, child: enfant),
         routes: [
