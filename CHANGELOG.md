@@ -4,6 +4,15 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
+### Ajouté — Préparation de Google Play (22 décembre 2026, publication en pause)
+- Canal de distribution choisi à la compilation (`--dart-define=CANAL=play`, défaut `github`) : la version Google Play n'affiche ni bandeau ni recherche de mise à jour et ne télécharge aucun APK (règle de Google Play) ; dans les réglages, « Mises à jour » ouvre la fiche Google Play. Sans ce réglage, rien ne change : la version GitHub garde sa mise à jour intégrée.
+- Politique de confidentialité (`POLITIQUE_CONFIDENTIALITE.md`), accessible depuis les réglages et l'écran d'inscription (dans la prochaine version publiée).
+- Tests : `canal_distribution_test.dart`. CI Flutter n° 33 (`ee67958`) : 186 tests réussis, couverture 74,9 %, Android, Web, Windows et iOS réussis.
+- Publication sur Google Play mise en pause à la demande du porteur du projet : la tâche CI du paquet `.aab` et l'option `CANAL_DISTRIBUTION=play` de `tool/configurer_plateformes.py` sont prêtes mais non envoyées (fichier de workflow protégé) ; aucun compte ni aucune application n'a été créé chez Google.
+
+### Corrigé
+- `fournisseurs.dart` : import manquant de la constante du canal (CI n° 32 en échec à la compilation, n° 33 réussie).
+
 ### Ajouté — Mise à jour depuis l'application, client 0.9.0 (22 décembre 2026)
 - Au lancement (Android, Windows, iOS), l'application lit la description de la dernière version publiée (`releases/latest/download/version.json`) ; si elle est plus récente, un bandeau « Nouvelle version disponible » s'affiche sur le tableau de bord. Réglages : « Rechercher une mise à jour ».
 - Android : « Télécharger et installer » choisit l'APK de l'architecture du téléphone (sinon l'universel), contrôle sa taille et son empreinte SHA-256, puis ouvre l'installateur d'Android (confirmation « Installer » toujours demandée par Android). Ailleurs, ou en cas d'échec : page de téléchargement. Permission `REQUEST_INSTALL_PACKAGES`.
