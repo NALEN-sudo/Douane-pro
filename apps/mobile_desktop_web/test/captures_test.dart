@@ -85,6 +85,7 @@ void main() {
     ('fiche-0101-21', '/tarif/codes/0101.21.00.00', telephone, 2, const Reglages(presentationVue: true, theme: ThemeMode.dark)),
     ('textes', '/textes', telephone, 2, const Reglages(presentationVue: true)),
     ('dictionnaire', '/textes/dictionnaire', telephone, 2, const Reglages(presentationVue: true)),
+    ('inscription', '/inscription', telephone, 2, const Reglages(presentationVue: true)),
     ('fiche-1902-11', '/tarif/codes/1902.11.00.00', telephone, 2, const Reglages(presentationVue: true)),
   ];
 

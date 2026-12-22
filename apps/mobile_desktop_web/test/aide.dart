@@ -45,6 +45,7 @@ Future<BaseUtilisateur> monterApplication(
   Size taille = const Size(420, 900),
   double densite = 1.0,
   GlobalKey? cleCapture,
+  List<dynamic> substitutions = const [],
 }) async {
   tester.view.physicalSize = taille * densite;
   tester.view.devicePixelRatio = densite;
@@ -57,6 +58,7 @@ Future<BaseUtilisateur> monterApplication(
         baseUtilisateurProvider.overrideWithValue(base),
         manifesteProvider.overrideWithValue(manifesteReel()),
         reglagesInitiauxProvider.overrideWithValue(reglages),
+        ...substitutions,
       ],
       child: cleCapture == null
           ? ApplicationPrete(emplacementInitial: emplacement)
