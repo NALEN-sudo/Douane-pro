@@ -94,11 +94,34 @@ void main() {
       final base = baseEnMemoire();
       addTearDown(base.close);
       final envoi = EnvoiSimule();
-      final service = ServiceInscription(base: base, formulaire: formulaireInscription, envoyer: envoi.call);
+      const vide = FormulaireInscription(
+        idFormulaire: '',
+        champEmail: '',
+        champInstallation: '',
+        champVersion: '',
+        champPlateforme: '',
+      );
+      final service = ServiceInscription(base: base, formulaire: vide, envoyer: envoi.call);
       await service.memoriser(email: 'nalen@exemple.gn');
-      expect(formulaireInscription.configure, isFalse);
+      expect(vide.configure, isFalse);
       expect(await service.envoyerSiNecessaire(), isFalse);
       expect(envoi.appels, isEmpty);
+    });
+
+    test('formulaire du projet configuré', () {
+      expect(formulaireInscription.configure, isTrue);
+      expect(
+        formulaireInscription.adresseEnvoi.toString(),
+        'https://docs.google.com/forms/d/e/1FAIpQLSe3v866X4u8QT3obZa2QbloAP1SAmWJFFEC0-fJnbKdkwW3JQ/formResponse',
+      );
+      for (final champ in [
+        formulaireInscription.champEmail,
+        formulaireInscription.champInstallation,
+        formulaireInscription.champVersion,
+        formulaireInscription.champPlateforme,
+      ]) {
+        expect(champ, matches(RegExp(r'^entry\.\d+$')));
+      }
     });
   });
 
@@ -188,7 +211,19 @@ void main() {
     });
 
     testWidgets('formulaire non configuré : pas d\'écran d\'inscription au lancement', (tester) async {
-      final base = await monterApplication(tester, reglages: const Reglages(presentationVue: true, inscriptionAProposer: true));
+      final base = await monterApplication(
+        tester,
+        reglages: const Reglages(presentationVue: true, inscriptionAProposer: true),
+        substitutions: [
+          formulaireInscriptionProvider.overrideWithValue(const FormulaireInscription(
+            idFormulaire: '',
+            champEmail: '',
+            champInstallation: '',
+            champVersion: '',
+            champPlateforme: '',
+          )),
+        ],
+      );
       expect(find.text('Consulter'), findsOneWidget);
       await demonter(tester, base);
     });

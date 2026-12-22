@@ -33,13 +33,14 @@ class FormulaireInscription {
   Uri get adresseEnvoi => Uri.https('docs.google.com', '/forms/d/e/$idFormulaire/formResponse');
 }
 
-/// Formulaire du projet (rempli quand le porteur du projet l'a créé).
+/// Formulaire du projet « Douane Guinée Pro – inscriptions », créé par le
+/// porteur du projet le 22 décembre 2026 (réponses visibles dans son compte Google).
 const formulaireInscription = FormulaireInscription(
-  idFormulaire: '',
-  champEmail: '',
-  champInstallation: '',
-  champVersion: '',
-  champPlateforme: '',
+  idFormulaire: '1FAIpQLSe3v866X4u8QT3obZa2QbloAP1SAmWJFFEC0-fJnbKdkwW3JQ',
+  champEmail: 'entry.1350581854',
+  champInstallation: 'entry.1450753826',
+  champVersion: 'entry.2084415377',
+  champPlateforme: 'entry.1241030097',
 );
 
 /// Envoie les champs d'un formulaire ; vrai si la réponse est enregistrée.
