@@ -9,6 +9,7 @@ import '../donnees/ouverture.dart';
 import '../donnees/paquet.dart';
 import '../donnees/stockage.dart';
 import '../donnees/utilisateur.dart';
+import '../outils/application.dart' show canalCompilation;
 
 /// Ouverture du stockage (paquet et base personnelle), une fois au démarrage.
 final stockageProvider = FutureProvider<Stockage>(
