@@ -1,0 +1,370 @@
+
+=== Version de Flutter
+$ flutter --version
+Flutter 3.50.3 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision 493b58a7f9 (12 days ago) • 2026-12-10 11:52:49 -0800
+Engine • hash c2f14115add05f48beb96e5b5fbd13086b6e8dd7 (revision 9512202666) (12 days ago) • 2026-12-10 00:27:21.000Z
+Tools • Dart 3.14.3 • DevTools 2.61.0
+=== code de sortie : 0 (0 s)
+
+=== Paquet de données
+$ bash tool/preparer_donnees.sh
+Paquet copié : douane-guinee-pro-donnees-2026.12.3.sqlite (SHA-256 b1d5f2c7cb82e66082eea05517061497c360853800b2eaf8294c6c06b3f32f9f)
+=== code de sortie : 0 (0 s)
+
+=== Polices
+$ python tool/preparer_polices.py
+SourceSans3-Regular.ttf : 60556 octets
+SourceSans3-Medium.ttf : 59232 octets
+SourceSans3-Semibold.ttf : 59248 octets
+SourceSans3-Bold.ttf : 61192 octets
+SourceSerif4-Regular.ttf : 65032 octets
+SourceSerif4-It.ttf : 63268 octets
+SourceSerif4-Semibold.ttf : 67440 octets
+=== code de sortie : 0 (3 s)
+
+=== pub get
+$ flutter pub get
+Resolving dependencies...
+Downloading packages...
++ _fe_analyzer_shared 112.0.0
++ analyzer 14.8.0
++ args 2.7.0
++ async 2.13.1
++ boolean_selector 2.1.2
++ build 5.0.0
++ build_config 1.4.0
++ build_daemon 4.1.7
++ build_runner 2.17.2
++ built_collection 6.0.0
++ built_value 8.13.1
++ characters 1.4.1
++ charcode 1.4.0
++ checked_yaml 2.0.4
++ cli_util 0.6.2
++ clock 1.1.3
++ code_assets 2.2.0
++ collection 1.19.1
++ convert 3.1.2
++ cross_file 0.3.5+5 (0.4.1 available)
++ crypto 3.0.8
++ cupertino_ui 1.1.8
++ dart_style 3.1.14
++ drift 2.36.0
++ drift_dev 2.36.0
++ fake_async 1.3.3
++ ffi 2.2.0
++ ffi_leak_tracker 0.1.2
++ file 7.0.1
++ fixnum 1.1.1
++ flutter 0.0.0 from sdk flutter
++ flutter_lints 6.0.0
++ flutter_localizations 0.0.0 from sdk flutter
++ flutter_riverpod 3.5.0
++ flutter_test 0.0.0 from sdk flutter
++ flutter_web_plugins 0.0.0 from sdk flutter
++ glob 2.2.0
++ go_router 18.2.1
++ graphs 2.3.2
++ hooks 2.2.0
++ http 1.7.0
++ http_multi_server 3.2.3
++ http_parser 4.1.3
++ intl 0.20.3
++ io 1.1.0
++ jni 1.3.0
++ jni_flutter 1.1.1
++ jni_util 1.0.1
++ json_annotation 4.12.0
++ leak_tracker 11.0.2
++ leak_tracker_flutter_testing 3.0.10
++ leak_tracker_testing 3.0.2
++ lints 6.1.0
++ listen 1.0.1
++ logging 1.3.0
++ matcher 0.12.20
++ material_color_utilities 0.13.0 (0.13.1 available)
++ material_ui 1.14.0
++ meta 1.19.0
++ mime 2.1.0
++ native_toolchain_c 0.19.7
++ objective_c 9.6.4
++ open_filex 5.0.0
++ package_config 3.0.0
++ path 1.9.1
++ path_provider 2.1.7
++ path_provider_android 2.3.2
++ path_provider_foundation 2.6.1
++ path_provider_linux 2.2.3
++ path_provider_platform_interface 2.1.3
++ path_provider_windows 2.3.1
++ platform 3.2.0
++ plugin_platform_interface 2.1.8
++ pool 1.5.3
++ process 5.0.6
++ pub_semver 2.2.1
++ pubspec_parse 1.7.0
++ recase 4.1.0
++ record_use 1.1.1
++ riverpod 3.5.0
++ share_plus 13.3.1
++ share_plus_platform_interface 7.2.0
++ shelf 1.4.3
++ shelf_web_socket 3.0.0
++ sky_engine 0.0.0 from sdk flutter
++ source_gen 4.3.1
++ source_span 1.10.2
++ sqlite3 3.9.3
++ sqlparser 0.46.0
++ stack_trace 1.12.2
++ state_notifier 1.0.0
++ stream_channel 2.1.4
++ stream_transform 2.1.2
++ string_scanner 1.4.1
++ term_glyph 1.2.2
++ test_api 0.7.14 (0.7.16 available)
++ typed_data 1.4.0
++ url_launcher 6.3.3
++ url_launcher_android 6.3.35
++ url_launcher_ios 6.4.2
++ url_launcher_linux 3.2.3
++ url_launcher_macos 3.2.6
++ url_launcher_platform_interface 2.3.2
++ url_launcher_web 2.4.3
++ url_launcher_windows 3.1.7
++ uuid 4.7.0
++ vector_math 2.4.4
++ vm_service 15.4.0
++ watcher 1.2.1
++ web 1.1.2
++ web_socket 1.0.1
++ web_socket_channel 3.0.3
++ win32 6.4.0
++ xdg_directories 1.1.0
++ yaml 3.1.4
++ yaml_edit 2.2.4
+Changed 116 dependencies!
+3 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+=== code de sortie : 0 (1 s)
+
+=== build_runner
+$ dart run build_runner build --delete-conflicting-outputs
+  compiling builders/aot
+  38s compiling builders/aot
+W These options have been removed and were ignored: --delete-conflicting-outputs
+  0s drift_dev on 252 inputs; lib/app.dart
+  12s drift_dev on 252 inputs: 1 output; spent 8s analyzing, 2s resolving, 1s sdk; lib/calcul/decimal.dart
+  13s drift_dev on 252 inputs: 16 skipped, 121 output, 21 no-op; spent 9s analyzing, 2s resolving, 1s sdk; lib/donnees/mise_a_jour_plateforme.dart
+  13s drift_dev on 252 inputs: 63 skipped, 122 output, 67 no-op; spent 9s analyzing, 2s resolving, 1s sdk
+  0s source_gen:combining_builder on 126 inputs; lib/app.dart
+  0s source_gen:combining_builder on 126 inputs: 63 skipped, 1 output, 62 no-op
+  Built with build_runner/aot in 51s; wrote 123 outputs.
+=== code de sortie : 0 (57 s)
+
+=== flutter analyze
+$ flutter analyze --no-fatal-infos
+Analyzing mobile_desktop_web...                                 
+
+   info • Use an initializing formal to assign a parameter to a field. Try using an initializing formal ('this._listes') to initialize the field • lib/calcul/referentiel.dart:129:9 • prefer_initializing_formals
+   info • Use an initializing formal to assign a parameter to a field. Try using an initializing formal ('this._sigles') to initialize the field • lib/calcul/referentiel.dart:131:9 • prefer_initializing_formals
+   info • The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:material_ui/material_ui.dart'. Try removing the import directive • lib/ecrans/inscription.dart:3:8 • unnecessary_import
+   info • The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart'. Try removing the import directive • test/captures_test.dart:5:8 • unnecessary_import
+
+4 issues found. (ran in 13.4s)
+=== code de sortie : 0 (14 s)
+
+=== flutter test
+$ flutter test --coverage --reporter expanded
+00:00 +0: loading /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/canal_distribution_test.dart
+00:00 +0: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/canal_distribution_test.dart: canal par défaut : GitHub ; adresses de Google Play et de la politique de confidentialité
+00:00 +1: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/canal_distribution_test.dart: version Google Play : aucune mise à jour proposée hors de Google Play
+00:00 +2: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/canal_distribution_test.dart: réglages de la version Google Play : mises à jour par Google Play, confidentialité
+00:00 +3: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/canal_distribution_test.dart: réglages de la version Google Play : mises à jour par Google Play, confidentialité
+00:00 +4: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/canal_distribution_test.dart: réglages de la version Google Play : mises à jour par Google Play, confidentialité
+00:00 +5: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/canal_distribution_test.dart: réglages de la version Google Play : mises à jour par Google Play, confidentialité
+00:00 +6: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/canal_distribution_test.dart: réglages de la version Google Play : mises à jour par Google Play, confidentialité
+00:01 +7: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/canal_distribution_test.dart: réglages de la version GitHub : recherche de mise à jour et confidentialité
+00:01 +8: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/canal_distribution_test.dart: écran d'inscription : lien vers la politique de confidentialité
+00:02 +9: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/texte_juridique_test.dart: Lecture du HTML des articles paragraphes, classes et gras
+00:02 +10: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/texte_juridique_test.dart: Lecture du HTML des articles texte sans paragraphe
+00:02 +11: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/texte_juridique_test.dart: Lecture du HTML des articles tous les articles du paquet se lisent sans perte de texte
+00:03 +12: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/texte_juridique_test.dart: Renvois cliquables (non-régression V1) repère « article » et « articles … et … »
+00:03 +13: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/texte_juridique_test.dart: Renvois cliquables (non-régression V1) ne lie que les renvois connus
+00:03 +14: loading /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/marque_test.dart
+00:04 +14: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/marque_test.dart: mention des droits et contact
+00:04 +15: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/marque_test.dart: drapeau de la Guinée : rouge, jaune, vert, proportions 3:2
+00:04 +16: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/marque_test.dart: filet national visible : trois bandes de la hauteur demandée
+00:04 +17: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/marque_test.dart: tableau de bord : drapeau dans l'en-tête, droits et contact en pied de page
+00:06 +18: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : accueil-telephone
+00:06 +19: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : accueil-telephone
+00:06 +20: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : accueil-telephone
+00:07 +21: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : accueil-sombre
+00:07 +22: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : accueil-ordinateur
+00:08 +23: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : presentation
+00:08 +24: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +25: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +26: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +27: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +28: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +29: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +30: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +31: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +32: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +33: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +34: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +35: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +36: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-59
+00:08 +37: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : article-10-ordinateur
+00:09 +38: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : sommaire-code
+00:09 +39: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : recherche
+00:09 +40: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : tarif
+00:09 +41: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : chapitre-10
+00:10 +42: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : fiche-0101-21
+00:10 +43: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : textes
+00:10 +44: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : dictionnaire
+00:11 +45: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/captures_test.dart: capture : inscription
+00:11 +46: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : tableau de bord
+00:11 +47: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : tableau de bord
+00:12 +48: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : tableau de bord
+00:12 +49: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : textes
+00:13 +50: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : sommaire du Code
+00:13 +51: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : article 59
+00:14 +52: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : article 10 (renvois)
+00:14 +53: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : tarif
+00:14 +54: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : chapitre 10
+00:14 +55: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : chapitre 10
+00:14 +56: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : chapitre 10
+00:14 +57: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : chapitre 10
+00:14 +58: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : chapitre 10
+00:14 +59: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : chapitre 10
+00:14 +60: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : chapitre 10
+00:14 +61: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : chapitre 10
+00:14 +62: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/paquet_test.dart: Textes sommaire hiérarchique complet (non-régression V1)
+00:14 +63: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +64: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +65: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +66: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +67: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +68: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +69: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +70: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +71: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +72: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +73: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +74: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +75: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:14 +76: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:15 +77: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche marchandise
+00:15 +78: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/paquet_test.dart: (tearDownAll)
+00:15 +78: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : dictionnaire
+00:15 +79: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : document de la bibliothèque
+00:15 +80: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : recherche
+00:15 +81: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : favoris
+00:15 +82: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : réglages
+00:15 +83: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : inscription
+00:16 +84: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : à propos (auteur et droits)
+00:16 +85: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : calculateur
+00:16 +86: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, clair : fiche 1902.11 (taux datés)
+00:16 +87: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, sombre : tableau de bord
+00:17 +88: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, sombre : textes
+00:17 +89: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/accessibilite_test.dart: accessibilité, sombre : sommaire du Code
+00:17 +90: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:17 +91: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:17 +92: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:18 +93: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:18 +94: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:18 +95: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:18 +96: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:18 +97: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:18 +98: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:18 +99: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:18 +100: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:18 +101: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:18 +102: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:19 +103: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:19 +104: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: calcul d'un article au droit commun
+00:20 +105: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: code inconnu : calcul impossible
+00:21 +106: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/calculateur_test.dart: depuis la fiche marchandise : taux datés et calculateur prérempli
+00:21 +107: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: présentation : trois pages, puis le tableau de bord
+00:23 +108: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: présentation : trois pages, puis le tableau de bord
+00:23 +109: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: tableau de bord : textes récents de la bibliothèque
+00:24 +110: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: sommaire : dépliage jusqu'à l'article 1er
+00:25 +111: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: recherche dans un texte, puis recherches récentes
+00:25 +112: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: recherche dans un texte, puis recherches récentes
+00:25 +113: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: recherche dans un texte, puis recherches récentes
+00:25 +114: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: recherche dans un texte, puis recherches récentes
+00:25 +115: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: recherche dans un texte, puis recherches récentes
+00:25 +116: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: recherche dans un texte, puis recherches récentes
+00:25 +117: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: recherche dans un texte, puis recherches récentes
+00:25 +118: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: recherche dans un texte, puis recherches récentes
+00:25 +119: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: recherche dans un texte, puis recherches récentes
+00:25 +120: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: recherche dans un texte, puis recherches récentes
+00:26 +121: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/mise_a_jour_test.dart: bandeau sur le tableau de bord et feuille de mise à jour
+00:27 +122: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/mise_a_jour_test.dart: bandeau sur le tableau de bord et feuille de mise à jour
+00:27 +123: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/mise_a_jour_test.dart: bandeau sur le tableau de bord et feuille de mise à jour
+00:27 +124: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: tarif : recherche par code jusqu'à la fiche
+00:27 +125: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/mise_a_jour_test.dart: pas de bandeau sans nouvelle version ; recherche dans les réglages
+00:28 +126: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: notes : ajout sur une fiche, liste et export
+00:28 +127: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: historique : effacement après confirmation
+00:28 +128: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: dictionnaire : filtre
+00:29 +129: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: bibliothèque : filtre
+00:29 +130: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: bibliothèque : lecture page par page
+00:29 +131: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: réglages : thème sombre et taille du texte
+00:30 +132: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/parcours_test.dart: ordinateur : Ctrl+K ouvre la recherche
+00:30 +133: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: tableau de bord : recherche, accès aux modules, données
+00:32 +134: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +135: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +136: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +137: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +138: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +139: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +140: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +141: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +142: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +143: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +144: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +145: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +146: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +147: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +148: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +149: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +150: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +151: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +152: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +153: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +154: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article : texte, provenance, favori et historique (non-régression V1)
+00:33 +155: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: article 59 : statut « À vérifier » et note de vérification
+00:33 +156: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: sommaire : accès par numéro « 356bis » (non-régression V1)
+00:34 +157: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: recherche globale avec surlignage (non-régression V1)
+00:34 +158: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: fiche marchandise : valeurs imprimées, exonération, statut
+00:34 +159: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: bibliothèque : publication protégée sans texte
+00:34 +160: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: grand écran : rail de navigation et monogramme
+00:34 +161: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: premier lancement : présentation
+00:35 +162: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/widget_test.dart: mode sombre et taille du texte (non-régression V1)
+00:35 +163: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: adresses acceptées et refusées
+00:35 +164: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: réglages : inscription à proposer tant qu'aucun choix n'est enregistré
+00:35 +165: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: service envoi de l'adresse, de l'identifiant, de la version et du système, une seule fois
+00:35 +166: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: service « Plus tard » : installation comptée sans adresse ; hors connexion, envoi repris
+00:35 +167: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: service formulaire non configuré : rien n'est envoyé
+00:35 +168: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: service formulaire du projet configuré
+00:35 +169: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +170: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +171: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +172: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +173: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +174: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +175: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +176: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +177: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +178: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +179: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +180: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +181: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran premier lancement : adresse refusée puis validée, arrivée au tableau de bord
+00:37 +182: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran « Plus tard » : tableau de bord, installation comptée sans adresse
+00:38 +183: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran fin de la présentation : l'inscription est proposée
+00:38 +184: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran réglages : état de l'inscription, « Annuler » ne change rien
+00:39 +185: /home/runner/work/Douane-pro/Douane-pro/apps/mobile_desktop_web/test/inscription_test.dart: écran formulaire non configuré : pas d'écran d'inscription au lancement
+00:40 +186: All tests passed!
+=== code de sortie : 0 (62 s)
+Couverture des lignes : 4402/5876 (74.9 %)

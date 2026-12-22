@@ -1,0 +1,123 @@
+
+=== Paquet de données
+$ bash tool/preparer_donnees.sh
+Paquet copié : douane-guinee-pro-donnees-2026.12.3.sqlite (SHA-256 b1d5f2c7cb82e66082eea05517061497c360853800b2eaf8294c6c06b3f32f9f)
+=== code de sortie : 0 (0 s)
+
+=== Polices
+$ python tool/preparer_polices.py
+SourceSans3-Regular.ttf : 60556 octets
+SourceSans3-Medium.ttf : 59232 octets
+SourceSans3-Semibold.ttf : 59248 octets
+SourceSans3-Bold.ttf : 61192 octets
+SourceSerif4-Regular.ttf : 65032 octets
+SourceSerif4-It.ttf : 63268 octets
+SourceSerif4-Semibold.ttf : 67440 octets
+=== code de sortie : 0 (2 s)
+
+=== flutter create
+$ flutter create --platforms=ios --org com.douaneguineepro --project-name douane_guinee_pro .
+Recreating project ....
+  ios/Runner.xcworkspace/contents.xcworkspacedata (created)
+  ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist (created)
+  ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings (created)
+  ios/RunnerTests/RunnerTests.swift (created)
+  ios/Runner/Info.plist (created)
+  ios/Runner/Runner-Bridging-Header.h (created)
+  ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png (created)
+  ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md (created)
+  ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json (created)
+  ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png (created)
+  ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png (created)
+  ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png (created)
+  ios/Runner/Base.lproj/LaunchScreen.storyboard (created)
+  ios/Runner/Base.lproj/Main.storyboard (created)
+  ios/Runner/AppDelegate.swift (created)
+  ios/Runner/SceneDelegate.swift (created)
+  ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata (created)
+  ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist (created)
+  ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings (created)
+  ios/Runner.xcodeproj/project.pbxproj (created)
+  ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme (created)
+  ios/Flutter/Debug.xcconfig (created)
+  ios/Flutter/Release.xcconfig (created)
+  ios/Flutter/AppFrameworkInfo.plist (created)
+  ios/.gitignore (created)
+  douane_guinee_pro.iml (created)
+  .idea/runConfigurations/main_dart.xml (created)
+  .idea/libraries/Dart_SDK.xml (created)
+  .idea/libraries/KotlinJavaRuntime.xml (created)
+  .idea/modules.xml (created)
+  .idea/workspace.xml (created)
+Got dependencies.
+Upgrading analysis_options.yaml to exclude build and platform directories.
+Wrote 46 files.
+
+All done!
+You can find general documentation for Flutter at: https://docs.flutter.dev/
+Detailed API documentation is available at: https://api.flutter.dev/
+If you prefer video documentation, consider: https://www.youtube.com/c/flutterdev
+
+In order to run your application, type:
+
+  $ flutter run
+
+Your application code is in ./lib/main.dart.
+
+=== code de sortie : 0 (3 s)
+
+=== Configuration
+$ python tool/configurer_plateformes.py ios
+ios : configuré
+=== code de sortie : 0 (0 s)
+
+=== pub get
+$ flutter pub get
+Resolving dependencies...
+Downloading packages...
+  cross_file 0.3.5+5 (0.4.1 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+4 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+=== code de sortie : 0 (1 s)
+
+=== build_runner
+$ dart run build_runner build --delete-conflicting-outputs
+  compiling builders/aot
+  39s compiling builders/aot
+W These options have been removed and were ignored: --delete-conflicting-outputs
+  0s drift_dev on 252 inputs; lib/app.dart
+  10s drift_dev on 252 inputs: 1 output; spent 7s analyzing, 1s resolving, 1s sdk; lib/calcul/decimal.dart
+  11s drift_dev on 252 inputs: 63 skipped, 122 output, 67 no-op; spent 8s analyzing, 1s resolving, 1s sdk
+  0s source_gen:combining_builder on 126 inputs; lib/app.dart
+  0s source_gen:combining_builder on 126 inputs: 63 skipped, 1 output, 62 no-op
+  Built with build_runner/aot in 51s; wrote 123 outputs.
+=== code de sortie : 0 (59 s)
+
+=== flutter build ios
+$ flutter build ios --release --no-codesign
+Warning: Building for device with codesigning disabled. You will have to manually codesign before deploying to device.
+Building com.douaneguineepro.app for device (ios-release)...
+Running Xcode build...                                          
+Xcode build done.                                           147.0s
+✓ Built build/ios/iphoneos/Runner.app (38.2MB)
+=== code de sortie : 0 (181 s)
+-rw-r--r--  1 runner  staff  13494422 Dec 22 10:54 Runner-non-signe.zip

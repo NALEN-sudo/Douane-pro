@@ -1,0 +1,7 @@
+Paquet de données : code 0, 1 s
+Polices : code 0, 3 s
+flutter create : code 0, 3 s
+Configuration : code 0, 0 s
+pub get : code 0, 2 s
+build_runner : code 0, 60 s
+flutter build windows : code 0, 91 s
