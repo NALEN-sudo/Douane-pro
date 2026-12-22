@@ -118,14 +118,17 @@ jobs:
       - name: Compiler les APK
         run: |
           # Maven Central refuse parfois les machines de GitHub (« 429 Too Many
-          # Requests »). Une compilation arrêtée par une erreur de téléchargement
-          # est relancée deux fois, après 2 puis 5 minutes ; toute autre erreur
-          # arrête l'étape aussitôt.
+          # Requests ») et le NDK téléchargé par sdkmanager arrive parfois
+          # tronqué (« Error reading Zip content »). Une compilation arrêtée par
+          # une de ces erreurs de téléchargement est relancée deux fois, après 2
+          # puis 5 minutes ; toute autre erreur arrête l'étape aussitôt.
           compiler() {
             local titre="$1"; shift
             for attente in 120 300 0; do
               bash tool/ci.sh android "$titre" "$@" && return 0
-              tail -n 40 journal/android.log | grep -q "downloading artifacts from the network" || return 1
+              tail -n 60 journal/android.log \
+                | grep -qE "downloading artifacts from the network|Error reading Zip content|preparing SDK package" \
+                || return 1
               [ "$attente" -gt 0 ] || return 1
               echo "Erreur de téléchargement : nouvel essai dans $attente s" | tee -a journal/android.log
               sleep "$attente"
