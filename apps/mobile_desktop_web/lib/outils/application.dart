@@ -1,6 +1,6 @@
 /// Nom et version de l'application (version à tenir alignée sur pubspec.yaml).
 const nomApplication = 'Douane Guinée Pro';
-const versionApplication = '0.8.0';
+const versionApplication = '0.9.0';
 
 /// Auteur et titulaire des droits sur l'application (code, conception, présentation).
 const auteurApplication = 'NALEN KEITA';

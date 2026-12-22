@@ -7,6 +7,7 @@ import '../composants/badge_statut.dart';
 import '../composants/etats.dart';
 import '../composants/filet_national.dart';
 import '../composants/marque.dart';
+import '../composants/mise_a_jour.dart';
 import '../donnees/inscription.dart';
 import '../donnees/stockage.dart';
 import '../etat/fournisseurs.dart';
@@ -130,6 +131,13 @@ class EcranReglages extends ConsumerWidget {
                           onTap: () => context.push('/inscription?depuis=reglages'),
                         ),
                       ],
+                      const Divider(),
+                      ListTile(
+                        leading: const Icon(Icons.system_update_outlined),
+                        title: const Text('Rechercher une mise à jour'),
+                        subtitle: Text('Version installée : $versionApplication'),
+                        onTap: () => rechercherMiseAJour(context, ref),
+                      ),
                       const Divider(),
                       ListTile(
                         leading: const Icon(Icons.info_outline),

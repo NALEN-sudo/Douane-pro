@@ -6,6 +6,7 @@ import '../composants/coquille.dart';
 import '../composants/etats.dart';
 import '../composants/filet_national.dart';
 import '../composants/marque.dart';
+import '../composants/mise_a_jour.dart';
 import '../composants/liens_utilisateur.dart';
 import '../donnees/utilisateur.dart';
 import '../etat/fournisseurs.dart';
@@ -78,6 +79,7 @@ class EcranAccueil extends ConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
+                    const BandeauMiseAJour(),
                     const TitreRubrique('Consulter'),
                     _GrilleAcces(acces: acces),
                     LayoutBuilder(

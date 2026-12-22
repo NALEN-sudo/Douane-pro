@@ -2,6 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart' show ThemeMode;
 
 import '../donnees/inscription.dart';
+import '../donnees/mise_a_jour.dart';
+import '../donnees/mise_a_jour_plateforme.dart' show verificationAutorisee;
 import '../donnees/modeles.dart';
 import '../donnees/ouverture.dart';
 import '../donnees/paquet.dart';
@@ -71,6 +73,28 @@ final serviceInscriptionProvider = Provider<ServiceInscription>(
     formulaire: ref.watch(formulaireInscriptionProvider),
     envoyer: ref.watch(envoiFormulaireProvider),
   ),
+);
+
+// --- Mise à jour depuis l'application -------------------------------------------
+
+final serviceMiseAJourProvider = Provider<ServiceMiseAJour>((ref) => ServiceMiseAJour());
+
+/// Vérification automatique au lancement : jamais dans le navigateur (toujours
+/// à jour) ni pendant les tests.
+final verificationAutomatiqueProvider = Provider<bool>((ref) => verificationAutorisee);
+
+/// Nouvelle version publiée, vérifiée une fois par lancement ; null si aucune
+/// ou si la vérification est impossible (hors connexion).
+final miseAJourDisponibleProvider = FutureProvider<VersionPubliee?>(
+  (ref) async {
+    if (!ref.watch(verificationAutomatiqueProvider)) return null;
+    try {
+      return await ref.watch(serviceMiseAJourProvider).chercher();
+    } on EchecMiseAJour {
+      return null;
+    }
+  },
+  retry: (tentative, erreur) => null,
 );
 
 /// État affiché dans les réglages (relu à chaque ouverture de la page).

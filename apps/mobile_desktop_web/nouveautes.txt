@@ -1,0 +1,2 @@
+Mise à jour depuis l'application : quand une nouvelle version est publiée, un bandeau l'annonce sur le tableau de bord ; un appui la télécharge (fichier vérifié) et ouvre l'installation. Vos favoris, notes et simulations sont conservés.
+Réglages : « Rechercher une mise à jour ».
